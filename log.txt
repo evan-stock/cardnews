@@ -1,0 +1,400 @@
+[12-19 22:10] 추적 547개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 22:00] 추적 547개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol: 글 20개
+계정 @SpaceX: 글 19개
+계정 @meta_pavy: 글 19개
+계정 @amitisinvesting: 글 22개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen: 글 19개
+계정 @engineers_feed: 글 20개
+계정 @Enezator: 글 20개
+계정 @buitengebieden: 글 17개
+계정 @AMAZlNGNATURE: 글 20개
+계정 @Figure_robot: 글 16개
+계정 @BostonDynamics: 글 17개
+계정 @minchoi: 글 12개
+계정 @yonhaptweet: 글 20개
+계정 @SBS8news: 글 18개
+계정 @mbcnews: 글 20개
+계정 @kyunghyang: 글 20개
+계정 @OhmyNews_Korea: 글 20개
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:50] 추적 540개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @node_park: 글 12개
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @HumansNoContext: 글 16개
+계정 @Yoda4ever 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @CyberRobooo 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Tesla_Optimus: 글 12개
+계정 @SawyerMerritt: 글 17개
+계정 @rowancheung 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @JTBC_news 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @YTN24 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @hanitweet 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @joongangilbo 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @newstapa 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:40] 추적 544개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:30] 추적 544개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics: 글 17개
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave: 글 4개
+계정 @Rainmaker1973: 글 20개
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience: 글 19개
+계정 @TheFigen_: 글 13개
+계정 @HumansNoContext: 글 16개
+계정 @Yoda4ever: 글 19개
+계정 @CyberRobooo: 글 22개
+계정 @Tesla_Optimus: 글 12개
+계정 @SawyerMerritt: 글 17개
+계정 @rowancheung: 글 22개
+계정 @JTBC_news: 글 20개
+계정 @YTN24: 글 19개
+계정 @hanitweet: 글 20개
+계정 @joongangilbo: 글 20개
+계정 @newstapa: 글 20개
+측정 실패 2134243835261989337: HTTP Error 500: Internal Server Error
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:20] 추적 533개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 7개
+계정 @kingwest0219: 글 3개
+계정 @cocadol: 글 20개
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @amitisinvesting 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @engineers_feed 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Enezator 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @buitengebieden 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:10] 추적 535개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 21:00] 추적 537개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol: 글 20개
+계정 @SpaceX: 글 20개
+계정 @meta_pavy: 글 19개
+계정 @amitisinvesting: 글 22개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen: 글 19개
+계정 @engineers_feed: 글 20개
+계정 @Enezator: 글 19개
+계정 @buitengebieden: 글 17개
+계정 @AMAZlNGNATURE: 글 20개
+계정 @Figure_robot: 글 16개
+계정 @BostonDynamics: 글 17개
+계정 @minchoi: 글 12개
+계정 @yonhaptweet: 글 20개
+계정 @SBS8news: 글 20개
+계정 @mbcnews: 글 20개
+계정 @kyunghyang: 글 20개
+계정 @OhmyNews_Korea: 글 20개
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:50] 추적 522개 · 알림 0건
+계정 @nowyeosi: 글 17개
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @node_park: 글 13개
+계정 @eom0x: 글 19개
+계정 @UnitreeRobotics: 글 17개
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @HumansNoContext 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Yoda4ever 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:40] 추적 522개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX: 글 20개
+계정 @meta_pavy: 글 19개
+계정 @amitisinvesting 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @engineers_feed 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Enezator: 글 19개
+계정 @buitengebieden 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @AMAZlNGNATURE 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Figure_robot 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @BostonDynamics: 글 17개
+계정 @minchoi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @yonhaptweet 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @SBS8news 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @mbcnews 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kyunghyang 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @OhmyNews_Korea 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+측정 실패 2134241793965273559: HTTP Error 404: Not Found
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:30] 추적 523개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics: 글 17개
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave: 글 4개
+계정 @Rainmaker1973: 글 19개
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience: 글 19개
+계정 @TheFigen_: 글 14개
+계정 @HumansNoContext: 글 16개
+계정 @Yoda4ever: 글 20개
+계정 @CyberRobooo: 글 22개
+계정 @Tesla_Optimus: 글 12개
+계정 @SawyerMerritt: 글 17개
+계정 @rowancheung: 글 22개
+계정 @JTBC_news: 글 20개
+계정 @YTN24: 글 19개
+계정 @hanitweet: 글 20개
+계정 @joongangilbo: 글 20개
+계정 @newstapa: 글 20개
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:20] 추적 521개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 7개
+계정 @kingwest0219: 글 3개
+계정 @cocadol: 글 20개
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @amitisinvesting 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @engineers_feed 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Enezator 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @buitengebieden 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:10] 추적 530개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk: 글 20개
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @HumansNoContext 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Yoda4ever 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @CyberRobooo 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 20:00] 추적 530개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol: 글 20개
+계정 @SpaceX: 글 19개
+계정 @meta_pavy: 글 19개
+계정 @amitisinvesting: 글 22개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen: 글 19개
+계정 @engineers_feed: 글 20개
+계정 @Enezator: 글 19개
+계정 @buitengebieden: 글 17개
+계정 @AMAZlNGNATURE: 글 20개
+계정 @Figure_robot: 글 16개
+계정 @BostonDynamics: 글 17개
+계정 @minchoi: 글 12개
+계정 @yonhaptweet: 글 20개
+계정 @SBS8news: 글 20개
+계정 @mbcnews: 글 20개
+계정 @kyunghyang: 글 20개
+계정 @OhmyNews_Korea: 글 20개
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+측정 실패 2134219841779442132: HTTP Error 404: Not Found
+[12-19 19:50] 추적 528개 · 알림 0건
+계정 @nowyeosi: 글 17개
+계정 @kjibak: 글 4개
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @node_park: 글 13개
+계정 @eom0x: 글 19개
+계정 @UnitreeRobotics: 글 18개
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @HumansNoContext 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @Yoda4ever 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2133985049846661459: HTTP Error 404: Not Found
+측정 실패 2133880015179878685: HTTP Error 404: Not Found
+측정 실패 2133985173385761151: HTTP Error 404: Not Found
+측정 실패 2133917307915112926: HTTP Error 404: Not Found
+측정 실패 2134073657853198824: HTTP Error 404: Not Found
+측정 실패 2133897645412511947: HTTP Error 404: Not Found
+[12-19 19:40] 추적 525개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun: 글 15개
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 4개
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
