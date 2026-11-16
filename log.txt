@@ -1,0 +1,400 @@
+[12-13 06:30] 추적 696개 · 알림 0건
+계정 @nowyeosi: 글 43개
+계정 @kjibak: 글 9개
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @node_park: 글 14개
+계정 @eom0x 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — synd: HTTP Error 429: Too Many Requests / fx: HTTP Error 404: Not Found
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131441761473994919: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+측정 실패 2131461905294541009: HTTP Error 404: Not Found
+[12-13 06:20] 추적 698개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX: 글 17개
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @amitisinvesting: 글 20개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @engineers_feed: 글 19개
+계정 @Enezator: 글 28개
+계정 @buitengebieden 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @AMAZlNGNATURE 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Figure_robot 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @BostonDynamics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @minchoi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @yonhaptweet 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SBS8news 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @mbcnews 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131441761473994919: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+측정 실패 2131461905294541009: HTTP Error 404: Not Found
+[12-13 06:10] 추적 699개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak: 글 1개
+계정 @zzzzzzzikkkkk: 글 21개
+계정 @node_park: 글 14개
+계정 @eom0x: 글 31개
+계정 @UnitreeRobotics: 글 18개
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave: 글 11개
+계정 @Rainmaker1973: 글 18개
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience: 글 12개
+계정 @TheFigen_: 글 17개
+계정 @HumansNoContext: 글 20개
+계정 @Yoda4ever: 글 20개
+계정 @CyberRobooo: 글 25개
+계정 @Tesla_Optimus: 글 12개
+계정 @SawyerMerritt: 글 14개
+계정 @rowancheung: 글 20개
+계정 @JTBC_news: 글 20개
+계정 @YTN24: 글 19개
+계정 @hanitweet: 글 20개
+계정 @joongangilbo: 글 20개
+계정 @newstapa: 글 18개
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+측정 실패 2131461905294541009: HTTP Error 404: Not Found
+[12-13 06:00] 추적 704개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131441761473994919: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:50] 추적 705개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk: 글 21개
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics: 글 18개
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @HumansNoContext 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Yoda4ever 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:40] 추적 708개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun: 글 11개
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 8개
+계정 @kingwest0219: 글 4개
+계정 @cocadol: 글 20개
+계정 @SpaceX: 글 17개
+계정 @meta_pavy: 글 14개
+계정 @amitisinvesting: 글 20개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen: 글 19개
+계정 @engineers_feed: 글 19개
+계정 @Enezator: 글 17개
+계정 @buitengebieden: 글 19개
+계정 @AMAZlNGNATURE: 글 19개
+계정 @Figure_robot: 글 16개
+계정 @BostonDynamics: 글 17개
+계정 @minchoi: 글 10개
+계정 @yonhaptweet: 글 20개
+계정 @SBS8news: 글 20개
+계정 @mbcnews: 글 20개
+계정 @kyunghyang: 글 20개
+계정 @OhmyNews_Korea: 글 20개
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:30] 추적 709개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @node_park 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: 글 없음
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131441761473994919: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:20] 추적 715개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 8개
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @amitisinvesting 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @engineers_feed 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:10] 추적 716개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak: 글 1개
+계정 @zzzzzzzikkkkk: 글 21개
+계정 @node_park: 글 14개
+계정 @eom0x: 글 31개
+계정 @UnitreeRobotics: 글 18개
+계정 @thayzzysmith: 글 20개
+계정 @argent_wave: 글 11개
+계정 @Rainmaker1973: 글 18개
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience: 글 12개
+계정 @TheFigen_: 글 17개
+계정 @HumansNoContext: 글 21개
+계정 @Yoda4ever: 글 20개
+계정 @CyberRobooo: 글 25개
+계정 @Tesla_Optimus: 글 12개
+계정 @SawyerMerritt: 글 14개
+계정 @rowancheung: 글 20개
+계정 @JTBC_news: 글 20개
+계정 @YTN24: 글 19개
+계정 @hanitweet: 글 20개
+계정 @joongangilbo: 글 20개
+계정 @newstapa: 글 18개
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+측정 실패 2131732573563035913: HTTP Error 404: Not Found
+[12-13 05:00] 추적 726개 · 알림 0건
+계정 @itwillbe_sage 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @nowgeun 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kingwest0219 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @cocadol 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @SpaceX 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @meta_pavy 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131441761473994919: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+[12-13 04:50] 추적 730개 · 알림 0건
+계정 @nowyeosi 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @kjibak 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @zzzzzzzikkkkk: 글 21개
+계정 @node_park: 글 14개
+계정 @eom0x 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @UnitreeRobotics 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @thayzzysmith 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @argent_wave 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @Rainmaker1973 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @gunsnrosesgirl3 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @wonderofscience 읽기 실패: 모든 경로 실패 — fx: HTTP Error 500: Internal Server Error / synd: HTTP Error 429: Too Many Requests
+계정 @TheFigen_ 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131753437545328719: HTTP Error 404: Not Found
+측정 실패 2131784100004376738: HTTP Error 404: Not Found
+측정 실패 2131474100237512859: HTTP Error 404: Not Found
+측정 실패 2131738338067452117: HTTP Error 404: Not Found
+측정 실패 2131424605126730070: HTTP Error 404: Not Found
+측정 실패 2131792953479729583: HTTP Error 404: Not Found
+측정 실패 2131428918888734754: HTTP Error 404: Not Found
+[12-13 04:40] 추적 736개 · 알림 0건
+계정 @itwillbe_sage: 글 6개
+계정 @nowgeun: 글 11개
+계정 @Insight_sua 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @yena_jang_: 글 8개
+계정 @kingwest0219: 글 4개
+계정 @cocadol: 글 20개
+계정 @SpaceX: 글 17개
+계정 @meta_pavy: 글 14개
+계정 @amitisinvesting: 글 20개
+계정 @Absurd__World 읽기 실패: 모든 경로 실패 — fx: HTTP Error 404: Not Found / synd: HTTP Error 429: Too Many Requests
+계정 @TansuYegen: 글 19개
+계정 @engineers_feed: 글 19개
+계정 @Enezator: 글 18개
+계정 @buitengebieden: 글 19개
+계정 @AMAZlNGNATURE: 글 19개
+계정 @Figure_robot: 글 16개
+계정 @BostonDynamics: 글 17개
+계정 @minchoi: 글 10개
+계정 @yonhaptweet: 글 20개
+계정 @SBS8news: 글 20개
+계정 @mbcnews: 글 20개
+계정 @kyunghyang: 글 20개
+계정 @OhmyNews_Korea: 글 20개
+측정 실패 2131417473727729725: HTTP Error 404: Not Found
+측정 실패 2131690331515052313: HTTP Error 403: Forbidden
+측정 실패 2131587316057595991: HTTP Error 403: Forbidden
+측정 실패 2131745888020123769: HTTP Error 403: Forbidden
+측정 실패 2131815093838987490: HTTP Error 403: Forbidden
+측정 실패 2131486113667973211: HTTP Error 403: Forbidden
+측정 실패 2131568877805162831: HTTP Error 403: Forbidden
+측정 실패 2131543302902002044: HTTP Error 403: Forbidden
+측정 실패 2131770548703175115: HTTP Error 403: Forbidden
+측정 실패 2131708107629719608: HTTP Error 403: Forbidden
+측정 실패 2131437847164919817: HTTP Error 403: Forbidden
+측정 실패 2131827897627242916: HTTP Error 403: Forbidden
+측정 실패 2131429308581237193: HTTP Error 403: Forbidden
+측정 실패 2131743389351866676: HTTP Error 403: Forbidden
+측정 실패 2131713638482264173: HTTP Error 403: Forbidden
+측정 실패 2131707132978270436: HTTP Error 403: Forbidden
+측정 실패 2131763503858155858: HTTP Error 403: Forbidden
+측정 실패 2131558402383863903: HTTP Error 403: Forbidden
+측정 실패 2131796172356350382: HTTP Error 403: Forbidden
+측정 실패 2131725251981742341: HTTP Error 403: Forbidden
+측정 실패 2131825177801752793: HTTP Error 403: Forbidden
+측정 실패 2131495692656861620: HTTP Error 403: Forbidden
+측정 실패 2131797478055841853: HTTP Error 403: Forbidden
+측정 실패 2131709537992212703: HTTP Error 403: Forbidden
+측정 실패 2131793702989500752: HTTP Error 403: Forbidden
+측정 실패 2131820232893231549: HTTP Error 403: Forbidden
+측정 실패 2131820438539874660: HTTP Error 403: Forbidden
+측정 실패 2131528203244286200: HTTP Error 403: Forbidden
+측정 실패 2131539536178024741: HTTP Error 403: Forbidden
+측정 실패 2131780882839048341: HTTP Error 403: Forbidden
+측정 실패 2131791186184552909: HTTP Error 403: Forbidden
+측정 실패 2131788671619588409: HTTP Error 403: Forbidden
+측정 실패 2131755954383278307: HTTP Error 403: Forbidden
+측정 실패 2131673115994567043: HTTP Error 403: Forbidden
+측정 실패 2131785306395328786: HTTP Error 403: Forbidden
+측정 실패 2131625667557216264: HTTP Error 403: Forbidden
+측정 실패 2131717702347903090: HTTP Error 403: Forbidden
+측정 실패 2131415643836867070: HTTP Error 403: Forbidden
+측정 실패 2131732801657704846: HTTP Error 403: Forbidden
+측정 실패 2131781499112571330: HTTP Error 403: Forbidden
+측정 실패 2131732495767069163: HTTP Error 403: Forbidden
+측정 실패 2131776088326258765: HTTP Error 403: Forbidden
+측정 실패 2131488287458304279: HTTP Error 403: Forbidden
+측정 실패 2131615985434018175: HTTP Error 403: Forbidden
+측정 실패 2131756868276265004: HTTP Error 403: Forbidden
+측정 실패 2131829058606653910: HTTP Error 403: Forbidden
+측정 실패 2131752002392875328: HTTP Error 403: Forbidden
+측정 실패 2131768884466520232: HTTP Error 403: Forbidden
+측정 실패 2131771053634719809: HTTP Error 403: Forbidden
+측정 실패 2131524432053383442: HTTP Error 403: Forbidden
+측정 실패 2131647741059125462: HTTP Error 403: Forbidden
+측정 실패 2131718141030133931: HTTP Error 403: Forbidden
+측정 실패 2131809549439107392: HTTP Error 403: Forbidden
+측정 실패 2131737789645324532: HTTP Error 403: Forbidden
+측정 실패 2131672403684291011: HTTP Error 403: Forbidden
+측정 실패 2131573501882478779: HTTP Error 403: Forbidden
+측정 실패 2131760987275776354: HTTP Error 403: Forbidden
+측정 실패 2131592382399295563: HTTP Error 403: Forbidden
+측정 실패 2131701092711112815: HTTP Error 403: Forbidden
+측정 실패 2131584839484932139: HTTP Error 403: Forbidden
+측정 실패 2131708642516935098: HTTP Error 403: Forbidden
+측정 실패 2131762764297413071: HTTP Error 403: Forbidden
+측정 실패 2131766023028138313: HTTP Error 403: Forbidden
+측정 실패 2131650257784066144: HTTP Error 403: Forbidden
+측정 실패 2131766990201340407: HTTP Error 403: Forbidden
+측정 실패 2131488513979752462: HTTP Error 403: Forbidden
+측정 실패 2131753437545328719: HTTP Error 403: Forbidden
+측정 실패 2131761051360547247: HTTP Error 403: Forbidden
+측정 실패 2131705649721401626: HTTP Error 403: Forbidden
+측정 실패 2131758475361288447: HTTP Error 403: Forbidden
+측정 실패 2131781123206443359: HTTP Error 403: Forbidden
+측정 실패 2131795452202766524: HTTP Error 403: Forbidden
+측정 실패 2131821994345890167: HTTP Error 403: Forbidden
+측정 실패 2131714682176025078: HTTP Error 403: Forbidden
+측정 실패 2131798736015671774: HTTP Error 403: Forbidden
+측정 실패 2131748404837367864: HTTP Error 403: Forbidden
+측정 실패 2131613798113087676: HTTP Error 403: Forbidden
+측정 실패 2131615028549751074: HTTP Error 403: Forbidden
+측정 실패 2131788533752877187: HTTP Error 403: Forbidden
+측정 실패 2131547081940557944: HTTP Error 403: Forbidden
+측정 실패 2131786000460636422: HTTP Error 403: Forbidden
+측정 실패 2131577277183934818: HTTP Error 403: Forbidden
+측정 실패 2131618800298570115: HTTP Error 403: Forbidden
+측정 실패 2131465529646776323: HTTP Error 403: Forbidden
+측정 실패 2131662389930275014: HTTP Error 403: Forbidden
+측정 실패 2131821236497875253: HTTP Error 403: Forbidden
+측정 실패 2131811320421052541: HTTP Error 403: Forbidden
+측정 실패 2131819246309285925: HTTP Error 403: Forbidden
+측정 실패 2131646483254362533: HTTP Error 403: Forbidden
+측정 실패 2131689012998082865: HTTP Error 403: Forbidden
+측정 실패 2131558618168271246: HTTP Error 403: Forbidden
+측정 실패 2131640191559590306: HTTP Error 403: Forbidden
+측정 실패 2131588602689987026: HTTP Error 403: Forbidden
