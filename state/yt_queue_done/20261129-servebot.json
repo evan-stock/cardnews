@@ -1,0 +1,17 @@
+{
+ "id": "20261129-servebot",
+ "finished_at": "2026-11-29T12:14:50+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=xF3M_KFuryU",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261129-servebot/video/y1.mp4",
+   "mb": 27.2,
+   "view_count": 21858,
+   "title": "뛰거나 장난친 것도 아닌데…서빙 로봇 부딪혀 '2도 화상' / JTBC 사건반장"
+  }
+ ]
+}
