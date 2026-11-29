@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w02.jpg",
+  "cap": "media/20261129-avlist/cand/sbs/v_list.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "SBS 8뉴스(11.27) 화면",
+  "title": "텔레그램에 올라온 '네임드 내한 확정' 명단\n\"곧 내한합니다\" 시간당 최대 '1000만 원'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w03.jpg",
+  "cap": "media/20261129-avlist/cand/sbs/v_hotel.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "SBS 8뉴스(11.27) 화면",
+  "title": "관광비자로 들어와 강남 호텔로\n일본 여성 22명 중 '20명'이 배우",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w04.jpg",
+  "cap": "media/20261129-avlist/cand/pm_j.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "펜앤마이크(11.29) 기사 화면",
+  "title": "보도 직후 온라인에 퍼진\n얼굴 사진 붙은 '17명 명단'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w05.jpg",
+  "cap": "media/20261129-avlist/cand/x/aozora.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "본인 SNS(11.29)",
+  "title": "명단 오른 인기 배우 \"사실무근\"\n\"그런 여유 없어요, '하고 싶지도 않아'\"",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w06.jpg",
+  "cap": "media/20261129-avlist/cand/x/sod.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "SOD 관계자 SNS(11.29)",
+  "title": "소속사 관계자도 나섰다\n\"명백한 '명예훼손'\"",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w07.jpg",
+  "cap": "media/20261129-avlist/cand/x/kaede.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "본인 SNS(11.29)",
+  "title": "또 다른 배우도 \"사실과 다른 정보\"\n'추측성 확산' 자제 호소",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w08.jpg",
+  "cap": "media/20261129-avlist/cand/x/mori.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "본인 SNS(11.29)",
+  "title": "세 번째 배우도 \"사실무근\"\n\"'걱정' 끼쳐 죄송합니다\"",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/w09.jpg",
+  "cap": "media/20261129-avlist/cand/x/nanase2.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "본인 SNS(11.28)",
+  "title": "한국에 있던 배우는 영상으로 해명\n\"돈벌이 아니라 '도자기' 만들러\"",
+  "theme": "light",
+  "cap_crop": [
+   0,
+   0,
+   1036,
+   880
+  ]
+ }
+]
