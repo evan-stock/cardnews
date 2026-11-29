@@ -48,8 +48,10 @@ def cap(src):
     return im.resize((940, round(im.height * 940 / im.width)), Image.LANCZOS)
 
 
-frame(("일본 배우 22명 강남서 '원정 성매매'", "시간당 최대 '1000만 원'"), cap("hk_j.jpg"),
-      "22명 중 20명이 실제 배우", "한국경제(11.29) 기사 화면").save(O / "f02.jpg", quality=93)
+frame(("텔레그램에 올라온 홍보 글", "'네임드 내한 확정' 명단"), cap("sbs/v_list.jpg"),
+      "\"곧 내한합니다\" 시간당 최대 '1000만 원'", "SBS 8뉴스(11.27) 화면").save(O / "v02.jpg", quality=93)
+frame(("관광비자로 들어와 강남 호텔로", "일본 여성 22명 중 '20명'이 배우"), cap("sbs/v_hotel.jpg"),
+      "베트남 총책이 원격으로 예약 관리", "SBS 8뉴스(11.27) 화면").save(O / "v03.jpg", quality=93)
 frame(("보도 직후 온라인에 퍼진", "얼굴 사진 붙은 '17명 명단'"), cap("pm_j.jpg"),
       "수사당국은 신원 '비공개'", "펜앤마이크(11.29) 기사 화면").save(O / "f03.jpg", quality=93)
 frame(("명단에 오른 인기 배우", "\"'사실무근', 그럴 시간 없다\""), cap("yj_j.jpg"),
