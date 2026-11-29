@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/l02.jpg",
+  "cap": "media/20261129-avlist/cand/hk_j.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "한국경제(11.29) 기사 화면",
+  "title": "일본 배우 22명 강남서 '원정 성매매'\n시간당 최대 '1000만 원'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/l03.jpg",
+  "cap": "media/20261129-avlist/cand/pm_j.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "펜앤마이크(11.29) 기사 화면",
+  "title": "보도 직후 온라인에 '17명 명단'\n당국은 신원 '비공개'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/l04.jpg",
+  "cap": "media/20261129-avlist/cand/yj_j.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "닛칸스포츠(11.29) 기사 화면",
+  "title": "명단 오른 인기 배우 \"사실무근\"\n소속사는 '법적 조치' 예고",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/l05.jpg",
+  "cap": "media/20261129-avlist/cand/ek_m.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "배우 본인 SNS(11.29)",
+  "title": "또 다른 배우도 \"사실과 달라\"\n'추측성 확산' 자제 호소",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-avlist/cand/l06.jpg",
+  "cap": "media/20261129-avlist/cand/ea_m.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "배우 본인 SNS(11.28)",
+  "title": "한국에 있던 배우는\n\"돈 벌러 온 게 아냐, '도예'하러 왔다\"",
+  "theme": "light"
+ }
+]
