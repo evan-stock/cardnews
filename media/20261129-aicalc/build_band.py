@@ -56,5 +56,5 @@ subprocess.run(['ffmpeg','-v','error','-y',*inputs,'-filter_complex',fc,'-map','
 # 커버: 시험지 찍는 장면 꽉 + 큰 제목
 sys.path.insert(0,'scripts'); from reel_overlay import overlay
 bg=Image.open(f'{W}/cover_frame.png').convert('RGBA')
-Image.alpha_composite(bg,overlay(['AI 커닝 계산기',"'34만 원'에 판다"])).convert('RGB').save(f'{D}/reel_cover.jpg',quality=93)
+Image.alpha_composite(bg,overlay(['AI 커닝 계산기','34만 원에 판다'])).convert('RGB').save(f'{D}/reel_cover.jpg',quality=93)
 print('done')
