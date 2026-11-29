@@ -1,5 +1,2 @@
-get 20261129-servebot https://api.fxtwitter.com/2/status/2126828464452128968 xstatus.json
-get 20261129-servebot https://api.fxtwitter.com/2/conversation/2126828464452128968 xconv.json
-get 20261129-servebot https://api.fxtwitter.com/2/thread/2126828464452128968 xthread.json
-get 20261129-servebot https://api.fxtwitter.com/2/profile/juhyeon6749/statuses xprofile.json
-get 20261129-servebot https://api.fxtwitter.com/2/profile/juhyeon6749/replies xreplies.json
+shot 20261129-servebot https://www.dogdrip.net/737019013 c_dogdrip
+shot 20261129-servebot https://m.news.nate.com/view/20261128n02787 c_nate
