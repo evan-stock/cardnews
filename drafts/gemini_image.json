@@ -1,19 +1,11 @@
 {
- "_for": "삼전 7만원 표지 배경(2026-11-28)",
+ "_for": "서빙로봇 화상 표지 화질 개선(2026-11-29)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {
-   "name": "sam7_bg1",
-   "aspect": "4:5",
-   "refs": [],
-   "prompt": "Dramatic photorealistic vertical background: a huge modern semiconductor factory building complex at dusk under a dark stormy sky glowing deep red, with red lightning bolts and dark smoke clouds. Across the sky a large glowing red stock chart line with candlesticks crashing steeply downward with a red arrow pointing down. Ominous financial crisis mood, cinematic, high detail. Leave the left-center area slightly darker. No people, no text, no letters, no logos, no brand names."
-  },
-  {
-   "name": "sam7_bg2",
-   "aspect": "4:5",
-   "refs": [],
-   "prompt": "Cinematic vertical image: a giant semiconductor fab building at night, red apocalyptic storm sky, lightning, and a big falling red stock price chart with a downward arrow overlaid in the sky, glowing red candlesticks. Dark red and black tones, intense crash mood, photorealistic. No people, no text, no logos."
-  }
+  {"name": "servebot_up1", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
+   "prompt": "Restore and upscale this exact CCTV still to a sharp, clean, high-resolution photo. Keep the composition, camera angle, framing, people, poses, the white serving robot with its trays and bowls, the striped-shirt child, the wooden partition and the room exactly the same. Only remove compression noise and blur, sharpen edges, improve detail and lighting naturally. IMPORTANT: keep every person's face blurred/unrecognizable exactly as in the original (do not create or reveal faces). Do not add or remove any objects. No text, no logos, no watermark."},
+  {"name": "servebot_up2", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
+   "prompt": "Enhance this security camera frame: denoise, deblur and upscale it to look like a crisp high-quality CCTV image while staying faithful to the original. Same layout, same robot, same child in a striped shirt, same restaurant interior, same colors. Faces must remain blurred and anonymous as in the source. Do not invent new details, people or objects. No text, no logos, no watermark."}
  ]
 }
