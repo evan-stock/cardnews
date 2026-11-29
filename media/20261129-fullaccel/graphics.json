@@ -1,7 +1,81 @@
 [
  {
-  "kind": "versus",
+  "kind": "bars",
   "out": "media/20261129-fullaccel/cand/s02.jpg",
+  "bg": "media/20261129-fullaccel/cand/cover.jpg",
+  "sub": "치솟은 책값",
+  "bars": [
+   {
+    "label": "'브레인 악셀' 중고 최고가",
+    "value_text": "65만 원",
+    "ratio": 1.0
+   },
+   {
+    "label": "'브레인 악셀' 정가",
+    "value_text": "2만 2천 원",
+    "ratio": 0.034
+   },
+   {
+    "label": "'브레인 풀악셀' 전자책",
+    "value_text": "1만 원",
+    "ratio": 0.016
+   }
+  ],
+  "title": "정가 2만 2천 원짜리가\n중고 '65만 원'까지",
+  "note": "* 중고가: YTN·시사저널(11.23) · 정가: 예스24"
+ },
+ {
+  "kind": "timeline",
+  "out": "media/20261129-fullaccel/cand/s03.jpg",
+  "bg": "media/20261129-fullaccel/cand/cover.jpg",
+  "head": "숨진 지 '일주일' 만에",
+  "rows": [
+   {
+    "d": "9.2",
+    "t": "'브레인 악셀' 출간",
+    "s": "리트 만점자 이진우 저, 베스트셀러"
+   },
+   {
+    "d": "11.18",
+    "t": "이진우 씨 숨진 채 발견",
+    "s": "책 환불 요구도 이어져"
+   },
+   {
+    "d": "11.20",
+    "t": "예스24 판매 중지",
+    "s": "지금은 '일시품절'"
+   },
+   {
+    "d": "11.23",
+    "t": "중고 매물 최고 65만 원",
+    "s": "정가의 약 30배"
+   },
+   {
+    "d": "11.25",
+    "t": "'브레인 풀악셀' 1·2권 출간",
+    "s": "전자책, 권당 1만 원"
+   },
+   {
+    "d": "지금",
+    "t": "12.1 종이책도 나온다",
+    "s": "교보문고 주문형(POD) 출간 예정"
+   }
+  ],
+  "note": "* 주간경향·YTN·경기일보·시사저널 · 예스24·교보문고"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-fullaccel/cand/s04.jpg",
+  "bg": "media/20261129-fullaccel/cand/cover.jpg",
+  "sub": "예스24 · 전자책",
+  "cap": "media/20261129-fullaccel/cand/cap_head.png",
+  "stamp": "11.25 출간",
+  "title": "판매 중지 닷새 만에\n'브레인 풀악셀' 등장",
+  "note": "* 예스24 상품 화면 · 2권(Day 51-100)도 같은 날 출간"
+ },
+ {
+  "kind": "versus",
+  "out": "media/20261129-fullaccel/cand/s05.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
   "sub": "두 책 비교",
   "left": {
@@ -27,17 +101,7 @@
  },
  {
   "kind": "capture",
-  "out": "media/20261129-fullaccel/cand/s03.jpg",
-  "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "예스24 · 전자책",
-  "cap": "media/20261129-fullaccel/cand/cap_head.png",
-  "stamp": "11.25 출간",
-  "title": "원조 판매 중지 닷새 뒤\n'브레인 풀악셀 1' 등장",
-  "note": "* 예스24 상품 화면 · 2권(Day 51-100)도 같은 날 출간"
- },
- {
-  "kind": "capture",
-  "out": "media/20261129-fullaccel/cand/s04.jpg",
+  "out": "media/20261129-fullaccel/cand/s06.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
   "sub": "책 소개",
   "cap": "media/20261129-fullaccel/cand/cap_intro.png",
@@ -45,69 +109,5 @@
   "note": "* 예스24 '브레인 풀악셀 1' 소개 글",
   "cap_w": 640,
   "cap_max_h": 2000
- },
- {
-  "kind": "timeline",
-  "out": "media/20261129-fullaccel/cand/s05.jpg",
-  "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "head": "'풀악셀' 나오기까지",
-  "rows": [
-   {
-    "d": "9.2",
-    "t": "'브레인 악셀' 출간",
-    "s": "리트 만점자 이진우 저, 베스트셀러"
-   },
-   {
-    "d": "11.18",
-    "t": "환불 요구 쏟아져",
-    "s": "\"시간도 2만2000원도 아깝다\""
-   },
-   {
-    "d": "11.20",
-    "t": "예스24 판매 중지",
-    "s": "지금은 '일시품절'"
-   },
-   {
-    "d": "11.23",
-    "t": "중고 매물 최고 65만 원",
-    "s": "사인본 웃돈 거래"
-   },
-   {
-    "d": "11.25",
-    "t": "'브레인 풀악셀' 1·2권 출간",
-    "s": "전자책, 권당 1만 원"
-   },
-   {
-    "d": "지금",
-    "t": "12.1 종이책도 나온다",
-    "s": "교보문고 주문형(POD) 출간 예정"
-   }
-  ],
-  "note": "* YTN·경기일보·시사저널 · 예스24·교보문고"
- },
- {
-  "kind": "bars",
-  "out": "media/20261129-fullaccel/cand/s06.jpg",
-  "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "가격 비교",
-  "bars": [
-   {
-    "label": "원조 중고 최고가",
-    "value_text": "65만 원",
-    "ratio": 1.0
-   },
-   {
-    "label": "원조 정가",
-    "value_text": "2만 2천 원",
-    "ratio": 0.034
-   },
-   {
-    "label": "풀악셀 전자책",
-    "value_text": "1만 원",
-    "ratio": 0.016
-   }
-  ],
-  "title": "원조는 웃돈 '30배'\n풀악셀은 '1만 원'",
-  "note": "* 중고가: YTN·시사저널(11.23) · 정가: 예스24"
  }
 ]
