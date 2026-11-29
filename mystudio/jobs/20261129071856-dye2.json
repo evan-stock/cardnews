@@ -32,8 +32,16 @@
   "thumb": null,
   "cover": null,
   "publish_at": null,
-  "status": "queued",
-  "attempts": 0,
+  "status": "done",
+  "attempts": 1,
   "created_at": "2026-11-29T07:19:12.000Z",
-  "error": null
+  "error": null,
+  "result": {
+    "id": "AVl5KeIGBhE",
+    "url": "https://youtube.com/shorts/AVl5KeIGBhE",
+    "privacy": "public",
+    "publishAt": null
+  },
+  "done_at": "2026-11-29T07:19:55.342Z",
+  "updated_at": "2026-11-29T07:19:55.342Z"
 }
