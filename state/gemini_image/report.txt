@@ -1,2 +1,2 @@
-sam7_cover_hq1: 성공 (gemini-2.5-flash-image)
-sam7_cover_hq2: 성공 (gemini-2.5-flash-image)
+junwoo_son_hq: 성공 (gemini-2.5-flash-image)
+junwoo_mom_hq: 성공 (gemini-2.5-flash-image)
