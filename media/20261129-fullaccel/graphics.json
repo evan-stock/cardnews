@@ -20,21 +20,14 @@
   "note": "* 예스24 '브레인 풀악셀 1' 소개 글"
  },
  {
-  "kind": "quote",
+  "kind": "capture",
   "out": "media/20261129-fullaccel/cand/s04.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
   "sub": "누리꾼 반응",
-  "bubbles": [
-   {
-    "who": "누리꾼",
-    "t": "제로백 얼마인가요"
-   },
-   {
-    "who": "누리꾼",
-    "t": "브레인 브레이크도 나오겄노"
-   }
-  ],
-  "title": "다음 편은 '트리플 악셀'?",
-  "note": "* 온라인 댓글"
+  "cap": "media/20261129-fullaccel/cand/cap_comments.png",
+  "cap_w": 600,
+  "cap_max_h": 2000,
+  "title": "댓글창도 '풀악셀' 밟았다",
+  "note": "* 인스타그램 댓글 화면(아이디 가림)"
  }
 ]
