@@ -1,14 +1,17 @@
 {
  "id": "20261129-junwoo",
- "finished_at": "2026-11-29T17:44:03+0900",
+ "finished_at": "2026-11-29T17:49:47+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=WLiCBdqPbA0",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
-   "error": "[download] Download completed"
+   "file": "media/20261129-junwoo/video/y1.mp4",
+   "mb": 20.9,
+   "view_count": 17990,
+   "title": "군에서 떠나갈 이유가 전혀 없던 서울대학생이 왜?...?(현실판 군검사도베르만)"
   }
  ]
 }
