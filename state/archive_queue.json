@@ -35,105 +35,10 @@
   ]
  },
  {
-  "id": "20261121-leetpara",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-leetpara/01.jpg",
-   "media/20261121-leetpara/02.jpg",
-   "media/20261121-leetpara/03.jpg",
-   "media/20261121-leetpara/04.jpg",
-   "media/20261121-leetpara/05.jpg"
-  ]
- },
- {
-  "id": "20261121-ljmmin",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-ljmmin/01.jpg",
-   "media/20261121-ljmmin/02.jpg",
-   "media/20261121-ljmmin/03.jpg",
-   "media/20261121-ljmmin/04.jpg"
-  ]
- },
- {
   "id": "20261121-nlgta-reel",
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261121-nlgta-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261121-profiler",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-profiler/01.jpg",
-   "media/20261121-profiler/02.jpg",
-   "media/20261121-profiler/02.mp4",
-   "media/20261121-profiler/03.jpg",
-   "media/20261121-profiler/03.mp4",
-   "media/20261121-profiler/04.jpg",
-   "media/20261121-profiler/05.jpg"
-  ]
- },
- {
-  "id": "20261121-profiler2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-profiler2/01.jpg",
-   "media/20261121-profiler2/02.jpg",
-   "media/20261121-profiler2/02.mp4",
-   "media/20261121-profiler2/03.jpg",
-   "media/20261121-profiler2/03.mp4",
-   "media/20261121-profiler2/04.jpg",
-   "media/20261121-profiler2/05.jpg"
-  ]
- },
- {
-  "id": "20261121-profiler3",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-profiler3/01.jpg",
-   "media/20261121-profiler3/02.mp4",
-   "media/20261121-profiler3/03.mp4",
-   "media/20261121-profiler3/04.jpg",
-   "media/20261121-profiler3/05.jpg"
-  ]
- },
- {
-  "id": "20261121-riemann2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-riemann2/01.jpg",
-   "media/20261121-riemann2/02.jpg",
-   "media/20261121-riemann2/03.jpg",
-   "media/20261121-riemann2/04.jpg",
-   "media/20261121-riemann2/05.jpg",
-   "media/20261121-riemann2/06.jpg",
-   "media/20261121-riemann2/07.jpg",
-   "media/20261121-riemann2/08.jpg",
-   "media/20261121-riemann2/09.jpg",
-   "media/20261121-riemann2/10.jpg"
-  ]
- },
- {
-  "id": "20261121-t18",
-  "channel": "털뭉치",
-  "files": [
-   "media/20261121-t18/short.mp4"
-  ]
- },
- {
-  "id": "20261121-teddy-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-teddy-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261121-trumpcity-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-trumpcity-reel/reel.mp4"
   ]
  },
  {
@@ -658,6 +563,49 @@
    "media/20261127-ydpsage2/03.jpg",
    "media/20261127-ydpsage2/04.jpg",
    "media/20261127-ydpsage2/05.jpg"
+  ]
+ },
+ {
+  "id": "20261128-dlhw",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261128-dlhw/01.jpg",
+   "media/20261128-dlhw/02.jpg",
+   "media/20261128-dlhw/03.jpg",
+   "media/20261128-dlhw/04.jpg",
+   "media/20261128-dlhw/05.jpg",
+   "media/20261128-dlhw/06.jpg",
+   "media/20261128-dlhw/07.jpg",
+   "media/20261128-dlhw/08.jpg"
+  ]
+ },
+ {
+  "id": "20261128-duoreel-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261128-duoreel-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261128-house15",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261128-house15/01.jpg",
+   "media/20261128-house15/02.jpg",
+   "media/20261128-house15/03.jpg",
+   "media/20261128-house15/04.jpg",
+   "media/20261128-house15/05.jpg",
+   "media/20261128-house15/06.jpg",
+   "media/20261128-house15/07.jpg",
+   "media/20261128-house15/08.jpg",
+   "media/20261128-house15/preview.jpg"
+  ]
+ },
+ {
+  "id": "20261128-hwj-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261128-hwj-reel/reel.mp4"
   ]
  }
 ]
