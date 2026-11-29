@@ -2,7 +2,7 @@
  "id": "20261129-servebot",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-11-29T14:14:01.860067+09:00",
  "publish_at": "2026-11-29T14:30:00+09:00",
  "topic": "포천 식당 서빙로봇 충돌로 아이 2도 화상, 부모 형사 고소 논란",
@@ -75,5 +75,8 @@
   "media/20261129-servebot/05.jpg",
   "media/20261129-servebot/06.jpg",
   "media/20261129-servebot/07.jpg"
- ]
+ ],
+ "ig_media_id": "17986039791130287",
+ "permalink": "https://www.instagram.com/p/DgUFcXziqaB/",
+ "published_at": "2026-11-29T14:32:04.247709+09:00"
 }
