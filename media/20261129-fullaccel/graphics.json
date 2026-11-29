@@ -1,113 +1,40 @@
 [
  {
-  "kind": "bars",
+  "kind": "capture",
   "out": "media/20261129-fullaccel/cand/s02.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "치솟은 책값",
-  "bars": [
-   {
-    "label": "'브레인 악셀' 중고 최고가",
-    "value_text": "65만 원",
-    "ratio": 1.0
-   },
-   {
-    "label": "'브레인 악셀' 정가",
-    "value_text": "2만 2천 원",
-    "ratio": 0.034
-   },
-   {
-    "label": "'브레인 풀악셀' 전자책",
-    "value_text": "1만 원",
-    "ratio": 0.016
-   }
-  ],
-  "title": "정가 2만 2천 원짜리가\n중고 '65만 원'까지",
-  "note": "* 중고가: YTN·시사저널(11.23) · 정가: 예스24"
+  "sub": "예스24 · 11.25 출간",
+  "cap": "media/20261129-fullaccel/cand/cap_head.png",
+  "title": "저자 이름은 '느린연필'\n출간은 품절 '닷새' 만",
+  "note": "* 예스24 상품 화면 · 원조는 11.20 판매 중지"
  },
  {
-  "kind": "timeline",
+  "kind": "capture",
   "out": "media/20261129-fullaccel/cand/s03.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "head": "숨진 지 '일주일' 만에",
-  "rows": [
-   {
-    "d": "9.2",
-    "t": "'브레인 악셀' 출간",
-    "s": "리트 만점자 이진우 저, 베스트셀러"
-   },
-   {
-    "d": "11.18",
-    "t": "이진우 씨 숨진 채 발견",
-    "s": "책 환불 요구도 이어져"
-   },
-   {
-    "d": "11.20",
-    "t": "예스24 판매 중지",
-    "s": "지금은 '일시품절'"
-   },
-   {
-    "d": "11.23",
-    "t": "중고 매물 최고 65만 원",
-    "s": "정가의 약 30배"
-   },
-   {
-    "d": "11.25",
-    "t": "'브레인 풀악셀' 1·2권 출간",
-    "s": "전자책, 권당 1만 원"
-   },
-   {
-    "d": "지금",
-    "t": "12.1 종이책도 나온다",
-    "s": "교보문고 주문형(POD) 출간 예정"
-   }
-  ],
-  "note": "* 주간경향·YTN·경기일보·시사저널 · 예스24·교보문고"
+  "sub": "근데 속은",
+  "cap": "media/20261129-fullaccel/cand/cap_intro.png",
+  "cap_w": 640,
+  "cap_max_h": 2000,
+  "title": "노노그램·카쿠로 푸는\n'100일 퍼즐' 문제집",
+  "note": "* 예스24 '브레인 풀악셀 1' 소개 글"
  },
  {
-  "kind": "capture",
+  "kind": "quote",
   "out": "media/20261129-fullaccel/cand/s04.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "예스24 · 전자책",
-  "cap": "media/20261129-fullaccel/cand/cap_head.png",
-  "stamp": "11.25 출간",
-  "title": "판매 중지 닷새 만에\n'브레인 풀악셀' 등장",
-  "note": "* 예스24 상품 화면 · 2권(Day 51-100)도 같은 날 출간"
- },
- {
-  "kind": "versus",
-  "out": "media/20261129-fullaccel/cand/s05.jpg",
-  "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "두 책 비교",
-  "left": {
-   "h": "브레인 악셀",
-   "mark": "—",
-   "items": [
-    "이진우 · 바른뇌연구소",
-    "9.2 출간 · 2만 2천 원",
-    "'뺄셈의 과학' 자기계발서"
-   ]
-  },
-  "right": {
-   "h": "브레인 풀악셀",
-   "mark": "—",
-   "items": [
-    "느린연필 · 부크크",
-    "11.25 출간 · 1만 원",
-    "100일 '두뇌 퍼즐' 문제집"
-   ]
-  },
-  "title": "이름·표지는 '닮은꼴'\n속은 전혀 다른 책",
-  "note": "* 예스24·교보문고 상품 정보(11.29 기준)"
- },
- {
-  "kind": "capture",
-  "out": "media/20261129-fullaccel/cand/s06.jpg",
-  "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "책 소개",
-  "cap": "media/20261129-fullaccel/cand/cap_intro.png",
-  "title": "열어 보니 노노그램·카쿠로\n'100일 퍼즐' 문제집",
-  "note": "* 예스24 '브레인 풀악셀 1' 소개 글",
-  "cap_w": 640,
-  "cap_max_h": 2000
+  "sub": "누리꾼 반응",
+  "bubbles": [
+   {
+    "who": "누리꾼",
+    "t": "제로백 얼마인가요"
+   },
+   {
+    "who": "누리꾼",
+    "t": "브레인 브레이크도 나오겄노"
+   }
+  ],
+  "title": "다음 편은 '트리플 악셀'?",
+  "note": "* 온라인 댓글"
  }
 ]
