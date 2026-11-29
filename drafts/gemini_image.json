@@ -1,11 +1,11 @@
 {
- "_for": "삼전 7만원 표지 화질 개선(2026-11-29)",
+ "_for": "서빙로봇 화상 표지 아이폰 느낌 재구성(2026-11-29)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "sam7_cover_hq1", "aspect": "4:5", "refs": ["state/gemini_image/refs/sam7_cover_src.jpg"],
-   "prompt": "Upscale and restore this exact image to high resolution, crisp detail. Keep everything identical: same composition, same framing, same colors, same red candlestick chart, lightning and dark storm sky, same city at the bottom. The man on the left must keep exactly the same face, identity, expression, glasses, gray hair, suit and pose — only remove blur, compression noise and the white cut-out halo around him, and make his face and hair sharp and natural like a high-quality TV broadcast still. Do not change his facial features. Do not add or remove anything. No text, no logos, no watermark."},
-  {"name": "sam7_cover_hq2", "aspect": "4:5", "refs": ["state/gemini_image/refs/sam7_cover_src.jpg"],
-   "prompt": "Enhance this image: sharpen and denoise it into a clean, high-detail photo while keeping the person's face exactly the same (same person, same features, same glasses and hair), and keep the background (red falling stock chart, storm clouds, red lightning, dark industrial city) and layout unchanged. Blend the man naturally into the scene with matching red rim light. No text, no logos, no watermark."}
+  {"name": "servebot_ip1", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
+   "prompt": "Recreate this exact scene as if it were shot on an iPhone by someone standing nearby: sharp, clean, natural colors, realistic smartphone photo, high detail, shallow natural depth of field. Keep the same composition, camera angle and moment: a white serving robot carrying bowls of soup on its trays turning the corner and touching a child in a black-and-white striped shirt, the wooden partition in the foreground, the white wall panel and wooden door behind, restaurant interior. IMPORTANT: the child's face and every other person's face must stay covered by a strong blur/mosaic exactly like the reference — do not draw any face. Do not add new people or objects. No text, no logos, no watermark, no CCTV overlay."},
+  {"name": "servebot_ip2", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
+   "prompt": "Turn this blurry CCTV still into a crisp, photorealistic iPhone photo of the same moment, same framing and layout. Serving robot (white curved frame, black trays with bowls of hot galbitang soup) bumping into a small child in a striped shirt inside a Korean restaurant, wooden partition foreground. Natural indoor light, sharp textures, realistic. Keep all faces heavily blurred/pixelated as in the original so nobody is identifiable. No text, no logos, no watermark."}
  ]
 }
