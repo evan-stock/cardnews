@@ -3,6 +3,17 @@
   "kind": "capture",
   "out": "media/20261129-fullaccel/cand/s02.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
+  "sub": "당근 · 11.29",
+  "cap": "media/20261129-fullaccel/cand/cap_daangn.png",
+  "cap_w": 520,
+  "cap_max_h": 2000,
+  "title": "정가 2만 2천 원짜리\n당근 호가 최고 '450만 원'",
+  "note": "* 당근 '브레인 악셀' 검색 화면(11.29) · 판매자가 올린 가격"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-fullaccel/cand/s03.jpg",
+  "bg": "media/20261129-fullaccel/cand/cover.jpg",
   "sub": "예스24 · 11.25 출간",
   "cap": "media/20261129-fullaccel/cand/cap_head.png",
   "title": "저자 이름은 '느린연필'\n출간은 품절 '닷새' 만",
@@ -10,7 +21,7 @@
  },
  {
   "kind": "capture",
-  "out": "media/20261129-fullaccel/cand/s03.jpg",
+  "out": "media/20261129-fullaccel/cand/s04.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
   "sub": "근데 속은",
   "cap": "media/20261129-fullaccel/cand/cap_intro.png",
@@ -21,13 +32,13 @@
  },
  {
   "kind": "capture",
-  "out": "media/20261129-fullaccel/cand/s04.jpg",
+  "out": "media/20261129-fullaccel/cand/s05.jpg",
   "bg": "media/20261129-fullaccel/cand/cover.jpg",
-  "sub": "누리꾼 반응",
-  "cap": "media/20261129-fullaccel/cand/cap_comments.png",
-  "cap_w": 600,
+  "sub": "루리웹 반응",
+  "cap": "media/20261129-fullaccel/cand/cap_ruli2.png",
+  "cap_w": 800,
   "cap_max_h": 2000,
   "title": "댓글창도 '풀악셀' 밟았다",
-  "note": "* 인스타그램 댓글 화면(아이디 가림)"
+  "note": "* 루리웹 유머게시판 댓글(11.29, 닉네임 가림)"
  }
 ]
