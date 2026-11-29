@@ -1,2 +1,2 @@
-sam7_cover_hq1: 성공 (gemini-2.5-flash-image)
-sam7_cover_hq2: 성공 (gemini-2.5-flash-image)
+avlist_c1: 성공 (gemini-2.5-flash-image)
+avlist_c2: 성공 (gemini-2.5-flash-image)
