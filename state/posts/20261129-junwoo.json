@@ -2,7 +2,7 @@
  "id": "20261129-junwoo",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-11-29T19:54:52.323592+09:00",
  "publish_at": "2026-11-29T19:54:52.323666+09:00",
  "topic": "수능 전국 2등 조준우 일병 사망, 진실 밝힌 어머니 벌금 300만원",
@@ -88,5 +88,8 @@
   "media/20261129-junwoo/08.jpg",
   "media/20261129-junwoo/09.jpg"
  ],
- "tg_msg": 3298
+ "tg_msg": 3298,
+ "ig_media_id": "18103162820648154",
+ "permalink": "https://www.instagram.com/p/DgUqf4klj3b/",
+ "published_at": "2026-11-29T19:56:16.447519+09:00"
 }
