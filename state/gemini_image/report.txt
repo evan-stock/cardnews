@@ -1,2 +1,2 @@
-servebot_up1: 성공 (gemini-2.5-flash-image)
-servebot_up2: 성공 (gemini-2.5-flash-image)
+servebot_ip1: 성공 (gemini-2.5-flash-image)
+servebot_ip2: 성공 (gemini-2.5-flash-image)
