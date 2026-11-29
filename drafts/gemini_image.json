@@ -1,11 +1,11 @@
 {
- "_for": "서빙로봇 화상 표지 아이폰 느낌 재구성(2026-11-29)",
+ "_for": "20261129-junwoo 표지 사진 화질 개선만(2026-11-29)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "servebot_ip1", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
-   "prompt": "Recreate this exact scene as if it were shot on an iPhone by someone standing nearby: sharp, clean, natural colors, realistic smartphone photo, high detail, shallow natural depth of field. Keep the same composition, camera angle and moment: a white serving robot carrying bowls of soup on its trays turning the corner and touching a child in a black-and-white striped shirt, the wooden partition in the foreground, the white wall panel and wooden door behind, restaurant interior. IMPORTANT: the child's face and every other person's face must stay covered by a strong blur/mosaic exactly like the reference — do not draw any face. Do not add new people or objects. No text, no logos, no watermark, no CCTV overlay."},
-  {"name": "servebot_ip2", "aspect": "4:5", "refs": ["state/gemini_image/refs/servebot_src.jpg"],
-   "prompt": "Turn this blurry CCTV still into a crisp, photorealistic iPhone photo of the same moment, same framing and layout. Serving robot (white curved frame, black trays with bowls of hot galbitang soup) bumping into a small child in a striped shirt inside a Korean restaurant, wooden partition foreground. Natural indoor light, sharp textures, realistic. Keep all faces heavily blurred/pixelated as in the original so nobody is identifiable. No text, no logos, no watermark."}
+  {"name": "junwoo_son_hq", "aspect": "1:1", "refs": ["state/gemini_image/refs/junwoo_son.jpg"],
+   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the person's face, identity, expression, glasses, beret, uniform, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."},
+  {"name": "junwoo_mom_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/junwoo_mom.jpg"],
+   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the woman's face, identity, pose, megaphone, hat, clothes, the funeral wreath, the building sign, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."}
  ]
 }
