@@ -11,6 +11,8 @@
 - timeline : 타임라인.        head(왼쪽 큰 제목), rows:[{"d","t","s"}], 마지막 d가 "지금"이면 회색
 - quote    : 말풍선 인용.     bubbles:[{"who","t"} 또는 "발언"] 최대 2(지그재그), face/face_crop/name/role(선택, 얼굴 사진)
 - reports  : 보도 목록.       rows:[{"m":"매체\\n11.25","t":"요약 제목","s":"회색 한 줄"}] (최대 4)
+- reactions: 누리꾼 반응.   items:["댓글\\n둘째 줄"] 흰 상자+노란 테두리에 굵은 검정 글(실제 댓글만)
+- boxes    : 흰 박스 글 모음.  items:["반응 글", ...] (노랑 테두리, 최대 5), size(글자 크기, 기본 42)
 - capture  : 캡처 + 딱지.     cap, cap_crop(선택), stamp(노란 테두리 딱지 글)
 공통: out, bg(배경 사진), sub, title, note
 """
@@ -269,8 +271,47 @@ def k_capture(im, s):
     return im, footer(im, s, y + cap.height + 60)
 
 
-KINDS = {"number": k_number, "versus": k_versus, "bars": k_bars, "timeline": k_timeline,
-         "quote": k_quote, "reports": k_reports, "capture": k_capture}
+def k_reactions(im, s):
+    """누리꾼 반응: 흰 상자(노란 테두리) 속 굵은 검정 댓글을 세로로 쌓는다(2026.11.29 사용자 참고 이미지).
+    items: ["댓글\n두 번째 줄", ...] (실제 댓글만, 4~5개)"""
+    d = ImageDraw.Draw(im)
+    y = tag(d, s["_y0"], s["sub"]) + 40
+    f = F("Black", 40)
+    x0, x1 = 70, W - 70
+    for it in s["items"]:
+        lines = []
+        for para in it.split("\n"):
+            lines += wrap(d, para, f, x1 - x0 - 64)
+        h = 52 * len(lines) + 52
+        d.rectangle((x0, y, x1, y + h), fill=WHITE, outline=YE, width=5)
+        for i, ln in enumerate(lines):
+            d.text((x0 + 32, y + 24 + i * 52), plain(ln), font=f, fill=(12, 12, 14))
+        y += h + 26
+    return im, footer(im, s, y + 14)
+
+
+
+def k_boxes(im, s):
+    """흰 박스 반응 모음(2026.11.29 사용자 요청: 반응을 캡처 대신 박스에 글로). 테두리는 브랜드 노랑."""
+    d = ImageDraw.Draw(im)
+    y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]
+    f = F("Black", s.get("size", 42))
+    lh = round(f.size * 1.36)
+    bw, pad = 900, 34
+    x0 = (W - bw) // 2
+    for it in s["items"]:
+        lines = wrap(d, it, f, bw - pad * 2 - 16)
+        bh = pad * 2 + lh * len(lines) - (lh - f.size) + 6
+        d.rectangle((x0, y, x0 + bw, y + bh), fill=YE)
+        d.rectangle((x0 + 9, y + 9, x0 + bw - 9, y + bh - 9), fill=WHITE)
+        for i, ln in enumerate(lines):
+            d.text((x0 + pad + 4, y + pad + i * lh - 4), ln, font=f, fill=(12, 12, 14))
+        y += bh + 30
+    return im, footer(im, s, y + 30)
+
+
+KINDS = {"boxes": k_boxes, "number": k_number, "versus": k_versus, "bars": k_bars, "timeline": k_timeline,
+         "quote": k_quote, "reports": k_reports, "capture": k_capture, "reactions": k_reactions}
 
 
 def main():
