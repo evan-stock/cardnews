@@ -1,0 +1,130 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w02.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "누구길래",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "김정일 '전속 요리사'였던 일본인\n후지모토 겐지",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w03.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc6.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "1989년부터",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "김정일 입맛 사로잡은 초밥\n13년간 '전속 요리사'로",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w04.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc7.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "김정일의 특급 대우",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "벤츠에 '20살 어린' 아내까지\n김정일이 다 챙겨줬다",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w05.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc11.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "2001년",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "\"성게 사 오겠습니다\"\n그 길로 '탈북'",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w06.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc12.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "2003년 이후",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "두건·선글라스로 얼굴 가리고\n'김정일 일가' 폭로 책",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w07.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc16.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "2012년, 11년 만의 평양",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "\"배신자가 돌아왔습니다\"\n김정은 앞에서 '울먹'",
+  "pad": 20
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w08.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc14.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "김정은의 대답",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "\"됐어, 배신은 다 잊었어\"\n어릴 적 '놀이 친구'를 끌어안다",
+  "pad": 150
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/w09.jpg",
+  "cap": "media/20261129-fujimoto/cand/cc18.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "sub": "2017년",
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)",
+  "title": "결국 평양에 '일식당'까지\n제 발로 다시 들어갔다",
+  "pad": 20
+ }
+]
