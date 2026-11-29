@@ -6,7 +6,7 @@
   "topic": "'삼전 7만원·닉스 20만원' 이주완 주장, 커뮤니티 2018 vs 지금 비교 분석",
   "category": "경제",
   "images": [
-   "cover.jpg",
+   "cover_hq.jpg",
    "l02.jpg",
    "l03.jpg",
    "l04.jpg",
@@ -15,12 +15,12 @@
    "l07.jpg",
    "l08.jpg",
    "l09.jpg",
-   "cover.jpg"
+   "cover_hq.jpg"
   ],
   "slides": [
    {
     "lay": "one",
-    "t": "다들 비웃은 '삼전 7만원'\n그 사람 '과거 예측' 보니"
+    "t": "'삼전 7만원' 바이럴된 그 사람\n과거 예측 '적중률' 보니"
    },
    {
     "raw": true
