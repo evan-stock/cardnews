@@ -2,7 +2,7 @@
  "id": "20261129-fullaccel",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-11-29T13:55:26.488360+09:00",
  "publish_at": "2026-11-29T13:55:26.488447+09:00",
  "topic": "품절된 고 이진우 '브레인 악셀'과 제목·표지 닮은 퍼즐책 '브레인 풀악셀' 출간(가벼운 버전)",
@@ -61,5 +61,8 @@
   "media/20261129-fullaccel/04.jpg",
   "media/20261129-fullaccel/05.jpg"
  ],
- "tg_msg": 3253
+ "tg_msg": 3253,
+ "ig_media_id": "17881422882566402",
+ "permalink": "https://www.instagram.com/p/DgUBViOG5DG/",
+ "published_at": "2026-11-29T13:56:34.736696+09:00"
 }
