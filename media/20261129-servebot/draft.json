@@ -11,7 +11,6 @@
    "w03.jpg",
    "w04.jpg",
    "w05.jpg",
-   "w06.jpg",
    "w07.jpg",
    "cover_user.jpg"
   ],
@@ -27,9 +26,6 @@
      "start": 0,
      "dur": 13
     }
-   },
-   {
-    "raw": true
    },
    {
     "raw": true
