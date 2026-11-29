@@ -20,6 +20,9 @@
    - 영상 한 장면이면 "video"+"t"(+crop), 장면 안 말자막은 "cap_sub"(ExtraBold 46, 바닥 여백 40).
    - 선택 sub: 상자 위 노란 소제목(SemiBold 32, 가운데) — 참고 B엔 없지만 우리 캡처 카드와 맞추려 넣을 수 있게 함.
    - 상자+출처+글 묶음을 세로 가운데(기준 y=675)에 둔다. 로고는 아래 가운데 40px(우리 본문 장과 같음).
+   - 선택 "theme":"light"(2026.11.29 사용자 요청: 흰 배경 캡처 장). 바탕 옅은 미색(247,246,242), 캡처는 흰 상자 + 옅은 그림자
+     + 얇은 회색 테두리, 굵은 줄은 검정(24,24,28), '작은따옴표' 강조는 노란 형광펜 띠(글자 아래 40%) 위 검정 글씨,
+     sub 소제목은 진한 회색, 로고는 검정판(노란 점 유지). 다른 계정의 빨간 강조 글씨는 따라 하지 않는다.
 
 spec 예시
 [{"kind":"stack","out":"media/x/03.jpg","src":"영상: CBS뉴스(11.22)",
@@ -85,11 +88,20 @@ def fix_quotes(lines):
     return out
 
 
-def draw_rich_center(d, cx, y, text, font, stroke=0, base=WHITE):
+def draw_rich_center(d, cx, y, text, font, stroke=0, base=WHITE, marker=False):
     w = d.textlength(plain(text), font=font)
     x = cx - w / 2
+    if marker:  # light 테마: 강조 조각 아래에 노란 형광펜 띠
+        bb = font.getbbox("가")
+        xx = x
+        for p, hl in parts(text):
+            pw = d.textlength(p, font=font)
+            if hl:
+                top = y + bb[1] + (bb[3] - bb[1]) * 0.5
+                d.rectangle((xx - 6, top, xx + pw + 6, y + bb[3] + 3), fill=YE)
+            xx += pw
     for p, hl in parts(text):
-        d.text((x, y), p, font=font, fill=YE if hl else base,
+        d.text((x, y), p, font=font, fill=base if marker else (YE if hl else base),
                stroke_width=stroke, stroke_fill=(0, 0, 0) if stroke else None)
         x += d.textlength(p, font=font)
 
@@ -143,8 +155,15 @@ def subtitle(im, text, bottom, size=58):
         draw_rich_center(d, cx, y0 + i * pitch, ln, f, stroke=3)
 
 
-def logo(im, x, y, h, alpha=0.85, center=False):
+def logo(im, x, y, h, alpha=0.85, center=False, dark=False):
     lg = Image.open(R / "brand/logo_typo_A.png").convert("RGBA")
+    if dark:  # 흰 글자 → 검정, 노란 점은 그대로
+        px = lg.load()
+        for yy in range(lg.height):
+            for xx in range(lg.width):
+                r, g, b, a = px[xx, yy]
+                if a and b > 150:
+                    px[xx, yy] = (24, 24, 28, a)
     lg = lg.resize((round(lg.width * h / lg.height), h), Image.LANCZOS)
     lg.putalpha(lg.split()[3].point(lambda v: int(v * alpha)))
     if center:
@@ -175,7 +194,8 @@ def stack(s):
 
 
 def single(s):
-    im = Image.new("RGB", (W, H), BG)
+    light = s.get("theme") == "light"
+    im = Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
     bx, bw = 110, 860
     if s.get("video"):
@@ -210,25 +230,34 @@ def single(s):
     y = s.get("top") or round(675 - group / 2)
     if s.get("sub"):
         w = d.textlength(s["sub"], font=fsub)
-        d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=YE)
+        d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)
         y += sub_h
     r = s.get("radius", 18)
     mask = Image.new("L", (bw, bh), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, bw - 1, bh - 1), r, fill=255)
+    if light:  # 옅은 그림자
+        sh = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(sh).rounded_rectangle((bx, y + 10, bx + bw - 1, y + bh + 9), r, fill=70)
+        sh = sh.filter(ImageFilter.GaussianBlur(18))
+        im.paste(Image.new("RGB", im.size, (120, 118, 110)), (0, 0), sh)
+        d = ImageDraw.Draw(im)
     im.paste(cap, (bx, y), mask)
-    d.rounded_rectangle((bx, y, bx + bw - 1, y + bh - 1), r, outline=LN, width=2)
+    d.rounded_rectangle((bx, y, bx + bw - 1, y + bh - 1), r, outline=(226, 225, 220) if light else LN, width=2)
     by = y + bh
     if s.get("src"):
         fs = F("Medium", 22)
         tw = d.textlength(s["src"], font=fs)
-        d.text((bx + bw - 10 - tw, by + 14), s["src"], font=fs, fill=MU)
+        d.text((bx + bw - 10 - tw, by + 14), s["src"], font=fs, fill=(140, 142, 148) if light else MU)
     y = by + 80
     for i, ln in enumerate(tl):
-        draw_rich_center(d, W / 2, y + i * 73, ln, ft)
+        if light:
+            draw_rich_center(d, W / 2, y + i * 73, ln, ft, base=(24, 24, 28), marker=True)
+        else:
+            draw_rich_center(d, W / 2, y + i * 73, ln, ft)
     end = y + 73 * (len(tl) - 1) + 52 if tl else by + 40
     if end > H - 100:
         print("경고: 글이 로고와 겹칠 수 있음", end)
-    logo(im, 0, H - 78, 40, center=True)
+    logo(im, 0, H - 78, 40, center=True, dark=light)
     return im
 
 
