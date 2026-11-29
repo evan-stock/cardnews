@@ -1,5 +1,5 @@
-shot 20261129-servebot https://www.inews24.com/view/2031465 inews desk clean noimg
-shot 20261129-servebot https://www.seoul.co.kr/news/society/2026/11/29/20261129500027 seoul desk clean noimg
-shot 20261129-servebot https://news.mt.co.kr/mtview.php?no=2026112708343713083 mt desk clean noimg
-shot 20261129-servebot https://www.segye.com/newsView/20230206508346 segye desk clean noimg
-shot 20261129-servebot https://www.hankyung.com/article/2026112858397 hk desk clean noimg
+get 20261129-servebot https://api.fxtwitter.com/2/status/2126828464452128968 xstatus.json
+get 20261129-servebot https://api.fxtwitter.com/2/conversation/2126828464452128968 xconv.json
+get 20261129-servebot https://api.fxtwitter.com/2/thread/2126828464452128968 xthread.json
+get 20261129-servebot https://api.fxtwitter.com/2/profile/juhyeon6749/statuses xprofile.json
+get 20261129-servebot https://api.fxtwitter.com/2/profile/juhyeon6749/replies xreplies.json
