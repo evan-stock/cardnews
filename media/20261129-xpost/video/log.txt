@@ -1,0 +1,43 @@
+ERROR: [twitter] 2126710387324366886: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+사진 받음 p1_4.jpg
+사진 받음 p1_5.jpg
+사진 받음 p1_6.jpg
+사진 받음 p1_7.jpg
+사진 받음 p1_8.jpg
+사진 받음 p1_9.jpg
+사진 받음 p1_10.jpg
+사진 받음 p1_11.jpg
+사진 받음 p1_12.jpg
+사진 받음 p1_13.jpg
+사진 받음 p1_14.jpg
+사진 받음 p1_15.jpg
+사진 받음 p1_16.jpg
+사진 받음 p1_17.jpg
+사진 받음 p1_18.jpg
+영상 없는 글(사진만): https://x.com/jabhakchest/status/2126710387324366886
+total 5280
+drwxr-xr-x 2 runner runner   4096 Nov 29 02:57 .
+drwxr-xr-x 3 runner runner   4096 Nov 29 02:57 ..
+-rw-r--r-- 1 runner runner    582 Nov 29 02:57 log.txt
+-rw-r--r-- 1 runner runner 103210 Nov 29 02:57 p1_1.jpg
+-rw-r--r-- 1 runner runner 327977 Nov 29 02:57 p1_10.jpg
+-rw-r--r-- 1 runner runner 362317 Nov 29 02:57 p1_11.jpg
+-rw-r--r-- 1 runner runner 296686 Nov 29 02:57 p1_12.jpg
+-rw-r--r-- 1 runner runner 421247 Nov 29 02:57 p1_13.jpg
+-rw-r--r-- 1 runner runner 323248 Nov 29 02:57 p1_14.jpg
+-rw-r--r-- 1 runner runner 231253 Nov 29 02:57 p1_15.jpg
+-rw-r--r-- 1 runner runner 359157 Nov 29 02:57 p1_16.jpg
+-rw-r--r-- 1 runner runner 357673 Nov 29 02:57 p1_17.jpg
+-rw-r--r-- 1 runner runner 179290 Nov 29 02:57 p1_18.jpg
+-rw-r--r-- 1 runner runner 212506 Nov 29 02:57 p1_2.jpg
+-rw-r--r-- 1 runner runner 241682 Nov 29 02:57 p1_3.jpg
+-rw-r--r-- 1 runner runner 293318 Nov 29 02:57 p1_4.jpg
+-rw-r--r-- 1 runner runner 265262 Nov 29 02:57 p1_5.jpg
+-rw-r--r-- 1 runner runner 396072 Nov 29 02:57 p1_6.jpg
+-rw-r--r-- 1 runner runner 366281 Nov 29 02:57 p1_7.jpg
+-rw-r--r-- 1 runner runner 258696 Nov 29 02:57 p1_8.jpg
+-rw-r--r-- 1 runner runner 360337 Nov 29 02:57 p1_9.jpg
+-rw-r--r-- 1 runner runner    536 Nov 29 02:57 x1.json
