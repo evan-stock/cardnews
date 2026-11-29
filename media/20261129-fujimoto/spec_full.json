@@ -1,0 +1,254 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f01.jpg",
+  "cap": "media/20261129-fujimoto/cand/full1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f02.jpg",
+  "cap": "media/20261129-fujimoto/cand/full2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f03.jpg",
+  "cap": "media/20261129-fujimoto/cand/full3.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f04.jpg",
+  "cap": "media/20261129-fujimoto/cand/full4.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f05.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit5.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f06.jpg",
+  "cap": "media/20261129-fujimoto/cand/full6.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f07.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit7.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f08.jpg",
+  "cap": "media/20261129-fujimoto/cand/full8.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f09.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit9.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f10.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit10.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f11.jpg",
+  "cap": "media/20261129-fujimoto/cand/full11.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f12.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit12.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f13.jpg",
+  "cap": "media/20261129-fujimoto/cand/full13.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f14.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit14.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f15.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit15.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f16.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit16.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f17.jpg",
+  "cap": "media/20261129-fujimoto/cand/fit17.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261129-fujimoto/cand/f18.jpg",
+  "cap": "media/20261129-fujimoto/cand/full18.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1200,
+  "pad": 0,
+  "src": "온라인 커뮤니티 글 화면(원 게시자 미상)"
+ }
+]
