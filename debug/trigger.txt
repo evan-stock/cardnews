@@ -1,1 +1,7 @@
-get 20261130-shoe https://www.chosun.com/resizer/v2/BLLDUS2U6NCTBMJ7C7A5QTNBBE.jpg?auth=c8319029a393e165505fca5ea4f0744e1a849569210cf385a34df2edb0ced95d&width=2000 cs1.jpg
+get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130115910_67e26d73.jpg wt1.jpg
+get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130120438_c182b135.jpg wt2.jpg
+get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130120346_7a484a22.jpg wt3.jpg
+get 20261130-sejong https://img.etoday.co.kr/pto_db/2026/11/20261130130730_2425967_1199_783.jpg et1.jpg
+shot 20261130-sejong https://www.sisajournal.com/news/articleView.html?idxno=395704 sisa desk clean noimg
+shot 20261130-sejong https://www.etoday.co.kr/news/view/2654691 etoday desk clean noimg
+shot 20261130-sejong https://www.wikitree.co.kr/articles/1178989 wiki desk clean noimg
