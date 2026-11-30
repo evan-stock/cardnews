@@ -1,0 +1,93 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d02_bg.jpg",
+  "cap": "/tmp/claude-0/-home-claude/f5825afe-483d-5ad1-8671-59ba933cd7b0/scratchpad/shoe/blank.png",
+  "fit": "contain",
+  "cap_max_h": 700,
+  "sub": "실제 영상",
+  "src": "KTV 영상(KNN 보도 화면)",
+  "title": "기자 간담회 도중\n'툭' 떨어진 등산화 밑창"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d03.jpg",
+  "cap": "media/20261130-shoe/cand/c_yna.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "sub": "먼저 알아챈 사람",
+  "src": "경기일보 기사(11.29) 화면 · 사진 청와대통신사진기자단",
+  "title": "밑창을 먼저 본 건 '기자들'\n대통령은 \"하도 오래돼서\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d04.jpg",
+  "cap": "media/20261130-shoe/cand/c_mw_clean.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 700,
+  "sub": "겉은 깨끗한데",
+  "src": "인싸잇 기사(11.30) 화면",
+  "title": "윗부분은 멀쩡한데 밑창만?\n'오래 보관'해도 이렇게 된다"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d05.jpg",
+  "cap": "media/20261130-shoe/cand/c_kyeonggi.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 700,
+  "sub": "갈아 신은 신발",
+  "src": "경기일보 기사(11.29) 화면",
+  "title": "갈아 신을 운동화는\n'미리' 준비돼 있었다"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d06.jpg",
+  "cap": "media/20261130-shoe/cand/c_imaeil.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "sub": "2년 전 총선 때",
+  "src": "매일신문 기사(11.30) 화면",
+  "title": "총선 11일 앞두고 공개된\n'굽 떨어진 구두' 사진"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/d07.jpg",
+  "cap": "media/20261130-shoe/cand/c_mw_show.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 700,
+  "sub": "온라인 반응",
+  "src": "인싸잇 기사(11.30) 화면",
+  "title": "온라인에선\n'서민 코스프레' 비판도"
+ }
+]
