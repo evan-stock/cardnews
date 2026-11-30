@@ -1,3 +1,3 @@
-gneon_angry1: 성공 (gemini-2.5-flash-image)
-gneon_angry2: 성공 (gemini-2.5-flash-image)
-gneon_angry3: 성공 (gemini-2.5-flash-image)
+gneon_rage1: 성공 (gemini-2.5-flash-image)
+gneon_rage2: 성공 (gemini-2.5-flash-image)
+gneon_rage3: 성공 (gemini-2.5-flash-image)
