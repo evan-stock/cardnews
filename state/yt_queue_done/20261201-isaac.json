@@ -1,0 +1,14 @@
+{
+ "id": "20261201-isaac",
+ "finished_at": "2026-12-01T01:52:27+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=usDNtljdgMI",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
