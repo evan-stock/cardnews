@@ -1,0 +1,33 @@
+total 30644
+drwxr-xr-x 2 runner runner    4096 Nov 29 03:09 .
+drwxr-xr-x 3 runner runner    4096 Nov 29 03:09 ..
+-rw-r--r-- 1 runner runner  475637 Nov 29 03:09 img10.jpg
+-rw-r--r-- 1 runner runner 4856266 Nov 29 03:09 img11.gif
+-rw-r--r-- 1 runner runner 2210143 Nov 29 03:09 img3.gif
+-rw-r--r-- 1 runner runner 1678674 Nov 29 03:09 img4.gif
+-rw-r--r-- 1 runner runner  287970 Nov 29 03:09 img5.jpg
+-rw-r--r-- 1 runner runner 3006869 Nov 29 03:09 img6.gif
+-rw-r--r-- 1 runner runner 3006869 Nov 29 03:09 img7.jpg
+-rw-r--r-- 1 runner runner 4856241 Nov 29 03:09 img8.jpg
+-rw-r--r-- 1 runner runner 8246639 Nov 29 03:09 img9.gif
+-rw-r--r-- 1 runner runner       0 Nov 29 03:09 log.txt
+-rw-r--r-- 1 runner runner 1335597 Nov 29 03:09 page1.html
+-rw-r--r-- 1 runner runner 1381529 Nov 29 03:09 page2.html
+WARNING: [youtube] xF3M_KFuryU: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] xF3M_KFuryU: This content isn’t available.
+실패: https://www.youtube.com/watch?v=xF3M_KFuryU
+total 30648
+drwxr-xr-x 2 runner runner    4096 Nov 29 03:11 .
+drwxr-xr-x 3 runner runner    4096 Nov 29 03:11 ..
+-rw-r--r-- 1 runner runner  475637 Nov 29 03:11 img10.jpg
+-rw-r--r-- 1 runner runner 4856266 Nov 29 03:11 img11.gif
+-rw-r--r-- 1 runner runner 2210143 Nov 29 03:11 img3.gif
+-rw-r--r-- 1 runner runner 1678674 Nov 29 03:11 img4.gif
+-rw-r--r-- 1 runner runner  287970 Nov 29 03:11 img5.jpg
+-rw-r--r-- 1 runner runner 3006869 Nov 29 03:11 img6.gif
+-rw-r--r-- 1 runner runner 3006869 Nov 29 03:11 img7.jpg
+-rw-r--r-- 1 runner runner 4856241 Nov 29 03:11 img8.jpg
+-rw-r--r-- 1 runner runner 8246639 Nov 29 03:11 img9.gif
+-rw-r--r-- 1 runner runner    1057 Nov 29 03:11 log.txt
+-rw-r--r-- 1 runner runner 1335597 Nov 29 03:11 page1.html
+-rw-r--r-- 1 runner runner 1381529 Nov 29 03:11 page2.html

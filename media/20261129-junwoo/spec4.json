@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s02.jpg",
+  "src": "사진: 군피해치유센터 함께(중앙일보) · 시사IN",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/press01.jpg",
+    "fy": 0.4,
+    "sub": "2017학년도 수능에서 단 한 문제 틀려\n'전국 2등'"
+   },
+   {
+    "img": "media/20261129-junwoo/cand/url04.jpg",
+    "fy": 0.3,
+    "sub": "수학자가 꿈이던 아들 조준우 씨는\n서울대 수리과학부에 갔다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s03.jpg",
+  "src": "사진: 시사IN · 영상: 유튜브 '캡틴 김상호'(2022)",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/url03.jpg",
+    "crop": [
+     38,
+     35,
+     436,
+     400
+    ],
+    "fy": 0.0,
+    "sub": "2019년 1월 입대, 7월 첫 휴가 나온\n다음 날 스무 살로 세상을 떠났다"
+   },
+   {
+    "video": "media/20261129-junwoo/video/y1.mp4",
+    "t": 270,
+    "crop": [
+     600,
+     150,
+     1240,
+     550
+    ],
+    "sub": "군의 결론은 복무와 상관없는\n'일반사망'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s04.jpg",
+  "src": "사진: 시사IN · 중앙일보",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/url03.jpg",
+    "crop": [
+     480,
+     40,
+     1245,
+     430
+    ],
+    "sub": "엄마는 아들 일기장 네 권을 다 읽고\n선후임 병사들을 찾아다녔다"
+   },
+   {
+    "img": "media/20261129-junwoo/cand/press03.jpg",
+    "fy": 0.1,
+    "sub": "전입 석 달 새 당직만 '13번',\n숨지기 한 달 전엔 세 번 연달아"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s05.jpg",
+  "src": "사진: 시사IN · 영상: 유튜브 '캡틴 김상호'(2022)",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/url02.jpg",
+    "sub": "인권위 권고 끝에 2021년 8월\n국방부가 '순직' 인정"
+   },
+   {
+    "video": "media/20261129-junwoo/video/y1.mp4",
+    "t": 180,
+    "crop": [
+     600,
+     150,
+     1240,
+     550
+    ],
+    "shade": 160,
+    "sub": "나온 보훈 연금은 \"차마 못 쓴다\"며\n아들 학과 후배들 '장학금'으로"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s06.jpg",
+  "src": "사진: 경향신문 · 시사IN",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/press15.jpg",
+    "sub": "부실 수사 의혹 받은 수사관은 '불기소',\n재정신청도 대법원에서 기각"
+   },
+   {
+    "img": "media/20261129-junwoo/cand/url01.jpg",
+    "sub": "엄마는 수방사 앞에서 수사관\n징계를 요구하며 1인 시위"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s07.jpg",
+  "src": "사진: 강경화 씨 제공(경향신문)",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/press09.jpg",
+    "fy": 0.25,
+    "sub": "군은 엄마를 '악성 민원인' 취급,\n2023년 1월 경찰에 수사 의뢰"
+   },
+   {
+    "img": "media/20261129-junwoo/cand/press04.jpg",
+    "sub": "2024년 7월 1심 결과는\n엄마에게 벌금 '300만원'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261129-junwoo/s08.jpg",
+  "src": "사진: 시사IN · 영상: 유튜브 '캡틴 김상호'(2022)",
+  "frames": [
+   {
+    "img": "media/20261129-junwoo/cand/press11.jpg",
+    "sub": "\"아들이 허망하게 죽었는데\n군은 덮어버리고,"
+   },
+   {
+    "video": "media/20261129-junwoo/video/y1.mp4",
+    "t": 285,
+    "crop": [
+     600,
+     150,
+     1240,
+     550
+    ],
+    "sub": "엄마가 너덜거리는 가슴으로 진실을\n밝혀야 하는 게 '이 나라 현실'\""
+   }
+  ]
+ }
+]
