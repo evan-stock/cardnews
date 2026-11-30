@@ -275,7 +275,7 @@ def k_reactions(im, s):
     """누리꾼 반응: 흰 상자(노란 테두리) 속 굵은 검정 댓글을 세로로 쌓는다(2026.11.29 사용자 참고 이미지).
     items: ["댓글\n두 번째 줄", ...] (실제 댓글만, 4~5개)"""
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 40
+    y = tag(d, s["_y0"], s["sub"]) + 40 if s.get("sub") else s["_y0"]
     f = F("Black", 40)
     x0, x1 = 70, W - 70
     for it in s["items"]:
