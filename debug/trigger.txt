@@ -1,5 +1,2 @@
-shot 20261130-shoe https://m.dcinside.com/board/jinbowabosu/345358 dcm1 clean
-shot 20261130-shoe https://m.dcinside.com/board/baseball_ab2/13387384 dcm2 clean
-shot 20261130-shoe https://m.dcinside.com/board/baseball_new13/2812757 dcm3 clean
-shot 20261130-shoe https://m.dcinside.com/board/climbing/408760 dcm4 clean
-shot 20261130-shoe https://m.dcinside.com/board/jinbowabosu/345380 dcm5 clean
+get 20261130-shoe https://api.fxtwitter.com/baehoonsa/status/2127347162149249072 xpost.json
+shot 20261130-shoe https://x.com/baehoonsa/status/2127347162149249072 xpost
