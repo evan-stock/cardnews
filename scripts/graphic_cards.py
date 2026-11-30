@@ -77,6 +77,14 @@ def footer(im, s, y):
             draw_rich_center(d, CX, y + i * 70, ln, f)
             last = y + i * 70 + 60
         y = last + 18
+    if s.get("body"):  # 2026.11.29 사용자 요청: 이미지 아래 설명을 조금 더 길게(회백색 본문 줄)
+        f = F("Medium", 32)
+        y += 6
+        for para in s["body"].split("\n"):
+            for ln in wrap(d, para, f, 900):
+                draw_rich_center(d, CX, y, ln, f, base=(214, 217, 222))
+                y += 48
+        y += 14
     if s.get("note"):
         f = F("Medium", 24)
         w = d.textlength(s["note"], font=f)

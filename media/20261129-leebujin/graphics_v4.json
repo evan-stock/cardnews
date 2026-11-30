@@ -1,0 +1,79 @@
+[
+ {
+  "kind": "capture",
+  "out": "media/20261129-leebujin/out_v4/02.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "생존법 1 학부모 모임",
+  "cap": "media/20261129-leebujin/cand/cap_meeting.png",
+  "cap_w": 700,
+  "cap_max_h": 2000,
+  "title": "학부모 모임·입시설명회\n'직접' 다 나가기",
+  "note": "* 학부모 모임 사진: 온라인 커뮤니티 · 입시설명회 참석: 시사저널e(25.11.1)"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-leebujin/out_v4/03.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "생존법 2 호텔 예약 부탁",
+  "cap": "media/20261129-leebujin/cand/cap_kakao.png",
+  "cap_w": 400,
+  "cap_max_h": 2000,
+  "title": "수영장 안 되는 호텔 예약하고\n사장한테 '카톡 부탁'",
+  "note": "* 학부모가 SNS에 공개한 카톡 대화 · 뉴시스 보도"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-leebujin/out_v4/04.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "생존법 3 은근한 꼽",
+  "cap": "media/20261129-leebujin/cand/cap_bingsu.png",
+  "cap_w": 430,
+  "cap_max_h": 2000,
+  "title": "빙수 30개 쏴도 돌아온 말\n'신라호텔 망고빙수 아니구 밀탑'",
+  "note": "* 같은 학교 학부모가 올린 것으로 알려진 SNS 글(온라인 커뮤니티)"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-leebujin/out_v4/05.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "생존법 4 라이딩",
+  "cap": "media/20261129-leebujin/cand/cap_villa.png",
+  "cap_w": 760,
+  "cap_max_h": 2000,
+  "title": "라이딩하려고\n'휘문고 앞 빌라'로 이사",
+  "note": "* 이부진 사장이 2017년 사서 지난해 판 대치동 빌라 · 사진 시사저널e"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261129-leebujin/out_v4/06.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "그 결과",
+  "cap": "media/20261129-leebujin/cand/cap_hk.png",
+  "cap_w": 900,
+  "cap_max_h": 2000,
+  "title": "서울대 수시 붙고도 수능 '1개'\n정시로도 뚫을 '뒷말 차단' 점수",
+  "note": "* 한국경제(25.12.12) · 한국경제TV(26.11.23) · 수능 결과는 알려진 내용"
+ },
+ {
+  "kind": "boxes",
+  "out": "media/20261129-leebujin/out_v4/07.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "sub": "누리꾼 반응",
+  "size": 36,
+  "items": [
+   "인맥 자랑은 하고 싶고\n'나였으면 신라호텔 빙수 쐈지'는 왜 함",
+   "이부진이랑 말 한마디 못 해봤을 사람들이\n부끄러운 줄도 모르고",
+   "차라리 학부모 상대하는\n비서가 있지 않았을까",
+   "사회생활 쉽지 않네…\n결국 해피엔딩 찍은 모성애"
+  ],
+  "note": "* 온라인 커뮤니티·SNS 반응(11.29)"
+ },
+ {
+  "kind": "boxes",
+  "out": "media/20261129-leebujin/out_v4/08.jpg",
+  "bg": "media/20261129-leebujin/cand/photo_shilla.jpg",
+  "items": [],
+  "title": "재벌이어도 이 학부모 사회생활\n'버틸 수 있으세요?'",
+  "note": "생각나는 친구에게 보내주세요 · 팔로우하면 매일 화제 소식"
+ }
+]
