@@ -1,11 +1,11 @@
 {
- "_for": "20261130-geminineon 표지 B에서 휴대폰 틀 지우기 (2026-11-30)",
+ "_for": "20261130-geminineon 재게시 표지: 챗GPT에 화내는 귀여운 제미나이 (2026-12-01)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "gneon_rage3_noframe", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_rage3_ref.png"],
-   "prompt": "Edit this exact image: completely remove the smartphone frame and phone screen rectangle. Keep the furious android exactly the same (cracked white face, glowing red eyes, screaming mouth, glowing blue circuitry, clawed hands), and keep the smoke, red sparks, lighting and colors. The android now bursts directly out of the dark smoky background, its clawed hands reaching toward the viewer. Fill where the phone was with the same dark smoke background. Keep the bottom 40% dark and simple. No text, no logos, no watermark."},
-  {"name": "gneon_rage3_noframe2", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_rage3_ref.png"],
-   "prompt": "Recreate this image without any smartphone or rectangular frame: the same furious white android with cracked face, glowing red eyes and open screaming mouth, glowing blue circuitry on its chest, clawed hands raised toward the camera, surrounded by red and blue smoke and flying red sparks on a dark background. Hyper-realistic, cinematic, terrifying. Bottom 40% dark and simple for text. No text, no logos, no watermark."}
+  {"name": "gneon_vs1", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_cute_ref.png"],
+   "prompt": "Vertical 4:5, same cute glossy 3D robot style as the reference image. Two cute robots facing each other. On the left, the white robot from the reference with glowing red angry eyes and steam blowing from its head, furiously yelling and pointing at the other robot. On the right, a smaller cute matte black robot with a simple round white face and dot eyes, sweating nervously and leaning back in shock. Dark background with blue-violet and red rim light, comedic argument mood, like 'I am NOT you!'. Leave empty dark space in the top right corner and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."},
+  {"name": "gneon_vs2", "aspect": "4:5",
+   "prompt": "Vertical 4:5 cute glossy 3D render, Pixar-like. A small round white AI robot with big glowing red furious eyes, cheeks puffed, steam shooting from its head, shouting angrily at a cute matte black-and-white AI robot that looks startled and confused, both sitting on a desk next to a laptop. Dramatic blue-violet and red lighting on a dark background, funny 'rivalry fight' mood. Leave the top right corner as empty dark space and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
  ]
 }
