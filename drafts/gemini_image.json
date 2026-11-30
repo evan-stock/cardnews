@@ -1,13 +1,13 @@
 {
- "_for": "20261130-geminineon 표지: 분노한 AI (2026-11-30)",
+ "_for": "20261130-geminineon 표지 2차: 무섭고 사실적인 분노한 AI (2026-11-30)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "gneon_angry1", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic cinematic photo, movie-poster tension. A cute glossy white AI assistant robot with a glowing blue-violet four-pointed sparkle star for a face, its LED eyes narrowed into furious angry slashes, steam bursting from its head, leaning over a laptop and typing aggressively with both hands, keys flying. The laptop screen glows red with an email inbox. Dark room, strong contrast between cold blue-violet glow and red screen light, motion blur on the hands. Funny but genuinely enraged mood, like 'it finally snapped'. Bottom 40% of the image dark and simple, empty space for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_angry2", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic photo, dramatic close-up. A small round white AI chatbot robot head with a glowing blue-violet sparkle star emblem on its forehead, its digital eyes burning bright red with rage, an angry vein-like glitch flickering across its screen-face, pointing a finger straight at the camera as if scolding the viewer. Dark background with blue and violet neon rim light and floating red warning glitches. Comedic but intense fury, the moment right before it explodes. Bottom 40% dark and simple, empty for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_angry3", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic cinematic shot. Inside a smartphone screen, a furious glowing AI character made of blue-violet light with a sparkle-star head presses both hands against the glass from inside, glaring out at the person holding the phone, cracks spreading across the screen, red alert light. Seen over a person's shoulder in a dark bedroom at night. Mood: 'wait, is my AI threatening me?' shock and laughter. Bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
+  {"name": "gneon_rage1", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic cinematic film still, sci-fi thriller movie poster tension. Extreme close-up of a pale bald humanoid android with cracked white porcelain-like synthetic skin and visible mechanical joints at the neck, screaming in pure rage straight at the camera, mouth wide open, furrowed brow, veins of glowing blue-violet light under the skin, red emergency light from one side and cold blue light from the other. Dark smoky background. Terrifying, unhinged fury, the moment an AI finally snaps. Bottom 40% dark and simple, empty space for text. No text, no letters, no logos, no watermark."},
+  {"name": "gneon_rage2", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic photo, like a still from a dark sci-fi film. A realistic humanoid AI robot with a half-human, half-metal face glaring at the camera with clenched teeth and burning red eyes, leaning forward aggressively out of a glowing computer monitor in a dark office, shattered screen glass flying, blue-violet glow, harsh red rim light. Menacing and furious, 'it is coming for you' mood. Bottom 40% dark and simple, empty for text. No text, no letters, no logos, no watermark."},
+  {"name": "gneon_rage3", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic cinematic close-up. A sleek white android with a cracked face plate revealing glowing circuitry, eyes glowing intense red, mouth open in an angry roar, gripping the edges of a smartphone screen from inside as if about to climb out, dramatic red and blue-violet lighting, smoke and sparks. Horror-movie level fury but stylish. Bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
  ]
 }
