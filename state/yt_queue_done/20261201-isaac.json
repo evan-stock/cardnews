@@ -1,6 +1,6 @@
 {
  "id": "20261201-isaac",
- "finished_at": "2026-12-01T01:52:27+0900",
+ "finished_at": "2026-12-01T02:03:50+0900",
  "results": [
   {
    "n": 1,
@@ -8,7 +8,11 @@
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "[download] Download completed"
+   "file": "media/20261201-isaac/video/y1.mp4",
+   "mb": 84.8,
+   "error": "504 We couldn't respond to your request in time. Sorry about that. Please try resubmitting your request and contact us if the problem persists.",
+   "view_count": 4649552,
+   "title": "이삭토스트 1인칭 알바생 시점"
   }
  ]
 }
