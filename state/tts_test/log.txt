@@ -1,2 +1,5 @@
 키 있음, 글자 수 53
-Puck: 성공 5.1초
+  Fenrir HTTP 402: {"error":{"message":"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ","code":"payment_required"}}
+  Fenrir HTTP 402: {"error":{"message":"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ","code":"payment_required"}}
+  Fenrir HTTP 402: {"error":{"message":"Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ","code":"payment_required"}}
+Fenrir: 실패
