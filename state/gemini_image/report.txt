@@ -1,2 +1,2 @@
-gneon_rage3_noframe: 성공 (gemini-2.5-flash-image)
-gneon_rage3_noframe2: 성공 (gemini-2.5-flash-image)
+gneon_vs1: 성공 (gemini-2.5-flash-image)
+gneon_vs2: 성공 (gemini-2.5-flash-image)
