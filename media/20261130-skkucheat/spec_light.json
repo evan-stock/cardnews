@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/l02.jpg",
+  "cap": "media/20261130-skkucheat/cand/notice_m.png",
+  "cap_crop": [
+   150,
+   110,
+   1050,
+   900
+  ],
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.26) 화면",
+  "title": "지난 26일, 찬성 '78%'로\n당선된 기계공학부 학생회",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/l03.jpg",
+  "cap": "media/20261130-skkucheat/cand/ig1.png",
+  "cap_crop": [
+   20,
+   20,
+   660,
+   495
+  ],
+  "fit": "contain",
+  "box_bg": [
+   37,
+   41,
+   47
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "나흘 뒤 부학생회장 당선인의 고백\n'계산기'에 미리 저장해 커닝",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/l04.jpg",
+  "cap": "media/20261130-skkucheat/cand/ig1.png",
+  "cap_crop": [
+   95,
+   525,
+   660,
+   778
+  ],
+  "fit": "contain",
+  "box_bg": [
+   37,
+   41,
+   47
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "처음 정해진 점수는 받아들였고\nF 처리는 '최근에야' 직접 요청",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/l05.jpg",
+  "cap": "media/20261130-skkucheat/cand/ig2.png",
+  "cap_crop": [
+   95,
+   265,
+   640,
+   632
+  ],
+  "fit": "contain",
+  "box_bg": [
+   37,
+   41,
+   47
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "사퇴도 고민했다지만\n결론은 '직책 유지'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/l06.jpg",
+  "cap": "media/20261130-skkucheat/cand/ig2.png",
+  "cap_crop": [
+   95,
+   655,
+   640,
+   882
+  ],
+  "fit": "contain",
+  "box_bg": [
+   37,
+   41,
+   47
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "\"염치없게 보일 수 있다\"\n본인도 '알고 있었다'",
+  "theme": "light"
+ }
+]
