@@ -1,6 +1,6 @@
 {
  "id": "20261130-feed-karina3yt",
- "finished_at": "2026-11-30T11:49:35+0900",
+ "finished_at": "2026-11-30T12:00:57+0900",
  "results": [
   {
    "n": 1,
@@ -8,15 +8,19 @@
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "파일이 너무 큼 256MB"
+   "file": "media/20261130-feed-karina3yt/video/y1.mp4",
+   "mb": 84.7,
+   "error": "504 We couldn't respond to your request in time. Sorry about that. Please try resubmitting your request and contact us if the problem persists.",
+   "view_count": 20200,
+   "title": "261129 에스파 카리나 aespa KARINA 🎵Kiss N Tell 직캠 📍MY보고싶다ae가"
   },
   {
    "n": 2,
-   "url": "https://www.youtube.com/watch?v=opd8AlCapHI",
+   "url": "https://www.youtube.com/watch?v=FLMPm6-y6Ug",
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "파일이 너무 큼 281MB"
+   "error": "파일이 너무 큼 103MB"
   }
  ]
 }
