@@ -33,5 +33,15 @@
   "thumb": null,
   "cover": null,
   "publish_at": null,
-  "status": "queued"
+  "status": "done",
+  "attempts": 1,
+  "result": {
+    "id": "64lLBSM9GTo",
+    "url": "https://youtube.com/shorts/64lLBSM9GTo",
+    "privacy": "public",
+    "publishAt": null
+  },
+  "error": null,
+  "done_at": "2026-11-30T16:37:39.276Z",
+  "updated_at": "2026-11-30T16:37:39.277Z"
 }
