@@ -1,0 +1,86 @@
+[
+ {
+  "id": "20261130-skkucheat-bg",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 자백한 성균냥이\n그래도 '부회장은 한다'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bh",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 자백한 성균냥이\n사퇴 대신 '끝까지 책임'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bi",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 자백한 성균냥이\n임기 전인데 '끝까지 책임'?"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bj",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 자백한 성균냥이\nF 받고도 '자리는 지킨다'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ }
+]
