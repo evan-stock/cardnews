@@ -7,17 +7,21 @@
   "category": "사회",
   "images": [
    "ti84.jpg",
-   "l02.jpg",
-   "l03.jpg",
-   "l04.jpg",
-   "l05.jpg",
-   "l06.jpg",
+   "d02.jpg",
+   "d03.jpg",
+   "d04.jpg",
+   "d05.jpg",
+   "d06.jpg",
+   "d07.jpg",
    "ti84.jpg"
   ],
   "slides": [
    {
     "lay": "one",
-    "t": "당선 나흘 만에 '커닝' 고백\n그런데 사퇴는 '안 한다'"
+    "t": "당선 나흘 만에 커닝 고백\n그런데 사퇴는 '안 한다'"
+   },
+   {
+    "raw": true
    },
    {
     "raw": true
