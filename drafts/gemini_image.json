@@ -1,11 +1,11 @@
 {
- "_for": "20261129-junwoo 표지 사진 화질 개선만(2026-11-29)",
+ "_for": "20261130-meomuru 표지 화질 개선만(2026-11-30)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "junwoo_son_hq", "aspect": "1:1", "refs": ["state/gemini_image/refs/junwoo_son.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the person's face, identity, expression, glasses, beret, uniform, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."},
-  {"name": "junwoo_mom_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/junwoo_mom.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the woman's face, identity, pose, megaphone, hat, clothes, the funeral wreath, the building sign, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."}
+  {"name": "meomuru_cover_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/meomuru_cover.jpg"],
+   "prompt": "Upscale and restore this exact image to high resolution. Only improve sharpness, detail and remove compression noise and blur. Keep both people's faces, identity, expressions, hair, clothes, poses, the soft blended fade in the middle, the background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."},
+  {"name": "meomuru_kjj_hq", "aspect": "2:3", "refs": ["state/gemini_image/refs/meomuru_kjj.jpg"],
+   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the man's face, identity, expression, hair, necklace, black jacket, pose, background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."}
  ]
 }
