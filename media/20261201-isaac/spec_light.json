@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/02.jpg",
+  "cap": "media/20261201-isaac/cand/c_title.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 채널 화면(12.1)",
+  "title": "구독자 '1만' 남짓 작은 채널\n영상 단 하나로 대박 났다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/03.jpg",
+  "cap": "media/20261201-isaac/cand/c_cm1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 영상 댓글(12.1, 아이디 가림)",
+  "title": "얼굴도 편집도 없이 손만 나오는데\n'토스트가게 VR게임' 같다는 반응",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/04.jpg",
+  "cap": "media/20261201-isaac/cand/c_workman.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 영상 댓글(12.1)",
+  "title": "알바 체험 채널 워크맨까지 등장\n'찾았다.. 내 사수님..'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/05.jpg",
+  "cap": "media/20261201-isaac/cand/c_cm2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 영상 댓글(12.1, 아이디 가림)",
+  "title": "쉴 틈 없는 손놀림에\n'사장 복받았네' 칭찬 쏟아져",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/06.jpg",
+  "cap": "media/20261201-isaac/cand/c_ai.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 영상 댓글(12.1, 아이디 가림)",
+  "title": "AI 양산형 영상에 지친 사람들\n'진짜 사람이 일하는 모습'에 꽂혔다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-isaac/07.jpg",
+  "cap": "media/20261201-isaac/cand/c_ad.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "유튜브 '이순채' 영상 댓글(12.1, 아이디 가림)",
+  "title": "보고 나서 바로 주문까지\n'광고 저리 가라' 효과",
+  "theme": "light"
+ }
+]
