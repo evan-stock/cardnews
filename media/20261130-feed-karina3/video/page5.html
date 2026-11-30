@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Open in App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="https://kkscript.fra1.cdn.digitaloceanspaces.com/static/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://kkscript.fra1.cdn.digitaloceanspaces.com/static/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://kkscript.fra1.cdn.digitaloceanspaces.com/static/favicon/favicon-16x16.png">
+    <link rel="manifest" href="https://kkscript.fra1.cdn.digitaloceanspaces.com/static/favicon/site.webmanifest">
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: sans-serif;
+        background: #f9f9f9;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+
+      .content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+
+      button {
+        padding: 14px 28px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        background: #007aff;
+        color: #fff;
+        cursor: pointer;
+        width: 90%;
+        max-width: 320px;
+      }
+
+      button:hover {
+        background: #005bbb;
+      }
+
+      @media (min-width: 768px) {
+        button {
+          font-size: 20px;
+          padding: 16px 32px;
+          max-width: 400px;
+        }
+      }
+    </style>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript" >
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+      (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+      ym(103211374, "init", {
+          clickmap:true,
+          trackLinks:true,
+          accurateTrackBounce:true,
+          webvisor:true
+      });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/103211374" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WLZLVNZBYK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-WLZLVNZBYK');
+    </script>
+</head>
+<body>
+  <div class="content">
+    
+    <p style="position: relative; top: 155px; text-align: center; font-size: 15px; color: #555; max-width: 320px; line-height: 1.5;">Replace <strong>instagram.com</strong> with <strong>kkclip.com</strong><br> in link to preview video in chats</p>
+    <button onclick="popAndRedirect()" style="padding-top: 30px; padding-bottom: 30px; position: relative; top: 170px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); border-radius: 25px; font-weight: 700; background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); color: #ffffff;">Open in App</button>
+    
+  </div>
+
+  <script>
+    function isMobile() {
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+      return /android|iphone|ipad|ipod/i.test(ua);
+    }
+
+    function popAndRedirect() {
+      var mobileUrl = "https://www.instagram.com/reel/DgUoHnyAUzg/" //"instagram://media?id=4041031211269836000";
+      var webUrl = "https://www.instagram.com/reel/DgUoHnyAUzg/";
+      var popunderUrl = "";
+
+      if (isMobile()) {
+        var newWindow = window.open(mobileUrl, '_blank');
+        setTimeout(function() {
+          if (newWindow) {
+            newWindow.location = webUrl;
+          }
+        }, 1500);
+      } else {
+        window.open(webUrl, '_blank');
+      }
+
+      // Only trigger the popunder redirect when a link is configured.
+      // If MONEYTAG_POPUNDER_LINK is empty, just open the target link.
+      if (popunderUrl) {
+        window.location.href = popunderUrl;
+      }
+    }
+  </script>
+</body>
+</html>
