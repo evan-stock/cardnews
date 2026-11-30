@@ -1,5 +1,3 @@
-get 20261130-hyucam https://img.segye.com/content/image/2026/11/30/20261130508332.jpg segye_radar.jpg
-get 20261130-hyucam https://cdn.ngonews.kr/news/photo/202611/244598_250120_2523.jpg ngo_glasses.jpg
-get 20261130-hyucam https://cphoto.asiae.co.kr/listimglink/1/2026113009523328068_1795999952.jpg yna_ticket.jpg
-shot 20261130-hyucam https://www.segye.com/newsView/20261130508276 segye_desk desk clean noimg
-shot 20261130-hyucam https://www.hankookilbo.com/news/article/A2026113010010000243 hk_desk desk clean noimg
+shot 20261130-hyucam https://img.segye.com/content/image/2026/11/30/20261130508332.jpg segye_radar desk
+get 20261130-hyucam http://img.segye.com/content/image/2026/11/30/20261130508332.jpg segye_radar_http.jpg
+shot 20261130-hyucam https://www.asiae.co.kr/news/img_view.htm?img=2026113009523328068_1795999952.jpg yna_view desk
