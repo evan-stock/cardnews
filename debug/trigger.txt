@@ -1,3 +1,13 @@
-shot 20261130-sejong https://www.sisajournal.com/news/articleView.html?idxno=395704 sisa_img desk clean
-shot 20261130-sejong https://www.etoday.co.kr/news/view/2654691 etoday_img desk clean
-shot 20261130-sejong https://www.wikitree.co.kr/articles/1178989 wiki_img desk clean
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/maxresdefault.jpg yt_maxresdefault.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/maxres1.jpg yt_maxres1.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/maxres2.jpg yt_maxres2.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/maxres3.jpg yt_maxres3.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/hq1.jpg yt_hq1.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/hq2.jpg yt_hq2.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/hq3.jpg yt_hq3.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/sddefault.jpg yt_sddefault.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/sd1.jpg yt_sd1.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/sd2.jpg yt_sd2.jpg
+get 20261201-isaac https://i.ytimg.com/vi/usDNtljdgMI/sd3.jpg yt_sd3.jpg
+shot 20261201-isaac https://www.youtube.com/watch?v=usDNtljdgMI yt_page desk
+shot 20261201-isaac https://www.youtube.com/@이순채 yt_channel desk
