@@ -3,3 +3,8 @@ drwxr-xr-x 2 runner runner   4096 Nov 30 01:59 .
 drwxr-xr-x 3 runner runner   4096 Nov 30 01:59 ..
 -rw-r--r-- 1 runner runner      0 Nov 30 01:59 log.txt
 -rw-r--r-- 1 runner runner 452510 Nov 30 01:59 v1.mp4
+total 456
+drwxr-xr-x 2 runner runner   4096 Nov 30 02:04 .
+drwxr-xr-x 3 runner runner   4096 Nov 30 02:04 ..
+-rw-r--r-- 1 runner runner    218 Nov 30 02:04 log.txt
+-rw-r--r-- 1 runner runner 452510 Nov 30 02:04 v1.mp4
