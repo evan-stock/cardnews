@@ -1,0 +1,37 @@
+{
+  "id": "20261201013600-dye3",
+  "type": "yt",
+  "repo": "cardnews",
+  "account": "",
+  "channel": "life",
+  "label": "유튜브 · 대체예정 (쇼츠) 3편",
+  "media": [
+    "mystudio/media/20261201013600-dye3/01.mp4"
+  ],
+  "caption": "",
+  "share_to_feed": false,
+  "yt": {
+    "title": "회계사 지방 출장, 희망편 vs 절망편 #shorts",
+    "description": "같은 지방 출장인데, 누구를 만나느냐에 따라 천국과 지옥이 갈립니다.\n고속열차역 10분 거리 호텔·6시 칼퇴 맛집 투어 vs 논밭 끝 공단·4시간 술 방어·밤 11시 모텔 진짜 출근.\n\n당신이라면 회계사 출장, 갈래? 말래? 댓글로 골라 주세요!\n\n※ 실제 경험을 바탕으로 재구성한 가상 이야기입니다.\n\n#회계사 #회계법인 #지방출장 #외근 #직장인공감 #희망편절망편 #야근 #대체예정 #쇼츠",
+    "tags": [
+      "대체예정",
+      "회계사",
+      "회계법인",
+      "지방출장",
+      "외근",
+      "직장인공감",
+      "희망편",
+      "절망편",
+      "야근",
+      "쇼츠"
+    ],
+    "privacy": "public",
+    "synthetic": true,
+    "category": 23,
+    "shorts": true
+  },
+  "thumb": null,
+  "cover": null,
+  "publish_at": null,
+  "status": "queued"
+}
