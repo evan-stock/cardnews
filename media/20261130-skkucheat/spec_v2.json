@@ -1,0 +1,23 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261130-skkucheat/cand/d05v2.jpg",
+  "cap": "media/20261130-skkucheat/cand/ig2.png",
+  "cap_crop": [
+   95,
+   265,
+   640,
+   632
+  ],
+  "fit": "contain",
+  "box_bg": [
+   37,
+   41,
+   47
+  ],
+  "cap_max_h": 780,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "임기 시작도 안 했는데\n'끝까지 책임'지고 싶었다?",
+  "theme": "dark"
+ }
+]
