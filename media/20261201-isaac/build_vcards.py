@@ -27,7 +27,7 @@ def comment(y0, y1, mask=True, fold=None):
 def overlay(cap, out, pos='bottom'):
     ov = Image.new('RGBA', (1080, 1350), (0, 0, 0, 0))
     pad = 30
-    s = min(1.4, 1000 / cap.width)  # 글씨 크기를 장마다 비슷하게
+    s = min(1.05, 760 / cap.width)  # 글씨 크기를 장마다 비슷하게(2026.12.1 사용자 "팝업 크기 작게" → 1000에서 760으로)
     cap = cap.resize((int(cap.width * s), int(cap.height * s)), Image.LANCZOS)
     bw, bh = cap.width + pad * 2, cap.height + pad * 2
     x = (1080 - bw) // 2; y = 1350 - bh - 120 if pos == 'bottom' else 150
