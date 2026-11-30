@@ -1,0 +1,22 @@
+{
+ "id": "20261130-feed-karina3yt",
+ "finished_at": "2026-11-30T11:49:35+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=Twxpu0htguM",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 256MB"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=opd8AlCapHI",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 281MB"
+  }
+ ]
+}
