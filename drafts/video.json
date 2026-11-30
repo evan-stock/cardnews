@@ -1,1 +1,1 @@
-{"id":"20261130-shoe","frames":0,"format":"bv*[height<=1080]+ba/b","urls":["https://www.youtube.com/watch?v=SR7mwjvK5oM"]}
+{"id":"20261130-shoe","frames":0,"format":"bv*+ba/b","args":"-S res,br --write-info-json","urls":["https://www.instagram.com/reel/DgWj3dsAkT9/","https://www.instagram.com/reel/DgVGB-4yZrA/","https://www.instagram.com/reel/DgU6UwbSMQ6/","https://www.instagram.com/reel/DgWWv0uT_XY/"]}
