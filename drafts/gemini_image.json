@@ -1,11 +1,13 @@
 {
- "_for": "20261129-junwoo 표지 사진 화질 개선만(2026-11-29)",
+ "_for": "20261130-geminineon 표지: 분노한 AI (2026-11-30)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "junwoo_son_hq", "aspect": "1:1", "refs": ["state/gemini_image/refs/junwoo_son.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the person's face, identity, expression, glasses, beret, uniform, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."},
-  {"name": "junwoo_mom_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/junwoo_mom.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the woman's face, identity, pose, megaphone, hat, clothes, the funeral wreath, the building sign, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."}
+  {"name": "gneon_angry1", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic cinematic photo, movie-poster tension. A cute glossy white AI assistant robot with a glowing blue-violet four-pointed sparkle star for a face, its LED eyes narrowed into furious angry slashes, steam bursting from its head, leaning over a laptop and typing aggressively with both hands, keys flying. The laptop screen glows red with an email inbox. Dark room, strong contrast between cold blue-violet glow and red screen light, motion blur on the hands. Funny but genuinely enraged mood, like 'it finally snapped'. Bottom 40% of the image dark and simple, empty space for text. No text, no letters, no logos, no watermark."},
+  {"name": "gneon_angry2", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic photo, dramatic close-up. A small round white AI chatbot robot head with a glowing blue-violet sparkle star emblem on its forehead, its digital eyes burning bright red with rage, an angry vein-like glitch flickering across its screen-face, pointing a finger straight at the camera as if scolding the viewer. Dark background with blue and violet neon rim light and floating red warning glitches. Comedic but intense fury, the moment right before it explodes. Bottom 40% dark and simple, empty for text. No text, no letters, no logos, no watermark."},
+  {"name": "gneon_angry3", "aspect": "4:5",
+   "prompt": "Vertical 4:5 hyper-realistic cinematic shot. Inside a smartphone screen, a furious glowing AI character made of blue-violet light with a sparkle-star head presses both hands against the glass from inside, glaring out at the person holding the phone, cracks spreading across the screen, red alert light. Seen over a person's shoulder in a dark bedroom at night. Mood: 'wait, is my AI threatening me?' shock and laughter. Bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
  ]
 }
