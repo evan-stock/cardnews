@@ -196,6 +196,10 @@ def _scene_voices(d, base, conf):
     # 문장 사이에 긴 쉼을 넣어 한 번에 읽힌다(하루 10번 한도 → 영상당 1번)
     text = " <long pause> ".join(lines) if len(lines) > 1 else lines[0]
     wav, why = _request(text, c, key)
+    spare = os.environ.get("GEMINI_API_KEY_FALLBACK", "").strip()  # 2026-12-01: 실패하면 예비 키로 한 번 더
+    if not wav and spare and spare != key:
+        print(f"Gemini 목소리 실패({why}) → 예비 키로 다시")
+        wav, why = _request(text, c, spare)
     if not wav:
         return None, why
     tmp = tempfile.mkdtemp()

@@ -1,0 +1,17 @@
+name: gemini-key-check
+# 2026-12-01: 제미나이 키 두 개(GEMINI_API_KEY_2 우선, GEMINI_API_KEY 예비)가 살아 있는지 무료로 확인(모델 목록 조회만, 크레딧 안 씀). 수동 실행.
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    env:
+      K1: ${{ secrets.GEMINI_API_KEY_2 }}
+      K2: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - run: |
+          for n in K1 K2; do
+            k="${!n}"; [ -z "$k" ] && { echo "$n 없음"; continue; }
+            code=$(curl -s -o /tmp/r.json -w '%{http_code}' -H "x-goog-api-key: $k" "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200")
+            tts=$(grep -o '"models/[^"]*tts[^"]*"' /tmp/r.json | head -3 | tr '\n' ' ')
+            echo "$n (K1=새 키, K2=원래 키): HTTP $code 글자수 ${#k} TTS모델: $tts"
+          done

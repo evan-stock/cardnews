@@ -12,7 +12,17 @@ def ref_part(path):
     return {"inline_data": {"mime_type": mime, "data": base64.b64encode(open(path, "rb").read()).decode()}}
 if not key: print("GEMINI_API_KEY 없음"); sys.exit(1)
 H = {"x-goog-api-key": key}
-models = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers=H, timeout=60).json().get("models", [])
+# 2026-12-01: 인증·한도 오류(401/403/429)면 예비 키(GEMINI_API_KEY_FALLBACK)로 한 번 바꿈
+spare = os.environ.get("GEMINI_API_KEY_FALLBACK", "").strip()
+if spare == key: spare = ""
+def use_spare():
+    global spare
+    if not spare: return False
+    print("예비 키로 바꿈"); H["x-goog-api-key"] = spare; spare = ""; return True
+_ml = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers=H, timeout=60)
+if _ml.status_code in (400, 401, 403, 429) and use_spare():
+    _ml = requests.get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers=H, timeout=60)
+models = _ml.json().get("models", [])
 img = [m["name"].split("/")[-1] for m in models if "image" in m["name"] and "generateContent" in m.get("supportedGenerationMethods", [])]
 print("이미지 모델:", img)
 order = [cfg.get("model")] if cfg.get("model") else []
@@ -34,10 +44,11 @@ for it in cfg["prompts"]:
     ok = False
     for model in [m for m in cands if m not in bad]:
         r = None
-        for attempt in range(2):
+        for attempt in range(3):
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json=body, headers=H, timeout=300)
             if r.status_code == 200: break
             print(it["name"], model, "HTTP", r.status_code, r.text[:160].replace("\n", " "))
+            if r.status_code in (401, 403, 429) and use_spare(): continue
             if r.status_code in (429, 403, 404) and ("limit: 0" in r.text or r.status_code != 429): break
             time.sleep(10)
         if r.status_code != 200:

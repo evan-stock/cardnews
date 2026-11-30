@@ -5,6 +5,9 @@ import requests
 
 cfg = json.load(open("drafts/gemini_tts_test.json"))
 key = os.environ.get("GEMINI_API_KEY", "").strip()
+# 2026-12-01: 인증·한도 오류(401/403/429)면 예비 키(GEMINI_API_KEY_FALLBACK)로 한 번 바꿔 계속
+spare = os.environ.get("GEMINI_API_KEY_FALLBACK", "").strip()
+if spare == key: spare = ""
 out = "state/tts_test"
 os.makedirs(out, exist_ok=True)
 if not key:
@@ -28,11 +31,14 @@ def tts(text, voice):
         "response_format": {"type": "audio"},
         "generation_config": {"speech_config": [{"voice": voice}]},
     }
-    for attempt in range(3):
+    global key, spare
+    for attempt in range(4):
         r = requests.post(URL, json=body, headers={"x-goog-api-key": key}, timeout=120)
         if r.status_code == 200:
             break
         print(f"  {voice} HTTP {r.status_code}: {r.text[:400]}")
+        if r.status_code in (401, 403, 429) and spare:
+            print("  예비 키로 바꿈"); key, spare = spare, ""; continue
         time.sleep(5 * (attempt + 1))
     else:
         return None

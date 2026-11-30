@@ -18,7 +18,8 @@ jobs:
       TZ: Asia/Seoul
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # 2026.10.27 오쓸 TTS 릴스 = Gemini 목소리
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_2 || secrets.GEMINI_API_KEY }}  # 2026.10.27 오쓸 TTS 릴스 = Gemini 목소리  # 2026-12-01 새 계정 키 우선
+      GEMINI_API_KEY_FALLBACK: ${{ secrets.GEMINI_API_KEY }}  # 실패하면 원래 키
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 0}
