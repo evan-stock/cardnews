@@ -8,6 +8,7 @@
   "images": [
    "ti84.jpg",
    "d02.jpg",
+   "d03h.jpg",
    "d03.jpg",
    "d04.jpg",
    "d05.jpg",
@@ -19,6 +20,9 @@
    {
     "lay": "one",
     "t": "당선 나흘 만에 커닝 고백\n그런데 사퇴는 '안 한다'"
+   },
+   {
+    "raw": true
    },
    {
     "raw": true

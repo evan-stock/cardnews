@@ -22,6 +22,28 @@
  },
  {
   "kind": "single",
+  "out": "media/20261130-skkucheat/cand/d03h.jpg",
+  "cap": "media/20261130-skkucheat/cand/apol_full.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 1010,
+  "top": 70,
+  "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
+  "title": "나흘 뒤 올라온 '자필 사과문'",
+  "theme": "dark",
+  "cap_crop": [
+   0,
+   0,
+   1246,
+   1455
+  ]
+ },
+ {
+  "kind": "single",
   "out": "media/20261130-skkucheat/cand/d03.jpg",
   "cap": "media/20261130-skkucheat/cand/ig1.png",
   "cap_crop": [
@@ -38,7 +60,7 @@
   ],
   "cap_max_h": 780,
   "src": "성균관대 기계공학부 학생회 인스타그램(11.30) 화면",
-  "title": "나흘 뒤 부학생회장 당선인의 고백\n'계산기'에 미리 저장해 커닝",
+  "title": "부학생회장 당선인의 고백\n'계산기'에 미리 저장해 커닝",
   "theme": "dark"
  },
  {
