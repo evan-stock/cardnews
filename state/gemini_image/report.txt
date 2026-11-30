@@ -1,2 +1,2 @@
-meomuru_cover_hq: 성공 (gemini-2.5-flash-image)
-meomuru_kjj_hq: 성공 (gemini-2.5-flash-image)
+meomuru_cover_hq2: 성공 (gemini-3-pro-image)
+meomuru_kjj_hq2: 성공 (gemini-3-pro-image)
