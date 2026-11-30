@@ -1,7 +1,3 @@
-get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130115910_67e26d73.jpg wt1.jpg
-get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130120438_c182b135.jpg wt2.jpg
-get 20261130-sejong https://cdnweb01.wikitree.co.kr/webdata/editor/202611/30/img_20261130120346_7a484a22.jpg wt3.jpg
-get 20261130-sejong https://img.etoday.co.kr/pto_db/2026/11/20261130130730_2425967_1199_783.jpg et1.jpg
-shot 20261130-sejong https://www.sisajournal.com/news/articleView.html?idxno=395704 sisa desk clean noimg
-shot 20261130-sejong https://www.etoday.co.kr/news/view/2654691 etoday desk clean noimg
-shot 20261130-sejong https://www.wikitree.co.kr/articles/1178989 wiki desk clean noimg
+shot 20261130-sejong https://www.sisajournal.com/news/articleView.html?idxno=395704 sisa_img desk clean
+shot 20261130-sejong https://www.etoday.co.kr/news/view/2654691 etoday_img desk clean
+shot 20261130-sejong https://www.wikitree.co.kr/articles/1178989 wiki_img desk clean
