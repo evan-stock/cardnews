@@ -57,7 +57,7 @@ C = {  # 이름: (댓글 위치, 옵션)
  'ai':      dict(y0=6650, y1=6805, fold=(46, 96, 753, 137)),
  'ad':      dict(y0=6088, y1=6283),
 }
-if __name__ == '__main__' and not ({'clips', 'pop'} & set(sys.argv)):
+if __name__ == '__main__' and not ({'clips', 'pop', 'band'} & set(sys.argv)):
     for k, v in C.items():
         pos = v.pop('pos', 'bottom')
         c = comment(**v); c.save(f'{B}/cand/cm_{k}.jpg', quality=92)
@@ -107,3 +107,52 @@ if __name__ == '__main__' and 'pop' in sys.argv:
 if __name__ == '__main__' and 'clips' in sys.argv:
     for n, k, c, band, cx, ss, dur in V:
         clip(f'media/20261201-isaac{k}/video/y1.mp4', f'{B}/cand/ov_{c}.png', f'{B}/{n}.mp4', band, cx, ss, dur); print(n)
+
+
+# ── 띠형(2026.12.1 사용자 지시 "꽉 채우지 말고 띠형으로") ──────────────────────
+# 저장소 '가로 영상 릴스 틀 띠형'(검정 바탕, 위 로고·노란 꼬리표·굵은 제목, 가운데 가로 영상 띠 1080x720)을 캐러셀 4:5(1080x1350)에 맞춘 것.
+# 아래쪽에 실제 댓글 상자가 팝업으로 나타났다 사라진다.
+from PIL import ImageFont
+FB = 'assets/fonts/Pretendard-Black.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'; YEL = (255, 216, 77)
+BAND_Y = 360
+T = {  # 장별 제목 2줄(둘째 줄 노랑)
+ 'vr': ("얼굴도 편집도 없는데", "VR게임 같다는 반응"),
+ 'glove': ("장갑 낀 손, 안 낀 손", "역할 분배에 감탄"),
+ 'year4': ("이 정도면", "알바 아니고 직원"),
+ 'workman': ("알바 체험 채널 워크맨도", "내 사수님 찾았다"),
+ 'boss': ("쉴 틈 없는 손놀림에", "사장 복받았네"),
+ 'ad': ("보고 나서 바로 주문", "광고 저리 가라"),
+ 'ai': ("AI 영상에 지친 사람들", "순수 체급에 반응"),
+}
+
+def band_top(k, out):
+    im = Image.new('RGBA', (1080, 1350), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    lg = Image.open('brand/logo_typo_A.png').convert('RGBA'); h = 42; lg = lg.resize((int(lg.width * h / lg.height), h), Image.LANCZOS)
+    im.alpha_composite(lg, (70, 62))
+    f = ImageFont.truetype(FX, 32); tag = '이삭토스트 1인칭 알바 영상 반응'; tw = d.textlength(tag, font=f)
+    d.rounded_rectangle((70, 128, 70 + tw + 34, 176), radius=8, fill=YEL); d.text((87, 152), tag, font=f, fill=(0, 0, 0), anchor='lm')
+    f = ImageFont.truetype(FB, 70); a, b = T[k]
+    d.text((70, 262), a, font=f, fill=(255, 255, 255), anchor='ls'); d.text((70, 340), b, font=f, fill=YEL, anchor='ls')
+    im.save(out)
+
+def clip_band(src, k, out, ss=0, dur=0, t_in=0.5):
+    import subprocess
+    D = dur or float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                                    capture_output=True, text=True).stdout) - ss
+    band_top(k, f'{B}/cand/top_{k}.png')
+    H = Image.open(f'{B}/cand/ov_{k}_box.png').height
+    cy = 1370 - H / 2
+    a, b, c = t_in, t_in + 0.2, t_in + 0.34
+    S = f"if(lt(t,{a}),0.8,if(lt(t,{b}),0.8+0.26*(t-{a})/0.2,if(lt(t,{c}),1.06-0.06*(t-{b})/0.14,1)))"
+    vf = ("[0:v]crop=1784:1004:68:38,crop=ih*1.5:ih,scale=1080:720:flags=lanczos,unsharp=5:5:0.4,fps=30,"
+          f"pad=1080:1350:0:{BAND_Y}:black,format=yuv420p[bg];"
+          f"[1:v]format=rgba,scale=w='iw*{S}':h='ih*{S}':eval=frame,fade=in:st={a}:d=0.12:alpha=1,fade=out:st={D - 0.9:.2f}:d=0.35:alpha=1[pop];"
+          f"[bg][2:v]overlay=0:0[t];[t][pop]overlay=x='540-w/2':y='{cy:.0f}-h/2':eval=frame[o]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(ss), "-t", f"{D:.2f}", "-i", src,
+                    "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f'{B}/cand/ov_{k}_box.png', "-i", f'{B}/cand/top_{k}.png',
+                    "-filter_complex", vf, "-map", "[o]", "-map", "0:a?", "-shortest",
+                    "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-ar", "48000", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
+
+if __name__ == '__main__' and 'band' in sys.argv:
+    for n, k, c, band, cx, ss, dur in V:
+        clip_band(f'media/20261201-isaac{k}/video/y1.mp4', c, f'{B}/{n}.mp4', ss, dur); print(n)
