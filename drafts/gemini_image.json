@@ -1,11 +1,25 @@
 {
- "_for": "20261130-meomuru 표지 화질 개선만(2026-11-30)",
- "model": "gemini-2.5-flash-image",
+ "_for": "20261130-meomuru 표지 화질 개선 2차(3 pro, 2K)",
+ "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "meomuru_cover_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/meomuru_cover.jpg"],
-   "prompt": "Upscale and restore this exact image to high resolution. Only improve sharpness, detail and remove compression noise and blur. Keep both people's faces, identity, expressions, hair, clothes, poses, the soft blended fade in the middle, the background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."},
-  {"name": "meomuru_kjj_hq", "aspect": "2:3", "refs": ["state/gemini_image/refs/meomuru_kjj.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the man's face, identity, expression, hair, necklace, black jacket, pose, background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."}
+  {
+   "name": "meomuru_cover_hq2",
+   "aspect": "4:5",
+   "refs": [
+    "state/gemini_image/refs/meomuru_cover.jpg"
+   ],
+   "prompt": "Upscale and restore this exact image to high resolution. Only improve sharpness, detail and remove compression noise and blur. Keep both people's faces, identity, expressions, hair, clothes, poses, the soft blended fade in the middle, the background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark.",
+   "size": "2K"
+  },
+  {
+   "name": "meomuru_kjj_hq2",
+   "aspect": "2:3",
+   "refs": [
+    "state/gemini_image/refs/meomuru_kjj.jpg"
+   ],
+   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the man's face, identity, expression, hair, necklace, black jacket, pose, background, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark.",
+   "size": "2K"
+  }
  ]
 }

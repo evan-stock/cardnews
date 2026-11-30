@@ -29,6 +29,8 @@ for it in cfg["prompts"]:
     parts = [ref_part(x) for x in it.get("refs", cfg.get("refs", []))] + [{"text": (style + "\n\n" + it["prompt"]).strip()}]
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": it.get("aspect", "9:16")}}}
+    if it.get("size"):  # "2K"/"4K": gemini-3 pro·3.1 flash 이미지 모델만 지원(2026-11-30 화질 개선용)
+        body["generationConfig"]["imageConfig"]["imageSize"] = it["size"]
     ok = False
     for model in [m for m in cands if m not in bad]:
         r = None
