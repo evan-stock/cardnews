@@ -1,0 +1,4 @@
+이미지 팝업 닫기
+
+[링크]
+javascript:history.back(1); 이미지 팝업 닫기
