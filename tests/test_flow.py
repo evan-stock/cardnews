@@ -73,7 +73,7 @@ def run():
     main.prepare("lunch")
     p = common.load_post("20261014-lunch")
     assert p["status"] == "pending" and len(p["files"]) == 7, p
-    assert "출처: Axios 2026.10.13" in p["caption_full"] and "#오늘의쓸모" in p["caption_full"]
+    assert "출처: Axios 2026.10.13" in p["caption_full"] and "#테스트" in p["caption_full"] and "#오늘의쓸모" not in p["caption_full"]
     assert "##" not in p["caption_full"]
     main.prepare("lunch")  # 중복 준비 방지
     assert sum(1 for x in LOG if x[0] == "preview") == 1

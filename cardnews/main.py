@@ -15,6 +15,7 @@ from . import instagram, telegram_bot as tg
 from .common import CFG, MEDIA, ROOT, all_posts, load_post, new_post_id, now, save_post, slot_time
 
 SLOT_LABEL = {"lunch": "점심", "evening": "저녁"}
+NO_TAGS = {"오늘의쓸모"}  # 캡션에서 빼는 해시태그
 
 
 def build_caption(d, credits):
@@ -23,7 +24,8 @@ def build_caption(d, credits):
     parts.append(f"출처: {src}")
     if credits:
         parts[-1] += "\n사진: " + ", ".join(credits[:6]) + (", 위키미디어 커먼즈" if any("CC" in c or "Public domain" in c for c in credits) else "")
-    tags = [h.lstrip("#") for h in d.get("hashtags", []) if h][:5]  # 인스타 해시태그 상한 5개
+    # 2026.11.30 사용자 결정: 계정 이름 변경 예정이라 #오늘의쓸모 태그는 넣지 않는다
+    tags = [h.lstrip("#") for h in d.get("hashtags", []) if h and h.lstrip("#").replace(" ", "") not in NO_TAGS][:5]  # 인스타 해시태그 상한 5개
     if tags:
         parts.append(" ".join("#" + h for h in tags))
     return "\n\n".join(parts)
