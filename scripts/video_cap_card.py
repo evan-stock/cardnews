@@ -23,6 +23,9 @@
    - 선택 "theme":"light"(2026.11.29 사용자 요청: 흰 배경 캡처 장). 바탕 옅은 미색(247,246,242), 캡처는 흰 상자 + 옅은 그림자
      + 얇은 회색 테두리, 굵은 줄은 검정(24,24,28), '작은따옴표' 강조는 노란 형광펜 띠(글자 아래 40%) 위 검정 글씨,
      sub 소제목은 진한 회색, 로고는 검정판(노란 점 유지). 다른 계정의 빨간 강조 글씨는 따라 하지 않는다.
+   - 선택 "theme":"dark"(2026.11.30 사용자 요청: 6번의 검은 배경판, 참고 sci_cut 캐러셀). 바탕은 아래로 갈수록 검정 +
+     위 가운데 은은한 따뜻한 빛 그라데이션, 캡처는 검은 상자(box_bg 기본 검정) + 둥글기 26 + 짙은 그림자 + 아주 옅은 테두리,
+     굵은 줄은 흰 글씨·'강조'는 노랑, 출처 회색, 로고 흰판. 다크 모드 캡처(챗봇·엑스·앱 화면)를 넣을 때 쓴다.
 
 spec 예시
 [{"kind":"stack","out":"media/x/03.jpg","src":"영상: CBS뉴스(11.22)",
@@ -193,9 +196,22 @@ def stack(s):
     return im
 
 
+def glow_bg():
+    """6번 검은 배경판(2026.11.30): 아래로 갈수록 검정, 위 가운데에 은은한 따뜻한 빛(참고: sci_cut 캐러셀)."""
+    import numpy as np
+    yy, xx = np.mgrid[0:H, 0:W].astype(float)
+    base = np.array([13, 13, 14], float)
+    glow = np.array([74, 70, 64], float)
+    dist = np.sqrt(((xx - W / 2) / (W * 0.62)) ** 2 + ((yy + H * 0.08) / (H * 0.55)) ** 2)
+    k = np.clip(1 - dist, 0, 1) ** 1.6
+    arr = base + (glow - base) * k[..., None]
+    return Image.fromarray(arr.clip(0, 255).astype("uint8"))
+
+
 def single(s):
     light = s.get("theme") == "light"
-    im = Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
+    dark = s.get("theme") == "dark"
+    im = glow_bg() if dark else Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
     bx, bw = 110, 860
     if s.get("video"):
@@ -217,7 +233,7 @@ def single(s):
             mh = s.get("cap_max_h", 640)
             if ch + 2 * pad > mh:
                 cap = cap.crop((0, 0, cw, mh - 2 * pad))
-            box = Image.new("RGB", (bw, cap.height + 2 * pad), tuple(s.get("box_bg", BG)))
+            box = Image.new("RGB", (bw, cap.height + 2 * pad), tuple(s.get("box_bg", (0, 0, 0) if dark else BG)))
             box.paste(cap, (pad, pad))
             cap = box
     bh = cap.height
@@ -232,7 +248,7 @@ def single(s):
         w = d.textlength(s["sub"], font=fsub)
         d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)
         y += sub_h
-    r = s.get("radius", 18)
+    r = s.get("radius", 26 if dark else 18)
     mask = Image.new("L", (bw, bh), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, bw - 1, bh - 1), r, fill=255)
     if light:  # 옅은 그림자
@@ -241,8 +257,14 @@ def single(s):
         sh = sh.filter(ImageFilter.GaussianBlur(18))
         im.paste(Image.new("RGB", im.size, (120, 118, 110)), (0, 0), sh)
         d = ImageDraw.Draw(im)
+    if dark:  # 검은 상자 둘레 짙은 그림자(바탕보다 살짝 어둡게)
+        sh = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(sh).rounded_rectangle((bx - 6, y + 4, bx + bw + 5, y + bh + 14), r + 6, fill=150)
+        sh = sh.filter(ImageFilter.GaussianBlur(22))
+        im.paste(Image.new("RGB", im.size, (0, 0, 0)), (0, 0), sh)
+        d = ImageDraw.Draw(im)
     im.paste(cap, (bx, y), mask)
-    d.rounded_rectangle((bx, y, bx + bw - 1, y + bh - 1), r, outline=(226, 225, 220) if light else LN, width=2)
+    d.rounded_rectangle((bx, y, bx + bw - 1, y + bh - 1), r, outline=(226, 225, 220) if light else (30, 30, 32) if dark else LN, width=2)
     by = y + bh
     if s.get("src"):
         fs = F("Medium", 22)
