@@ -35,67 +35,6 @@
   ]
  },
  {
-  "id": "20261121-nlgta-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261121-nlgta-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261122-choiresign",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261122-choiresign/01.jpg",
-   "media/20261122-choiresign/02.jpg",
-   "media/20261122-choiresign/03.jpg",
-   "media/20261122-choiresign/03.mp4",
-   "media/20261122-choiresign/03_overlay.png",
-   "media/20261122-choiresign/04.jpg",
-   "media/20261122-choiresign/05.jpg",
-   "media/20261122-choiresign/06.jpg"
-  ]
- },
- {
-  "id": "20261122-dannycho",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261122-dannycho/01.jpg",
-   "media/20261122-dannycho/02.jpg",
-   "media/20261122-dannycho/02.mp4",
-   "media/20261122-dannycho/03.jpg",
-   "media/20261122-dannycho/04.jpg",
-   "media/20261122-dannycho/05.jpg",
-   "media/20261122-dannycho/06.jpg"
-  ]
- },
- {
-  "id": "20261122-fsd15-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261122-fsd15-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261122-jensennyt",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261122-jensennyt/01.jpg",
-   "media/20261122-jensennyt/02.jpg",
-   "media/20261122-jensennyt/03.jpg",
-   "media/20261122-jensennyt/04.jpg",
-   "media/20261122-jensennyt/05.jpg",
-   "media/20261122-jensennyt/06.jpg",
-   "media/20261122-jensennyt/07.jpg"
-  ]
- },
- {
-  "id": "20261122-t18",
-  "channel": "털뭉치",
-  "files": [
-   "media/20261122-t18/short.mp4"
-  ]
- },
- {
   "id": "20261122-t18-lifetest",
   "channel": "인생댓글로정함",
   "files": [
@@ -606,6 +545,70 @@
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261128-hwj-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261128-sam7",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261128-sam7/01.jpg",
+   "media/20261128-sam7/02.jpg",
+   "media/20261128-sam7/03.jpg",
+   "media/20261128-sam7/04.jpg",
+   "media/20261128-sam7/05.jpg",
+   "media/20261128-sam7/06.jpg",
+   "media/20261128-sam7/07.jpg",
+   "media/20261128-sam7/08.jpg",
+   "media/20261128-sam7/09.jpg",
+   "media/20261128-sam7/10.jpg"
+  ]
+ },
+ {
+  "id": "20261129-fullaccel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261129-fullaccel/01.jpg",
+   "media/20261129-fullaccel/02.jpg",
+   "media/20261129-fullaccel/03.jpg",
+   "media/20261129-fullaccel/04.jpg",
+   "media/20261129-fullaccel/05.jpg"
+  ]
+ },
+ {
+  "id": "20261129-junwoo",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261129-junwoo/01.jpg",
+   "media/20261129-junwoo/02.jpg",
+   "media/20261129-junwoo/03.jpg",
+   "media/20261129-junwoo/04.jpg",
+   "media/20261129-junwoo/05.jpg",
+   "media/20261129-junwoo/06.jpg",
+   "media/20261129-junwoo/07.jpg",
+   "media/20261129-junwoo/08.jpg",
+   "media/20261129-junwoo/09.jpg",
+   "media/20261129-junwoo/s02.jpg",
+   "media/20261129-junwoo/s03.jpg",
+   "media/20261129-junwoo/s04.jpg",
+   "media/20261129-junwoo/s05.jpg",
+   "media/20261129-junwoo/s06.jpg",
+   "media/20261129-junwoo/s07.jpg",
+   "media/20261129-junwoo/s08.jpg"
+  ]
+ },
+ {
+  "id": "20261129-servebot",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261129-servebot/01.jpg",
+   "media/20261129-servebot/02.jpg",
+   "media/20261129-servebot/02.mp4",
+   "media/20261129-servebot/03.jpg",
+   "media/20261129-servebot/04.jpg",
+   "media/20261129-servebot/05.jpg",
+   "media/20261129-servebot/06.jpg",
+   "media/20261129-servebot/07.jpg",
+   "media/20261129-servebot/preview_all.jpg"
   ]
  }
 ]
