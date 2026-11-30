@@ -1,0 +1,60 @@
+"""오쓸 소재용 유튜브 인기 영상 스크리닝(YouTube Data API, 읽기 전용, YT_API_KEY).
+drafts/yt_hot.json {"hours":48,"exclude_cat":[...],"queries":[...]} → state/yt_hot/latest.txt·latest.json
+- 한국 인기 급상승(chart=mostPopular, KR) 최대 200개
+- 최근 hours 시간 안에 올라온 한국 영상 조회수순 검색(q 없이 + queries)
+- 예능·오락(카테고리 24 엔터테인먼트, 23 코미디, 20 게임, 10 음악)은 뺀다(2026.11.30 사용자: "예능이랑 오락만 아니면")
+- 시간당 조회수 순으로 정리"""
+import datetime as dt, json, os, sys, requests
+API = "https://www.googleapis.com/youtube/v3/"
+KEY = os.environ.get("YT_API_KEY", "").strip()
+if not KEY: print("YT_API_KEY 없음"); sys.exit(1)
+cfg = json.load(open(sys.argv[1] if len(sys.argv) > 1 else "drafts/yt_hot.json"))
+HOURS = cfg.get("hours", 48); EXC = set(str(c) for c in cfg.get("exclude_cat", [24, 23, 20, 10]))
+now = dt.datetime.now(dt.timezone.utc)
+
+
+def get(path, **p):
+    p["key"] = KEY
+    j = requests.get(API + path, params=p, timeout=60).json()
+    if "error" in j: raise RuntimeError(f"{path}: {j['error'].get('message')}")
+    return j
+
+
+ids, src = [], {}
+tok = None
+for _ in range(4):
+    j = get("videos", part="id", chart="mostPopular", regionCode="KR", maxResults=50, **({"pageToken": tok} if tok else {}))
+    for it in j.get("items", []): ids.append(it["id"]); src[it["id"]] = "인기급상승"
+    tok = j.get("nextPageToken")
+    if not tok: break
+after = (now - dt.timedelta(hours=HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+for q in [""] + cfg.get("queries", []):
+    p = dict(part="id", type="video", regionCode="KR", relevanceLanguage="ko", order="viewCount", publishedAfter=after, maxResults=50)
+    if q: p["q"] = q
+    try: j = get("search", **p)
+    except Exception as e: print("search", q, e); continue
+    for it in j.get("items", []):
+        v = it["id"].get("videoId")
+        if v and v not in src: ids.append(v); src[v] = f"검색:{q or '전체'}"
+cats = {c["id"]: c["snippet"]["title"] for c in get("videoCategories", part="snippet", regionCode="KR", hl="ko").get("items", [])}
+rows = []
+for i in range(0, len(ids), 50):
+    for it in get("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i+50])).get("items", []):
+        sn, st = it["snippet"], it.get("statistics", {})
+        cat = sn.get("categoryId", "")
+        if cat in EXC: continue
+        pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+        age = max((now - pub).total_seconds() / 3600, 0.5)
+        if age > max(HOURS, 72): continue
+        v = int(st.get("viewCount", 0))
+        rows.append({"id": it["id"], "title": sn["title"], "channel": sn["channelTitle"], "cat": cats.get(cat, cat),
+                     "views": v, "likes": int(st.get("likeCount", 0) or 0), "comments": int(st.get("commentCount", 0) or 0),
+                     "age_h": round(age, 1), "per_h": round(v / age), "dur": it["contentDetails"].get("duration", ""),
+                     "src": src[it["id"]], "url": f"https://www.youtube.com/watch?v={it['id']}"})
+rows.sort(key=lambda r: -r["per_h"])
+os.makedirs("state/yt_hot", exist_ok=True)
+json.dump({"at": now.isoformat(), "rows": rows}, open("state/yt_hot/latest.json", "w"), ensure_ascii=False, indent=1)
+with open("state/yt_hot/latest.txt", "w") as f:
+    for r in rows[:150]:
+        f.write(f"{r['per_h']/1e4:6.1f}만/h {r['views']/1e4:7.1f}만 {r['age_h']:5.1f}h 댓{r['comments']:<5} [{r['cat']}] {r['dur']:>9} {r['url']} | {r['channel']} | {r['title']}\n")
+print(len(rows), "개 저장")

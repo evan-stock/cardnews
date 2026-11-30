@@ -1,0 +1,26 @@
+name: yt-hot
+# 오늘의쓸모 소재 찾기: drafts/yt_hot.json → scripts/yt_hot/hot.py (YouTube Data API 읽기, YT_API_KEY) → state/yt_hot/latest.*
+# 2026.11.30 사용자 허락으로 추가. 예능·오락 빼고 지금 뜨는 한국 유튜브를 시간당 조회수 순으로.
+on:
+  push:
+    paths: ["drafts/yt_hot.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "scripts/yt_hot\ndrafts\nstate/yt_hot", fetch-depth: 1}
+      - run: pip install -q requests
+      - run: mkdir -p state/yt_hot && python3 scripts/yt_hot/hot.py 2>&1 | tee state/yt_hot/log.txt
+      - if: always()
+        run: |
+          git config user.name cardnews-bot; git config user.email cardnews-bot@users.noreply.github.com
+          git add -A state/yt_hot
+          git diff --cached --quiet || git commit -m "yt-hot: 유튜브 인기 영상"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
