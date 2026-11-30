@@ -9,7 +9,7 @@ FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf';
 Y=(255,216,77); RED=(232,52,52); BY0,BH=660,720
 CROP='1206:804:0:30'  # 1206x954 → 3:2 (머리~어깨), 축소만 함
 TAG='AI 영상통화'
-L=["AI한테 'A' 100번","말해보라 했더니",'결국 고장났다']
+L=['A만 말하랬더니','AI가 미쳐버렸다']
 
 def speaker(d,x,y,h,col):
     """스피커 아이콘(글꼴 이모지 대신 직접 그림)."""
@@ -30,9 +30,8 @@ def badge(d,x,y,f,h=52):
 def top():
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
     lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); im.alpha_composite(lg,(70,238))
-    f=ImageFont.truetype(FX,34); tw=d.textlength(TAG,font=f)
-    d.rounded_rectangle((70,310,70+tw+36,362),radius=8,fill=Y); d.text((88,336),TAG,font=f,fill=(0,0,0),anchor='lm')
-    badge(d,70+tw+36+14,310,f)
+    f=ImageFont.truetype(FX,34)
+    badge(d,70,310,f)  # 꼬리표 없이 '소리 주의' 딱지 하나만(2026.11.30 사용자 지시)
     f=ImageFont.truetype(FB,78)
     for i,l in enumerate(L): d.text((70,433+i*88),l,font=f,fill=Y if i==len(L)-1 else (255,255,255),anchor='ls')
     im.save(f'{R}/top.png')
@@ -52,7 +51,7 @@ S=[
             (7.2,9.0,'AI(Emma)','"알았어...','할게"')]),
  (27.3,8.7,[(0,8.7,'처음엔 멀쩡하게',"\"아- 아- 아- 아-\"",'(A 반복 중)')]),
  (41.0,16.0,[(0,5.0,'그런데 몇십 번쯤 지나자','소리가 점점','이상해지더니'),
-             (5.0,16.0,'A는 사라지고','웃음이','멈추질 않는다')]),
+             (5.0,16.0,'A는 사라지고','기괴한 소리를','내기 시작했다')]),
  (75.3,4.8,[(0,4.8,'정신 차린 AI(Emma)','"솔직히 40번쯤에서','세다 놓쳤어"')]),
 ]
 
@@ -77,7 +76,7 @@ def build():
     subprocess.run(['ffmpeg','-v','error','-y','-i',f'{R}/joined.mp4','-vf','fps=30,setpts=PTS-STARTPTS','-af','asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5,aresample=48000',
         '-c:v','libx264','-preset','medium','-crf','19','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-b:a','160k','-use_editlist','0','-movflags','+faststart',f'{D}/reel.mp4'],check=True)
 
-def cover(t=50.0, lines=("AI한테 'A' 100번","시켰더니 생긴 일")):
+def cover(t=48.5, lines=('A만 말하랬더니','AI가 미쳐버렸다')):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',SRC,'-frames:v','1','-vf',f'crop={CROP},scale=1080:{BH}',f'{R}/cf.jpg'],check=True)
     sys.path.insert(0,'scripts'); from reel_overlay import overlay
     bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(f'{R}/cf.jpg'),(0,330))
