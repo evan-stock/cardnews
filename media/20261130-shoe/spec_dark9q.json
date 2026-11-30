@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/e07.jpg",
+  "cap": "media/20261130-shoe/cand/q_support.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 860,
+  "sub": "지지층 반응",
+  "src": "클리앙·디시인사이드 게시글 화면(11.30)",
+  "title": "\"오래된 등산화라 위험했다\"\n\"언론이 별걸 다 떠든다\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-shoe/cand/e08.jpg",
+  "cap": "media/20261130-shoe/cand/q_dc.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 860,
+  "sub": "반대층 반응",
+  "src": "디시인사이드 검색 화면(11.30)",
+  "title": "\"경호원도 몰랐다고?\"\n\"결국 쇼 아니냐\""
+ }
+]
