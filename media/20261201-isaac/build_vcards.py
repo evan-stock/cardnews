@@ -114,7 +114,7 @@ if __name__ == '__main__' and 'clips' in sys.argv:
 # 아래쪽에 실제 댓글 상자가 팝업으로 나타났다 사라진다.
 from PIL import ImageFont
 FB = 'assets/fonts/Pretendard-Black.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'; YEL = (255, 216, 77)
-BAND_Y = 360
+BAND_Y = 315  # 2026.12.1 사용자: 위 딱지·제목 빼고 띠를 가운데로, 댓글은 위에도 뜨게
 T = {  # 장별 제목 2줄(둘째 줄 노랑)
  'vr': ("얼굴도 편집도 없는데", "VR게임 같다는 반응"),
  'glove': ("장갑 낀 손, 안 낀 손", "역할 분배에 감탄"),
@@ -125,23 +125,24 @@ T = {  # 장별 제목 2줄(둘째 줄 노랑)
  'ai': ("AI 영상에 지친 사람들", "순수 체급에 반응"),
 }
 
-def band_top(k, out):
+def band_top(k, out, logo_bottom=False):
     im = Image.new('RGBA', (1080, 1350), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     lg = Image.open('brand/logo_typo_A.png').convert('RGBA'); h = 42; lg = lg.resize((int(lg.width * h / lg.height), h), Image.LANCZOS)
-    im.alpha_composite(lg, (70, 62))
+    im.alpha_composite(lg, ((1080 - lg.width) // 2, 1350 - 40 - lg.height) if logo_bottom else (70, 62))  # 댓글이 위에 뜨는 장은 로고를 아래 가운데로
+    im.save(out); return
     f = ImageFont.truetype(FX, 32); tag = '이삭토스트 1인칭 알바 영상 반응'; tw = d.textlength(tag, font=f)
     d.rounded_rectangle((70, 128, 70 + tw + 34, 176), radius=8, fill=YEL); d.text((87, 152), tag, font=f, fill=(0, 0, 0), anchor='lm')
     f = ImageFont.truetype(FB, 70); a, b = T[k]
     d.text((70, 262), a, font=f, fill=(255, 255, 255), anchor='ls'); d.text((70, 340), b, font=f, fill=YEL, anchor='ls')
     im.save(out)
 
-def clip_band(src, k, out, ss=0, dur=0, t_in=0.5):
+def clip_band(src, k, out, ss=0, dur=0, t_in=0.5, pos='bottom'):
     import subprocess
     D = dur or float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                     capture_output=True, text=True).stdout) - ss
-    band_top(k, f'{B}/cand/top_{k}.png')
+    band_top(k, f'{B}/cand/top_{k}.png', logo_bottom=(pos == 'top'))
     H = Image.open(f'{B}/cand/ov_{k}_box.png').height
-    cy = 1370 - H / 2
+    cy = (415 - H / 2) if pos == 'top' else (955 + H / 2)  # 위: 상자 아래가 띠 위쪽에 30px 걸침 / 아래: 상자 위가 띠 아래쪽에 30px 걸침
     a, b, c = t_in, t_in + 0.2, t_in + 0.34
     S = f"if(lt(t,{a}),0.8,if(lt(t,{b}),0.8+0.26*(t-{a})/0.2,if(lt(t,{c}),1.06-0.06*(t-{b})/0.14,1)))"
     vf = ("[0:v]crop=1784:1004:68:38,crop=ih*1.5:ih,scale=1080:720:flags=lanczos,unsharp=5:5:0.4,fps=30,"
@@ -154,5 +155,5 @@ def clip_band(src, k, out, ss=0, dur=0, t_in=0.5):
                     "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-ar", "48000", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
 
 if __name__ == '__main__' and 'band' in sys.argv:
-    for n, k, c, band, cx, ss, dur in V:
-        clip_band(f'media/20261201-isaac{k}/video/y1.mp4', c, f'{B}/{n}.mp4', ss, dur); print(n)
+    for i, (n, k, c, band, cx, ss, dur) in enumerate(V):
+        clip_band(f'media/20261201-isaac{k}/video/y1.mp4', c, f'{B}/{n}.mp4', ss, dur, pos='top' if i % 2 else 'bottom'); print(n)
