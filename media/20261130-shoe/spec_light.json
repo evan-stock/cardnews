@@ -1,0 +1,14 @@
+[
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l02_frame.jpg","cap":"/tmp/claude-0/-home-claude/f5825afe-483d-5ad1-8671-59ba933cd7b0/scratchpad/shoe/mag.png","fit":"contain","cap_max_h":700,
+  "sub":"실제 영상","src":"KTV 영상(KNN 보도 화면)","title":"기자 간담회 도중\n'툭' 떨어진 등산화 밑창"},
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l03.jpg","cap":"media/20261130-shoe/cand/c_yna.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":760,
+  "sub":"진심이라는 쪽 ①","src":"경기일보 기사(11.29) 화면 · 사진 청와대통신사진기자단","title":"밑창을 먼저 본 건 '기자들'\n대통령은 \"하도 오래돼서\""},
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l04.jpg","cap":"media/20261130-shoe/cand/c_mw_clean.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,
+  "sub":"진심이라는 쪽 ②","src":"인싸잇 기사(11.30) 화면","title":"겉은 멀쩡한데 밑창만?\n'오래 보관한 신발'도 이렇게 된다"},
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l05.jpg","cap":"media/20261130-shoe/cand/c_kyeonggi.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,
+  "sub":"쇼라는 쪽 ①","src":"경기일보 기사(11.29) 화면","title":"갈아 신을 운동화는\n'미리 준비'돼 있었다"},
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l06.jpg","cap":"media/20261130-shoe/cand/c_imaeil.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":760,
+  "sub":"쇼라는 쪽 ②","src":"매일신문 기사(11.30) 화면","title":"2년 전 총선 11일 앞두고\n'구두 굽' 사진도 공개했다"},
+ {"kind":"single","theme":"light","out":"media/20261130-shoe/cand/l07.jpg","cap":"media/20261130-shoe/cand/c_mw_show.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,
+  "sub":"쇼라는 쪽 ③","src":"인싸잇 기사(11.30) 화면","title":"온라인에선\n'서민 코스프레' 비판도"}
+]
