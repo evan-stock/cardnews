@@ -1,0 +1,62 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-sejong/cand/d02.jpg",
+  "cap": "media/20261130-sejong/cand/p2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 720,
+  "src": "이투데이(11.30) 기사 화면",
+  "title": "오늘 오전 10시 5분, 중학교 행정실\n교직원 2명 '흉기 피습'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-sejong/cand/d03.jpg",
+  "cap": "media/20261130-sejong/cand/c3.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 720,
+  "src": "이투데이(11.30) 기사 화면",
+  "title": "같은 학교 교직원 스토킹으로\n'벌금형' 받았던 전직 공무원"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-sejong/cand/d04.jpg",
+  "cap": "media/20261130-sejong/cand/p4.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 720,
+  "src": "시사저널(11.30) 기사 화면",
+  "title": "범행 장소는 스토킹 피해자의 일터\n대신 '다른 교직원'이 쓰러졌다"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261130-sejong/cand/d05.jpg",
+  "cap": "media/20261130-sejong/cand/c5.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 720,
+  "src": "이투데이(11.30) 기사 화면",
+  "title": "전교생 조기 귀가\n교사노조 '전담 지원체계' 촉구"
+ }
+]
