@@ -37,10 +37,16 @@ def overlay(cap, out, pos='bottom'):
     box = Image.new('RGBA', (bw, bh), (255, 255, 255, 255)); box.paste(cap, (pad, pad))
     m = Image.new('L', (bw, bh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, bw - 1, bh - 1), 28, fill=255)
     ov.paste(box, (x, y), m)
+    # 팝업용(2026.12.1 사용자 지시 '댓글 반응 팝업으로 나타났다가 사라지게'): 상자+그림자만 따로, 가운데 좌표 기록
+    bx = (x - 50, y - 50, x + bw + 50, y + bh + 70)
+    ov.crop(bx).save(out.replace('.png', '_box.png'))
+    open(out.replace('.png', '_box.txt'), 'w').write(f"{(bx[0]+bx[2])//2} {(bx[1]+bx[3])//2}")
     logo = Image.open('brand/logo_typo_A.png'); lh = 40; logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
     sh2 = Image.new('RGBA', (1080, 1350), (0, 0, 0, 0)); sh2.paste((0, 0, 0, 120), (44, 52), logo)
     ov = Image.alpha_composite(ov, sh2.filter(ImageFilter.GaussianBlur(6))); ov.alpha_composite(logo, (44, 50))
     ov.save(out)
+    lo = Image.new('RGBA', (1080, 1350), (0, 0, 0, 0)); lo = Image.alpha_composite(lo, sh2.filter(ImageFilter.GaussianBlur(6))); lo.alpha_composite(logo, (44, 50))
+    lo.save(f'{B}/cand/ov_logo.png')
 
 C = {  # 이름: (댓글 위치, 옵션)
  'vr':      dict(y0=1620, y1=1800),
@@ -51,7 +57,7 @@ C = {  # 이름: (댓글 위치, 옵션)
  'ai':      dict(y0=6650, y1=6805, fold=(46, 96, 753, 137)),
  'ad':      dict(y0=6088, y1=6283),
 }
-if __name__ == '__main__' and 'clips' not in sys.argv:
+if __name__ == '__main__' and not ({'clips', 'pop'} & set(sys.argv)):
     for k, v in C.items():
         pos = v.pop('pos', 'bottom')
         c = comment(**v); c.save(f'{B}/cand/cm_{k}.jpg', quality=92)
@@ -68,6 +74,24 @@ def clip(src, ov, out, band=False, cx=0.5, ss=0, dur=0):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(ss), *(["-t", str(dur)] if dur else []), "-i", src, "-i", ov, "-filter_complex", vf, "-map", "[o]", "-map", "0:a?",
                     "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
 
+def clip_pop(src, k, out, cx=0.5, ss=0, dur=0, t_in=0.5):
+    """댓글 상자가 t_in초에 톡 튀어나오고(0.8→1.06→1.0배), 끝나기 0.9초 전부터 0.35초 동안 사라진다. 로고는 계속."""
+    import subprocess
+    D = dur or float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                                    capture_output=True, text=True).stdout) - ss
+    px, py = open(f'{B}/cand/ov_{k}_box.txt').read().split()
+    a, b, c = t_in, t_in + 0.2, t_in + 0.34
+    S = f"if(lt(t,{a}),0.8,if(lt(t,{b}),0.8+0.26*(t-{a})/0.2,if(lt(t,{c}),1.06-0.06*(t-{b})/0.14,1)))"
+    out_st = D - 0.9
+    vf = ("[0:v]crop=1784:1004:68:38,scale='if(gt(a,0.8),-2,1080)':'if(gt(a,0.8),1350,-2)':flags=lanczos,"
+          f"crop=1080:1350:(in_w-1080)*{cx}:(in_h-1350)/2,unsharp=5:5:0.5,fps=30,format=yuv420p[bg];"
+          f"[1:v]format=rgba,scale=w='iw*{S}':h='ih*{S}':eval=frame,fade=in:st={a}:d=0.12:alpha=1,fade=out:st={out_st:.2f}:d=0.35:alpha=1[pop];"
+          f"[bg][pop]overlay=x='{px}-w/2':y='{py}-h/2':eval=frame[v1];[v1][2:v]overlay=0:0[o]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(ss), "-t", f"{D:.2f}", "-i", src,
+                    "-loop", "1", "-framerate", "30", "-t", f"{D:.2f}", "-i", f'{B}/cand/ov_{k}_box.png', "-i", f'{B}/cand/ov_logo.png',
+                    "-filter_complex", vf, "-map", "[o]", "-map", "0:a?", "-shortest",
+                    "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+
 V = [  # 장 번호, 구간(맥북 받기 id), 댓글, 띠 자르기, 가로 기준, 시작, 길이
  ("02", 1, "vr", False, 0.55, 0, 0),
  ("03", 4, "glove", False, 0.5, 1.5, 5.5),
@@ -77,6 +101,9 @@ V = [  # 장 번호, 구간(맥북 받기 id), 댓글, 띠 자르기, 가로 기
  ("07", 10, "ad", False, 0.5, 0, 0),
  ("08", 6, "ai", False, 0.4, 0, 0),
 ]
+if __name__ == '__main__' and 'pop' in sys.argv:
+    for n, k, c, band, cx, ss, dur in V:
+        clip_pop(f'media/20261201-isaac{k}/video/y1.mp4', c, f'{B}/{n}.mp4', cx, ss, dur); print(n)
 if __name__ == '__main__' and 'clips' in sys.argv:
     for n, k, c, band, cx, ss, dur in V:
         clip(f'media/20261201-isaac{k}/video/y1.mp4', f'{B}/cand/ov_{c}.png', f'{B}/{n}.mp4', band, cx, ss, dur); print(n)
