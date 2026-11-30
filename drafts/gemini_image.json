@@ -1,11 +1,9 @@
 {
- "_for": "20261129-junwoo 표지 사진 화질 개선만(2026-11-29)",
- "model": "gemini-2.5-flash-image",
+ "_for": "20261130-shoe 표지 사진(청와대사진기자단, 한경 1200x920) 화질 개선만(2026-11-30)",
+ "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "junwoo_son_hq", "aspect": "1:1", "refs": ["state/gemini_image/refs/junwoo_son.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the person's face, identity, expression, glasses, beret, uniform, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text, no watermark."},
-  {"name": "junwoo_mom_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/junwoo_mom.jpg"],
-   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, detail and remove compression noise. Keep the woman's face, identity, pose, megaphone, hat, clothes, the funeral wreath, the building sign, framing and colors exactly the same. Do not change, beautify, add or remove anything. No text added, no watermark."}
+  {"name": "shoe_sole_hq", "aspect": "4:3", "size": "2K", "refs": ["state/gemini_image/refs/shoe_sole.jpg"],
+   "prompt": "Upscale and restore this exact photo to high resolution. Only improve sharpness, fine texture (boot leather, rubber sole lugs, wood deck grain, fabric) and remove JPEG compression noise and blur. Keep everything exactly the same: the hiking boot with the detached sole, the small red logo on the sole, the laces, the black sneaker on the left, the white-blue sneaker on the right, the trousers, the shadows, lighting, framing and colors. Do not change, beautify, add or remove anything. No text, no watermark."}
  ]
 }
