@@ -1,0 +1,86 @@
+[
+ {
+  "id": "20261130-skkucheat-ba",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 커닝 고백한 성균냥이\n그래도 '부회장은 한다'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bb",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 커닝 고백한 성균냥이\n사퇴 대신 '끝까지 책임'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bc",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 커닝 고백한 성균냥이\n임기 전인데 '버티기'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bd",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "당선 4일 만에 커닝 고백한 성균냥이\n자리는 '못 내려놓는다'"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ }
+]
