@@ -51,12 +51,25 @@ def setup(tmp_imgs):
     main.instagram.publish_carousel = lambda urls, cap: (LOG.append(("ig", len(urls), urls[0], cap[:20])) or ("m1", "https://instagram.com/p/x"))
 
 
+def isolate_paths():
+    from pathlib import Path
+    import tempfile
+    tmp = Path(tempfile.mkdtemp(prefix="cardnews_test_"))
+    common.STATE = tmp / "state"
+    common.POSTS = common.STATE / "posts"
+    common.MEDIA = tmp / "media"
+    import cardnews.manual as manual_mod
+    for mod in (main, manual_mod):
+        mod.MEDIA = common.MEDIA
+    for path in (common.STATE, common.POSTS, common.MEDIA):
+        assert not str(path.resolve()).startswith(ROOT + os.sep), path  # 실제 저장소 경로면 중단
+    return tmp
+
+
 def run():
-    # 깨끗한 상태
-    shutil.rmtree(common.POSTS, ignore_errors=True)
-    shutil.rmtree(common.MEDIA, ignore_errors=True)
-    if os.path.exists(common.STATE / "telegram_offset.txt"):
-        os.remove(common.STATE / "telegram_offset.txt")
+    # 깨끗한 상태: 실제 state/·media/ 는 절대 건드리지 않도록 임시 폴더로 바꿔 끼운다
+    # (2026.11.30 이 테스트가 실제 state/posts·media 를 지워 커밋된 사고 후 격리)
+    isolate_paths()
     imgs = sorted(glob.glob(os.path.join(ROOT, "tests", "img", "*.jpg")))
     setup(imgs)
 
