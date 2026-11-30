@@ -1,0 +1,44 @@
+[
+ {
+  "id": "20261130-skkucheat-be",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "커닝하고도 '부회장은 하겠다'는\n당선 4일 만에 '자백'한 성균냥이"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ },
+ {
+  "id": "20261130-skkucheat-bf",
+  "slot": "evening",
+  "mode": "render",
+  "topic": "x",
+  "category": "사회",
+  "images": [
+   "apol_cov.jpg",
+   "apol_cov.jpg"
+  ],
+  "slides": [
+   {
+    "lay": "one",
+    "t": "임기 전인데 '끝까지 책임'지겠다는\n당선 4일 만에 '자백'한 성균냥이"
+   },
+   {
+    "t": "x",
+    "b": "x"
+   }
+  ]
+ }
+]
