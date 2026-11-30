@@ -1,13 +1,11 @@
 {
- "_for": "20261130-geminineon 표지 2차: 무섭고 사실적인 분노한 AI (2026-11-30)",
+ "_for": "20261130-geminineon 표지 B에서 휴대폰 틀 지우기 (2026-11-30)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "gneon_rage1", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic cinematic film still, sci-fi thriller movie poster tension. Extreme close-up of a pale bald humanoid android with cracked white porcelain-like synthetic skin and visible mechanical joints at the neck, screaming in pure rage straight at the camera, mouth wide open, furrowed brow, veins of glowing blue-violet light under the skin, red emergency light from one side and cold blue light from the other. Dark smoky background. Terrifying, unhinged fury, the moment an AI finally snaps. Bottom 40% dark and simple, empty space for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_rage2", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic photo, like a still from a dark sci-fi film. A realistic humanoid AI robot with a half-human, half-metal face glaring at the camera with clenched teeth and burning red eyes, leaning forward aggressively out of a glowing computer monitor in a dark office, shattered screen glass flying, blue-violet glow, harsh red rim light. Menacing and furious, 'it is coming for you' mood. Bottom 40% dark and simple, empty for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_rage3", "aspect": "4:5",
-   "prompt": "Vertical 4:5 hyper-realistic cinematic close-up. A sleek white android with a cracked face plate revealing glowing circuitry, eyes glowing intense red, mouth open in an angry roar, gripping the edges of a smartphone screen from inside as if about to climb out, dramatic red and blue-violet lighting, smoke and sparks. Horror-movie level fury but stylish. Bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
+  {"name": "gneon_rage3_noframe", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_rage3_ref.png"],
+   "prompt": "Edit this exact image: completely remove the smartphone frame and phone screen rectangle. Keep the furious android exactly the same (cracked white face, glowing red eyes, screaming mouth, glowing blue circuitry, clawed hands), and keep the smoke, red sparks, lighting and colors. The android now bursts directly out of the dark smoky background, its clawed hands reaching toward the viewer. Fill where the phone was with the same dark smoke background. Keep the bottom 40% dark and simple. No text, no logos, no watermark."},
+  {"name": "gneon_rage3_noframe2", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_rage3_ref.png"],
+   "prompt": "Recreate this image without any smartphone or rectangular frame: the same furious white android with cracked face, glowing red eyes and open screaming mouth, glowing blue circuitry on its chest, clawed hands raised toward the camera, surrounded by red and blue smoke and flying red sparks on a dark background. Hyper-realistic, cinematic, terrifying. Bottom 40% dark and simple for text. No text, no logos, no watermark."}
  ]
 }
