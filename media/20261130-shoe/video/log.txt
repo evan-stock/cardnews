@@ -5,3 +5,15 @@ total 12
 drwxr-xr-x 2 runner runner 4096 Nov 30 08:30 .
 drwxr-xr-x 4 runner runner 4096 Nov 30 08:30 ..
 -rw-r--r-- 1 runner runner  600 Nov 30 08:30 log.txt
+total 35076
+drwxr-xr-x 2 runner runner     4096 Nov 30 08:33 .
+drwxr-xr-x 4 runner runner     4096 Nov 30 08:32 ..
+-rw-r--r-- 1 runner runner      757 Nov 30 08:32 log.txt
+-rw-r--r-- 1 runner runner    34758 Nov 30 08:33 v1.info.json
+-rw-r--r-- 1 runner runner 28473256 Nov 30 08:33 v1.mp4
+-rw-r--r-- 1 runner runner    26775 Nov 30 08:33 v2.info.json
+-rw-r--r-- 1 runner runner  2756064 Nov 30 08:33 v2.mp4
+-rw-r--r-- 1 runner runner    23641 Nov 30 08:33 v3.info.json
+-rw-r--r-- 1 runner runner   505288 Nov 30 08:33 v3.mp4
+-rw-r--r-- 1 runner runner    22616 Nov 30 08:33 v4.info.json
+-rw-r--r-- 1 runner runner  4047852 Nov 30 08:33 v4.mp4
