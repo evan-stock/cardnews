@@ -2,7 +2,7 @@
  "id": "20261130-shoe",
  "slot": "night",
  "slot_label": "밤",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-01T01:21:34.510966+09:00",
  "publish_at": "2026-12-01T01:21:34.510966+09:00",
  "topic": "이재명 대통령 '20년 된 등산화' 밑창 사고, 캠프라인 헬리오스(2018년 출시) 닮은 모델 논란",
@@ -85,5 +85,8 @@
   "media/20261130-shoe/07.jpg",
   "media/20261130-shoe/08.jpg",
   "media/20261130-shoe/09.jpg"
- ]
+ ],
+ "ig_media_id": "18103040087410964",
+ "permalink": "https://www.instagram.com/p/DgX09EcAimy/",
+ "published_at": "2026-12-01T01:25:17.110395+09:00"
 }
