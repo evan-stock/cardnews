@@ -1,1 +1,6 @@
-shot 20261201-namkyungju https://www.starnewskorea.com/star/2026/08/30/2026082817252955598 star2 desk clean noimg
+shot 20261202-buffett https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus bw desk clean noimg
+shot 20261202-buffett https://www.newspim.com/news/view/20261202000064 newspim desk clean noimg
+shot 20261202-buffett https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/ cbs desk clean
+shot 20261202-buffett https://npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway npr desk clean
+shot 20261202-buffett https://www.sedaily.com/article/20121557 sedaily desk clean noimg
+get 20261202-buffett https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_KU_Visit.jpg wb_ku.jpg
