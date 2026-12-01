@@ -242,14 +242,14 @@ if __name__ == '__main__' and 'multi' in sys.argv:
         clip_multi(f'media/20261201-isaac{k}/video/y1.mp4', keys, f'{B}/{n}.mp4', ss, dur); print(n)
 
 G2 = [  # AC미디어 게시물 장면 순서 (2026-12-01): 장, 구간 id, 시작, 길이, 댓글, 모자이크 아래만
- ("02", 21, 6, 6, ['vr', 'sponge'], False),          # 2:08-2:14 햄 굽는 철판
- ("03", 20, 7.6, 4.4, ['year4', 'selfemp'], False),  # 7:56-8:00 소스 (당당)
- ("04", 20, 12, 8, ['workman', 'bakdd', 'kspeed'], False),  # 8:00-8:08 주걱
- ("05", 4, 2.4, 3.1, ['glove'], False),             # 9:00 마딧듬
- ("06", 2, 0, 10, ['boss', 'owner'], True),          # 4:15 설탕
- ("07", 3, 0, 10, ['chef', 'level'], False),         # 5:16 주문서
+ ("02", 11, 0, 10, ['vr', 'sponge'], False),          # 2:08-2:14 햄 굽는 철판
+ ("03", 20, 7.6, 8, ['year4', 'selfemp'], False),  # 7:56-8:00 소스 (당당)
+ ("04", 20, 15, 10, ['workman', 'bakdd', 'kspeed'], True),  # 8:00-8:08 주걱
+ ("05", 4, 2.4, 7.6, ['glove', 'chef'], True),             # 9:00 마딧듬
+ ("06", 2, 0, 10, ['boss'], True),          # 4:15 설탕
+ ("07", 3, 0, 10, ['owner', 'level'], False),         # 5:16 주문서
  ("08", 22, 1.0, 7, ['ilmeori', 'gosu', 'ad'], False),  # 9:02 ?? (9:07 구간)
- ("09", 18, 30, 7, ['ai', 'idol360'], True),         # 10:20 토스트
+ ("09", 18, 26, 10, ['ai', 'idol360'], True),         # 10:20 토스트
  ("10", 6, 0, 10, ['idolad', 'success'], False),     # 14:40
 ]
 if __name__ == '__main__' and 'ac' in sys.argv:
