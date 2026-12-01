@@ -3,9 +3,11 @@ drafts/yt_hot.json {"hours":48,"exclude_cat":[...],"queries":[...]} → state/yt
 - 한국 인기 급상승(chart=mostPopular, KR) 최대 200개
 - 최근 hours 시간 안에 올라온 한국 영상 조회수순 검색(q 없이 + queries)
 - 예능·오락(카테고리 24 엔터테인먼트, 23 코미디, 20 게임, 10 음악)은 뺀다(2026.11.30 사용자: "예능이랑 오락만 아니면")
+- 언론사·방송사 채널은 뺀다(exclude_press, 기본 켬, 2026.12.01 사용자 "언론사 말고")
 - 제목·채널에 한글이 없는 해외 영상은 뺀다(korean_only, 기본 켬)
 - 시간당 조회수 순으로 정리"""
-import datetime as dt, json, os, sys, requests
+import datetime as dt, json, os, re, sys, requests
+PRESS = re.compile(r"뉴스|news|NEWS|News|MBC|KBS|SBS|JTBC|YTN|연합|채널A|TV조선|MBN|한국경제TV|서울경제TV|매일경제|한경|조선일보|중앙일보|동아일보|한겨레|경향|KNN|OBS|엠뉴|머니투데이|이데일리|헤럴드|뉴시스|노컷|CBS|국민일보|세계일보|오마이|프레시안|아시아경제|파이낸셜|BBS|EBS|tbs|TBS|딴지|뉴스공장|삼프로|3PRO")
 API = "https://www.googleapis.com/youtube/v3/"
 KEY = os.environ.get("YT_API_KEY", "").strip()
 if not KEY: print("YT_API_KEY 없음"); sys.exit(1)
@@ -47,6 +49,7 @@ for i in range(0, len(ids), 50):
         pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
         age = max((now - pub).total_seconds() / 3600, 0.5)
         if age > max(HOURS, 72): continue
+        if cfg.get("exclude_press", True) and PRESS.search(sn["channelTitle"]): continue
         if cfg.get("korean_only", True) and not any("\uac00" <= ch <= "\ud7a3" for ch in sn["title"] + sn["channelTitle"]): continue
         v = int(st.get("viewCount", 0))
         rows.append({"id": it["id"], "title": sn["title"], "channel": sn["channelTitle"], "cat": cats.get(cat, cat),
