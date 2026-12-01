@@ -1,0 +1,17 @@
+ERROR: [twitter] 2127351295262728389: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 q1_1.jpg
+사진 받음 q1_2.jpg
+사진 받음 q1_3.jpg
+영상 없는 글(사진만): https://x.com/jutingstar9999/status/2127351295262728389
+total 740
+drwxr-xr-x 2 runner runner   4096 Dec  1 22:51 .
+drwxr-xr-x 4 runner runner   4096 Dec  1 22:51 ..
+-rw-r--r-- 1 runner runner    277 Dec  1 22:51 log.txt
+-rw-r--r-- 1 runner runner 156163 Dec  1 22:51 p1_1.jpg
+-rw-r--r-- 1 runner runner 113288 Dec  1 22:51 p1_2.jpg
+-rw-r--r-- 1 runner runner 173021 Dec  1 22:51 q1_1.jpg
+-rw-r--r-- 1 runner runner 263684 Dec  1 22:51 q1_2.jpg
+-rw-r--r-- 1 runner runner  21443 Dec  1 22:51 q1_3.jpg
+-rw-r--r-- 1 runner runner   1010 Dec  1 22:51 x1.json
