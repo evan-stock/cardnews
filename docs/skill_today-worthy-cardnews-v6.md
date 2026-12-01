@@ -207,7 +207,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 > 사용자가 "소재 찾아줘 / 엑스에서 찾아줘"라고 하면 이 절차와 기준을 따른다. claude.ai 프로젝트의 `소재추천_기준.md`(2026.10.24)는 옛 기준이라, 엑스 소재 찾기에서는 이 절을 따른다.
 
 **1단계: 숫자로 거르기**
-- 대상: `drafts/x_radar.yaml`의 accounts + yonhaptweet·hanitweet·joongangilbo. 이 작업 환경에서는 엑스에 직접 접속할 수 없으므로 debug get으로 `https://api.fxtwitter.com/2/profile/<계정>/statuses`를 받는다(`media/<날짜>-xtl/cand/<계정>.json`).
+- 대상: `drafts/x_radar.yaml`의 accounts + 순위에 자주 걸리는 국내 개인·큐레이션 계정. **언론사 계정(yonhaptweet·hanitweet·joongangilbo·JTBC_news 등)과 기사 요약·기사 링크만 올리는 글은 넣지 않는다**(2026.12.01 사용자 "엑스에서 찾아준 계정이 전부 언론사 계정"). 개인이 직접 겪은 일·커뮤니티 캡처·현장 영상처럼 SNS에서 퍼지는 글을 찾는다. 이 작업 환경에서는 엑스에 직접 접속할 수 없으므로 debug get으로 `https://api.fxtwitter.com/2/profile/<계정>/statuses`를 받는다(`media/<날짜>-xtl/cand/<계정>.json`).
 - `python3 scripts/x_screen/rank.py media/<날짜>-xtl/cand 24`: 24시간 이내 글을 **시간당 조회수**(조회수 ÷ 올라온 뒤 시간) 순으로 정렬한다. 영상이 붙은 글은 릴스 후보, 사진·글은 캐러셀 후보.
 - 인용 글이면 원글(인용된 쪽)과 원글의 **댓글(같은 계정의 이어진 글)**까지 확인한다. 영상 캡처가 원글 20장 + 댓글 17장·9장처럼 나뉘어 있을 수 있다(집15채 건: 핵심 '보증금으로 빚 갚기' 장면이 댓글에만 있었음).
 

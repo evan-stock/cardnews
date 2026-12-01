@@ -2,14 +2,18 @@
 사용: python3 scripts/x_screen/rank.py media/<id>/cand [시간=24] [개수=60]
 받기: debug/trigger.txt 에 계정마다
   get <id> https://api.fxtwitter.com/2/profile/<계정>/statuses <계정>.json
-(계정 목록은 drafts/x_radar.yaml accounts + yonhaptweet·hanitweet·joongangilbo)"""
+(계정 목록은 drafts/x_radar.yaml accounts + 국내 개인·큐레이션 계정. 언론사 계정·기사 링크 글은 자동 제외)"""
 import glob, json, sys, time
 d = sys.argv[1]; hours = float(sys.argv[2]) if len(sys.argv) > 2 else 24; top = int(sys.argv[3]) if len(sys.argv) > 3 else 60
+import re
+PRESS = re.compile(r"^(yonhaptweet|hanitweet|joongangilbo|JTBC_news|FinFinbiz|YTN|SBS|KBS|MBC|chosun|donga|hankyoreh|kbsnews|sbsnews|mbcnews|ytnnews|newsis|news1)", re.I)
+LINK = re.compile(r"(yna\.co\.kr|news\.naver|n\.news|entertain\.naver|news\.jtbc|joongang|hani\.co\.kr|chosun\.com|donga\.com|newsis|news1)")
 rows = {}
 for f in glob.glob(f"{d}/*.json"):
     try: res = json.load(open(f)).get("results", []) or []
     except Exception: continue
     for s in res:
+        if PRESS.search(s["author"]["screen_name"]) or LINK.search(s.get("text", "")): continue
         age = (time.time() - s.get("created_timestamp", 0)) / 3600
         if age > hours: continue
         m = s.get("media") or {}
