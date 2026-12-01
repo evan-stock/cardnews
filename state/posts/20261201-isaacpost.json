@@ -2,7 +2,7 @@
  "id": "20261201-isaacpost",
  "slot": "morning",
  "slot_label": "오전",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-01T10:39:07.306880+09:00",
  "publish_at": "2026-12-01T10:39:07.306880+09:00",
  "topic": "이삭토스트 1인칭 알바생 시점 영상 5일 만에 450만 뷰, 댓글 반응(유튜브 이순채 채널)",
@@ -76,5 +76,8 @@
   "media/20261201-isaacpost/08.mp4",
   "media/20261201-isaacpost/09.mp4",
   "media/20261201-isaacpost/10.mp4"
- ]
+ ],
+ "ig_media_id": "18061493420801224",
+ "permalink": "https://www.instagram.com/p/DgY006XFNdY/",
+ "published_at": "2026-12-01T10:43:19.667286+09:00"
 }
