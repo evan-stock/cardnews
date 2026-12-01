@@ -173,26 +173,26 @@
   "src": "영상: 유튜브 '최태성 1TV'(11.30)",
   "frames": [
    {
-    "img": "media/20261202-choitaesung/cand/f_wt3.jpg",
+    "img": "media/20261202-choitaesung/cand/r_9.5.jpg",
     "crop": [
-     166,
+     402,
      0,
-     834,
-     418
+     1682,
+     800
     ],
-    "sub": "함께 해 주신\n'이투스' 여러분께"
+    "sub": "10년간 다시 한번 저와 함께해 주셨던\n이투스 여러분들 너무 '감사하고'"
    },
    {
-    "img": "media/20261202-choitaesung/cand/yt_thumb.jpg",
+    "img": "media/20261202-choitaesung/cand/r_13.jpg",
     "crop": [
-     249,
+     312,
      0,
-     1031,
-     489
+     1832,
+     950
     ],
-    "sub": "다시 한번 진심으로\n'감사합니다'"
+    "sub": "이투스의 성장을 위해\n'계속 응원하겠습니다'"
    }
   ],
-  "logo_dark": true
+  "logo_dark": false
  }
 ]
