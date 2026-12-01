@@ -1,11 +1,11 @@
 {
- "_for": "20261130-geminineon 재게시 표지: 챗GPT에 화내는 귀여운 제미나이 (2026-12-01)",
+ "_for": "20261201-bakurocho 표지: 도쿄 JR 바쿠로초역 승강장 밀침 사건 재연 (2026-12-01)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "gneon_vs1", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_cute_ref.png"],
-   "prompt": "Vertical 4:5, same cute glossy 3D robot style as the reference image. Two cute robots facing each other. On the left, the white robot from the reference with glowing red angry eyes and steam blowing from its head, furiously yelling and pointing at the other robot. On the right, a smaller cute matte black robot with a simple round white face and dot eyes, sweating nervously and leaning back in shock. Dark background with blue-violet and red rim light, comedic argument mood, like 'I am NOT you!'. Leave empty dark space in the top right corner and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_vs2", "aspect": "4:5",
-   "prompt": "Vertical 4:5 cute glossy 3D render, Pixar-like. A small round white AI robot with big glowing red furious eyes, cheeks puffed, steam shooting from its head, shouting angrily at a cute matte black-and-white AI robot that looks startled and confused, both sitting on a desk next to a laptop. Dramatic blue-violet and red lighting on a dark background, funny 'rivalry fight' mood. Leave the top right corner as empty dark space and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
+  {"name": "baku_cover1", "aspect": "4:5", "refs": ["state/gemini_image/refs/baku_ref.jpg"],
+   "prompt": "Vertical 4:5 photorealistic, like a grainy CCTV-style news still. Same composition as the reference: on a Japanese train station platform at night, a young man in a black padded jacket, black backpack and white face mask violently shoves a young woman in a beige coat from behind with both hands; she stumbles forward off the yellow tactile edge line toward the rail tracks, her long dark hair flying. On the right edge, the bright headlights of an approaching train glow in the tunnel. Cold fluorescent lighting, motion blur, shocking frozen moment. Faces not clearly visible (woman's face hidden by hair, man wearing a mask). Keep the bottom 35% dark and simple (dark tracks and gravel) for text. No text, no letters, no logos, no watermark, no flags."},
+  {"name": "baku_cover2", "aspect": "4:5",
+   "prompt": "Vertical 4:5 photorealistic news-photo style. Night, Tokyo JR underground station platform with no platform screen doors, yellow tactile paving at the edge. A man in a black jacket, black cap and white mask stands right behind a young woman in a light coat waiting at the very front of the line, both his hands pressing into her back as she pitches forward over the edge toward the tracks. A train's headlights blaze from the dark tunnel on the right. Harsh fluorescent light, slight motion blur, tense horrifying moment. Faces not identifiable. Keep the bottom 35% dark and simple for text. No text, no letters, no logos, no watermark, no flags."}
  ]
 }
