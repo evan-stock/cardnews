@@ -1,2 +1,1 @@
-gneon_vs1: 성공 (gemini-2.5-flash-image)
-gneon_vs2: 성공 (gemini-2.5-flash-image)
+isaac_cover_hq: 성공 (gemini-2.5-flash-image)
