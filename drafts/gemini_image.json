@@ -1,9 +1,9 @@
 {
- "_for": "20261201-isaac 표지 사진 화질 개선(원본 영상 프레임 선명하게, 구도·내용 그대로) (2026-12-01)",
+ "_for": "20261201-isaac 표지: 넓은 장면을 4:5로 꽉 채우고(위아래 확장) 화질 개선 (2026-12-01)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "isaac_cover_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/isaac_cover_ref.png"],
-   "prompt": "Restore and upscale this exact photo. Keep the composition, framing, objects, colors and lighting exactly the same: a toast shop griddle with ham, bacon and egg toasts, white tile wall, a gloved hand at the bottom. Only remove blur and video compression artifacts and make it sharp and detailed like a high-quality smartphone photo. Do not add, remove or move anything. No text, no letters, no logos, no watermark."}
+  {"name": "isaac_cover_full", "aspect": "4:5", "refs": ["state/gemini_image/refs/isaac_cover_wide_ref.png"],
+   "prompt": "This image is a photo placed in the middle of a 4:5 canvas with flat gray bars above and below. Fill the gray bars by naturally extending the same scene: above, continue the white subway tile wall with black grout; below, continue the gloved hand, the steel griddle edge and the stainless counter front. Keep the middle photo exactly the same size and position: same framing, same objects, the gloved hand at lower left holding ham, the toast-making griddle with ham, bacon and egg toasts, the steel rack. Do not zoom in or crop. Remove blur and video compression artifacts so the whole image looks like a sharp, detailed high-quality smartphone photo. No gray bars left, no text, no letters, no logos, no watermark."}
  ]
 }
