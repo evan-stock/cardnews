@@ -1,0 +1,9 @@
+ERROR: [twitter] 2127901955284742451: No video could be found in this tweet
+사진 받음 p1_1.jpg
+영상 없는 글(사진만): https://x.com/breaking911/status/2127901955284742451
+total 52
+drwxr-xr-x 2 runner runner  4096 Dec  1 23:25 .
+drwxr-xr-x 3 runner runner  4096 Dec  1 23:25 ..
+-rw-r--r-- 1 runner runner   182 Dec  1 23:25 log.txt
+-rw-r--r-- 1 runner runner 36396 Dec  1 23:25 p1_1.jpg
+-rw-r--r-- 1 runner runner   490 Dec  1 23:25 x1.json
