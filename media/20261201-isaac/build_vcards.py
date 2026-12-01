@@ -208,8 +208,8 @@ G = [  # 장, 구간 id, 시작, 길이, 댓글 2~3개(나오는 순서)
  ("04", 12, 0, 0, ['year4', 'selfemp', 'chef']),
  ("05", 8, 0, 0, ['workman', 'bakdd', 'kspeed']),
  ("06", 7, 3, 7, ['boss', 'owner']),
- ("07", 13, 0, 6.5, ['ad', 'idolad']),
- ("08", 1, 0, 0, ['ai', 'idol360']),
+ ("07", 10, 0, 0, ['ad', 'idolad']),
+ ("08", 6, 0, 0, ['ai', 'idol360']),
 ]
 
 def clip_multi(src, keys, out, ss=0, dur=0):
