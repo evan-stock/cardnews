@@ -1,6 +1,2 @@
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=138 cl138 desk
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=139 cl139 desk
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=177 cl177 desk
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=178 cl178 desk
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=95 cl95 desk
-shot 20261130-shoe https://www.campline.co.kr/goods/view&idx=96 cl96 desk
+get 20261130-shoe https://api.fxtwitter.com/jaemyung_lee/status/2127642884518330706 pres_tweet.json
+shot 20261130-shoe https://fxtwitter.com/jaemyung_lee/status/2127642884518330706 pres_tweet
