@@ -212,12 +212,12 @@ G = [  # 장, 구간 id, 시작, 길이, 댓글 2~3개(나오는 순서)
  ("08", 6, 0, 0, ['ai', 'idol360']),
 ]
 
-def clip_multi(src, keys, out, ss=0, dur=0):
+def clip_multi(src, keys, out, ss=0, dur=0, low=False):
     import subprocess
     D = dur or float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
                                     capture_output=True, text=True).stdout) - ss
     band_top('x', f'{B}/cand/top_logo.png')
-    n = len(keys); seg = D / n; ins = []; fc = ("[0:v]crop=1784:1004:68:38,crop=ih*1.5:ih,scale=1080:720:flags=lanczos,unsharp=5:5:0.4,fps=30,"
+    n = len(keys); seg = D / n; ins = []; fc = (("[0:v]crop=1050:700:435:338," if low else "[0:v]crop=1784:1004:68:38,crop=ih*1.5:ih,") + "scale=1080:720:flags=lanczos,unsharp=5:5:0.4,fps=30,"
                                                f"pad=1080:1350:0:{BAND_Y}:black,format=yuv420p[b0];[b0][1:v]overlay=0:0[v0];")
     for j, k in enumerate(keys):
         c = comment2(k); c.save(f'{B}/cand/cm2_{k}.jpg', quality=92)
@@ -240,3 +240,21 @@ if __name__ == '__main__' and 'multi' in sys.argv:
     for n, k, ss, dur, keys in G:
         if only and n not in only: continue
         clip_multi(f'media/20261201-isaac{k}/video/y1.mp4', keys, f'{B}/{n}.mp4', ss, dur); print(n)
+
+G2 = [  # AC미디어 게시물 장면 순서 (2026-12-01): 장, 구간 id, 시작, 길이, 댓글, 모자이크 아래만
+ ("02", 21, 6, 6, ['vr', 'sponge'], False),          # 2:08-2:14 햄 굽는 철판
+ ("03", 20, 7.6, 4.4, ['year4', 'selfemp'], False),  # 7:56-8:00 소스 (당당)
+ ("04", 20, 12, 8, ['workman', 'bakdd', 'kspeed'], False),  # 8:00-8:08 주걱
+ ("05", 4, 2.4, 3.1, ['glove'], False),             # 9:00 마딧듬
+ ("06", 2, 0, 10, ['boss', 'owner'], True),          # 4:15 설탕
+ ("07", 3, 0, 10, ['chef', 'level'], False),         # 5:16 주문서
+ ("08", 22, 1.0, 7, ['ilmeori', 'gosu', 'ad'], False),  # 9:02 ?? (9:07 구간)
+ ("09", 18, 30, 7, ['ai', 'idol360'], True),         # 10:20 토스트
+ ("10", 6, 0, 10, ['idolad', 'success'], False),     # 14:40
+]
+if __name__ == '__main__' and 'ac' in sys.argv:
+    import os; os.makedirs(f'{B}/v9', exist_ok=True)
+    only = [a for a in sys.argv if a.isdigit()]
+    for n, k, ss, dur, keys, low in G2:
+        if only and n not in only: continue
+        clip_multi(f'media/20261201-isaac{k}/video/y1.mp4', keys, f'{B}/v9/{n}.mp4', ss, dur, low); print(n)
