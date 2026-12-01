@@ -1,2 +1,5 @@
-get 20261130-shoe https://api.fxtwitter.com/jaemyung_lee/status/2127642884518330706 pres_tweet.json
-shot 20261130-shoe https://fxtwitter.com/jaemyung_lee/status/2127642884518330706 pres_tweet
+shot 20261130-shoe https://www.instagram.com/p/DgZQ14vmLNY/ ref_ig
+shot 20261130-shoe https://www.instagram.com/p/DgZQ14vmLNY/?img_index=2 ref_ig2
+shot 20261130-shoe https://www.instagram.com/p/DgZR3etmUyX/ ref_ig_b
+shot 20261130-shoe https://www.news1.kr/politics/president/6371709 news1_label
+shot 20261130-shoe https://www.seoul.co.kr/news/politics/2026/12/01/20261201500110 seoul_label
