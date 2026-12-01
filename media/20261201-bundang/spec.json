@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/02.jpg",
+  "cap": "media/20261201-bundang/cand/c02.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 기사 화면",
+  "title": "9월 분당의 한 초등학교 4학년 수업\n'북한의 명절에 대해 알아봅시다'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/03.jpg",
+  "cap": "media/20261201-bundang/cand/c03.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 보도 사진 · 온라인 커뮤니티 게시글",
+  "title": "태양절·광명성절·인민군 창건일\n날짜와 '의미'를 직접 적게 했다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/04.jpg",
+  "cap": "media/20261201-bundang/cand/c04.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 기사 화면",
+  "title": "태양절은 김일성, 광명성절은 김정일 생일\n북한 말 '열성자'·'후과' 뜻까지",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/05.jpg",
+  "cap": "media/20261201-bundang/cand/c05.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 기사 화면",
+  "title": "4학년 2개 반 '52명'이 배웠다\n단원 이름은 '통일로 가는 한 걸음'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/06.jpg",
+  "cap": "media/20261201-bundang/cand/c06.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 기사 화면",
+  "title": "교육청 \"교사가 민간 사이트에서\n'내려받아' 쓴 자료\"",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/07.jpg",
+  "cap": "media/20261201-bundang/cand/c07.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "고양in(11.25) 기사 화면",
+  "title": "학습지 속 '종학이'는\n동화 『남북 공동 초등학교』 주인공",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261201-bundang/08.jpg",
+  "cap": "media/20261201-bundang/cand/c08.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "뉴데일리(12.1) 기사 화면",
+  "title": "안철수 의원 \"말이 되느냐\"\n통일교육 '전수조사' 촉구",
+  "theme": "light"
+ }
+]
