@@ -203,13 +203,13 @@ def comment2(k, maxw=860):
     return o.crop((0, 0, min(1500, cols.max() + 30), h))
 
 G = [  # 장, 구간 id, 시작, 길이, 댓글 2~3개(나오는 순서)
- ("02", 1, 0, 0, ['vr', 'sponge', 'level']),
+ ("02", 15, 0, 0, ['vr', 'sponge', 'level']),
  ("03", 4, 0.5, 7.0, ['glove', 'gosu', 'ilmeori']),
- ("04", 3, 0, 0, ['year4', 'selfemp', 'chef']),
+ ("04", 12, 0, 0, ['year4', 'selfemp', 'chef']),
  ("05", 8, 0, 0, ['workman', 'bakdd', 'kspeed']),
  ("06", 7, 3, 7, ['boss', 'owner']),
- ("07", 10, 0, 0, ['ad', 'idolad']),
- ("08", 6, 0, 0, ['ai', 'idol360']),
+ ("07", 13, 0, 6.5, ['ad', 'idolad']),
+ ("08", 1, 0, 0, ['ai', 'idol360']),
 ]
 
 def clip_multi(src, keys, out, ss=0, dur=0):
@@ -236,5 +236,7 @@ def clip_multi(src, keys, out, ss=0, dur=0):
                     "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-ar", "48000", "-b:a", "160k", "-movflags", "+faststart", out], check=True)
 
 if __name__ == '__main__' and 'multi' in sys.argv:
+    only = [a for a in sys.argv if a.isdigit()]
     for n, k, ss, dur, keys in G:
+        if only and n not in only: continue
         clip_multi(f'media/20261201-isaac{k}/video/y1.mp4', keys, f'{B}/{n}.mp4', ss, dur); print(n)
