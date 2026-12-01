@@ -192,7 +192,7 @@ def stack(s):
         ImageDraw.Draw(ov).text((W - 30 - tw, 655 - fs.getbbox("가")[3]), s["src"], font=fs,
                                 fill=(255, 255, 255, 180), stroke_width=1, stroke_fill=(0, 0, 0, 120))
         im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
-    logo(im, 44, 40, 34)
+    logo(im, 44, 40, 34, dark=bool(s.get("logo_dark")))  # 2026.12.02: 흰 배경 영상(스튜디오 흰 벽)은 "logo_dark":true로 검정 로고
     return im
 
 
