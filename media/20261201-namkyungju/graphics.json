@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "timeline",
+  "head": "사건부터 '1심'까지",
+  "rows": [
+   {
+    "d": "2025.12",
+    "t": "방배동 작업실 사건",
+    "s": "30살 가까이 어린 제자"
+   },
+   {
+    "d": "2026.4",
+    "t": "피감독자간음 혐의 불구속 기소",
+    "s": "홍익대 부교수 직위 해제(3월)"
+   },
+   {
+    "d": "8.26",
+    "t": "피해자 반대에도 국민참여재판",
+    "s": "판사 '뮤지컬 해도 괜찮다' 발언"
+   },
+   {
+    "d": "11.30",
+    "t": "국민참여재판, 탄원서 32장",
+    "s": "유준상·송승환 선처 탄원"
+   },
+   {
+    "d": "12.1",
+    "t": "징역 1년 6개월, 법정구속 안 해",
+    "s": "배심원 7명 만장일치 유죄"
+   }
+  ],
+  "note": "* 서울신문·머니투데이·스타뉴스·OSEN 보도 종합",
+  "out": "media/20261201-namkyungju/g/02.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "capture",
+  "sub": "피해자 법정 증언 · 11.30",
+  "cap": "media/20261201-namkyungju/cand/c02.jpg",
+  "title": "연말 모임 뒤 작업실에서\n교수가 '갑자기' 키스",
+  "note": "* 머니투데이(11.30) 기사 화면",
+  "out": "media/20261201-namkyungju/g/03.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "quote",
+  "sub": "피해자가 법정에서 밝힌 그날 밤",
+  "bubbles": [
+   {
+    "who": "남경주 · 아내로 추정되는 인물과 통화 중",
+    "t": "집에 곧 간다"
+   },
+   {
+    "who": "사건 뒤 · 피해자가 기억한 남경주의 말",
+    "t": "딸이 내년이면 입시를 하는데\n충격을 받을까 봐, 가정불화가 걱정된다"
+   }
+  ],
+  "title": "통화 뒤 '다시' 성적 요구\n사과하며 꺼낸 건 '딸 입시'",
+  "note": "* 피해자 증언, 스포티비뉴스·머니투데이(11.30)",
+  "out": "media/20261201-namkyungju/g/04.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "versus",
+  "sub": "8.26 공판준비기일",
+  "left": {
+   "h": "피해자",
+   "items": [
+    "국민참여재판 반대",
+    "2차 피해 우려"
+   ],
+   "mark": "·"
+  },
+  "right": {
+   "h": "남경주",
+   "items": [
+    "국민참여재판 신청",
+    "배심원 판단 원해"
+   ],
+   "mark": "·"
+  },
+  "title": "재판부는 '일생 걸고 신청했다'며\n남경주 손 들어줌",
+  "note": "* 스타뉴스(8.26)",
+  "out": "media/20261201-namkyungju/g/05.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "quote",
+  "sub": "같은 날 법정",
+  "bubbles": [
+   {
+    "who": "엄기표 부장판사",
+    "t": "본인들 전공을 살려\n뮤지컬을 해도 충분히 괜찮다"
+   },
+   {
+    "who": "피해자 측 변호인",
+    "t": "뮤지컬은 언급될 부분이 아니다"
+   }
+  ],
+  "title": "남경주 측 변호인은 '웃음'\n피해자 측은 단호히 거절",
+  "note": "* 스타뉴스(8.26) 법정 취재",
+  "out": "media/20261201-namkyungju/g/06.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "versus",
+  "sub": "8.26 법정에서 웃은 변호인",
+  "left": {
+   "h": "엄기표 부장판사",
+   "items": [
+    "재판장",
+    "사법연수원 31기",
+    "2018 서울중앙지법"
+   ],
+   "mark": "·"
+  },
+  "right": {
+   "h": "이강호 변호사",
+   "items": [
+    "남경주 측 변호인",
+    "사법연수원 33기",
+    "2018 서울중앙지법"
+   ],
+   "mark": "·"
+  },
+  "title": "재판장과 남경주 변호인\n2018년 '같은 법원' 근무",
+  "note": "* 스타뉴스(8.30) · 변호인은 부장판사 출신",
+  "out": "media/20261201-namkyungju/g/07.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "number",
+  "sub": "11.30 2차 공판",
+  "big": "32",
+  "unit": "명",
+  "desc": "아내·딸, 배우 유준상, 제작자 송승환 등",
+  "title": "법정에서 읽힌 '선처 탄원서'\n남경주는 입 막고 오열",
+  "note": "* 머니투데이·스포티비뉴스(11.30)",
+  "out": "media/20261201-namkyungju/g/08.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "bars",
+  "sub": "12.1 1심 선고",
+  "bars": [
+   {
+    "label": "검찰 구형",
+    "value_text": "징역 5년",
+    "ratio": 1.0
+   },
+   {
+    "label": "1심 선고",
+    "value_text": "징역 1년 6개월",
+    "ratio": 0.3
+   }
+  ],
+  "title": "배심원 7명 '만장일치' 유죄\n형량은 구형의 '30%'",
+  "note": "* OSEN(12.1)",
+  "out": "media/20261201-namkyungju/g/09.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "capture",
+  "sub": "그런데 재판부는",
+  "cap": "media/20261201-namkyungju/cand/c09.jpg",
+  "stamp": "법정구속 안 함",
+  "title": "'사과와 용서 구할 기회' 주려\n구속하지 않았다",
+  "note": "* OSEN(12.1) 기사 화면",
+  "out": "media/20261201-namkyungju/g/10.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ },
+ {
+  "kind": "quote",
+  "sub": "탄원서 낸 유준상 · 12.1",
+  "bubbles": [
+   {
+    "who": "탄원서(11.30)",
+    "t": "피고인이 바른길을 걷도록\n곁에서 지켜보고 돕겠다"
+   },
+   {
+    "who": "사과문(12.1)",
+    "t": "어떤 이유로도 변명할 수 없는\n제 불찰입니다"
+   }
+  ],
+  "title": "비판 쏟아지자\n'하루 만에' 사과",
+  "note": "* 머니투데이(11.30)·마이데일리(12.1)",
+  "out": "media/20261201-namkyungju/g/11.jpg",
+  "bg": "media/20261201-namkyungju/cand/photo.jpg"
+ }
+]
