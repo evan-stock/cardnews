@@ -1,11 +1,9 @@
 {
- "_for": "20261130-geminineon 재게시 표지: 챗GPT에 화내는 귀여운 제미나이 (2026-12-01)",
+ "_for": "20261201-isaac 표지 사진 화질 개선(원본 영상 프레임 선명하게, 구도·내용 그대로) (2026-12-01)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "gneon_vs1", "aspect": "4:5", "refs": ["state/gemini_image/refs/gneon_cute_ref.png"],
-   "prompt": "Vertical 4:5, same cute glossy 3D robot style as the reference image. Two cute robots facing each other. On the left, the white robot from the reference with glowing red angry eyes and steam blowing from its head, furiously yelling and pointing at the other robot. On the right, a smaller cute matte black robot with a simple round white face and dot eyes, sweating nervously and leaning back in shock. Dark background with blue-violet and red rim light, comedic argument mood, like 'I am NOT you!'. Leave empty dark space in the top right corner and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."},
-  {"name": "gneon_vs2", "aspect": "4:5",
-   "prompt": "Vertical 4:5 cute glossy 3D render, Pixar-like. A small round white AI robot with big glowing red furious eyes, cheeks puffed, steam shooting from its head, shouting angrily at a cute matte black-and-white AI robot that looks startled and confused, both sitting on a desk next to a laptop. Dramatic blue-violet and red lighting on a dark background, funny 'rivalry fight' mood. Leave the top right corner as empty dark space and keep the bottom 40% dark and simple for text. No text, no letters, no logos, no watermark."}
+  {"name": "isaac_cover_hq", "aspect": "4:5", "refs": ["state/gemini_image/refs/isaac_cover_ref.png"],
+   "prompt": "Restore and upscale this exact photo. Keep the composition, framing, objects, colors and lighting exactly the same: a toast shop griddle with ham, bacon and egg toasts, white tile wall, a gloved hand at the bottom. Only remove blur and video compression artifacts and make it sharp and detailed like a high-quality smartphone photo. Do not add, remove or move anything. No text, no letters, no logos, no watermark."}
  ]
 }
