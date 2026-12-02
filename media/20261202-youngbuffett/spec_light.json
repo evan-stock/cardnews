@@ -1,0 +1,17 @@
+[
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,"out":"media/20261202-youngbuffett/v2/02.jpg",
+  "cap":"media/20261202-youngbuffett/cand/ch.jpg","sub":"6살 · 1936년",
+  "src":"가족사진: Doris Buffett Legacy Project (이코리아 12.2 기사 화면)","title":"6살 꼬마 버핏, 콜라 6병 25센트에 사서\n한 병에 '5센트'씩 되팔았다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,"out":"media/20261202-youngbuffett/v2/03.jpg",
+  "cap":"media/20261202-youngbuffett/cand/bh_coke_p.jpg","sub":"버핏이 직접 쓴 1989년 주주서한",
+  "src":"버크셔 해서웨이 1989년 주주서한","title":"53년 뒤 코카콜라 대주주가 되어\n'첫 장사'를 직접 고백했다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,"out":"media/20261202-youngbuffett/v2/04.jpg",
+  "cap":"media/20261202-youngbuffett/cand/wh_golf_p.jpg","sub":"10대 · 1940년대 워싱턴",
+  "src":"와튼 날리지(2009) 기사 화면 · 전기 '스노볼' 내용","title":"10대 땐 시어스 매장에서\n골프공·골프채 '여러 번' 훔쳤다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett/v2/05.jpg",
+  "cap":"media/20261202-youngbuffett/cand/p2_bw.jpg","cap_crop":[0,0,1170,1000],"sub":"18살 · 1948년 와튼스쿨",
+  "src":"펜실베이니아대 잡지 'Penn Pics' 1948년 11월호 표지","title":"대학 잡지 표지에 실린\n너구리 코트 차림 '와튼생'"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett/v2/06.jpg",
+  "cap":"media/20261202-youngbuffett/cand/cnbc_cap.jpg","sub":"20대 초 · 1950년대",
+  "src":"CNBC(2019.3.21) 기사 화면","title":"남 앞에서 말하면 토하던 청년\n'100달러 강좌' 수료증만 걸었다"}
+]
