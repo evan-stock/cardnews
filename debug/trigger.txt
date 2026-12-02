@@ -1,5 +1,8 @@
-shot 20261202-namfamily https://www.fnnews.com/news/202612011056029359 fn desk clean noimg
-shot 20261202-namfamily https://www.sportsseoul.com/news/read/1653265 ss desk clean noimg
-shot 20261202-namfamily https://biz.heraldcorp.com/article/10955788 heraldA desk clean noimg
-shot 20261202-namfamily https://biz.heraldcorp.com/article/10955581 heraldB desk clean noimg
-shot 20261202-namfamily https://www.wikitree.co.kr/articles/1179232 wikitree desk clean noimg
+shot 20261202-hycheat https://www.khan.co.kr/article/202612012134001 khan desk clean noimg
+shot 20261202-hycheat https://www.hankyung.com/article/2026120129077 hk desk clean noimg
+shot 20261202-hycheat https://www.nocutnews.co.kr/news/6615622 nocut desk clean noimg
+shot 20261202-hycheat https://www.insight.co.kr/news/584381 insight desk clean noimg
+shot 20261202-hycheat https://www.etoday.co.kr/news/view/2655497 etoday desk clean noimg
+shot 20261202-hycheat https://www.hankyung.com/article/2026120129077 hkphoto desk clean
+shot 20261202-hycheat https://www.nocutnews.co.kr/news/6615622 nocutphoto desk clean
+get 20261202-hycheat https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Hanyang+University+building&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&format=json commons.json
