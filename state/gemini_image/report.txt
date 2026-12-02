@@ -1,2 +1,2 @@
-leesu_cov1: 성공 (gemini-2.5-flash-image)
-leesu_cov2: 성공 (gemini-2.5-flash-image)
+lee_restore1: 성공 (gemini-2.5-flash-image)
+lee_restore2: 성공 (gemini-2.5-flash-image)
