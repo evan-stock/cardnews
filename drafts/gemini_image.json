@@ -1,25 +1,13 @@
 {
- "_for": "20261202-claudefbi 표지 다시(사용자 참고: 노트북 앞 머리 감싼 남자 + 폭탄 말풍선 + 경찰차 불빛, 실사)",
+ "_for": "20261202-jensenoath 젠슨 황 '칩 중국행 인정' AI 표지: 중국이 나오는 젠슨 황 (2026-12-02 사용자 지시)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {
-   "name": "cfbi_ref1",
-   "aspect": "4:5",
-   "refs": [],
-   "prompt": "Vertical 4:5 realistic photo, looks like a real candid photograph, natural skin texture, slight film grain, believable lighting, not CGI, not illustration. Night, a small dark Korean apartment room. A Korean man in his 40s in a dark hoodie sits at a desk, elbows on the desk, both hands gripping his head in regret and panic, face turned down and mostly hidden by his hands and shadow. In front of him an open laptop screen glows white: a simple AI chat app, on the screen one chat bubble containing only a black cartoon bomb emoji with a lit fuse, and a typing indicator with three dots. On the laptop screen above the bubble, an orange asterisk-shaped sunburst logo next to the word 'Claude' in a black serif font. Outside the window behind him, blurred red and blue police car lights flash on a patrol car roof in the parking lot. Shallow depth of field, focus on his hands and the laptop. Mood: 'what have I done', regret and dread. The bottom 40% of the frame must be dark and simple (desk edge and shadow) to leave room for text. No other text, no watermark."
-  },
-  {
-   "name": "cfbi_ref2",
-   "aspect": "4:5",
-   "refs": [],
-   "prompt": "Vertical 4:5 realistic photo, looks like a real candid photograph, natural skin texture, slight film grain, believable lighting, not CGI, not illustration. Night, a small dark Korean apartment room. A Korean man in his 40s in a dark hoodie sits at a desk, elbows on the desk, both hands gripping his head in regret and panic, face turned down and mostly hidden by his hands and shadow. In front of him an open laptop screen glows white: a simple AI chat app, on the screen one chat bubble containing only a black cartoon bomb emoji with a lit fuse, and a typing indicator with three dots. No logos and no readable words on the screen. Behind him, through the window, the blurred red and blue light bar of a Korean police car flashes, reflecting on the wall and on his hands. Shallow depth of field. Mood: regret and dread. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."
-  },
-  {
-   "name": "cfbi_ref3",
-   "aspect": "4:5",
-   "refs": [],
-   "prompt": "Vertical 4:5 realistic photo, candid, natural skin texture, slight grain, not CGI. Over-the-shoulder shot from behind a Korean man in a dark hoodie holding his head with one hand in shock, looking at an open laptop; the screen shows a simple AI chat window with a single chat bubble containing a black cartoon bomb emoji with a lit fuse (no readable words, no logos). In the foreground, out of focus, the red and blue light bar of a police car is visible through a dark window, casting colored light into the room. Mood: the moment he realizes it was not a joke. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."
-  }
+  {"name": "jho_cn1", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
+   "prompt": "Vertical 4:5 hyper-realistic photojournalism image, movie-poster tension. The same man from the reference photo (same face, silver swept-back hair, glasses, black leather jacket) stands in the foreground, half-turned, glancing back over his shoulder with a tense, guarded expression. Behind him a huge red Chinese national flag with yellow stars hangs and fills the background, lit dramatically. In his hand he holds a glowing green AI GPU chip (no logos) partly hidden behind his back. Strong red background light versus cold blue rim light on his face. Shallow depth of field, focus on his face and the chip. Mood: caught red-handed. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
+  {"name": "jho_cn2", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
+   "prompt": "Vertical 4:5 hyper-realistic news-photo style image. The same man from the reference photo (same face, silver hair, glasses, black leather jacket) walks through a night street in Beijing with red lanterns and a large red Chinese flag with yellow stars glowing behind him, neon signs blurred. Stacks of green AI server chips (no logos) are being loaded into an unmarked cargo truck behind him. He looks straight ahead, serious and uneasy. Strong red-orange glow versus cold blue shadows, wet pavement reflections. Mood: 'so it really went to China'. The bottom 40% must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
+  {"name": "jho_cn3", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
+   "prompt": "Vertical 4:5 hyper-realistic portrait, cinematic. The same man from the reference photo (same face, silver hair, glasses, black leather jacket) close-up, centered, staring at the camera with a tight, uncomfortable expression. The background is split down the middle: left half a cold blue US congressional hearing room, right half a deep red Chinese flag with yellow stars. Small green AI chips (no logos) float and drift from the left side to the red side behind him. Dramatic lighting, red and blue contrast on his face. The bottom 40% must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
  ]
 }
