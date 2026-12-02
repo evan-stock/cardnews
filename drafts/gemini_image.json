@@ -1,11 +1,11 @@
 {
- "_for": "20261202-youngbuffett3 젊은 버핏 '주유소 투자로 재산 20% 날림' 장 그림, 얼굴 안 보이게 (2026-12-02 사용자 지시)",
+ "_for": "20261202-jensenoath 표지: 베이징 공급망 박람회 당복 젠슨 황 실제 사진(AP/뉴시스)을 4:5 세로로 꽉 채우게 확장 (2026-12-02 사용자 지시)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "yb_gas1", "aspect": "16:9",
-   "prompt": "Horizontal 16:9 vintage 1951 black-and-white documentary photograph, grainy film, high detail. A small-town American gas station in Nebraska in the early 1950s with two old round-top gas pumps and a tiny station building. A thin young man in shirt sleeves and glasses stands in front of the pumps seen from behind (face NOT visible), hands on hips, proudly looking at the station he just bought with a friend standing next to him (also seen from behind). No readable text, no letters, no brand logos, no watermark."},
-  {"name": "yb_gas2", "aspect": "16:9",
-   "prompt": "Horizontal 16:9 vintage early-1950s black-and-white documentary photograph, grainy film, high detail. Inside a small gas station office at dusk: an open, nearly empty old cash register drawer with only a few coins, an unpaid bills pile and an account ledger on the counter, a young man's hand (face NOT visible) resting on his forehead in the background, out of focus. Gloomy, failure mood. No readable text, no letters, no brand logos, no watermark."}
+  {"name": "jh_cn_out1", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_src.jpg"],
+   "prompt": "Outpaint this exact photo into a sharp, clean, high-resolution 4:5 vertical image that fills the whole frame. Keep the same man with the exact same face, silver hair, glasses, both hands adjusting his glasses, the dark traditional Chinese tang-style jacket with light grey cuffs, the two microphones, the white podium with the blue Chinese characters and 'China International Supply Chain Expo' text exactly as they are. Do not change his identity, pose or the text. Naturally extend the scene: above, more of the plain bright red stage backdrop; below, the rest of the white podium front down to the stage floor. Same lighting and color. No new text, no logos, no watermark."},
+  {"name": "jh_cn_out2", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_src.jpg"],
+   "prompt": "Extend this exact photo to a full 4:5 vertical frame in high resolution. Same man, same face, glasses, hands at his glasses, same dark tang jacket, same microphones and the same white podium sign with blue text. Do not alter his face or the sign text. Fill the extra space at top with the same red backdrop and at the bottom with the lower part of the podium and a dark stage floor. Natural press photo look, no added text, no logos, no watermark."}
  ]
 }
