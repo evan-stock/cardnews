@@ -1,4 +1,4 @@
-get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a2348ea2424c1fb3.webp rw1_a.webp
-get 20261202-ljmtweet https://i1.ruliweb.com/img/26/12/02/1a2348ea4204c1fb3.webp rw1_b.webp
-get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a23421b40b4c1fb3.webp rw2_a.webp
-get 20261202-ljmtweet https://i2.ruliweb.com/cmt/26/12/02/1a234254d164b7d3b.png rw2_cmt.png
+get 20261202-buffettletter https://www.berkshirehathaway.com/news/nov1025.pdf nov1025.pdf
+get 20261202-buffettletter https://www.berkshirehathaway.com/news/nov1626.pdf nov1626.pdf
+shot 20261202-buffettletter https://www.cbsnews.com/news/warren-buffett-shareholder-letter-berkshire-hathaway/ cbs desk clean noimg
+shot 20261202-buffettletter https://finance.yahoo.com/markets/article/kindness-compounds-read-warren-buffetts-final-thanksgiving-letter-000421752.html yahoo desk clean noimg
