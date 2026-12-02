@@ -1,0 +1,1610 @@
+Jump to content
+Main menu
+Search
+Appearance
+Donate
+Create account
+Log in
+Toggle the table of contents
+Jensen Huang
+66 languages
+Article
+Talk
+Read
+View source
+View history
+Save
+Tools
+From Wikipedia, the free encyclopedia
+The native form of this personal name is Huang Jen-Hsun. This article uses Western name order when mentioning individuals.
+Jensen Huang
+
+
+黃仁勳
+
+
+Huang in 2026
+
+Born	Jen-Hsun Huang
+February 17, 1963 (age 63)
+Taipei, Taiwan
+Citizenship	
+TaiwanUnited States
+
+Education	
+Oregon State University (BS)
+Stanford University (MS)
+
+Known for	Leadership of Nvidia
+Title	President and CEO of Nvidia Corporation (1993–present)
+Spouse	Lori Mills ​(m. 1985)​
+Children	2
+Relatives	Lisa Su (cousin)
+Awards	
+IEEE Founders Medal (2020)
+VinFuture Prize (2024)
+Edison Award (2024)
+Primetime Engineering Award (2024)
+Queen Elizabeth Prize for Engineering (2025)
+IEEE Medal of Honor (2026)
+National Medal of Science (2026)
+
+Chinese name
+Traditional Chinese	黃仁勳
+Simplified Chinese	黄仁勋
+
+show
+Transcriptions
+
+Signature
+
+
+Jen-Hsun "Jensen" Huang[a] (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$154 billion, making him the 8th-wealthiest person in the world.
+
+Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI).
+
+Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government.
+
+In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the "Architects of AI" for its 2025 Person of the Year. He was awarded the Queen Elizabeth Prize for Engineering in 2025 and the IEEE Medal of Honor and the National Medal of Science in 2026 for his contributions to machine learning and computational science.
+
+Early life and education
+
+Huang was born in Taipei, Taiwan, on February 17, 1963,[1] and moved to the southern city of Tainan as a child.[2] He is the second son of Huang Hsing-tai,[b] a chemical engineer at an oil refinery, and Lo Tsai-hsiu,[c] a schoolteacher.[3] They were a middle-class Taiwanese family that relocated often,[4] and were native speakers of Taiwanese Hokkien.[5] Each day, Jensen's mother randomly selected 10 words from the dictionary to teach her sons English.[6] When he was five years old, Huang's family moved to Thailand to support his father's refinery career and remained there for approximately four years.[2][7] He attended Ruamrudee International School while in Bangkok.[8]
+
+In the late 1960s, Hsing-tai traveled from Taiwan to New York City to train under an air conditioning company and, after returning home, resolved to send his sons to the United States.[9] When he was nine years old, Jensen's parents sent him to live in the U.S., even though he did not yet speak English fluently.[10] He and his older brother moved in 1973 to live with an uncle in Tacoma, Washington.[11] Both Huang's aunt and uncle were recent immigrants to Washington state; they accidentally enrolled him and his brother in the Oneida Baptist Institute, a religious reform academy in Oneida, Kentucky, for troubled youth,[11] mistakenly believing it to be a prestigious boarding school.[12] In order to afford the academy's tuition, Jensen's parents sold nearly all their possessions.[13]
+
+At the age of 10, Huang lived with his older brother in the boys' dormitory at Oneida Institute.[12] Because he was too young to attend classes there, Huang enrolled at Oneida Elementary School, a public school in town, arriving as "an undersized Asian immigrant with long hair and heavily accented English".[12] He was frequently bullied and beaten by classmates.[14] In Oneida, Huang cleaned toilets every day, learned to play table tennis,[d] joined a swimming team,[16] and appeared in Sports Illustrated at age 14.[17] He taught his roommate how to read in exchange for being taught how to bench press.[12][17] In 2002, Huang said he remembered the part of his life in Kentucky "more vividly than just about any other".[17]
+
+Two years after Huang arrived in Oneida, his parents moved to the United States and settled in Beaverton, Oregon, after which the brothers withdrew from school in Kentucky to live with them.[18] As a teenager, Huang attended Aloha High School in Aloha, Oregon,[19] where he excelled academically. He skipped two grades, graduated at age 16, and became a nationally ranked table-tennis player, in addition to being a member of its mathematics, computer, and science clubs.[12] In 1977, the school purchased an Apple II computer which Huang used to play Super Star Trek, a text-based video game, and to program in BASIC, creating his own version of Snake.[20]
+
+Huang's first job, at the age of 15, was working the graveyard shift[21] at a local Denny's restaurant as a dishwasher, busboy, and waiter from 1978 to 1983.[22][23][24] After high school, he enrolled at Oregon State University because of its engineering program and affordable in-state tuition.[25] He studied electrical engineering and graduated in 1984 with a bachelor's degree with highest honors.[26][27] Huang later recalled, "I was the youngest kid in school, in class" and the only student who "looked like a child".[28] While working as a microchip designer in Silicon Valley, he took graduate classes at Stanford University, where he earned a master's degree in electrical engineering in 1992.[12][29]
+
+AMD and LSI Logic
+A Sun GX version 1. Note the two large LSI Logic chips implementing the accelerator.
+
+After college, Huang worked as a microchip designer in Silicon Valley.[12] He was approached for positions at Texas Instruments, Advanced Micro Devices (AMD), and LSI Logic,[30] ultimately choosing the California-based AMD due to already being familiar with the company. From 1984 to 1985,[31] Huang designed AMD microprocessors while attending Stanford. However, when he heard of new chip design processes at LSI Logic, Huang left AMD to assume a role as a technical officer at LSI Logic, working under a startup company, Sun Microsystems, where he met engineers Chris Malachowsky and Curtis Priem.[32]
+
+LSI was in contract with Sun Microsystems and had introduced Huang to Malachowsky and Priem, who were working on a new graphics accelerator card. While the three produced the card's manufacturing process, the relationship between Malachowsky and Priem became strained as the two disputed the chip's design, leading to infighting; according to Malachowsky, they "broke every tool that LSI Logic had in their standard portfolio".[33]
+
+In 1989, Huang, Malachowsky, and Priem finalized the accelerator, which they called the "GX graphics engine".[34] GX was a widespread financial success; the sales of the graphics engine contributed to Sun Microsystems' revenue increasing from $262 million in 1987 to $656 million in 1990, and Huang was promoted to be the director of LSI's CoreWare, a division that manufactured chips for hardware vendors.[35] He stayed at LSI until 1993.[31]
+
+Nvidia
+Founding
+Huang co-founded Nvidia Corporation after meeting with Chris Malachowsky and Curtis Priem in a Denny's diner in East San Jose (pictured). As a teenager, Huang was an employee at a Denny's restaurant in Oregon.
+
+When business began to slow for Sun Microsystems after 1990, Huang, alongside Priem and Malachowsky, resigned to found a venture making graphics chips for PC games.[36] They initially named their new company "NVision" until Huang suggested that the company be named based on the Latin word invidia, as Priem wanted competitors to turn "green with envy".[12] They eventually dropped the "i" to honor the NV1 chip that they were then developing.[37] The three met frequently in 1992 at a Denny's roadside diner in East San Jose to formulate a business plan.[38] Huang chose for them to meet at Denny's due to his prior work experience at the restaurant chain and because it was "quieter than home and had cheap coffee".[12] The three founded the company during one meeting at a breakfast booth at the diner.[39][40]
+
+To formally incorporate the company, Huang found a lawyer, James Gaither of Cooley Godward, who used $200 of Huang's money to capitalize the company.[37] After that meeting, Huang went back to Priem and Malachowsky to ask each of them for $200 for their respective shares of the company, which meant that Nvidia's initial capital was $600.[41] On April 5, 1993, Huang personally signed Nvidia's original articles of incorporation into effect.[42]
+
+Although he had left LSI, Huang remained in good standing with the company and was able to secure funding for Nvidia from LSI's CEO, Wilfred Corrigan, who introduced Huang to venture capitalist Don Valentine.[43] Valentine, the leader of Sequoia Capital, chose to invest in Nvidia through Corrigan's support,[43] as did Sutter Hill Ventures. The funding enabled Nvidia to begin development efforts toward its first chip and to begin paying wages for its employees.[44] By the first day of operation, Huang was made Nvidia's president and CEO.[45] Even though Huang, at age 30, was younger than Priem and Malachowsky, both Priem and Malachowsky believed that he was prepared to be CEO.[12] According to Priem, "we basically deferred to Jensen on day one" and told Huang, "you're in charge of running the company—all the stuff Chris and I don't know how to do".[46][e]
+
+President and CEO (1993–present)
+Huang at Computex Taipei in 2016
+
+By 2024, Huang had been Nvidia's chief executive for over three decades, a tenure described by The Wall Street Journal as "almost unheard of in fast-moving Silicon Valley".[47] He owns 3.6% of Nvidia's stock, which went public in 1999.[48] He earned US$24.6 million as CEO in 2007, ranking him as the 61st highest paid U.S. CEO by Forbes.[48] According to Huang, the three co-founders in 1993 had "no idea how" to start a company,[40] "building Nvidia turned out to have been a million times harder" than they expected, and they probably would not have done it if they had realized up front "the pain and suffering [involved] ... the challenges [they were] going to endure, the embarrassment and the shame, and the list of all the things that [would] go wrong."[49]
+
+For its first graphics accelerator chips, Nvidia focused on rendering quadrilateral primitives (forward texture mapping) instead of the triangle primitives preferred by its competitors,[12] and barely survived long enough to successfully pivot to triangles only because Sega agreed to keep Nvidia alive with a $5 million investment.[50] By the time the RIVA 128 was released in August 1997 and saved the company, Nvidia was down to one month of payroll.[12] This resulted in the "unofficial company motto": "Our company is thirty days from going out of business."[12] Huang regularly began presentations to Nvidia staff with those words for many years.[12] However, Huang regards the "pain and suffering" of Nvidia's early years as essential to the company's success in later years, because it forced him to become a better leader.[51]
+
+Huang at the ACM/IEEE Supercomputing Conference in 2018
+
+Huang did not keep a fixed office. He roamed Nvidia's headquarters and settled temporarily in conference rooms as needed.[52] He has said he does not wear a watch, because he believes that "now is the most important time".[47] He preferred to maintain a relatively flat management structure, with around 60 direct reports as of November 2024,[53] based upon his view that people reporting directly to him "should be at the top of their game" and "require the least amount of pampering".[54]
+
+His management style has also been characterized as abusive and belittling by employees, with Huang making graphic threats and ridiculing subordinates in front of colleagues or clients.[55] In 2005, Nvidia terminated a vice president of human resources, Michael Winston, who objected to Huang's behavior. In response to the threat of legal action, Nvidia later settled with Winston for over a million dollars, though the company denied wrongdoing.[55]
+
+Historically, Huang and Nvidia were well-known only among the gamers and computer graphics experts who were the original intended markets for Nvidia's graphics processing unit (GPU) products. In 2017, a Fortune profile article suggested: "If you haven't heard of Nvidia, you can be forgiven."[52] During the AI boom, Huang's net worth rose rapidly along with the value of Nvidia's stock, from US$3 billion in 2019 to US$90 billion in May 2024.[56] During the same timeframe, Huang became more widely known. In March 2024, Mark Zuckerberg wrote on Instagram with a picture of himself and Huang wearing each other's signature jacket: "He's like Taylor Swift, but for tech".[57]
+
+Huang with Mark Zuckerberg and Elon Musk at an artificial intelligence luncheon hosted by U.S. president Donald Trump at the White House, September 29, 2026
+
+In June 2024, Nvidia's market capitalization reached US$3 trillion for the first time and Huang's net worth grew to US$100 billion.[58] By then, the news media was using the term "Jensanity" to refer to Huang's celebrity status in Taiwan,[58] and it was compared to the "Linsanity" phenomenon of 2012.[7] Huang was the center of attention at Computex 2024 in Taipei, even though he was not on the official speaking program.[58] Large crowds of fans and paparazzi followed Huang and his family members around every time they appeared in public during their 2024 visit to Taiwan.[58][7]
+
+In January 2025, Huang delivered the keynote address at the Consumer Electronics Show in Las Vegas.[59] During this keynote, Huang made a number of announcements such as a new gaming GPU series called the GeForce RTX 50 series for both PCs and laptops.[59] In October 2025, Nvidia became the first publicly traded company in the world to reach a market capitalization exceeding $5 trillion.[60]
+
+In 2026, Huang was appointed to the President's Council of Advisors on Science and Technology (PCAST) by President Donald Trump.[61]
+
+Affairs scandal
+Main article: Jensen Huang scandal
+
+In October 2026, The New York Times published a series of reports that the United States federal government believed Huang had a "close relationship" with an unrelated Chinese tech executive Alice Huang.[f][62] Alice worked at Megaspeed, a Singapore-based company that bought Nvidia's AI chips, and it was reported that U.S. intelligence sources believed she was recruited by China's Ministry of State Security as a spy.[63][64]
+
+Following these reports, on November 8, Jensen Huang admitted to marital infidelity in an internal memo to Nvidia employees.[65][66] Nvidia's board accepted Huang's resignation as president, CEO and a director on November 11.[67][68] On November 24, U.S. officials told congressional staff that there was no evidence the ministry had directed her to begin the affair, though they did not dispute that she had passed information to it after it began.[69]
+
+Nvidia announced on November 23, that its board had voted unanimously to reinstate Huang as president, chief executive and a director.[70] The board said that it was satisfied with his candor and ability to lead, that input from senior levels of the U.S. government had made it confident that his reinstatement posed no national security risk, and that its investigation would proceed to its conclusion.[71][72] On November 24, Huang returned and apologized to employees for violating the company's code of conduct.[73][74] U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government.[75]
+
+Personal life
+See also: Jensen Huang's jackets
+
+As of November 2026, Forbes estimates Huang's net worth to be US$143.4 billion, making him the 13th-wealthiest person in the world.[48]
+
+While at Oregon State University, Huang met his future wife, Lori Huang (née Mills), who was his engineering lab partner at the time.[12] They have two children.[g][h][52][77] The Huang family lived in ordinary middle-class starter homes in San Jose before Nvidia went public in 1999.[78] In 2003, they moved to a larger house in nearby Los Altos Hills and they acquired a second home in Wailea, Hawaii, the following year.[78] In 2017, a limited liability company reportedly linked to the Huangs acquired a mansion in San Francisco for $38 million.[78]
+
+Huang is a relative of Lisa Su, AMD's chair and CEO.[79] Huang's mother is the youngest sister of Su's maternal grandfather, making them first cousins, once removed.[80][81] Huang was unaware of their familial connection until Su became AMD's CEO.[82]
+
+A December 2024 investigation by The New York Times reported that Huang had set up an intentionally defective grantor trust and a grantor retained annuity trust. It was estimated that these trusts and his foundation would reduce his family's estate tax by US$8 billion.[83]
+
+Huang has dual Taiwanese and United States citizenship.[84] During his time at AMD in 1984, Huang, who grew up speaking Taiwanese Hokkien,[85] began learning Mandarin Chinese in order to communicate with Chinese photomask workers employed at the company. He has said that he learned the language phonetically through regular conversations with his co-workers.[20] He makes frequent visits back to Taiwan.[86]
+
+Huang and Taiwanese billionaire Charles Liang, co-founder of Supermicro, are longtime friends. Both companies were established in 1993 and have collaborated on products, with the latter utilizing Nvidia AI chips in its servers.[87] Huang is also a close friend of TSMC founder Morris Chang.[88]
+
+Huang got a tattoo of an abstract version of the Nvidia logo when the company's stock price hit US$100,[52] which he first publicly showed at the 2010 GPU Technology Conference.[89] The Times of India described the tattoo, along with the black leather jacket he frequently wears, as "his signature style",[90] while The New York Times considered Huang's jacket "poised to step neatly into that gap" of "a popularly identifiable face of A.I."[91] In 2026, a leather jacket worn by Huang was sold at an auction for US$960,000.[92]
+
+Philanthropy
+
+Jensen Huang and his wife, Lori Huang, established the Jen-Hsun & Lori Huang Foundation in 2007 and donated $330 million of Nvidia shares.[83] The foundation's assets, primarily Nvidia shares, have significantly appreciated, reaching a value exceeding US$12 billion as of late 2025, placing it among the largest private foundations in the United States.[93][94] Approximately two-thirds of its grants are allocated to donor-advised funds, including the GeForce Fund at Schwab Charitable.[95][96] In June 2025, the Huangs contributed an additional $60 million in Nvidia stock to the foundation.[97]
+
+Huang with U.S. president Donald Trump and Saudi crown prince Mohammed bin Salman at the U.S.-Saudi Investment Forum at the Kennedy Center in Washington, D.C., November 19, 2025
+
+On October 14, 2022, Jensen and Lori Huang donated $50 million toward a new $213 million research and education center at Oregon State University. The center will house one of the nation's most powerful supercomputers, built around Nvidia's DGX SuperPOD and OVX SuperPOD systems, giving faculty the computing power to tackle complex research problems. Waste heat from the system's cooling will be repurposed to heat over 500,000 square feet of building space on Oregon State's Corvallis campus.[98][99][100]
+
+In early 2025, the foundation matched a $22.5 million fundraising effort by the California College of the Arts, contributing an equivalent amount to complete a $45 million campaign to address the institution's financial deficits and enrollment challenges, marking one of the largest individual gifts in the college's history.[101][102][103] The foundation has also provided grants ranging from five to six figures to organizations including Monterey Bay Aquarium, the Law Foundation of Silicon Valley, the Tides Center, the B612 Foundation, AI4ALL (promoting diversity in artificial intelligence), and Mental Health Innovations (developing technology-based mental health solutions).[96] In accordance with Internal Revenue Service regulations for private foundations, the foundation disbursed $123 million in 2024 and was projected to distribute $369 million in 2025.
+
+In 2026, Huang donated $10 million to relief efforts for the 2026 Nepal–Tibet floods.[104]
+
+See also
+Huang's law – Computer science observation
+Notes
+ Chinese: 黃仁勳; pinyin: Huáng Rénxūn; Wade–Giles: Huang² Jên²-hsün¹; Tâi-lô: N̂g Jîn-hun
+ Chinese name: 黃興泰
+ Chinese name: 羅采秀
+ According to Forbes, Huang "placed third in junior doubles at the U.S. Table Tennis Open championship, at age 15" in 1978.[15]
+ In a 2011 interview at Stanford University, Huang recalled that Priem said, "Jensen, you're the CEO, right? Done".[46]
+ Chinese name: Huang Le; 黄乐
+ Chinese name: Huang Shengbin 黃勝斌[76]
+ Chinese name: Huang Minshan 黃敏珊[76]
+References
+ Witt 2025, p. 5; Kim 2024, p. 17.
+Jump up to:
+ Toh, Michelle; Chang, Wayne (November 4, 2023). "The Taiwanese American cousins going head-to-head in the global AI race". CNN Business. Archived from the original on March 25, 2026. Retrieved December 23, 2024.
+ Volle, Adam (December 2024). "Jensen Huang: Taiwan-born American entrepreneur". Encyclopædia Britannica. Archived from the original on January 28, 2025. Retrieved December 15, 2024.
+ Kim 2024, p. 17.
+ Witt 2025, p. 5.
+ Kim 2024, pp. 17–18.
+Jump up to:
+ Lin, Liza; Wang, Joyu; Jie, Yang (June 8, 2024). "Nvidia's Jensen Huang Finds Celebrity Status". The Wall Street Journal. Archived from the original on June 8, 2024. Retrieved June 8, 2024.
+ Mr. Jensen Huang ประธานกรรมการบริหารและผู้ก่อตั้งบริษัท NVIDIA เข้าพบนายกรัฐมนตรี. ไทยคู่ฟ้า ทําเนียบรัฐบาล. December 2, 2024. Archived from the original on December 26, 2024. Retrieved December 4, 2024 – via YouTube. (At 0:27.) This is a video released by the Government of Thailand of a conversation between Huang and Paetongtarn Shinawatra, the then Prime Minister of Thailand, in which Huang mentions that he was raised in Bangkok and attended the Ruamrudee school.
+ Gurdus, Lizzy (May 6, 2018). "Nvidia CEO: My mom taught me English a 'random 10 words at a time' before we emigrated from Taiwan". CNBC. Archived from the original on June 2, 2021. Retrieved December 24, 2024.
+ Bhaimiya, Sawdah (May 13, 2024). "Nvidia's CEO was labeled a 'demanding' boss by staff. But experts say you have to be cutthroat". Make It. CNBC. Archived from the original on January 21, 2026. Retrieved December 23, 2024.
+Jump up to:
+ Tan, Huileng; Varanasi, Lakshmi; Mohamed, Theron; Nolan, Beatrice; Yip, Jaures (November 6, 2024). "Jensen Huang is billions richer as Nvidia overtakes Apple to become world's most valuable company". Business Insider. Archived from the original on June 14, 2023. Retrieved December 23, 2024.
+Jump up to:
+ Witt, Stephen (November 27, 2023). "How Jensen Huang's Nvidia Is Powering the A.I. Revolution". The New Yorker. Archived from the original on July 11, 2026. Retrieved December 5, 2023.
+ Kim 2024, p. 18.
+ Kim 2024, pp. 18–19.
+ Tilley, Aaron (November 30, 2016). "The New Intel: How Nvidia Went From Powering Video Games To Revolutionizing Artificial Intelligence". Forbes. Archived from the original on March 14, 2023. Retrieved March 14, 2023.
+ Henn, Steve (February 20, 2012). "Tech Pioneer Channels Hard Lessons Into Silicon Valley Success". NPR. Archived from the original on June 2, 2021. Retrieved December 23, 2024.
+Jump up to:
+ "Meet Nvidia CEO Jen-Hsun Huang, the man who plans to make the CPU obsolete". Wired. July 2002. ISSN 1059-1028. Archived from the original on June 2, 2021. Retrieved December 23, 2024.
+ Kim 2024, p. 19.
+ Parvini, Sarah (June 21, 2024). "Nvidia's riding high on AI, and it's not by accident". The Oregonian. Archived from the original on February 8, 2026. Retrieved December 23, 2024.
+Jump up to:
+ Witt 2025, p. 28.
+ Hart, Robert. "Chip Stock Rally Continues Wednesday After AI Boom Catapults Nvidia To World's Most Valuable Company". Forbes. Archived from the original on August 26, 2024. Retrieved August 26, 2024.
+ Lake, Sydney (March 12, 2024). "How Nvidia's billionaire CEO went from Denny's dishwasher to leading a company with a $2 trillion market cap". Fortune. Archived from the original on February 12, 2025. Retrieved December 24, 2024.
+ Berger, Chloe (August 28, 2024). "Nvidia's billionaire boss: 'I used to clean bathrooms, and now I'm the CEO'". Fortune. Archived from the original on June 5, 2026. Retrieved December 23, 2024.
+ Anand, Nisha (August 28, 2024). "Nvidia CEO Jensen Huang's experience as 'dishwasher' goes viral on LinkedIn". Business Standard. Archived from the original on October 7, 2024. Retrieved December 24, 2024.
+ Kim 2024, p. 21.
+ "Jen-Hsun Huang: Engineering Hall of Fame – 2013 | College of Engineering". Oregon State University. October 3, 2022. Archived from the original on June 5, 2026. Retrieved December 23, 2024.
+ Witt 2025, p. 12.
+ Varanasi, Lakshmi; Lee, Lloyd (November 24, 2024). "Here's how Nvidia CEO Jensen Huang won over his wife". Business Insider. Archived from the original on June 5, 2026. Retrieved December 24, 2024.
+ "#61 Jen-Hsun Huang". Forbes. April 30, 2008. Archived from the original on May 9, 2008. Retrieved November 15, 2021.
+ "Who is Jensen Huang, the "Taylor Swift of Tech"?". Luxus Magazine. Archived from the original on March 1, 2026. Retrieved January 18, 2026.
+Jump up to:
+ Lee, Lloyd; Jackson, Sarah. "Meet Jensen Huang, Nvidia's founder and CEO". Business Insider. Archived from the original on October 17, 2026. Retrieved October 24, 2026.
+ Kim 2024, pp. 22–23.
+ Kim 2024, pp. 33–34.
+ Kim 2024, p. 34.
+ Kim 2024, pp. 36–37.
+ Kim 2024, pp. 39–43.
+Jump up to:
+ Kim, Tae (2024). The Nvidia Way: Jensen Huang and the Making of a Tech Giant. W. W. Norton & Company. ISBN 978-1-324-08672-7.
+ Kim 2024, p. 41.
+ Jackson, Ashton (November 5, 2024). "Nvidia briefly overtakes Apple as world's most valuable company—it began in a breakfast booth at Denny's". CNBC. Archived from the original on December 25, 2024. Retrieved December 25, 2024.
+Jump up to:
+ Whitaker, Bill (April 28, 2024). "Meet Nvidia CEO Jensen Huang, the man behind the $2 trillion company powering today's artificial intelligence". 60 Minutes. CBS News. Archived from the original on June 19, 2024. Retrieved June 19, 2024.
+ Kim 2024, p. 43.
+ Huang, Jen-Hsun (April 5, 1993). "Articles of Incorporation of NVidia Corporation". bizfile online. California Secretary of State. Archived from the original on December 25, 2024. Retrieved October 11, 2024.
+Jump up to:
+ Witt 2025, p. 31.
+ Kim 2024, pp. 47–52, 54.
+ Kim 2024, pp. 54–55.
+Jump up to:
+ Kim 2024, p. 55.
+Jump up to:
+ Fitch, Asa (February 26, 2024). "Nvidia's Stunning Ascent Has Also Made It a Giant Target". The Wall Street Journal. Archived from the original on February 27, 2024. Retrieved February 27, 2024.
+Jump up to:
+ "Jensen Huang: CEO & President, NVIDIA". Forbes. November 23, 2026. Archived from the original on October 4, 2025. Retrieved June 28, 2025.
+ Taylor, Chloe (October 23, 2023). "Nvidia cofounder Jensen Huang says 'nobody in their right mind' would start a company, and he'd opt out if he could go back in time". Fortune. Retrieved June 19, 2024.
+ Cohen, Ben (May 18, 2024). "The 84-Year-Old Man Who Saved Nvidia". The Wall Street Journal. Archived from the original on May 20, 2024.
+ Huddleston Jr., Tom (March 15, 2024). "Success requires 'ample doses of pain,' billionaire Nvidia CEO tells Stanford students: 'I hope suffering happens to you'". CNBC Make It. Archived from the original on June 20, 2024. Retrieved June 19, 2024.
+Jump up to:
+ Nusca, Andrew (November 16, 2017). "This Man Is Leading an AI Revolution in Silicon Valley—And He's Just Getting Started". Fortune. Archived from the original on November 16, 2017. Retrieved November 14, 2021.
+ Kahn, Jeremy (November 12, 2024). "60 direct reports, but no 1-on-1 meetings: How an unconventional leadership style helped Jensen Huang of Nvidia become one of the most powerful people in business". Fortune. Archived from the original on November 14, 2024. Retrieved November 16, 2024.
+ Leswing, Kit (November 29, 2023). "Nvidia CEO: Senior executives don't need pampering, career guidance". CNBC. Archived from the original on June 20, 2024. Retrieved June 19, 2024.
+Jump up to:
+ Steel, Emily; Huang, Kalley; Mac, Ryan; Mickle, Tripp (November 20, 2026). "How Jensen Huang Made Humiliation Routine at Nvidia". The New York Times. ISSN 0362-4331. Retrieved November 20, 2026.
+ Leswing, Kif (May 24, 2024). "Nvidia CEO Jensen Huang's net worth swells from $3 billion to $90 billion in five years". CNBC. Archived from the original on May 30, 2024. Retrieved May 30, 2024.
+ Tan, Kwan Wei Kevin (March 27, 2024). "Mark Zuckerberg says Nvidia CEO Jensen Huang is basically the Taylor Swift of tech". Business Insider. Archived from the original on June 15, 2024. Retrieved June 15, 2024.
+Jump up to:
+ Savov, Vlad; Lee, Jane Lanhee; Mochizuki, Takashi (June 6, 2024). "Nvidia's Rise to $3 Trillion Fuels 'Jensanity' in Tech World". Bloomberg News. Retrieved June 6, 2024.
+Jump up to:
+ Leswing, Kif (January 7, 2025). "Nvidia releases gaming chips for PCs, tapping AI features from data center GPUs". CNBC. Archived from the original on January 7, 2025. Retrieved January 7, 2025.
+ Nishant, Niket; Singh, Rashika (October 29, 2025). "Nvidia hits $5 trillion valuation as AI boom powers meteoric rise". Reuters. Archived from the original on November 30, 2025. Retrieved October 31, 2025.
+ "President Trump Announces Appointments to President's Council of Advisors on Science and Technology". The White House. March 25, 2026. Archived from the original on March 26, 2026. Retrieved March 26, 2026.
+ Mickle, Tripp; Haberman, Maggie; Swan, Jonathan; Barnes, Julian E.; Swanson, Ana (November 8, 2026). "Nvidia Opens Investigation Into Jensen Huang's Relationship With Chinese Spy". The New York Times. Archived from the original on November 9, 2026. Retrieved November 9, 2026. Mr. Huang and Ms. Huang are not related.
+ Barnes, Julian E.; Mickle, Tripp; Mozur, Paul; Haberman, Maggie (November 6, 2026). "China's Top Spy Agency Recruited Woman Who Targeted Jensen Huang". The New York Times. ISSN 0362-4331. Archived from the original on November 9, 2026. Retrieved November 10, 2026.
+ Sevastopulo, Demetri (November 7, 2026). "US believes Nvidia's Huang had romantic relationship with alleged Chinese spy". Financial Times. Archived from the original on November 7, 2026. Retrieved November 7, 2026.
+ Kopack, Steve (November 8, 2026). "Nvidia opens investigation after reports CEO Jensen Huang was targeted by Chinese intelligence". NBC News. Archived from the original on November 8, 2026. Retrieved November 8, 2026.
+ Williams, Nathan; Kleinman, Zoe (November 8, 2026). "Nvidia launches investigation into CEO's affair with suspected Chinese spy". BBC News. Archived from the original on November 8, 2026. Retrieved November 8, 2026.
+ "Form 8-K: NVIDIA Corporation (date of report: November 11, 2026)". U.S. Securities and Exchange Commission. November 12, 2026. Archived from the original on November 15, 2026. Retrieved November 15, 2026.
+ "Nvidia Board Discusses Jensen Huang's Future After Reports of Another Affair". Bloomberg. November 12, 2026. Retrieved November 12, 2026.
+ Barnes, Julian E.; Haberman, Maggie; Swan, Jonathan (November 24, 2026). "Officials Brief Congressional Staff on Intelligence Surrounding Nvidia Affair". The New York Times. ISSN 0362-4331. Retrieved November 25, 2026.
+ Lee, Dulcie; Amos, Owen (November 23, 2026). "Jensen Huang reinstated as Nvidia CEO, board says". BBC News. Retrieved November 23, 2026.
+ "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director". NVIDIA Newsroom. Retrieved November 23, 2026.
+ Whelan, Robbie (November 23, 2026). "Nvidia Board Reinstates Jensen Huang as CEO". The Wall Street Journal. ISSN 0099-9660. Retrieved November 23, 2026.
+ Mickle, Tripp; Huang, Kalley (November 24, 2026). "Jensen Huang Apologizes to Nvidia Employees and Says He Is in Therapy". The New York Times. ISSN 0362-4331. Retrieved November 24, 2026.
+ King, Ian; Ludlow, Edward; Griffin, Riley (November 24, 2026). "Huang Apologizes to Nvidia Staff, Says He's in Daily Therapy". Bloomberg News. Retrieved November 24, 2026.
+ Folk, Zachary. "U.S. Has No Evidence Alice Huang Was Directed By China to Pursue Affair With Jensen Huang". Forbes. Retrieved November 27, 2026.
+Jump up to:
+ 廖綉玉 (May 28, 2026). 黃仁勳口中的「台灣典型父母」是什麼？他解釋，批評助員工進步 [What does Jensen Huang mean by "typical Taiwanese parents"? He explains that criticism helps employees improve.]. Global Views Monthly [zh] (in Chinese (Taiwan)). Retrieved November 13, 2026.
+ "Bittersweet concoction". Taipei Times. September 26, 2015. Archived from the original on September 3, 2026. Retrieved September 3, 2026.
+Jump up to:
+ Solomont, E. B. (March 4, 2024). "Jensen Huang's Homes: How the Nvidia CEO Grew His Property Portfolio". The Wall Street Journal. Archived from the original on January 10, 2026. Retrieved March 6, 2024.
+ "Masters of Leadership: Dr. Lisa Su". cta.tech. Archived from the original on August 1, 2023. Retrieved February 24, 2023.
+ 台南四百最大榮光 黃仁勳蘇姿丰各寫傳奇 | 中華日報|中華新聞雲 [The Luo family's daughters' ability to study has deep roots in the Southern Women's School.]. China Daily News. June 1, 2023. Archived from the original on June 16, 2023. Retrieved June 16, 2023.
+ 羅家女會念書 與南女淵源深 | 中華日報|中華新聞雲 [Tainan's 400 Most Glorious Figures: Huang Renxun and Su Zifeng Each Write Their Own Legends]. China Daily News. June 1, 2023. Archived from the original on July 5, 2023. Retrieved June 16, 2023.
+ Witt 2025, p. 157.
+Jump up to:
+ Story, Louise; Goldstein, Matthew; Levy, Ariel (December 5, 2024). "How One of the World's Richest Men Is Avoiding $8 Billion in Taxes". The New York Times. Archived from the original on November 10, 2025. Retrieved August 10, 2026.
+ Deokho, Byun (June 7, 2024). "With U.S. semiconductor company Nvidia leading the AI craze, CEO Jensen Huang's popularity is soarin.. – MK". Maeil Business Newspaper. Archived from the original on December 22, 2024. Retrieved December 22, 2024.
+ Blanchard, Ben; Cherney, Max A. (June 5, 2024). "Like a pop star, Nvidia's CEO Huang stirs up 'Jensanity' in Taiwan". Reuters. Retrieved December 15, 2024.
+ "Nvidia's rock-star CEO leads US chip bosses to Taiwan's AI expo". South China Morning Post. May 31, 2024. Archived from the original on December 12, 2024. Retrieved December 23, 2024.
+ "Super Micro's shares up 3454% in the past 5 years". Archived from the original on September 3, 2026. Retrieved September 3, 2026.
+ Toole, John (October 17, 2007). "An Evening with Morris Chang in conversation with Jen-Hsun Huang" (PDF). Computer History Museum. pp. 1–14. Archived (PDF) from the original on December 24, 2024. Retrieved December 23, 2024.
+ Lai, Richard (September 25, 2010). "Caption Contest: NVIDIA CEO flaunts tattoo on stage, still serving cans of whoop-ass". Engadget. Archived from the original on October 18, 2026. Retrieved September 18, 2026.
+ "Why Nvidia CEO doesn't want another tattoo with the company's logo". The Times of India. November 6, 2023. ISSN 0971-8257. Archived from the original on October 17, 2026. Retrieved September 18, 2026.
+ Friedman, Vanessa (June 14, 2023). "Is This a Trillion-Dollar Look?". The New York Times. ISSN 0362-4331. Archived from the original on September 15, 2025. Retrieved November 10, 2026.
+ Leswing, Kif (July 17, 2026). "Leather jacket worn by Nvidia CEO goes for just under $1 million at Sotheby's auction". CNBC. Archived from the original on October 29, 2026. Retrieved November 8, 2026.
+ Weiss, Miles (June 27, 2024). "Nvidia CEO Huang has billions at foundation where he logs 1-hour weeks". Bloomberg Law. Retrieved November 13, 2026.
+ Stoller, Kristen (July 14, 2025). "Jensen Huang's Family Foundation Could Be Worth Over $10B as Nvidia Stock Soars". The New York Observer. Archived from the original on October 17, 2026. Retrieved October 17, 2026.
+ Weiss, Miles (June 27, 2024). "NVIDIA CEO's $8 billion foundation awards two-thirds of giving to DAFs". Philanthropy News Digest. Archived from the original on February 3, 2026. Retrieved October 17, 2026.
+Jump up to:
+ Stoller, Kristen (June 26, 2024). "Where Does Nvidia CEO Jensen Huang Give Away His Billions?". The New York Observer. Archived from the original on October 18, 2026. Retrieved October 17, 2026.
+ Cuccinello, Hayley (June 12, 2025). "Jensen Huang's charitable foundation balloons on Nvidia stock gains". CNBC. Archived from the original on February 5, 2026. Retrieved March 12, 2026.
+ "$50 Million Gift by NVIDIA Founder and Spouse Helps Launch Oregon State University Research Center". Oregon State University Newsroom. October 14, 2022. Archived from the original on September 25, 2026. Retrieved September 25, 2026.
+ "The Jen-Hsun Huang and Lori Mills Huang Collaborative Innovation Complex was made possible by two $50 million gifts, from the Huangs and the Wayne and Gladys Valley Foundation". OSU Foundation. April 12, 2024. Archived from the original on September 25, 2026. Retrieved September 25, 2026.
+ Gusinow, Sander (October 15, 2022). "Oregon State University Announces $200M Semiconductor Research Center". Oregon Business. Retrieved September 29, 2026.
+ Howse, Jane (March 11, 2025). "Nvidia Chief Commits More Than $22 Million to Save Ailing California Art School". Artnet News. Archived from the original on October 17, 2026. Retrieved October 17, 2026.
+ Guilfoil, Jack (March 11, 2025). "Nvidia CEO Jensen Huang gives $22.5 million to save cash-starved arts college". Crain's New York Business. Archived from the original on July 31, 2026. Retrieved October 17, 2026.
+ Meltzer, Julian (February 20, 2025). "Jensen Huang's donation saves California College of the Arts". The San Francisco Standard. Archived from the original on July 31, 2026. Retrieved October 17, 2026.
+ "NVIDIA CEO donates $10 million as Nepal faces $5 billion in rebuilding costs, finance minister says". CNN. September 3, 2026. Retrieved September 3, 2026.
+Sources
+Witt, Stephen (2025). The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip. Penguin Publishing Group. ISBN 978-0-593-83269-1.
+External links
+Wikimedia Commons has media related to Jen-Hsun Huang.
+Wikiquote has quotations related to Jensen Huang.
+Nvidia corporate biography
+Appearances on C-SPAN
+Jen-Hsun Huang (2015). "GPU Technology Conference 2015 – Leaps in Visual Computing". Retrieved March 26, 2015.
+"An Interview with Jen Hsun Huang". Wired, July 2002. Volume 10, number 7.
+After Words interview with Stephen Witt on The Thinking Machine: Jensen Huang, Nvidia, and the World's Most Coveted Microchip. April 25, 2025. C-SPAN.
+show
+vte
+Nvidia
+
+
+show
+vte
+Time Persons of the Year
+
+
+show
+Authority control databases 
+
+
+Categories: 1963 births20th-century American businesspeople20th-century American designers20th-century American engineers21st-century American businesspeople21st-century American engineers21st-century American philanthropistsAloha High School alumniAMD peopleAmerican billionairesAmerican businesspeople in the computer industryAmerican chief executives in technologyAmerican chief executives of materials companiesAmerican corporate directorsAmerican electrical engineersAmerican industrial designersAmerican technology company foundersArtificial intelligence industry in the United StatesArtificial intelligence peopleBusinesspeople from OregonBusinesspeople from TainanBusinesspeople from TaipeiBusinesspeople in the electronics industryComputer graphics pioneersComputer hardware engineersCorporate directors in technologyElectrical engineersEngineers from OregonJensen HuangLiving peopleMembers of the Committee of 100Nvidia peopleOneida Baptist Institute alumniOregon State University alumniPeople from Aloha, OregonPhilanthropists from OregonRestaurant staffStanford University alumniTaiwanese billionairesTaiwanese emigrants to the United StatesTaiwanese expatriates in ThailandTime Person of the YearVinFuture Prize
+This page was last edited on 2 December 2026, at 04:26 (UTC). Page was rendered with Parsoid.
+Text is available under the Creative Commons Attribution-ShareAlike 4.0 License; additional terms may apply. By using this site, you agree to the Terms of Use and Privacy Policy. Wikipedia® is a registered trademark of the Wikimedia Foundation, Inc., a non-profit organization.
+Privacy policy
+About Wikipedia
+Disclaimers
+Contact Wikipedia
+Legal & safety contacts
+Code of Conduct
+Developers
+Statistics
+Cookie statement
+Mobile view
+
+[링크]
+https://en.wikipedia.org/wiki/Jensen_Huang#bodyContent Jump to content
+https://en.wikipedia.org/wiki/Main_Page 
+https://en.wikipedia.org/wiki/Wikipedia:Contents 
+https://en.wikipedia.org/wiki/Portal:Current_events 
+https://en.wikipedia.org/wiki/Special:Random 
+https://en.wikipedia.org/wiki/Wikipedia:About 
+https://en.wikipedia.org/wiki/Wikipedia:Contact_us 
+https://en.wikipedia.org/wiki/Help:Contents 
+https://en.wikipedia.org/wiki/Help:Introduction 
+https://en.wikipedia.org/wiki/Wikipedia:Community_portal 
+https://en.wikipedia.org/wiki/Special:RecentChanges 
+https://en.wikipedia.org/wiki/Wikipedia:File_upload_wizard 
+https://en.wikipedia.org/wiki/Special:SpecialPages 
+https://en.wikipedia.org/wiki/Main_Page 
+https://en.wikipedia.org/wiki/Special:Search Search
+https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en Donate
+https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Jensen+Huang Create account
+https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Jensen+Huang Log in
+https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en   Donate
+https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Jensen+Huang   Create account
+https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Jensen+Huang   Log in
+https://en.wikipedia.org/wiki/Jensen_Huang# 
+https://en.wikipedia.org/wiki/Jensen_Huang#Early_life_and_education 
+https://en.wikipedia.org/wiki/Jensen_Huang#AMD_and_LSI_Logic 
+https://en.wikipedia.org/wiki/Jensen_Huang#Nvidia 
+https://en.wikipedia.org/wiki/Jensen_Huang#Founding 
+https://en.wikipedia.org/wiki/Jensen_Huang#President_and_CEO_(1993%E2%80%93present) 
+https://en.wikipedia.org/wiki/Jensen_Huang#Affairs_scandal 
+https://en.wikipedia.org/wiki/Jensen_Huang#Personal_life 
+https://en.wikipedia.org/wiki/Jensen_Huang#Philanthropy 
+https://en.wikipedia.org/wiki/Jensen_Huang#See_also 
+https://en.wikipedia.org/wiki/Jensen_Huang#Notes 
+https://en.wikipedia.org/wiki/Jensen_Huang#References 
+https://en.wikipedia.org/wiki/Jensen_Huang#Sources 
+https://en.wikipedia.org/wiki/Jensen_Huang#External_links 
+https://af.wikipedia.org/wiki/Jensen_Huang Afrikaans
+https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D8%B3%D9%86_%D9%87%D9%88%D8%A7%D9%86%D8%BA العربية
+https://arz.wikipedia.org/wiki/%D8%AC%D9%8A%D9%86_%D8%B3%D9%88%D9%86_%D9%87%D9%88%D8%A7%D9%86%D8%AC مصرى
+https://ast.wikipedia.org/wiki/Jensen_Huang Asturianu
+https://bg.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BD%D1%81%D1%8A%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Български
+https://bn.wikipedia.org/wiki/%E0%A6%9C%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%A8_%E0%A6%B9%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%82 বাংলা
+https://br.wikipedia.org/wiki/Jensen_Huang Brezhoneg
+https://bs.wikipedia.org/wiki/Jensen_Huang Bosanski
+https://ca.wikipedia.org/wiki/Jensen_Huang Català
+https://ckb.wikipedia.org/wiki/%D8%AC%DB%8E%D9%86_%D8%B3%D9%88%D9%88%D9%86_%DA%BE%D9%88%D8%A7%D9%86%DA%AF کوردی
+https://cs.wikipedia.org/wiki/Jensen_Huang Čeština
+https://da.wikipedia.org/wiki/Jensen_Huang Dansk
+https://de.wikipedia.org/wiki/Jensen_Huang Deutsch
+https://el.wikipedia.org/wiki/%CE%A4%CE%B6%CE%AD%CE%BD%CF%83%CE%B5%CE%BD_%CE%A7%CE%BF%CF%85%CE%AC%CE%BD%CE%B3%CE%BA Ελληνικά
+https://eo.wikipedia.org/wiki/Jensen_Huang Esperanto
+https://es.wikipedia.org/wiki/Jensen_Huang Español
+https://et.wikipedia.org/wiki/Jen-Hsun_Huang Eesti
+https://fa.wikipedia.org/wiki/%D8%AC%D9%86%D8%B3%D9%86_%D9%87%D9%88%D8%A7%D9%86%DA%AF فارسی
+https://fi.wikipedia.org/wiki/Jensen_Huang Suomi
+https://fr.wikipedia.org/wiki/Jensen_Huang Français
+https://gl.wikipedia.org/wiki/Jensen_Huang Galego
+https://he.wikipedia.org/wiki/%D7%92%27%D7%A0%D7%A1%D7%9F_%D7%94%D7%95%D7%90%D7%A0%D7%92 עברית
+https://hi.wikipedia.org/wiki/%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A5%8D%E0%A4%B8%E0%A5%87%E0%A4%A8_%E0%A4%B9%E0%A5%81%E0%A4%86%E0%A4%82%E0%A4%97 हिन्दी
+https://hr.wikipedia.org/wiki/Jensen_Huang Hrvatski
+https://hu.wikipedia.org/wiki/Huang_Zsen-hsz%C3%BCn Magyar
+https://hy.wikipedia.org/wiki/%D5%8B%D5%A5%D5%B6%D5%BD%D5%A5%D5%B6_%D5%80%D5%B8%D6%82%D5%A1%D5%B6%D5%A3 Հայերեն
+https://id.wikipedia.org/wiki/Jensen_Huang Bahasa Indonesia
+https://it.wikipedia.org/wiki/Jen-Hsun_Huang Italiano
+https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%83%B3%E3%82%B9%E3%83%B3%E3%83%BB%E3%83%95%E3%82%A2%E3%83%B3 日本語
+https://ka.wikipedia.org/wiki/%E1%83%AF%E1%83%94%E1%83%9C%E1%83%A1%E1%83%94%E1%83%9C_%E1%83%B0%E1%83%A3%E1%83%90%E1%83%9C%E1%83%92%E1%83%98 ქართული
+https://kk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Қазақша
+https://ko.wikipedia.org/wiki/%EC%A0%A0%EC%8A%A8_%ED%99%A9 한국어
+https://ks.wikipedia.org/wiki/%D8%AC%DB%8C%D9%86%D8%B3%D9%86_%DB%81%D9%8F%D9%88%D8%A7%D9%86%D9%9B%DA%AF کٲشُر
+https://lo.wikipedia.org/wiki/%E0%BB%80%E0%BA%88%E0%BA%99%E0%BB%80%E0%BA%8A%E0%BA%99_%E0%BA%AB%E0%BA%A7%E0%BA%B2%E0%BA%87 ລາວ
+https://mad.wikipedia.org/wiki/Jensen_Huang Madhurâ
+https://mg.wikipedia.org/wiki/Jen-Hsun_Huang Malagasy
+https://min.wikipedia.org/wiki/Jensen_Huang Minangkabau
+https://mk.wikipedia.org/wiki/%D0%8F%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Македонски
+https://mn.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Монгол
+https://ms.wikipedia.org/wiki/Jensen_Huang Bahasa Melayu
+https://nl.wikipedia.org/wiki/Jensen_Huang Nederlands
+https://no.wikipedia.org/wiki/Jensen_Huang Norsk bokmål
+https://pam.wikipedia.org/wiki/Jensen_Huang Kapampangan
+https://pl.wikipedia.org/wiki/Jen-Hsun_Huang Polski
+https://pt.wikipedia.org/wiki/Jensen_Huang Português
+https://qu.wikipedia.org/wiki/Jensen_Huang Runa Simi
+https://ro.wikipedia.org/wiki/Jensen_Huang Română
+https://ru.wikipedia.org/wiki/%D0%A5%D1%83%D0%B0%D0%BD%D0%B3,_%D0%94%D0%B6%D0%B5%D0%BD%D1%81%D0%B5%D0%BD Русский
+https://simple.wikipedia.org/wiki/Jensen_Huang Simple English
+https://sk.wikipedia.org/wiki/Jensen_Huang Slovenčina
+https://sl.wikipedia.org/wiki/Jen-Hsun_Huang Slovenščina
+https://sr.wikipedia.org/wiki/%D0%8F%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Српски / srpski
+https://sv.wikipedia.org/wiki/Jensen_Huang Svenska
+https://sw.wikipedia.org/wiki/Jensen_Huang Kiswahili
+https://te.wikipedia.org/wiki/%E0%B0%9C%E0%B1%86%E0%B0%A8%E0%B1%8D%E0%B0%B8%E0%B0%A8%E0%B1%8D_%E0%B0%B9%E0%B1%81%E0%B0%B5%E0%B0%BE%E0%B0%82%E0%B0%97%E0%B1%8D తెలుగు
+https://tg.wikipedia.org/wiki/%D2%B6%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D2%B2%D1%83%D0%B0%D0%BD%D0%B3 Тоҷикӣ
+https://th.wikipedia.org/wiki/%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%99_%E0%B8%AB%E0%B8%BA%E0%B8%A7%E0%B8%B2%E0%B8%87 ไทย
+https://tr.wikipedia.org/wiki/Jensen_Huang Türkçe
+https://uk.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BD%D1%81%D0%B5%D0%BD_%D0%A5%D1%83%D0%B0%D0%BD%D0%B3 Українська
+https://ur.wikipedia.org/wiki/%D8%AC%DB%8C%D9%86%D8%B3%D9%86_%DB%81%D9%88%D8%A7%D9%86%DA%AF اردو
+https://uz.wikipedia.org/wiki/Jensen_Huang Oʻzbekcha / ўзбекча
+https://vi.wikipedia.org/wiki/Jensen_Huang Tiếng Việt
+https://wuu.wikipedia.org/wiki/%E9%BB%83%E4%BB%81%E5%8B%B3 吴语
+https://zh-min-nan.wikipedia.org/wiki/N%CC%82g_J%C3%AEn-hun 閩南語 / Bân-lâm-gí
+https://zh-yue.wikipedia.org/wiki/%E9%BB%83%E4%BB%81%E5%8B%B3 粵語
+https://zh.wikipedia.org/wiki/%E9%BB%83%E4%BB%81%E5%8B%B3 中文
+https://www.wikidata.org/wiki/Special:EntityPage/Q305177#sitelinks-wikipedia Edit links
+https://en.wikipedia.org/wiki/Jensen_Huang Article
+https://en.wikipedia.org/wiki/Talk:Jensen_Huang Talk
+https://en.wikipedia.org/wiki/Jensen_Huang Read
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=edit View source
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=history View history
+https://en.wikipedia.org/wiki/Jensen_Huang# Save
+https://en.wikipedia.org/wiki/Jensen_Huang   Read
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=edit   View source
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=history   View history
+https://en.wikipedia.org/wiki/Jensen_Huang#   Save
+https://en.wikipedia.org/wiki/Special:WhatLinksHere/Jensen_Huang 
+https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Jensen_Huang 
+https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard Upload file
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldid=1389168666 
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=info 
+https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Jensen_Huang&id=1389168666&wpFormIdentifier=titleform 
+https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJensen_Huang 
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&useparsoid=0 
+https://en.wikipedia.org/wiki/Jensen_Huang# 
+https://www.wikidata.org/wiki/Special:EntityPage/Q305177#sitelinks-wikipedia 
+https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Jensen_Huang&action=show-download-screen 
+javascript:print(); 
+https://commons.wikimedia.org/wiki/Category:Jen-Hsun_Huang 
+https://en.wikiquote.org/wiki/Jensen_Huang 
+https://www.wikidata.org/wiki/Special:EntityPage/Q305177 
+https://en.wikipedia.org/wiki/Wikipedia:Protection_policy#semi 
+https://en.wikipedia.org/wiki/Personal_name personal name
+https://en.wikipedia.org/wiki/Personal_name#Western_name_order_(family_name_last) Western name order
+https://en.wikipedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg 
+https://en.wikipedia.org/wiki/Taipei Taipei
+https://en.wikipedia.org/wiki/Oregon_State_University Oregon State University
+https://en.wikipedia.org/wiki/Bachelor_of_Engineering BS
+https://en.wikipedia.org/wiki/Stanford_University Stanford University
+https://en.wikipedia.org/wiki/Master_of_Science MS
+https://en.wikipedia.org/wiki/Nvidia Nvidia
+https://en.wikipedia.org/wiki/Lisa_Su Lisa Su
+https://en.wikipedia.org/wiki/IEEE_Founders_Medal IEEE Founders Medal
+https://en.wikipedia.org/wiki/VinFuture_Prize VinFuture Prize
+https://en.wikipedia.org/wiki/Edison_Awards Edison Award
+https://en.wikipedia.org/wiki/Primetime_Engineering_Emmy_Awards Primetime Engineering Award
+https://en.wikipedia.org/wiki/Queen_Elizabeth_Prize_for_Engineering Queen Elizabeth Prize for Engineering
+https://en.wikipedia.org/wiki/IEEE_Medal_of_Honor IEEE Medal of Honor
+https://en.wikipedia.org/wiki/National_Medal_of_Science National Medal of Science
+https://en.wikipedia.org/wiki/Traditional_Chinese_characters Traditional Chinese
+https://en.wikipedia.org/wiki/Simplified_Chinese_characters Simplified Chinese
+https://en.wikipedia.org/wiki/Standard_Chinese 
+https://en.wikipedia.org/wiki/Hanyu_Pinyin 
+https://en.wikipedia.org/wiki/Bopomofo 
+https://en.wikipedia.org/wiki/Wade%E2%80%93Giles 
+https://en.wikipedia.org/wiki/Help:IPA/Mandarin 
+https://en.wikipedia.org/wiki/Help:IPA/Mandarin 
+https://en.wikipedia.org/wiki/Cantonese 
+https://en.wikipedia.org/wiki/Jyutping 
+https://en.wikipedia.org/wiki/Southern_Min 
+https://en.wikipedia.org/wiki/Hokkien 
+https://en.wikipedia.org/wiki/Pe%CC%8Dh-%C5%8De-j%C4%AB 
+https://en.wikipedia.org/wiki/Taiwanese_Romanization_System 
+https://en.wikipedia.org/wiki/File:Jensen_Huang_signature.svg 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-1 [a]
+https://en.wikipedia.org/wiki/Chief_executive_officer chief executive officer
+https://en.wikipedia.org/wiki/Nvidia Nvidia
+https://en.wikipedia.org/wiki/List_of_public_corporations_by_market_capitalization most valuable companies
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=edit [update]
+https://en.wikipedia.org/wiki/Forbes Forbes
+https://en.wikipedia.org/wiki/The_World's_Billionaires 8th-wealthiest person
+https://en.wikipedia.org/wiki/Taipei Taipei
+https://en.wikipedia.org/wiki/Stanford_University Stanford University
+https://en.wikipedia.org/wiki/Chris_Malachowsky Chris Malachowsky
+https://en.wikipedia.org/wiki/Curtis_Priem Curtis Priem
+https://en.wikipedia.org/wiki/Denny's Denny's
+https://en.wikipedia.org/wiki/San_Jose,_California San Jose, California
+https://en.wikipedia.org/wiki/Graphics_processing_unit graphics processing unit
+https://en.wikipedia.org/wiki/High-performance_computing high-performance computing
+https://en.wikipedia.org/wiki/Artificial_intelligence artificial intelligence
+https://en.wikipedia.org/wiki/AI_boom AI boom
+https://en.wikipedia.org/wiki/Market_capitalization market capitalization
+https://en.wikipedia.org/wiki/Jensen_Huang_scandal reports of extramarital affairs
+https://en.wikipedia.org/wiki/Time_(magazine) Time
+https://en.wikipedia.org/wiki/Time_100 its list of the most influential people
+https://en.wikipedia.org/wiki/Time_Person_of_the_Year Person of the Year
+https://en.wikipedia.org/wiki/Queen_Elizabeth_Prize_for_Engineering Queen Elizabeth Prize for Engineering
+https://en.wikipedia.org/wiki/IEEE_Medal_of_Honor IEEE Medal of Honor
+https://en.wikipedia.org/wiki/National_Medal_of_Science National Medal of Science
+https://en.wikipedia.org/wiki/Machine_learning machine learning
+https://en.wikipedia.org/wiki/Computational_science computational science
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-2 [1]
+https://en.wikipedia.org/wiki/Tainan Tainan
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Toh-2023-3 [2]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-4 [b]
+https://en.wikipedia.org/wiki/Chemical_engineer chemical engineer
+https://en.wikipedia.org/wiki/Oil_refinery oil refinery
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-5 [c]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-6 [3]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202417-7 [4]
+https://en.wikipedia.org/wiki/Taiwanese_Hokkien Taiwanese Hokkien
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt20255-8 [5]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202417%E2%80%9318-9 [6]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Toh-2023-3 [2]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Lin-10 [7]
+https://en.wikipedia.org/wiki/Ruamrudee_International_School Ruamrudee International School
+https://en.wikipedia.org/wiki/Bangkok Bangkok
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-11 [8]
+https://en.wikipedia.org/wiki/Air_conditioning air conditioning
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-12 [9]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-13 [10]
+https://en.wikipedia.org/wiki/Tacoma,_Washington Tacoma, Washington
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Tan-2024-14 [11]
+https://en.wikipedia.org/wiki/Washington_(state) Washington state
+https://en.wikipedia.org/wiki/Oneida_Baptist_Institute Oneida Baptist Institute
+https://en.wikipedia.org/wiki/Oneida,_Kentucky Oneida, Kentucky
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Tan-2024-14 [11]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202418-16 [13]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202418%E2%80%9319-17 [14]
+https://en.wikipedia.org/wiki/Table_tennis table tennis
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-19 [d]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-20 [16]
+https://en.wikipedia.org/wiki/Sports_Illustrated Sports Illustrated
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Wired-2002-21 [17]
+https://en.wikipedia.org/wiki/Bench_press bench press
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Wired-2002-21 [17]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Wired-2002-21 [17]
+https://en.wikipedia.org/wiki/Beaverton,_Oregon Beaverton, Oregon
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202419-22 [18]
+https://en.wikipedia.org/wiki/Aloha_High_School Aloha High School
+https://en.wikipedia.org/wiki/Aloha,_Oregon Aloha, Oregon
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-23 [19]
+https://en.wikipedia.org/wiki/Grade_skipping skipped
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Apple_II Apple II
+https://en.wikipedia.org/wiki/Star_Trek_(1971_video_game) Super Star Trek
+https://en.wikipedia.org/wiki/BASIC BASIC
+https://en.wikipedia.org/wiki/Snake_(video_game_genre) Snake
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt202528-24 [20]
+https://en.wikipedia.org/wiki/Shift_plan#Graveyard_shift graveyard shift
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-25 [21]
+https://en.wikipedia.org/wiki/Denny's Denny's
+https://en.wikipedia.org/wiki/Busser busboy
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-26 [22]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-27 [23]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-28 [24]
+https://en.wikipedia.org/wiki/Oregon_State_University Oregon State University
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202421-29 [25]
+https://en.wikipedia.org/wiki/Electrical_engineering electrical engineering
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-30 [26]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt202512-31 [27]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-32 [28]
+https://en.wikipedia.org/wiki/Silicon_Valley Silicon Valley
+https://en.wikipedia.org/wiki/Stanford_University Stanford University
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-33 [29]
+https://en.wikipedia.org/wiki/File:Sun_GX_version_1.jpg 
+https://en.wikipedia.org/wiki/Silicon_Valley Silicon Valley
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Texas_Instruments Texas Instruments
+https://en.wikipedia.org/wiki/AMD Advanced Micro Devices
+https://en.wikipedia.org/wiki/LSI_Logic LSI Logic
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-34 [30]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Lee1-35 [31]
+https://en.wikipedia.org/wiki/Microprocessor microprocessors
+https://en.wikipedia.org/wiki/Startup_company startup company
+https://en.wikipedia.org/wiki/Sun_Microsystems Sun Microsystems
+https://en.wikipedia.org/wiki/Chris_Malachowsky Chris Malachowsky
+https://en.wikipedia.org/wiki/Curtis_Priem Curtis Priem
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202422%E2%80%9323-36 [32]
+https://en.wikipedia.org/wiki/Graphics_card graphics accelerator card
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202433%E2%80%9334-37 [33]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202434-38 [34]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202436%E2%80%9337-39 [35]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Lee1-35 [31]
+https://en.wikipedia.org/wiki/File:2484_Berryessa_Road.jpg 
+https://en.wikipedia.org/wiki/Nvidia Nvidia
+https://en.wikipedia.org/wiki/Chris_Malachowsky Chris Malachowsky
+https://en.wikipedia.org/wiki/Curtis_Priem Curtis Priem
+https://en.wikipedia.org/wiki/Denny's Denny's
+https://en.wikipedia.org/wiki/East_San_Jose East San Jose
+https://en.wikipedia.org/wiki/Video_display_controller graphics chips
+https://en.wikipedia.org/wiki/PC_game PC games
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202439%E2%80%9343-40 [36]
+https://en.wikipedia.org/wiki/Invidia invidia
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Kim-2024-41 [37]
+https://en.wikipedia.org/wiki/East_San_Jose East San Jose
+https://en.wikipedia.org/wiki/Business_plan business plan
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202441-42 [38]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-43 [39]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Whitaker-44 [40]
+https://en.wikipedia.org/wiki/Cooley_LLP Cooley Godward
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Kim-2024-41 [37]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202443-45 [41]
+https://en.wikipedia.org/wiki/Articles_of_association articles of incorporation
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-NVIDIA_Articles-46 [42]
+https://en.wikipedia.org/wiki/Wilfred_Corrigan Wilfred Corrigan
+https://en.wikipedia.org/wiki/Don_Valentine Don Valentine
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt202531-47 [43]
+https://en.wikipedia.org/wiki/Sequoia_Capital Sequoia Capital
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt202531-47 [43]
+https://en.wikipedia.org/wiki/Sutter_Hill_Ventures Sutter Hill Ventures
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202447%E2%80%9352,_54-48 [44]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202454%E2%80%9355-49 [45]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202455-50 [46]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-51 [e]
+https://en.wikipedia.org/wiki/File:Jensen_Huang_at_Computex_Taipei_20160531a.jpg 
+https://en.wikipedia.org/wiki/Computex Computex
+https://en.wikipedia.org/wiki/The_Wall_Street_Journal The Wall Street Journal
+https://en.wikipedia.org/wiki/Silicon_Valley Silicon Valley
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-fitch20240226-52 [47]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Forbes-53 [48]
+https://en.wikipedia.org/wiki/Forbes Forbes
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Forbes-53 [48]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Whitaker-44 [40]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Taylor-54 [49]
+https://en.wikipedia.org/wiki/Quadrilateral quadrilateral
+https://en.wikipedia.org/wiki/Geometric_primitive primitives
+https://en.wikipedia.org/wiki/Forward_texture_mapping forward texture mapping
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Sega Sega
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Cohen-55 [50]
+https://en.wikipedia.org/wiki/RIVA_128 RIVA 128
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Huddleston-56 [51]
+https://en.wikipedia.org/wiki/File:JensenHuangSC18.jpg 
+https://en.wikipedia.org/wiki/ACM/IEEE_Supercomputing_Conference ACM/IEEE Supercomputing Conference
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Nusca-57 [52]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-fitch20240226-52 [47]
+https://en.wikipedia.org/wiki/Flat_organization flat management structure
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Kahn-58 [53]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-59 [54]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-SteelHuangMacMickle2026-1-60 [55]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-SteelHuangMacMickle2026-1-60 [55]
+https://en.wikipedia.org/wiki/Gamer gamers
+https://en.wikipedia.org/wiki/Computer_graphics computer graphics
+https://en.wikipedia.org/wiki/Graphics_processing_unit graphics processing unit
+https://en.wikipedia.org/wiki/Fortune_(magazine) Fortune
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Nusca-57 [52]
+https://en.wikipedia.org/wiki/AI_boom AI boom
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Leswing-61 [56]
+https://en.wikipedia.org/wiki/Mark_Zuckerberg Mark Zuckerberg
+https://en.wikipedia.org/wiki/Instagram Instagram
+https://en.wikipedia.org/wiki/Taylor_Swift Taylor Swift
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Tan-62 [57]
+https://en.wikipedia.org/wiki/File:P20260929DT-1541_(55560393492).jpg 
+https://en.wikipedia.org/wiki/Mark_Zuckerberg Mark Zuckerberg
+https://en.wikipedia.org/wiki/Elon_Musk Elon Musk
+https://en.wikipedia.org/wiki/Donald_Trump Donald Trump
+https://en.wikipedia.org/wiki/White_House White House
+https://en.wikipedia.org/wiki/Market_capitalization market capitalization
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Savov-63 [58]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Savov-63 [58]
+https://en.wikipedia.org/wiki/Jeremy_Lin Linsanity
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Lin-10 [7]
+https://en.wikipedia.org/wiki/Computex Computex
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Savov-63 [58]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Savov-63 [58]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Lin-10 [7]
+https://en.wikipedia.org/wiki/Keynote keynote
+https://en.wikipedia.org/wiki/Consumer_Electronics_Show Consumer Electronics Show
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Leswing-2025-64 [59]
+https://en.wikipedia.org/wiki/GeForce_RTX_50_series GeForce RTX 50 series
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Leswing-2025-64 [59]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-65 [60]
+https://en.wikipedia.org/wiki/President's_Council_of_Advisors_on_Science_and_Technology President's Council of Advisors on Science and Technology
+https://en.wikipedia.org/wiki/Donald_Trump Donald Trump
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-66 [61]
+https://en.wikipedia.org/wiki/Jensen_Huang_scandal Jensen Huang scandal
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/Alice_Huang_(executive) Alice Huang
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-67 [f]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-68 [62]
+https://en.wikipedia.org/wiki/Megaspeed Megaspeed
+https://en.wikipedia.org/wiki/Ministry_of_State_Security_(China) Ministry of State Security
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-69 [63]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-70 [64]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-71 [65]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-72 [66]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Nvidia8-K-73 [67]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Bloomberg.com-2026-74 [68]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-BarnesHabermanSwan2026-11-24-75 [69]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-LeeAmos2026-1-76 [70]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-NvidiaReinstatement2026-11-23-77 [71]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Whelan2026-1-78 [72]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-MickleHuang2026-11-24-79 [73]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-KingLudlowGriffin2026-11-24-80 [74]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Folk-1-81 [75]
+https://en.wikipedia.org/wiki/Jensen_Huang's_jackets Jensen Huang's jackets
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&action=edit [update]
+https://en.wikipedia.org/wiki/Forbes Forbes
+https://en.wikipedia.org/wiki/The_World's_Billionaires 13th-wealthiest person
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Forbes-53 [48]
+https://en.wikipedia.org/wiki/Birth_name née
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Witt-15 [12]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-83 [g]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-84 [h]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Nusca-57 [52]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-85 [77]
+https://en.wikipedia.org/wiki/Starter_home starter homes
+https://en.wikipedia.org/wiki/San_Jose,_California San Jose
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Solomont-86 [78]
+https://en.wikipedia.org/wiki/Los_Altos_Hills,_California Los Altos Hills
+https://en.wikipedia.org/wiki/Wailea,_Hawaii Wailea, Hawaii
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Solomont-86 [78]
+https://en.wikipedia.org/wiki/Limited_liability_company limited liability company
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Solomont-86 [78]
+https://en.wikipedia.org/wiki/Lisa_Su Lisa Su
+https://en.wikipedia.org/wiki/AMD AMD
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-87 [79]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-88 [80]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-89 [81]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt2025157-90 [82]
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/Intentionally_defective_grantor_trust intentionally defective grantor trust
+https://en.wikipedia.org/wiki/Grantor_retained_annuity_trust grantor retained annuity trust
+https://en.wikipedia.org/wiki/Inheritance_tax estate tax
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-NYT2024-91 [83]
+https://en.wikipedia.org/wiki/Multiple_citizenship dual
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-92 [84]
+https://en.wikipedia.org/wiki/Taiwanese_Hokkien Taiwanese Hokkien
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-93 [85]
+https://en.wikipedia.org/wiki/Standard_Chinese Mandarin Chinese
+https://en.wikipedia.org/wiki/Photomask photomask
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEWitt202528-24 [20]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-94 [86]
+https://en.wikipedia.org/wiki/Charles_Liang Charles Liang
+https://en.wikipedia.org/wiki/Supermicro Supermicro
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-95 [87]
+https://en.wikipedia.org/wiki/TSMC TSMC
+https://en.wikipedia.org/wiki/Morris_Chang Morris Chang
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-96 [88]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Nusca-57 [52]
+https://en.wikipedia.org/wiki/Nvidia_GTC GPU Technology Conference
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-97 [89]
+https://en.wikipedia.org/wiki/The_Times_of_India The Times of India
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-98 [90]
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-99 [91]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-100 [92]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-NYT2024-91 [83]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Bloomberg2024-101 [93]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Observer2025-102 [94]
+https://en.wikipedia.org/wiki/Donor-advised_fund donor-advised funds
+https://en.wikipedia.org/wiki/Charles_Schwab_Corporation Schwab Charitable
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Philanthropy2024-103 [95]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Observer2024-104 [96]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-105 [97]
+https://en.wikipedia.org/wiki/File:P20251119DT-0030.jpg 
+https://en.wikipedia.org/wiki/Donald_Trump Donald Trump
+https://en.wikipedia.org/wiki/Mohammed_bin_Salman Mohammed bin Salman
+https://en.wikipedia.org/wiki/Kennedy_Center Kennedy Center
+https://en.wikipedia.org/wiki/Oregon_State_University Oregon State University
+https://en.wikipedia.org/wiki/Nvidia_DGX Nvidia's DGX
+https://en.wikipedia.org/wiki/Waste_heat Waste heat
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-106 [98]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-107 [99]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-108 [100]
+https://en.wikipedia.org/wiki/California_College_of_the_Arts California College of the Arts
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Artnet2025-109 [101]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Crain2025-110 [102]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-SFStandard2025-111 [103]
+https://en.wikipedia.org/wiki/Monterey_Bay_Aquarium Monterey Bay Aquarium
+https://en.wikipedia.org/wiki/Tides_Center Tides Center
+https://en.wikipedia.org/wiki/B612_Foundation B612 Foundation
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Observer2024-104 [96]
+https://en.wikipedia.org/wiki/Internal_Revenue_Service Internal Revenue Service
+https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods 2026 Nepal–Tibet floods
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-112 [104]
+https://en.wikipedia.org/wiki/Huang's_law Huang's law
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-1 
+https://en.wikipedia.org/wiki/Traditional_Chinese_characters Chinese
+https://en.wikipedia.org/wiki/Pinyin pinyin
+https://en.wikipedia.org/wiki/Wade%E2%80%93Giles Wade–Giles
+https://en.wikipedia.org/wiki/T%C3%A2i-u%C3%A2n_L%C3%B4-m%C3%A1-j%C4%AB_Phing-im_Hong-%C3%A0n Tâi-lô
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-4 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-5 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-19 
+https://en.wikipedia.org/wiki/Forbes_(magazine) Forbes
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Tilley-18 [15]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-51 
+https://en.wikipedia.org/wiki/Stanford_University Stanford University
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-FOOTNOTEKim202455-50 [46]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-67 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-83 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Childrenchinesenames-82 [76]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-84 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_note-Childrenchinesenames-82 [76]
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-2 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Toh-2023_3-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Toh-2023_3-1 
+https://edition.cnn.com/2023/11/05/tech/nvidia-amd-ceos-taiwan-intl-hnk/index.html "The Taiwanese American cousins going head-to-head in the gl
+https://en.wikipedia.org/wiki/CNN_Business CNN Business
+https://web.archive.org/web/20260325160410/https://edition.cnn.com/2023/11/05/tech/nvidia-amd-ceos-taiwan-intl-hnk/index.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-6 
+https://www.britannica.com/money/Jensen-Huang "Jensen Huang: Taiwan-born American entrepreneur"
+https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica Encyclopædia Britannica
+https://web.archive.org/web/20250128101437/https://www.britannica.com/money/Jensen-Huang Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202417_7-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt20255_8-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202417%E2%80%9318_9-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Lin_10-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Lin_10-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Lin_10-2 
+https://www.wsj.com/world/asia/jensen-huang-nvidia-ceo-taiwan-fame-99630726 "Nvidia's Jensen Huang Finds Celebrity Status"
+https://en.wikipedia.org/wiki/The_Wall_Street_Journal The Wall Street Journal
+https://web.archive.org/web/20240608055737/https://www.wsj.com/world/asia/jensen-huang-nvidia-ceo-taiwan-fame-99630726 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-11 
+https://www.youtube.com/watch?v=vN-JDNbiXIc Mr. Jensen Huang ประธานกรรมการบริหารและผู้ก่อตั้งบริษัท NVID
+https://web.archive.org/web/20241226032034/https://www.youtube.com/watch?v=vN-JDNbiXIc Archived
+https://en.wikipedia.org/wiki/Government_of_Thailand Government of Thailand
+https://en.wikipedia.org/wiki/Paetongtarn_Shinawatra Paetongtarn Shinawatra
+https://en.wikipedia.org/wiki/Prime_Minister_of_Thailand Prime Minister of Thailand
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-12 
+https://www.cnbc.com/2018/05/06/nvidia-ceo-my-mom-taught-me-english-a-random-10-words-at-a-time.html "Nvidia CEO: My mom taught me English a 'random 10 words at 
+https://en.wikipedia.org/wiki/CNBC CNBC
+https://web.archive.org/web/20210602215123/https://www.cnbc.com/2018/05/06/nvidia-ceo-my-mom-taught-me-english-a-random-10-words-at-a-time.html/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-13 
+https://www.cnbc.com/2024/05/13/nvidias-ceo-was-labeled-a-demanding-boss-by-staff-experts-discuss.html "Nvidia's CEO was labeled a 'demanding' boss by staff. But e
+https://en.wikipedia.org/wiki/CNBC CNBC
+https://web.archive.org/web/20260121091840/https://www.cnbc.com/2024/05/13/nvidias-ceo-was-labeled-a-demanding-boss-by-staff-experts-discuss.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Tan-2024_14-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Tan-2024_14-1 
+https://www.businessinsider.com/nvidia-jensen-huang-chipmaker-cofounder-ceo-wealth-net-worth-ai-2023-5 "Jensen Huang is billions richer as Nvidia overtakes Apple t
+https://en.wikipedia.org/wiki/Business_Insider Business Insider
+https://web.archive.org/web/20230614174709/https://www.businessinsider.com/nvidia-jensen-huang-chipmaker-cofounder-ceo-wealth-net-worth-ai-2023-5 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-2 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-3 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-4 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-5 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-6 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-7 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-8 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-9 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-10 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-11 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-12 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-13 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Witt_15-14 
+https://www.newyorker.com/magazine/2023/12/04/how-jensen-huangs-nvidia-is-powering-the-ai-revolution "How Jensen Huang's Nvidia Is Powering the A.I. Revolution"
+https://en.wikipedia.org/wiki/The_New_Yorker The New Yorker
+https://web.archive.org/web/20260711085710/https://www.newyorker.com/magazine/2023/12/04/how-jensen-huangs-nvidia-is-powering-the-ai-revolution Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202418_16-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202418%E2%80%9319_17-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Tilley_18-0 
+https://www.forbes.com/sites/aarontilley/2016/11/30/nvidia-deep-learning-ai-intel/?sh=6c0e3f037ff1 "The New Intel: How Nvidia Went From Powering Video Games To
+https://web.archive.org/web/20230314141243/https://www.forbes.com/sites/aarontilley/2016/11/30/nvidia-deep-learning-ai-intel/?sh=6c0e3f037ff1 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-20 
+https://www.npr.org/sections/alltechconsidered/2012/02/20/147162496/tech-pioneer-channels-hard-lessons-into-silicon-valley-success "Tech Pioneer Channels Hard Lessons Into Silicon Valley Succ
+https://en.wikipedia.org/wiki/NPR NPR
+https://web.archive.org/web/20210602220231/https://www.npr.org/sections/alltechconsidered/2012/02/20/147162496/tech-pioneer-channels-hard-lessons-into-silicon-valley-success Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Wired-2002_21-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Wired-2002_21-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Wired-2002_21-2 
+https://www.wired.com/2002/07/nvidia/ "Meet Nvidia CEO Jen-Hsun Huang, the man who plans to make t
+https://en.wikipedia.org/wiki/Wired_(magazine) Wired
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/1059-1028 1059-1028
+https://web.archive.org/web/20210602215354/https://www.wired.com/2002/07/nvidia/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202419_22-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-23 
+https://www.oregonlive.com/silicon-forest/2024/06/nvidias-riding-high-on-ai-and-its-not-by-accident.html "Nvidia's riding high on AI, and it's not by accident"
+https://en.wikipedia.org/wiki/The_Oregonian The Oregonian
+https://web.archive.org/web/20260208135840/https://www.oregonlive.com/silicon-forest/2024/06/nvidias-riding-high-on-ai-and-its-not-by-accident.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt202528_24-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt202528_24-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-25 
+https://www.forbes.com/sites/roberthart/2024/06/19/chip-stock-rally-continues-wednesday-after-ai-boom-catapults-nvidia-to-worlds-most-valuable-company/ "Chip Stock Rally Continues Wednesday After AI Boom Catapult
+https://web.archive.org/web/20240826011726/https://www.forbes.com/sites/roberthart/2024/06/19/chip-stock-rally-continues-wednesday-after-ai-boom-catapults-nvidia-to-worlds-most-valuable-company/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-26 
+https://fortune.com/2024/03/12/billionaire-nvidia-ceo-first-job-dennys/ "How Nvidia's billionaire CEO went from Denny's dishwasher t
+https://en.wikipedia.org/wiki/Fortune_(magazine) Fortune
+https://web.archive.org/web/20250212063711/https://fortune.com/2024/03/12/billionaire-nvidia-ceo-first-job-dennys/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-27 
+https://fortune.com/2024/08/28/nvidias-billionaire-boss-i-used-to-clean-bathrooms-and-now-im-the-ceo/ "Nvidia's billionaire boss: 'I used to clean bathrooms, and 
+https://en.wikipedia.org/wiki/Fortune_(magazine) Fortune
+https://web.archive.org/web/20260605074558/https://fortune.com/2024/08/28/nvidias-billionaire-boss-i-used-to-clean-bathrooms-and-now-im-the-ceo/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-28 
+https://www.business-standard.com/companies/people/nvidia-ceo-jensen-huang-s-experience-as-dishwasher-goes-viral-on-linkedin-124082800279_1.html "Nvidia CEO Jensen Huang's experience as 'dishwasher' goes v
+https://en.wikipedia.org/wiki/Business_Standard Business Standard
+https://web.archive.org/web/20241007210849/https://www.business-standard.com/companies/people/nvidia-ceo-jensen-huang-s-experience-as-dishwasher-goes-viral-on-linkedin-124082800279_1.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202421_29-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-30 
+https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall "Jen-Hsun Huang: Engineering Hall of Fame – 2013 | College o
+https://en.wikipedia.org/wiki/Oregon_State_University Oregon State University
+https://web.archive.org/web/20260605074559/https://engineering.oregonstate.edu/alumni-partners/oregon-stater-awards/searchable-awards-database/jen-hsun-huang-engineering-hall Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt202512_31-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-32 
+https://www.businessinsider.com/nvidia-ceo-jensen-huang-how-he-met-his-wife-lori-2024-11 "Here's how Nvidia CEO Jensen Huang won over his wife"
+https://en.wikipedia.org/wiki/Business_Insider Business Insider
+https://web.archive.org/web/20260605074558/https://www.businessinsider.com/nvidia-ceo-jensen-huang-how-he-met-his-wife-lori-2024-11 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-33 
+https://web.archive.org/web/20080509095920/https://www.forbes.com/lists/2008/12/lead_bestbosses08_Jen-Hsun-Huang_BAN9.html "#61 Jen-Hsun Huang"
+https://www.forbes.com/lists/2008/12/lead_bestbosses08_Jen-Hsun-Huang_BAN9.html the original
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-34 
+https://magazine.luxus-plus.com/en/who-is-jensen-huang-the-taylor-swift-of-tech/ "Who is Jensen Huang, the "Taylor Swift of Tech"?"
+https://web.archive.org/web/20260301215715/https://magazine.luxus-plus.com/en/who-is-jensen-huang-the-taylor-swift-of-tech/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Lee1_35-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Lee1_35-1 
+https://www.businessinsider.com/jensen-huang "Meet Jensen Huang, Nvidia's founder and CEO"
+https://web.archive.org/web/20261017114621/https://www.businessinsider.com/jensen-huang Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202422%E2%80%9323_36-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202433%E2%80%9334_37-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202434_38-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202436%E2%80%9337_39-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202439%E2%80%9343_40-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Kim-2024_41-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Kim-2024_41-1 
+https://en.wikipedia.org/wiki/ISBN_(identifier) ISBN
+https://en.wikipedia.org/wiki/Special:BookSources/978-1-324-08672-7 978-1-324-08672-7
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202441_42-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-43 
+https://www.cnbc.com/2024/11/05/nvidia-briefly-overtakes-apple-as-most-valuable-us-company-origin-story.html "Nvidia briefly overtakes Apple as world's most valuable com
+https://en.wikipedia.org/wiki/CNBC CNBC
+https://web.archive.org/web/20241225053242/https://www.cnbc.com/2024/11/05/nvidia-briefly-overtakes-apple-as-most-valuable-us-company-origin-story.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Whitaker_44-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Whitaker_44-1 
+https://en.wikipedia.org/wiki/Bill_Whitaker_(journalist) Whitaker, Bill
+https://www.cbsnews.com/news/meet-nvida-ceo-jensen-huang-company-powering-ai-today-60-minutes-transcript/ "Meet Nvidia CEO Jensen Huang, the man behind the $2 trillio
+https://en.wikipedia.org/wiki/60_Minutes 60 Minutes
+https://en.wikipedia.org/wiki/CBS_News CBS News
+https://web.archive.org/web/20240619090443/https://www.cbsnews.com/news/meet-nvida-ceo-jensen-huang-company-powering-ai-today-60-minutes-transcript/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202443_45-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-NVIDIA_Articles_46-0 
+https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/034117059052077044090092010255252084026143162165 "Articles of Incorporation of NVidia Corporation"
+https://web.archive.org/web/20241225191122/https://bizfileonline.sos.ca.gov/api/report/GetImageByNum/034117059052077044090092010255252084026143162165 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt202531_47-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt202531_47-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202447%E2%80%9352,_54_48-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202454%E2%80%9355_49-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202455_50-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEKim202455_50-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFKim2024 Kim 2024
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-fitch20240226_52-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-fitch20240226_52-1 
+https://www.wsj.com/tech/ai/nvidia-ceo-jensen-huang-vision-company-f05db212 "Nvidia's Stunning Ascent Has Also Made It a Giant Target"
+https://en.wikipedia.org/wiki/The_Wall_Street_Journal The Wall Street Journal
+https://web.archive.org/web/20240227004315/https://www.wsj.com/tech/ai/nvidia-ceo-jensen-huang-vision-company-f05db212 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Forbes_53-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Forbes_53-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Forbes_53-2 
+https://www.forbes.com/profile/jensen-huang/ "Jensen Huang: CEO & President, NVIDIA"
+https://en.wikipedia.org/wiki/Forbes_(magazine) Forbes
+https://web.archive.org/web/20251004132042/https://www.forbes.com/profile/jensen-huang/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Taylor_54-0 
+https://fortune.com/2023/10/23/nvidia-ceo-jensen-huang-tech-startup-entrepreneur/ "Nvidia cofounder Jensen Huang says 'nobody in their right m
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Cohen_55-0 
+https://www.wsj.com/business/nvidia-stock-jensen-huang-sega-irimajiri-chips-ai-906247db "The 84-Year-Old Man Who Saved Nvidia"
+https://web.archive.org/web/20240520062229/https://www.wsj.com/business/nvidia-stock-jensen-huang-sega-irimajiri-chips-ai-906247db Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Huddleston_56-0 
+https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html "Success requires 'ample doses of pain,' billionaire Nvidia 
+https://web.archive.org/web/20240620011159/https://www.cnbc.com/2024/03/15/nvidia-ceo-huang-at-stanford-pain-and-suffering-breeds-success.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Nusca_57-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Nusca_57-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Nusca_57-2 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Nusca_57-3 
+http://fortune.com/2017/11/16/nvidia-ceo-jensen-huang/ "This Man Is Leading an AI Revolution in Silicon Valley—And 
+https://en.wikipedia.org/wiki/Fortune_(magazine) Fortune
+https://web.archive.org/web/20171116192021/http://fortune.com/2017/11/16/nvidia-ceo-jensen-huang/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Kahn_58-0 
+https://fortune.com/2024/11/12/jensen-huang-nvidia-ceo-leadership-mpp/ "60 direct reports, but no 1-on-1 meetings: How an unconvent
+https://web.archive.org/web/20241114192628/https://fortune.com/2024/11/12/jensen-huang-nvidia-ceo-leadership-mpp/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-59 
+https://www.cnbc.com/2023/11/29/nvidia-ceo-senior-executives-dont-need-pampering-career-guidance.html "Nvidia CEO: Senior executives don't need pampering, career 
+https://web.archive.org/web/20240620011151/https://www.cnbc.com/2023/11/29/nvidia-ceo-senior-executives-dont-need-pampering-career-guidance.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-SteelHuangMacMickle2026-1_60-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-SteelHuangMacMickle2026-1_60-1 
+https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html "How Jensen Huang Made Humiliation Routine at Nvidia"
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0362-4331 0362-4331
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Leswing_61-0 
+https://www.cnbc.com/2024/05/24/nvidia-ceo-jensen-huangs-net-worth-swells-by-87-billion-in-5-years.html "Nvidia CEO Jensen Huang's net worth swells from $3 billion 
+https://web.archive.org/web/20240530032623/https://www.cnbc.com/2024/05/24/nvidia-ceo-jensen-huangs-net-worth-swells-by-87-billion-in-5-years.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Tan_62-0 
+https://www.businessinsider.com/mark-zuckerberg-says-nvidias-jensen-huang-tech-taylor-swift-2024-3 "Mark Zuckerberg says Nvidia CEO Jensen Huang is basically t
+https://web.archive.org/web/20240615065812/https://www.businessinsider.com/mark-zuckerberg-says-nvidias-jensen-huang-tech-taylor-swift-2024-3 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Savov_63-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Savov_63-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Savov_63-2 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Savov_63-3 
+https://www.bloomberg.com/news/articles/2024-06-06/nvidia-s-rise-to-3-trillion-fuels-jensanity-across-tech-world "Nvidia's Rise to $3 Trillion Fuels 'Jensanity' in Tech Worl
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Leswing-2025_64-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Leswing-2025_64-1 
+https://www.cnbc.com/2025/01/06/nvidia-releases-blackwell-gaming-chips-for-pcs-called-rtx-50-series-.html "Nvidia releases gaming chips for PCs, tapping AI features f
+https://web.archive.org/web/20250107033500/https://www.cnbc.com/2025/01/06/nvidia-releases-blackwell-gaming-chips-for-pcs-called-rtx-50-series-.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-65 
+https://www.reuters.com/business/nvidia-poised-record-5-trillion-market-valuation-2025-10-29/ "Nvidia hits $5 trillion valuation as AI boom powers meteori
+https://web.archive.org/web/20251130061643/https://www.reuters.com/business/nvidia-poised-record-5-trillion-market-valuation-2025-10-29/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-66 
+https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/ "President Trump Announces Appointments to President's Counc
+https://en.wikipedia.org/wiki/The_White_House The White House
+https://web.archive.org/web/20260326065416/https://www.whitehouse.gov/articles/2026/03/president-trump-announces-appointments-to-presidents-council-of-advisors-on-science-and-technology/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-68 
+https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen-huang-china.html "Nvidia Opens Investigation Into Jensen Huang's Relationship
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://web.archive.org/web/20261109013004/https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen-huang-china.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-69 
+https://en.wikipedia.org/wiki/Maggie_Haberman Haberman, Maggie
+https://www.nytimes.com/2026/11/06/us/politics/chinese-spy-agency-nvidia-jensen-huang.html "China's Top Spy Agency Recruited Woman Who Targeted Jensen 
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0362-4331 0362-4331
+https://web.archive.org/web/20261109154225/https://www.nytimes.com/2026/11/06/us/politics/chinese-spy-agency-nvidia-jensen-huang.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-70 
+https://www.ft.com/content/a55a2a22-4479-4f93-a445-6147a5c6d790 "US believes Nvidia's Huang had romantic relationship with a
+https://web.archive.org/web/20261107131642/https://www.ft.com/content/a55a2a22-4479-4f93-a445-6147a5c6d790 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-71 
+https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148 "Nvidia opens investigation after reports CEO Jensen Huang w
+https://en.wikipedia.org/wiki/NBC_News NBC News
+https://web.archive.org/web/20261108205449/https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-investigation-rcna608148 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-72 
+https://www.bbc.com/news/articles/c3dxw10rjn9no "Nvidia launches investigation into CEO's affair with suspec
+https://en.wikipedia.org/wiki/BBC_News BBC News
+https://web.archive.org/web/20261108210852/https://www.bbc.com/news/articles/c3dxw10rjn9no Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Nvidia8-K_73-0 
+https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm "Form 8-K: NVIDIA Corporation (date of report: November 11, 
+https://web.archive.org/web/20261115012958/https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Bloomberg.com-2026_74-0 
+https://www.bloomberg.com/news/live-blog/2026-11-11/nvidia-turmoil-board-to-weigh-ceo-jensen-huang-future-over-alleged-affairs "Nvidia Board Discusses Jensen Huang's Future After Reports 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-BarnesHabermanSwan2026-11-24_75-0 
+https://www.nytimes.com/2026/11/24/us/politics/intelligence-nvidia-affair-congressional-briefing.html "Officials Brief Congressional Staff on Intelligence Surroun
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0362-4331 0362-4331
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-LeeAmos2026-1_76-0 
+https://www.bbc.com/news/live/crd61y5dwqgpt "Jensen Huang reinstated as Nvidia CEO, board says"
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-NvidiaReinstatement2026-11-23_77-0 
+https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director "NVIDIA Board Reinstates Jensen Huang as President, CEO and 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Whelan2026-1_78-0 
+https://www.wsj.com/articles/nvidia-board-reinstates-jensen-huang-as-ceo-a6b49914 "Nvidia Board Reinstates Jensen Huang as CEO"
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0099-9660 0099-9660
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-MickleHuang2026-11-24_79-0 
+https://www.nytimes.com/2026/11/24/technology/jensen-huang-apology-nvidia-ceo.html "Jensen Huang Apologizes to Nvidia Employees and Says He Is 
+https://en.wikipedia.org/wiki/The_New_York_Times The New York Times
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0362-4331 0362-4331
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-KingLudlowGriffin2026-11-24_80-0 
+https://www.bloomberg.com/news/articles/2026-11-24/nvidia-s-huang-to-host-all-hands-meeting-a-day-after-his-return "Huang Apologizes to Nvidia Staff, Says He's in Daily Therap
+https://en.wikipedia.org/wiki/Bloomberg_News Bloomberg News
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Folk-1_81-0 
+https://www.forbes.com/sites/zacharyfolk/2026/11/25/us-has-no-evidence-china-directed-alice-huang-to-pursue-affair-with-jensen-huang/ "U.S. Has No Evidence Alice Huang Was Directed By China to P
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Childrenchinesenames_82-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Childrenchinesenames_82-1 
+https://www.gvm.com.tw/article/130485?srsltid=AYCX9vIfIVA0YfQQnJF6eE81JW6gVmh7KSqROLmXutlTOgGcO9ITxyE4 黃仁勳口中的「台灣典型父母」是什麼？他解釋，批評助員工進步
+https://en.wikipedia.org/wiki/Global_Views_Monthly?action=edit&redlink=1 Global Views Monthly
+https://zh.wikipedia.org/wiki/%E9%81%A0%E8%A6%8B%E9%9B%9C%E8%AA%8C zh
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-85 
+https://www.taipeitimes.com/News/feat/archives/2015/09/26/2003628605 "Bittersweet concoction"
+https://en.wikipedia.org/wiki/Taipei_Times Taipei Times
+https://web.archive.org/web/20260903050842/https://www.taipeitimes.com/News/feat/archives/2015/09/26/2003628605 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Solomont_86-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Solomont_86-1 
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Solomont_86-2 
+https://www.wsj.com/real-estate/luxury-homes/nvidia-jensen-huang-homes-06aed895 "Jensen Huang's Homes: How the Nvidia CEO Grew His Property 
+https://web.archive.org/web/20260110220756/https://www.wsj.com/real-estate/luxury-homes/nvidia-jensen-huang-homes-06aed895 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-87 
+https://www.cta.tech/Resources/Articles/2020/Masters-of-Leadership-Dr-Lisa-Su "Masters of Leadership: Dr. Lisa Su"
+https://web.archive.org/web/20230801165532/https://www.cta.tech/Resources/Articles/2020/Masters-of-Leadership-Dr-Lisa-Su Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-88 
+https://www.cdns.com.tw/articles/810958 台南四百最大榮光 黃仁勳蘇姿丰各寫傳奇 | 中華日報|中華新聞雲
+https://en.wikipedia.org/wiki/China_Daily_News_(Taiwan) China Daily News
+https://web.archive.org/web/20230616171506/https://www.cdns.com.tw/articles/810958 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-89 
+https://www.cdns.com.tw/articles/810967 羅家女會念書 與南女淵源深 | 中華日報|中華新聞雲
+https://en.wikipedia.org/wiki/China_Daily_News_(Taiwan) China Daily News
+https://web.archive.org/web/20230705072918/https://www.cdns.com.tw/articles/810967 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-FOOTNOTEWitt2025157_90-0 
+https://en.wikipedia.org/wiki/Jensen_Huang#CITEREFWitt2025 Witt 2025
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-NYT2024_91-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-NYT2024_91-1 
+https://www.nytimes.com/2024/12/05/business/nvidia-jensen-huang-estate-taxes.html "How One of the World's Richest Men Is Avoiding $8 Billion i
+https://web.archive.org/web/20251110154423/https://www.nytimes.com/2024/12/05/business/nvidia-jensen-huang-estate-taxes.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-92 
+https://www.mk.co.kr/en/world/11035745 "With U.S. semiconductor company Nvidia leading the AI craze
+https://en.wikipedia.org/wiki/Maeil_Business_Newspaper Maeil Business Newspaper
+https://web.archive.org/web/20241222204209/https://www.mk.co.kr/en/world/11035745 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-93 
+https://www.reuters.com/technology/like-pop-star-nvidias-ceo-huang-stirs-up-jensanity-taiwan-2024-06-05/ "Like a pop star, Nvidia's CEO Huang stirs up 'Jensanity' in
+https://en.wikipedia.org/wiki/Reuters Reuters
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-94 
+https://www.scmp.com/tech/tech-trends/article/3264790/nvidia-ceo-jensen-huang-leads-us-chip-bosses-taiwans-computex-tech-expo-ai-focus "Nvidia's rock-star CEO leads US chip bosses to Taiwan's AI 
+https://en.wikipedia.org/wiki/South_China_Morning_Post South China Morning Post
+https://web.archive.org/web/20241212033722/https://www.scmp.com/tech/tech-trends/article/3264790/nvidia-ceo-jensen-huang-leads-us-chip-bosses-taiwans-computex-tech-expo-ai-focus Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-95 
+https://fortune.com/2024/06/04/super-micro-computer-fortune-500-debut-data-center-servers-training-ai-models-nvidia-chips/ "Super Micro's shares up 3454% in the past 5 years"
+https://web.archive.org/web/20260903054526/https://fortune.com/2024/06/04/super-micro-computer-fortune-500-debut-data-center-servers-training-ai-models-nvidia-chips/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-96 
+https://archive.computerhistory.org/resources/access/text/2012/05/102658254-05-01-acc.pdf "An Evening with Morris Chang in conversation with Jen-Hsun 
+https://en.wikipedia.org/wiki/Computer_History_Museum Computer History Museum
+https://web.archive.org/web/20241224002546/https://archive.computerhistory.org/resources/access/text/2012/05/102658254-05-01-acc.pdf Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-97 
+https://www.engadget.com/2010-09-25-caption-contest-nvidia-ceo-flaunts-tattoo-on-stage-still-servi.html "Caption Contest: NVIDIA CEO flaunts tattoo on stage, still 
+https://web.archive.org/web/20261018040303/https://www.engadget.com/2010-09-25-caption-contest-nvidia-ceo-flaunts-tattoo-on-stage-still-servi.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-98 
+https://timesofindia.indiatimes.com/gadgets-news/why-nvidia-ceo-doesnt-want-another-tattoo-with-the-companys-logo/articleshow/104891828.cms "Why Nvidia CEO doesn't want another tattoo with the company
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0971-8257 0971-8257
+https://web.archive.org/web/20261017130427/https://timesofindia.indiatimes.com/gadgets-news/why-nvidia-ceo-doesnt-want-another-tattoo-with-the-companys-logo/articleshow/104891828.cms Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-99 
+https://www.nytimes.com/2023/06/14/style/jensen-huang-nvidia-leather-jackets.html "Is This a Trillion-Dollar Look?"
+https://en.wikipedia.org/wiki/ISSN_(identifier) ISSN
+https://search.worldcat.org/issn/0362-4331 0362-4331
+https://web.archive.org/web/20250915180655/https://www.nytimes.com/2023/06/14/style/jensen-huang-nvidia-leather-jackets.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-100 
+https://www.cnbc.com/2026/07/17/leather-jacket-worn-by-nvidia-ceo-goes-for-just-under-1-million-at-sothebys-auction-.html "Leather jacket worn by Nvidia CEO goes for just under $1 mi
+https://web.archive.org/web/20261029182545/https://www.cnbc.com/2026/07/17/leather-jacket-worn-by-nvidia-ceo-goes-for-just-under-1-million-at-sothebys-auction-.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Bloomberg2024_101-0 
+https://news.bloomberglaw.com/artificial-intelligence/nvidia-ceo-has-billions-at-foundation-where-he-logs-1-hour-weeks "Nvidia CEO Huang has billions at foundation where he logs 1
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Observer2025_102-0 
+https://observer.com/2025/07/nvidia-stock-fuels-jensen-huangs-foundation/ "Jensen Huang's Family Foundation Could Be Worth Over $10B a
+https://web.archive.org/web/20261017123131/https://observer.com/2025/07/nvidia-stock-fuels-jensen-huangs-foundation/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Philanthropy2024_103-0 
+https://web.archive.org/web/20260203200559/https://philanthropynewsdigest.org/news/nvidia-ceo-s-8-billion-foundation-awards-two-thirds-of-giving-to-dafs "NVIDIA CEO's $8 billion foundation awards two-thirds of giv
+https://philanthropynewsdigest.org/news/nvidia-ceo-s-8-billion-foundation-awards-two-thirds-of-giving-to-dafs the original
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Observer2024_104-0 Jump up to:
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Observer2024_104-1 
+https://observer.com/2024/06/nvidia-jensen-huang-net-worth-philanthropy/ "Where Does Nvidia CEO Jensen Huang Give Away His Billions?"
+https://web.archive.org/web/20261018133445/https://observer.com/2024/06/nvidia-jensen-huang-net-worth-philanthropy/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-105 
+https://www.cnbc.com/2025/06/12/nvidia-stock-jensen-huang-charitable-foundation.html "Jensen Huang's charitable foundation balloons on Nvidia sto
+https://web.archive.org/web/20260205074417/https://www.cnbc.com/2025/06/12/nvidia-stock-jensen-huang-charitable-foundation.html Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-106 
+https://news.oregonstate.edu/news/50-million-gift-nvidia-founder-and-spouse-helps-launch-oregon-state-university-research-center "$50 Million Gift by NVIDIA Founder and Spouse Helps Launch 
+https://web.archive.org/web/20260925180315/https://news.oregonstate.edu/news/50-million-gift-nvidia-founder-and-spouse-helps-launch-oregon-state-university-research-center Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-107 
+https://www.fororegonstate.org/stay-informed/impact-stories/detail/Huang_Complex_groundbreaking "The Jen-Hsun Huang and Lori Mills Huang Collaborative Innov
+https://web.archive.org/web/20260925182439/https://www.fororegonstate.org/stay-informed/impact-stories/detail/Huang_Complex_groundbreaking Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-108 
+https://oregonbusiness.com/19675-oregon-state-university-announces-200m-semiconductor-research-center/ "Oregon State University Announces $200M Semiconductor Resea
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Artnet2025_109-0 
+https://news.artnet.com/art-world/nividia-fundraising-campaign-california-college-arts-2614873 "Nvidia Chief Commits More Than $22 Million to Save Ailing C
+https://web.archive.org/web/20261017182558/https://news.artnet.com/art-world/nividia-fundraising-campaign-california-college-arts-2614873 Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-Crain2025_110-0 
+https://www.craincurrency.com/philanthropy/nvidia-ceo-jensen-huang-gives-225-million-save-cash-starved-arts-college "Nvidia CEO Jensen Huang gives $22.5 million to save cash-st
+https://web.archive.org/web/20260731185119/https://www.craincurrency.com/philanthropy/nvidia-ceo-jensen-huang-gives-225-million-save-cash-starved-arts-college Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-SFStandard2025_111-0 
+https://sfstandard.com/2025/02/20/nvidia-ceo-saves-arts-college-cca/ "Jensen Huang's donation saves California College of the Art
+https://web.archive.org/web/20260731184138/https://sfstandard.com/2025/02/20/nvidia-ceo-saves-arts-college-cca/ Archived
+https://en.wikipedia.org/wiki/Jensen_Huang#cite_ref-112 
+https://www.cnn.com/2026/09/03/world/video/nepal-flood-rebuilding-nvidia-donation-costs-economy "NVIDIA CEO donates $10 million as Nepal faces $5 billion in
+https://en.wikipedia.org/wiki/ISBN_(identifier) ISBN
+https://en.wikipedia.org/wiki/Special:BookSources/978-0-593-83269-1 978-0-593-83269-1
+https://en.wikipedia.org/wiki/File:Commons-logo.svg 
+https://commons.wikimedia.org/wiki/Category:Jen-Hsun%20Huang Jen-Hsun Huang
+https://en.wikiquote.org/wiki/Special:Search/Jensen%20Huang Jensen Huang
+https://nvidianews.nvidia.com/bios/jensen-huang Nvidia corporate biography
+https://www.c-span.org/person/?141815 Appearances
+https://en.wikipedia.org/wiki/C-SPAN C-SPAN
+http://www.ustream.tv/recorded/60025825 "GPU Technology Conference 2015 – Leaps in Visual Computing"
+https://www.wired.com/2002/07/nvidia/ "An Interview with Jen Hsun Huang"
+https://en.wikipedia.org/wiki/Wired_(magazine) Wired
+https://www.c-span.org/program/book-tv/after-words-with-stephen-witt/657769 After Words interview with Stephen Witt on The Thinking Mach
+https://en.wikipedia.org/wiki/Template:Nvidia v
+https://en.wikipedia.org/wiki/Template_talk:Nvidia t
+https://en.wikipedia.org/wiki/Special:EditPage/Template:Nvidia e
+https://en.wikipedia.org/wiki/Nvidia Nvidia
+https://en.wikipedia.org/wiki/Jensen_Huang 
+https://en.wikipedia.org/wiki/Chris_Malachowsky 
+https://en.wikipedia.org/wiki/Curtis_Priem 
+https://en.wikipedia.org/wiki/David_Kirk_(scientist) 
+https://en.wikipedia.org/wiki/Bill_Dally 
+https://en.wikipedia.org/wiki/Colette_Kress 
+https://en.wikipedia.org/wiki/GeForce 
+https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units 
+https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units#Pre-GeForce 
+https://en.wikipedia.org/wiki/NV1 
+https://en.wikipedia.org/wiki/NV2 
+https://en.wikipedia.org/wiki/RIVA_128 
+https://en.wikipedia.org/wiki/RIVA_TNT 
+https://en.wikipedia.org/wiki/RIVA_TNT2 
+https://en.wikipedia.org/wiki/GeForce_256 
+https://en.wikipedia.org/wiki/GeForce_2_series 
+https://en.wikipedia.org/wiki/GeForce_4_series 
+https://en.wikipedia.org/wiki/Vertex_shader 
+https://en.wikipedia.org/wiki/Pixel_shader 
+https://en.wikipedia.org/wiki/GeForce_3_series 
+https://en.wikipedia.org/wiki/GeForce_4_series 
+https://en.wikipedia.org/wiki/GeForce_FX_series 
+https://en.wikipedia.org/wiki/GeForce_6_series 
+https://en.wikipedia.org/wiki/GeForce_7_series 
+https://en.wikipedia.org/wiki/Unified_Shader_Model 
+https://en.wikipedia.org/wiki/GeForce_8_series 
+https://en.wikipedia.org/wiki/GeForce_9_series 
+https://en.wikipedia.org/wiki/GeForce_100_series 
+https://en.wikipedia.org/wiki/GeForce_200_series 
+https://en.wikipedia.org/wiki/GeForce_300_series 
+https://en.wikipedia.org/wiki/GeForce_400_series 
+https://en.wikipedia.org/wiki/GeForce_500_series 
+https://en.wikipedia.org/wiki/Non-uniform_memory_access 
+https://en.wikipedia.org/wiki/GeForce_600_series 
+https://en.wikipedia.org/wiki/GeForce_700_series 
+https://en.wikipedia.org/wiki/GeForce_800M_series 
+https://en.wikipedia.org/wiki/GeForce_900_series 
+https://en.wikipedia.org/wiki/GeForce_10_series 
+https://en.wikipedia.org/wiki/GeForce_GTX_16_series 
+https://en.wikipedia.org/wiki/Ray_tracing_(graphics) 
+https://en.wikipedia.org/wiki/Tensor_Cores 
+https://en.wikipedia.org/wiki/GeForce_RTX_20_series 
+https://en.wikipedia.org/wiki/GeForce_RTX_30_series 
+https://en.wikipedia.org/wiki/GeForce_RTX_40_series 
+https://en.wikipedia.org/wiki/GeForce_RTX_50_series 
+https://en.wikipedia.org/wiki/Workstation 
+https://en.wikipedia.org/wiki/Quadro 
+https://en.wikipedia.org/wiki/Nvidia_Quadro_Plex 
+https://en.wikipedia.org/wiki/General-purpose_computing_on_graphics_processing_units_(software) 
+https://en.wikipedia.org/wiki/Nvidia_Tesla 
+https://en.wikipedia.org/wiki/Nvidia_DGX 
+https://en.wikipedia.org/wiki/Video_game_console 
+https://en.wikipedia.org/wiki/Xbox_(console)#Technical_specifications 
+https://en.wikipedia.org/wiki/Xbox_(console) 
+https://en.wikipedia.org/wiki/RSX_Reality_Synthesizer 
+https://en.wikipedia.org/wiki/PlayStation_3 
+https://en.wikipedia.org/wiki/Tegra#Tegra_X1 
+https://en.wikipedia.org/wiki/Nintendo_Switch 
+https://en.wikipedia.org/wiki/Tegra#Orin 
+https://en.wikipedia.org/wiki/Nintendo_Switch_2 
+https://en.wikipedia.org/wiki/Nvidia_Shield_Portable 
+https://en.wikipedia.org/wiki/Nvidia_Shield_Tablet 
+https://en.wikipedia.org/wiki/Nvidia_Shield_TV 
+https://en.wikipedia.org/wiki/GeForce_Now 
+https://en.wikipedia.org/wiki/System_on_a_chip 
+https://en.wikipedia.org/wiki/GoForce 
+https://en.wikipedia.org/wiki/Nvidia_Drive 
+https://en.wikipedia.org/wiki/Nvidia_Jetson 
+https://en.wikipedia.org/wiki/Tegra 
+https://en.wikipedia.org/wiki/Nvidia_N1 
+https://en.wikipedia.org/wiki/Nvidia_RTX_Spark 
+https://en.wikipedia.org/wiki/Central_processing_unit 
+https://en.wikipedia.org/wiki/Project_Denver 
+https://en.wikipedia.org/wiki/Chipset 
+https://en.wikipedia.org/wiki/Comparison_of_Nvidia_chipsets 
+https://en.wikipedia.org/wiki/Nvidia_NVENC 
+https://en.wikipedia.org/wiki/Nvidia_NVDEC 
+https://en.wikipedia.org/wiki/Nvidia_PureVideo 
+https://en.wikipedia.org/wiki/Cg_(programming_language) 
+https://en.wikipedia.org/wiki/CUDA 
+https://en.wikipedia.org/wiki/Nvidia_GameWorks 
+https://en.wikipedia.org/wiki/OptiX 
+https://en.wikipedia.org/wiki/PhysX 
+https://en.wikipedia.org/wiki/Nvidia_Omniverse 
+https://en.wikipedia.org/wiki/Nvidia_RTX 
+https://en.wikipedia.org/wiki/Nvidia_System_Tools 
+https://en.wikipedia.org/wiki/VDPAU 
+https://en.wikipedia.org/wiki/Nvidia_3D_Vision 
+https://en.wikipedia.org/wiki/Nvidia_G-Sync 
+https://en.wikipedia.org/wiki/Nvidia_Optimus 
+https://en.wikipedia.org/wiki/Nvidia_Surround 
+https://en.wikipedia.org/wiki/Mobile_PCI_Express_Module 
+https://en.wikipedia.org/wiki/SXM_(socket) 
+https://en.wikipedia.org/wiki/NVLink 
+https://en.wikipedia.org/wiki/Scalable_Link_Interface 
+https://en.wikipedia.org/wiki/TurboCache 
+https://en.wikipedia.org/wiki/Video_Super_Resolution 
+https://en.wikipedia.org/wiki/Celsius_(microarchitecture) 
+https://en.wikipedia.org/wiki/Kelvin_(microarchitecture) 
+https://en.wikipedia.org/wiki/Rankine_(microarchitecture) 
+https://en.wikipedia.org/wiki/Curie_(microarchitecture) 
+https://en.wikipedia.org/wiki/Tesla_(microarchitecture) 
+https://en.wikipedia.org/wiki/Fermi_(microarchitecture) 
+https://en.wikipedia.org/wiki/Kepler_(microarchitecture) 
+https://en.wikipedia.org/wiki/Maxwell_(microarchitecture) 
+https://en.wikipedia.org/wiki/Pascal_(microarchitecture) 
+https://en.wikipedia.org/wiki/Volta_(microarchitecture) 
+https://en.wikipedia.org/wiki/Turing_(microarchitecture) 
+https://en.wikipedia.org/wiki/Ampere_(microarchitecture) 
+https://en.wikipedia.org/wiki/Hopper_(microarchitecture) 
+https://en.wikipedia.org/wiki/Ada_Lovelace_(microarchitecture) 
+https://en.wikipedia.org/wiki/Blackwell_(microarchitecture) 
+https://en.wikipedia.org/wiki/Rubin_(microarchitecture) 
+https://en.wikipedia.org/wiki/Feynman_(microarchitecture) 
+https://en.wikipedia.org/wiki/3dfx 
+https://en.wikipedia.org/wiki/Ageia 
+https://en.wikipedia.org/wiki/Acer_Laboratories_Incorporated 
+https://en.wikipedia.org/wiki/Bright_Computing 
+https://en.wikipedia.org/wiki/Cumulus_Networks 
+https://en.wikipedia.org/wiki/DeepMap 
+https://en.wikipedia.org/wiki/Icera 
+https://en.wikipedia.org/wiki/Mellanox_Technologies 
+https://en.wikipedia.org/wiki/Mental_Images 
+https://en.wikipedia.org/wiki/PortalPlayer 
+https://en.wikipedia.org/wiki/Exluna 
+https://en.wikipedia.org/wiki/CoreWeave 
+https://en.wikipedia.org/wiki/Megaspeed 
+https://en.wikipedia.org/wiki/Nebius_Group 
+https://en.wikipedia.org/wiki/Category:Nvidia 
+https://en.wikipedia.org/wiki/Template:Time_Persons_of_the_Year v
+https://en.wikipedia.org/wiki/Template_talk:Time_Persons_of_the_Year t
+https://en.wikipedia.org/wiki/Special:EditPage/Template:Time_Persons_of_the_Year e
+https://en.wikipedia.org/wiki/Time_Person_of_the_Year Time Persons of the Year
+https://en.wikipedia.org/wiki/Charles_Lindbergh 
+https://en.wikipedia.org/wiki/Walter_Chrysler 
+https://en.wikipedia.org/wiki/Owen_D._Young 
+https://en.wikipedia.org/wiki/Mahatma_Gandhi 
+https://en.wikipedia.org/wiki/Pierre_Laval 
+https://en.wikipedia.org/wiki/Franklin_D._Roosevelt 
+https://en.wikipedia.org/wiki/Hugh_S._Johnson 
+https://en.wikipedia.org/wiki/Franklin_D._Roosevelt 
+https://en.wikipedia.org/wiki/Haile_Selassie 
+https://en.wikipedia.org/wiki/Wallis_Simpson 
+https://en.wikipedia.org/wiki/Chiang_Kai-shek 
+https://en.wikipedia.org/wiki/Soong_Mei-ling 
+https://en.wikipedia.org/wiki/Adolf_Hitler 
+https://en.wikipedia.org/wiki/Joseph_Stalin 
+https://en.wikipedia.org/wiki/Winston_Churchill 
+https://en.wikipedia.org/wiki/Franklin_D._Roosevelt 
+https://en.wikipedia.org/wiki/Joseph_Stalin 
+https://en.wikipedia.org/wiki/George_C._Marshall 
+https://en.wikipedia.org/wiki/Dwight_D._Eisenhower 
+https://en.wikipedia.org/wiki/Harry_S._Truman 
+https://en.wikipedia.org/wiki/James_F._Byrnes 
+https://en.wikipedia.org/wiki/George_C._Marshall 
+https://en.wikipedia.org/wiki/Harry_S._Truman 
+https://en.wikipedia.org/wiki/Winston_Churchill 
+https://en.wikipedia.org/wiki/Korean_War 
+https://en.wikipedia.org/wiki/Mohammad_Mosaddegh 
+https://en.wikipedia.org/wiki/Elizabeth_II 
+https://en.wikipedia.org/wiki/Konrad_Adenauer 
+https://en.wikipedia.org/wiki/John_Foster_Dulles 
+https://en.wikipedia.org/wiki/Harlow_Curtice 
+https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956 
+https://en.wikipedia.org/wiki/Nikita_Khrushchev 
+https://en.wikipedia.org/wiki/Charles_de_Gaulle 
+https://en.wikipedia.org/wiki/Dwight_D._Eisenhower 
+https://en.wikipedia.org/wiki/George_Beadle 
+https://en.wikipedia.org/wiki/Charles_Stark_Draper 
+https://en.wikipedia.org/wiki/John_Franklin_Enders 
+https://en.wikipedia.org/wiki/Donald_Glaser 
+https://en.wikipedia.org/wiki/Joshua_Lederberg 
+https://en.wikipedia.org/wiki/Willard_Libby 
+https://en.wikipedia.org/wiki/Linus_Pauling 
+https://en.wikipedia.org/wiki/Edward_Mills_Purcell 
+https://en.wikipedia.org/wiki/Isidor_Rabi 
+https://en.wikipedia.org/wiki/Emilio_Segr%C3%A8 
+https://en.wikipedia.org/wiki/William_Shockley 
+https://en.wikipedia.org/wiki/Edward_Teller 
+https://en.wikipedia.org/wiki/Charles_H._Townes 
+https://en.wikipedia.org/wiki/James_Van_Allen 
+https://en.wikipedia.org/wiki/Robert_Burns_Woodward 
+https://en.wikipedia.org/wiki/John_F._Kennedy 
+https://en.wikipedia.org/wiki/Pope_John_XXIII 
+https://en.wikipedia.org/wiki/Martin_Luther_King_Jr. 
+https://en.wikipedia.org/wiki/Lyndon_B._Johnson 
+https://en.wikipedia.org/wiki/William_Westmoreland 
+https://en.wikipedia.org/wiki/Baby_boomers 
+https://en.wikipedia.org/wiki/Lyndon_B._Johnson 
+https://en.wikipedia.org/wiki/Apollo_8 
+https://en.wikipedia.org/wiki/William_Anders 
+https://en.wikipedia.org/wiki/Frank_Borman 
+https://en.wikipedia.org/wiki/Jim_Lovell 
+https://en.wikipedia.org/wiki/Middle_America_(United_States) 
+https://en.wikipedia.org/wiki/Willy_Brandt 
+https://en.wikipedia.org/wiki/Richard_Nixon 
+https://en.wikipedia.org/wiki/Henry_Kissinger 
+https://en.wikipedia.org/wiki/Richard_Nixon 
+https://en.wikipedia.org/wiki/John_Sirica 
+https://en.wikipedia.org/wiki/Faisal_of_Saudi_Arabia 
+https://en.wikipedia.org/wiki/Susan_Brownmiller 
+https://en.wikipedia.org/wiki/Kathleen_Byerly 
+https://en.wikipedia.org/wiki/Alison_Cheek 
+https://en.wikipedia.org/wiki/Jill_Ker_Conway 
+https://en.wikipedia.org/wiki/Betty_Ford 
+https://en.wikipedia.org/wiki/Ella_Grasso 
+https://en.wikipedia.org/wiki/Carla_Anderson_Hills 
+https://en.wikipedia.org/wiki/Barbara_Jordan 
+https://en.wikipedia.org/wiki/Billie_Jean_King 
+https://en.wikipedia.org/wiki/Susie_Sharp 
+https://en.wikipedia.org/wiki/Carol_Sutton_(journalist) 
+https://en.wikipedia.org/wiki/Addie_L._Wyatt 
+https://en.wikipedia.org/wiki/Jimmy_Carter 
+https://en.wikipedia.org/wiki/Anwar_Sadat 
+https://en.wikipedia.org/wiki/Deng_Xiaoping 
+https://en.wikipedia.org/wiki/Ruhollah_Khomeini 
+https://en.wikipedia.org/wiki/Ronald_Reagan 
+https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa 
+https://en.wikipedia.org/wiki/Personal_computer 
+https://en.wikipedia.org/wiki/Ronald_Reagan 
+https://en.wikipedia.org/wiki/Yuri_Andropov 
+https://en.wikipedia.org/wiki/Peter_Ueberroth 
+https://en.wikipedia.org/wiki/Deng_Xiaoping 
+https://en.wikipedia.org/wiki/Corazon_Aquino 
+https://en.wikipedia.org/wiki/Mikhail_Gorbachev 
+https://en.wikipedia.org/wiki/Environmentalism 
+https://en.wikipedia.org/wiki/Mikhail_Gorbachev 
+https://en.wikipedia.org/wiki/George_H._W._Bush 
+https://en.wikipedia.org/wiki/Ted_Turner 
+https://en.wikipedia.org/wiki/Bill_Clinton 
+https://en.wikipedia.org/wiki/Yasser_Arafat 
+https://en.wikipedia.org/wiki/F._W._de_Klerk 
+https://en.wikipedia.org/wiki/Nelson_Mandela 
+https://en.wikipedia.org/wiki/Yitzhak_Rabin 
+https://en.wikipedia.org/wiki/Pope_John_Paul_II 
+https://en.wikipedia.org/wiki/Newt_Gingrich 
+https://en.wikipedia.org/wiki/David_Ho 
+https://en.wikipedia.org/wiki/Andrew_Grove 
+https://en.wikipedia.org/wiki/Bill_Clinton 
+https://en.wikipedia.org/wiki/Ken_Starr 
+https://en.wikipedia.org/wiki/Jeff_Bezos 
+https://en.wikipedia.org/wiki/George_W._Bush 
+https://en.wikipedia.org/wiki/Rudy_Giuliani 
+https://en.wikipedia.org/wiki/Cynthia_Cooper_(accountant) 
+https://en.wikipedia.org/wiki/Coleen_Rowley 
+https://en.wikipedia.org/wiki/Sherron_Watkins 
+https://en.wikipedia.org/wiki/Iraq_War 
+https://en.wikipedia.org/wiki/George_W._Bush 
+https://en.wikipedia.org/wiki/Bono 
+https://en.wikipedia.org/wiki/Bill_Gates 
+https://en.wikipedia.org/wiki/Melinda_French_Gates 
+https://en.wikipedia.org/wiki/You_(Time_Person_of_the_Year) 
+https://en.wikipedia.org/wiki/Vladimir_Putin 
+https://en.wikipedia.org/wiki/Barack_Obama 
+https://en.wikipedia.org/wiki/Ben_Bernanke 
+https://en.wikipedia.org/wiki/Mark_Zuckerberg 
+https://en.wikipedia.org/wiki/Protest 
+https://en.wikipedia.org/wiki/Barack_Obama 
+https://en.wikipedia.org/wiki/Pope_Francis 
+https://en.wikipedia.org/wiki/Responses_to_the_West_African_Ebola_virus_epidemic 
+https://en.wikipedia.org/wiki/Kent_Brantly 
+https://en.wikipedia.org/wiki/Salome_Karwah 
+https://en.wikipedia.org/wiki/Angela_Merkel 
+https://en.wikipedia.org/wiki/Donald_Trump 
+https://en.wikipedia.org/wiki/MeToo_movement 
+https://en.wikipedia.org/wiki/Jamal_Khashoggi 
+https://en.wikipedia.org/wiki/Maria_Ressa 
+https://en.wikipedia.org/wiki/Wa_Lone 
+https://en.wikipedia.org/wiki/Kyaw_Soe_Oo 
+https://en.wikipedia.org/wiki/Capital_Gazette_shooting 
+https://en.wikipedia.org/wiki/Greta_Thunberg 
+https://en.wikipedia.org/wiki/Joe_Biden 
+https://en.wikipedia.org/wiki/Kamala_Harris 
+https://en.wikipedia.org/wiki/Elon_Musk 
+https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy 
+https://en.wikipedia.org/wiki/Ukrainians 
+https://en.wikipedia.org/wiki/Taylor_Swift 
+https://en.wikipedia.org/wiki/Donald_Trump 
+https://en.wikipedia.org/wiki/Sam_Altman 
+https://en.wikipedia.org/wiki/Dario_Amodei 
+https://en.wikipedia.org/wiki/Demis_Hassabis 
+https://en.wikipedia.org/wiki/Jensen_Huang 
+https://en.wikipedia.org/wiki/Fei-Fei_Li 
+https://en.wikipedia.org/wiki/Elon_Musk 
+https://en.wikipedia.org/wiki/Lisa_Su 
+https://en.wikipedia.org/wiki/Mark_Zuckerberg 
+https://en.wikipedia.org/wiki/Help:Authority_control Authority control databases
+https://www.wikidata.org/wiki/Q305177#identifiers 
+https://viaf.org/viaf/198171184704947771494 
+https://d-nb.info/gnd/1363112112 
+https://id.loc.gov/authorities/n2025006087 
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=osa20251264295&CON_LNG=ENG 
+https://authority.bibsys.no/authority/rest/authorities/html/1770891536295 
+https://dbn.bn.org.pl/descriptor-details/9813968831705606 
+https://www.nli.org.il/en/authorities/987014362396605171 
+https://cantic.bnc.cat/registre/981061742853006706 
+https://www.idref.fr/28938818X 
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldid=1389168666 https://en.wikipedia.org/w/index.php?title=Jensen_Huang&oldi
+https://en.wikipedia.org/wiki/Help:Category Categories
+https://en.wikipedia.org/wiki/Category:1963_births 1963 births
+https://en.wikipedia.org/wiki/Category:20th-century_American_businesspeople 20th-century American businesspeople
+https://en.wikipedia.org/wiki/Category:20th-century_American_designers 20th-century American designers
+https://en.wikipedia.org/wiki/Category:20th-century_American_engineers 20th-century American engineers
+https://en.wikipedia.org/wiki/Category:21st-century_American_businesspeople 21st-century American businesspeople
+https://en.wikipedia.org/wiki/Category:21st-century_American_engineers 21st-century American engineers
+https://en.wikipedia.org/wiki/Category:21st-century_American_philanthropists 21st-century American philanthropists
+https://en.wikipedia.org/wiki/Category:Aloha_High_School_alumni Aloha High School alumni
+https://en.wikipedia.org/wiki/Category:AMD_people AMD people
+https://en.wikipedia.org/wiki/Category:American_billionaires American billionaires
+https://en.wikipedia.org/wiki/Category:American_businesspeople_in_the_computer_industry American businesspeople in the computer industry
+https://en.wikipedia.org/wiki/Category:American_chief_executives_in_technology American chief executives in technology
+https://en.wikipedia.org/wiki/Category:American_chief_executives_of_materials_companies American chief executives of materials companies
+https://en.wikipedia.org/wiki/Category:American_corporate_directors American corporate directors
+https://en.wikipedia.org/wiki/Category:American_electrical_engineers American electrical engineers
+https://en.wikipedia.org/wiki/Category:American_industrial_designers American industrial designers
+https://en.wikipedia.org/wiki/Category:American_technology_company_founders American technology company founders
+https://en.wikipedia.org/wiki/Category:Artificial_intelligence_industry_in_the_United_States Artificial intelligence industry in the United States
+https://en.wikipedia.org/wiki/Category:Artificial_intelligence_people Artificial intelligence people
+https://en.wikipedia.org/wiki/Category:Businesspeople_from_Oregon Businesspeople from Oregon
+https://en.wikipedia.org/wiki/Category:Businesspeople_from_Tainan Businesspeople from Tainan
+https://en.wikipedia.org/wiki/Category:Businesspeople_from_Taipei Businesspeople from Taipei
+https://en.wikipedia.org/wiki/Category:Businesspeople_in_the_electronics_industry Businesspeople in the electronics industry
+https://en.wikipedia.org/wiki/Category:Computer_graphics_pioneers Computer graphics pioneers
+https://en.wikipedia.org/wiki/Category:Computer_hardware_engineers Computer hardware engineers
+https://en.wikipedia.org/wiki/Category:Corporate_directors_in_technology Corporate directors in technology
+https://en.wikipedia.org/wiki/Category:Electrical_engineers Electrical engineers
+https://en.wikipedia.org/wiki/Category:Engineers_from_Oregon Engineers from Oregon
+https://en.wikipedia.org/wiki/Category:Jensen_Huang Jensen Huang
+https://en.wikipedia.org/wiki/Category:Living_people Living people
+https://en.wikipedia.org/wiki/Category:Members_of_the_Committee_of_100 Members of the Committee of 100
+https://en.wikipedia.org/wiki/Category:Nvidia_people Nvidia people
+https://en.wikipedia.org/wiki/Category:Oneida_Baptist_Institute_alumni Oneida Baptist Institute alumni
+https://en.wikipedia.org/wiki/Category:Oregon_State_University_alumni Oregon State University alumni
+https://en.wikipedia.org/wiki/Category:People_from_Aloha,_Oregon People from Aloha, Oregon
+https://en.wikipedia.org/wiki/Category:Philanthropists_from_Oregon Philanthropists from Oregon
+https://en.wikipedia.org/wiki/Category:Restaurant_staff Restaurant staff
+https://en.wikipedia.org/wiki/Category:Stanford_University_alumni Stanford University alumni
+https://en.wikipedia.org/wiki/Category:Taiwanese_billionaires Taiwanese billionaires
+https://en.wikipedia.org/wiki/Category:Taiwanese_emigrants_to_the_United_States Taiwanese emigrants to the United States
+https://en.wikipedia.org/wiki/Category:Taiwanese_expatriates_in_Thailand Taiwanese expatriates in Thailand
+https://en.wikipedia.org/wiki/Category:Time_Person_of_the_Year Time Person of the Year
+https://en.wikipedia.org/wiki/Category:VinFuture_Prize VinFuture Prize
+https://en.wikipedia.org/wiki/Category:Articles_with_short_description Articles with short description
+https://en.wikipedia.org/wiki/Category:Short_description_is_different_from_Wikidata Short description is different from Wikidata
+https://en.wikipedia.org/wiki/Category:Wikipedia_temporarily_semi-protected_biographies_of_living_people Wikipedia temporarily semi-protected biographies of living p
+https://en.wikipedia.org/wiki/Category:Use_American_English_from_November_2025 Use American English from November 2025
+https://en.wikipedia.org/wiki/Category:All_Wikipedia_articles_written_in_American_English All Wikipedia articles written in American English
+https://en.wikipedia.org/wiki/Category:Use_mdy_dates_from_November_2026 Use mdy dates from November 2026
+https://en.wikipedia.org/wiki/Category:Articles_containing_Chinese-language_text Articles containing Chinese-language text
+https://en.wikipedia.org/wiki/Category:Biography_with_signature Biography with signature
+https://en.wikipedia.org/wiki/Category:Articles_with_hCards Articles with hCards
+https://en.wikipedia.org/wiki/Category:Articles_containing_traditional_Chinese-language_text Articles containing traditional Chinese-language text
+https://en.wikipedia.org/wiki/Category:Articles_containing_potentially_dated_statements_from_December_2026 Articles containing potentially dated statements from Decemb
+https://en.wikipedia.org/wiki/Category:All_articles_containing_potentially_dated_statements All articles containing potentially dated statements
+https://en.wikipedia.org/wiki/Category:CS1_uses_Thai-language_script_(th) CS1 uses Thai-language script (th)
+https://en.wikipedia.org/wiki/Category:Pages_with_non-numeric_formatnum_arguments Pages with non-numeric formatnum arguments
+https://en.wikipedia.org/wiki/Category:Articles_containing_potentially_dated_statements_from_November_2026 Articles containing potentially dated statements from Novemb
+https://en.wikipedia.org/wiki/Category:CS1_uses_Chinese-language_script_(zh) CS1 uses Chinese-language script (zh)
+https://en.wikipedia.org/wiki/Category:CS1_Chinese_(Taiwan)-language_sources_(zh-tw) CS1 Chinese (Taiwan)-language sources (zh-tw)
+https://en.wikipedia.org/wiki/Category:Commons_category_link_from_Wikidata Commons category link from Wikidata
+https://en.wikipedia.org/wiki/Category:People_appearing_on_C-SPAN People appearing on C-SPAN
+https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid Parsoid
+https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License Creative Commons Attribution-ShareAlike 4.0 License
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use Terms of Use
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy Privacy Policy
+https://wikimediafoundation.org/ Wikimedia Foundation, Inc.
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy Privacy policy
+https://en.wikipedia.org/wiki/Wikipedia:About About Wikipedia
+https://en.wikipedia.org/wiki/Wikipedia:General_disclaimer Disclaimers
+https://en.wikipedia.org/wiki/Wikipedia:Contact_us Contact Wikipedia
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information Legal & safety contacts
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct Code of Conduct
+https://developer.wikimedia.org/ Developers
+https://stats.wikimedia.org/#/en.wikipedia.org Statistics
+https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement Cookie statement
+https://en.wikipedia.org/w/index.php?title=Jensen_Huang&mobileaction=toggle_view_mobile Mobile view
+https://en.wikipedia.org/wiki/Jensen_Huang# Edit preview settings
+https://www.wikimedia.org/ 
+https://www.mediawiki.org/ 
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#    			
+https://en.wikipedia.org/wiki/Jensen_Huang#   Add topic 			
+https://en.wikipedia.org/wiki/Jensen_Huang?action=edit 
