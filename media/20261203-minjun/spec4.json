@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f02.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjuna/video/y1.mp4",
+    "t": 9,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "민준이라는 사람을 이루고 있는\n가장 중요한 특징을 설명해 봐요"
+   },
+   {
+    "video": "media/20261203-minjuna/video/y1.mp4",
+    "t": 12.5,
+    "crop": [
+     540,
+     150,
+     1180,
+     550
+    ],
+    "sub": "'입자'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f03.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjuna/video/y1.mp4",
+    "t": 18.5,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "어, 나 너무 놀랐네"
+   },
+   {
+    "video": "media/20261203-minjuna/video/y1.mp4",
+    "t": 37,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "저희 세포의 구성은\n'우주의 구성'이랑 비슷하다고 들었거든요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f04.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 6,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "상상도 하기 싫지만\n몸은 100% 다 같은 엄마인데"
+   },
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 11,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "어떤 사건으로 기억을 잃어서\n'나를 기억하지 못해요'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f05.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 18,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "구성 세포는 100% 똑같지만\n기억이 사라지면"
+   },
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 22.5,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "더 이상 '내 엄마가 아닌가요?'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f06.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 27,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "지폐가 무언가 양념이 묻든\n살짝 찢어지든 해도"
+   },
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 31,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "사용은 가능하잖아요\n그만큼의 '가치는 남아 있단' 말이에요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f07.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 37,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "엄마의 육체는 그냥 가만히 있고\n저라는 기억에 대한 양념만\n'살짝 찢어진' 거란 말이에요"
+   },
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 47,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "엄마가 아무리 저를 기억 못 해도\n그 가치는 남아 있으니까"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-minjun/cand/f08.jpg",
+  "src": "영상: 유튜브 '이지영 Official'(2026.6.22)",
+  "frames": [
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 50.5,
+    "crop": [
+     330,
+     130,
+     1034,
+     570
+    ],
+    "sub": "저는 그냥\n'엄마라고 생각해요'"
+   },
+   {
+    "video": "media/20261203-minjunb/video/y1.mp4",
+    "t": 54.5,
+    "crop": [
+     235,
+     110,
+     939,
+     550
+    ],
+    "sub": "하… '대단한데?'"
+   }
+  ]
+ }
+]
