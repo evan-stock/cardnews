@@ -1,1 +1,6 @@
+get 20261202-youngbuffett3 https://upload.wikimedia.org/wikipedia/commons/2/2a/Benjamin_Graham_%281894-1976%29_portrait_on_23_March_1950.jpg m_graham.jpg
+get 20261202-youngbuffett3 https://upload.wikimedia.org/wikipedia/commons/0/02/Aerial_of_the_Harvard_Business_School_campus.jpeg m_hbs.jpg
+get 20261202-youngbuffett3 https://upload.wikimedia.org/wikipedia/commons/a/ae/Hathaway_Mills.jpg m_mill.jpg
+get 20261202-youngbuffett3 https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Columbia_Business_School_-_2022_%2852009456843%29.jpg/1920px-Columbia_Business_School_-_2022_%2852009456843%29.jpg m_cbs.jpg
+get 20261202-youngbuffett3 https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata&titles=File:Hathaway_Mills.jpg m_mill_meta.json
 shot 20261202-youngbuffett3 https://gurufocus.com/news/6620/warren-buffett-partnership-letter-in-may-1969 letter1969 desk clean noimg
