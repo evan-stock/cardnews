@@ -2,7 +2,7 @@
  "id": "20261202-youngbuffett3",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-02T21:48:21.010260+09:00",
  "publish_at": "2026-12-02T21:48:21.010260+09:00",
  "topic": "젊은 시절 워런 버핏: 건방지고 풀베팅하던 청년이 '투자의 신'이 되기까지(12.1 별세)",
@@ -91,5 +91,8 @@
   "media/20261202-youngbuffett3/06.jpg",
   "media/20261202-youngbuffett3/07.jpg",
   "media/20261202-youngbuffett3/08.jpg"
- ]
+ ],
+ "ig_media_id": "18108148133011848",
+ "permalink": "https://www.instagram.com/p/DgcmMLUESGK/",
+ "published_at": "2026-12-02T21:52:33.728520+09:00"
 }
