@@ -1,2 +1,3 @@
-ljm_cover1: 성공 (gemini-2.5-flash-image)
-ljm_cover2: 성공 (gemini-2.5-flash-image)
+jho_cover1: 성공 (gemini-2.5-flash-image)
+jho_cover2: 성공 (gemini-2.5-flash-image)
+jho_cover3: 성공 (gemini-2.5-flash-image)
