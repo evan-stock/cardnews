@@ -1,5 +1,2 @@
-uro_doc_10b: 성공 (gemini-2.5-flash-image)
-uro_doc_05a: 성공 (gemini-2.5-flash-image)
-uro_doc_15b: 성공 (gemini-2.5-flash-image)
-uro_wed1: 성공 (gemini-2.5-flash-image)
-uro_wed2: 성공 (gemini-2.5-flash-image)
+uro_half_hq1: 성공 (gemini-2.5-flash-image)
+uro_half_hq2: 성공 (gemini-2.5-flash-image)
