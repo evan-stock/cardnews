@@ -1,2 +1,2 @@
-uro_half_hq1: 성공 (gemini-2.5-flash-image)
-uro_half_hq2: 성공 (gemini-2.5-flash-image)
+uro_fade_hq1: 성공 (gemini-2.5-flash-image)
+uro_fade_hq2: 성공 (gemini-2.5-flash-image)
