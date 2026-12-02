@@ -1,0 +1,7 @@
+ERROR: [Instagram] DgZkS-DS8ax: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+실패: https://www.instagram.com/p/DgZkZkMEsc0/
+total 940
+drwxr-xr-x 2 runner runner   4096 Dec  2 03:46 .
+drwxr-xr-x 3 runner runner   4096 Dec  2 03:46 ..
+-rw-r--r-- 1 runner runner    279 Dec  2 03:46 log.txt
+-rw-r--r-- 1 runner runner 949227 Dec  2 03:46 v1.mp4
