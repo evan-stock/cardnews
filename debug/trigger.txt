@@ -1,5 +1,5 @@
-shot 20261202-ljmtweet https://www.dt.co.kr/article/12098512 dt_ljs desk clean noimg
-get 20261202-ljmtweet https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Lee%20Jae-myung%20president%202025&srnamespace=6&srlimit=30&format=json commons_search.json
-get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a2348ea2424c1fb3.webp rw1_a.webp
-get 20261202-ljmtweet https://i1.ruliweb.com/img/26/12/02/1a2348ea4204c1fb3.webp rw1_b.webp
-get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a23421b40b4c1fb3.webp rw2_a.webp
+shot 20261202-youngbuffett3 https://fortune.com/2017/08/30/warren-buffet-birthday-facts/ fortune35 desk clean noimg
+shot 20261202-youngbuffett3 https://www.cnbc.com/2010/10/18/warren-buffett-buying-berkshire-hathaway-was-200-billion-blunder.html cnbc2010 desk clean noimg
+shot 20261202-youngbuffett3 https://fortune.com/2026/09/21/warren-buffett-once-called-berkshire-hathaway-dumbest-stock-ever-bought-after-60-years-stepping-down-145-billion-net-worth/ fortune_dumb desk clean noimg
+shot 20261202-youngbuffett3 https://www.businessinsider.nl/a-major-value-investor-is-shutting-his-fund-and-returning-money-to-investors-warren-buffett-did-the-same-thing-in-1969/ bi1969 desk clean noimg
+shot 20261202-youngbuffett3 https://time.com/4098468/warren-buffett-facts-success/ time35 desk clean noimg
