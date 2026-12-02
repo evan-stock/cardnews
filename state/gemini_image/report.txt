@@ -1,3 +1,2 @@
-baku_push1: 성공 (gemini-2.5-flash-image)
-baku_push2: 성공 (gemini-2.5-flash-image)
-baku_push3: 성공 (gemini-2.5-flash-image)
+choi_cover_hd1: 성공 (gemini-2.5-flash-image)
+choi_cover_hd2: 성공 (gemini-2.5-flash-image)
