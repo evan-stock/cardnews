@@ -1,2 +1,2 @@
-jh_smirk1: 성공 (gemini-2.5-flash-image)
-jh_smirk2: 성공 (gemini-2.5-flash-image)
+kwak_clean1: 성공 (gemini-2.5-flash-image)
+kwak_clean2: 성공 (gemini-2.5-flash-image)
