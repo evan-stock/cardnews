@@ -9,7 +9,8 @@
 - versus   : 두 칸 비교.      left{"h","items","mark"}, right{"h","items","mark"} (왼쪽 노랑 윗줄, 오른쪽 회색)
 - bars     : 막대 비교.       bars:[{"label","value_text","ratio":0~1}] (첫 막대 노랑, 나머지 회색)
 - timeline : 타임라인.        head(왼쪽 큰 제목), rows:[{"d","t","s"}], 마지막 d가 "지금"이면 회색
-- quote    : 말풍선 인용.     bubbles:[{"who","t"} 또는 "발언"] 최대 2(지그재그), face/face_crop/name/role(선택, 얼굴 사진)
+- quote    : (옛) 말풍선 인용. 사진이 있으면 faces를 쓴다.     bubbles:[{"who","t"} 또는 "발언"] 최대 2(지그재그), face/face_crop/name/role(선택, 얼굴 사진)
+- faces    : 사람 사진+네모 발언(말풍선 장 기본, 2026.12.02). rows:[{"face","crop","name","role","t","side"}] 최대 2줄 지그재그
 - reports  : 보도 목록.       rows:[{"m":"매체\\n11.25","t":"요약 제목","s":"회색 한 줄"}] (최대 4)
 - reactions: 누리꾼 반응.   items:["댓글\\n둘째 줄"] 흰 상자+노란 테두리에 굵은 검정 글(실제 댓글만)
 - boxes    : 흰 박스 글 모음.  items:["반응 글", ...] (노랑 테두리, 최대 5), size(글자 크기, 기본 42)
@@ -188,9 +189,7 @@ def bubble(im, x, y, w, text, tail_left=True):
     f = F("Black", 38)
     lines = fix_quotes(wrap(d, text, f, w - 70))
     h = 50 + 54 * len(lines)
-    d.rounded_rectangle((x, y, x + w, y + h), 10, fill=WHITE)
-    tx = x + 60 if tail_left else x + w - 60
-    d.polygon([(tx - 18, y), (tx + 18, y), (tx, y - 26)], fill=WHITE)
+    d.rectangle((x, y, x + w, y + h), fill=WHITE)  # 2026.12.02 사용자: 말풍선 꼭지 없이 네모
     for i, ln in enumerate(lines):
         xx = x + 36
         for p, hl in parts(ln):
@@ -228,6 +227,39 @@ def k_quote(im, s):
                 end += 44
             end = bubble(im, x, end + 50, 720, q["t"], tail_left=left)
     return im, footer(im, s, end + 60)
+
+
+def k_quote_faces(im, s):
+    """말한 사람 사진 + 네모 상자(2026.12.02 사용자 확정, 버핏 별세 5장). rows 각 줄: face, crop, name, role, t, side(left|right).
+    지그재그: 첫 줄 사진 왼쪽·상자 오른쪽, 둘째 줄 상자 왼쪽·사진 오른쪽. 말풍선 꼭지 없음."""
+    d = ImageDraw.Draw(im)
+    y = tag(d, s["_y0"], s["sub"]) + 56 if s.get("sub") else s["_y0"]
+    FS = 190
+    for r in s["rows"]:
+        fc = face_img(r["face"], FS, r.get("crop"))
+        f = F("Black", 40)
+        bw = 640
+        lines = fix_quotes(wrap(d, r["t"], f, bw - 72))
+        bh = 56 + 58 * len(lines)
+        left = r.get("side", "left") == "left"
+        fx = 100 if left else W - 100 - fc.width
+        bx = fx + fc.width + 30 if left else fx - 30 - bw
+        block = max(fc.height + 86, bh)
+        fy = y
+        im.paste(fc, (fx, fy)); d = ImageDraw.Draw(im)
+        for i, (txt, ft, col) in enumerate(((r["name"], F("Black", 30), WHITE), (r.get("role", ""), F("Medium", 22), MU))):
+            if txt:
+                w = d.textlength(txt, font=ft)
+                d.text((fx + fc.width / 2 - w / 2, fy + fc.height + 12 + i * 40), txt, font=ft, fill=col)
+        by = fy + (fc.height - bh) // 2
+        d.rectangle((bx, by, bx + bw, by + bh), fill=WHITE)
+        for i, ln in enumerate(lines):
+            xx = bx + 36
+            for p, hl in parts(ln):
+                d.text((xx, by + 26 + i * 58), p, font=f, fill=(200, 150, 0) if hl else (12, 12, 14))
+                xx += d.textlength(p, font=f)
+        y += block + 50
+    return im, footer(im, s, y + 10)
 
 
 def k_reports(im, s):
@@ -311,7 +343,7 @@ def k_boxes(im, s):
 
 
 KINDS = {"boxes": k_boxes, "number": k_number, "versus": k_versus, "bars": k_bars, "timeline": k_timeline,
-         "quote": k_quote, "reports": k_reports, "capture": k_capture, "reactions": k_reactions}
+         "quote": k_quote, "faces": k_quote_faces, "reports": k_reports, "capture": k_capture, "reactions": k_reactions}
 
 
 def main():
