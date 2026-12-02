@@ -1,3 +1,3 @@
-cfbi_cover1: 성공 (gemini-2.5-flash-image)
-cfbi_cover2: 성공 (gemini-2.5-flash-image)
-cfbi_cover3: 성공 (gemini-2.5-flash-image)
+cfbi_real1: 성공 (gemini-2.5-flash-image)
+cfbi_real2: 성공 (gemini-2.5-flash-image)
+cfbi_real3: 성공 (gemini-2.5-flash-image)
