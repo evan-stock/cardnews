@@ -11,3 +11,16 @@ drwxr-xr-x 3 runner runner   4096 Dec  2 06:08 ..
 -rw-r--r-- 1 runner runner 255636 Dec  2 06:08 p1_2.jpg
 -rw-r--r-- 1 runner runner 194882 Dec  2 06:08 p1_3.jpg
 -rw-r--r-- 1 runner runner    485 Dec  2 06:08 x1.json
+ERROR: [twitter] 2127931123821142374: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+영상 없는 글(사진만): https://x.com/wubuke_/status/2127931123821142374
+total 584
+drwxr-xr-x 2 runner runner   4096 Dec  2 06:24 .
+drwxr-xr-x 4 runner runner   4096 Dec  2 06:24 ..
+-rw-r--r-- 1 runner runner    835 Dec  2 06:24 log.txt
+-rw-r--r-- 1 runner runner 124583 Dec  2 06:24 p1_1.jpg
+-rw-r--r-- 1 runner runner 255636 Dec  2 06:24 p1_2.jpg
+-rw-r--r-- 1 runner runner 194882 Dec  2 06:24 p1_3.jpg
+-rw-r--r-- 1 runner runner    485 Dec  2 06:24 x1.json
