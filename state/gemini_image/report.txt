@@ -1,3 +1,2 @@
-jho_cn1: 성공 (gemini-2.5-flash-image)
-jho_cn2: 성공 (gemini-2.5-flash-image)
-jho_cn3: 성공 (gemini-2.5-flash-image)
+yb_loan1: 성공 (gemini-2.5-flash-image)
+yb_loan2: 성공 (gemini-2.5-flash-image)
