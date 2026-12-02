@@ -1,14 +1,92 @@
 [
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/02.jpg","cap":"media/20261202-ljmtweet/cand/k_tweet.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":820,
- "src":"이재명 대통령 엑스(12.2 오전 9:14)","title":"이 대통령이 2일 아침 올린 글\n'극단적 광인 행태' 보이는 사람들"},
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/03.jpg","cap":"media/20261202-ljmtweet/cand/k_ysm.jpg","fit":"contain","box_bg":[255,255,255],"pad":20,
- "src":"디지털타임스(12.2)","title":"하루 전 유시민 \"윤석열 닮아가\"\n그래서 '유시민 겨냥' 해석"},
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/04.jpg","cap":"media/20261202-ljmtweet/cand/k_rep12.jpg","fit":"contain","box_bg":[255,255,255],"cap_max_h":700,
- "src":"이재명 대통령 엑스 답글","title":"그런데 대통령 글에 달린 답글\n'자기고백 잘 들었습니다'"},
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/05.jpg","cap":"media/20261202-ljmtweet/cand/k_rep4.jpg","fit":"contain","box_bg":[255,255,255],
- "src":"이재명 대통령 엑스 답글","title":"유시민 편에 선 답글도\n'확실히 긁혔네'"},
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/06.jpg","cap":"media/20261202-ljmtweet/cand/k_ppp.jpg","fit":"contain","box_bg":[255,255,255],"pad":20,
- "src":"세계일보(12.2)","title":"국민의힘 \"자서전 한 대목인 줄\"\n'거울 앞에서 꼭 읽어보라'"},
-{"kind":"single","theme":"light","out":"media/20261202-ljmtweet/v1/07.jpg","cap":"media/20261202-ljmtweet/cand/k_dtend.jpg","fit":"contain","box_bg":[255,255,255],"pad":20,
- "src":"디지털타임스(12.2)","title":"반대 해석도 있다\n'여권에 자성 주문한 메시지'"}
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/02.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_tweet.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "이재명 대통령 엑스(12.2 오전 9:14)",
+  "title": "권력을 얻거나 잃을 때 '광인 행태'\n보이는 사람들, '참으로 안타깝다'",
+  "sub": "이재명 대통령이 2일 아침 올린 글"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/03.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_ysm.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 20,
+  "src": "디지털타임스(12.2)",
+  "title": "하루 전 유시민 \"윤석열 닮아가\"\n그래서 '유시민 겨냥' 해석"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/04.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_rep12.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 700,
+  "src": "이재명 대통령 엑스 답글",
+  "title": "그런데 대통령 글에 달린 답글\n'자기고백 잘 들었습니다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/05.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_rep4.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "이재명 대통령 엑스 답글",
+  "title": "유시민 편에 선 답글도\n'확실히 긁혔네'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/06.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_ppp.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 20,
+  "src": "세계일보(12.2)",
+  "title": "국민의힘 \"자서전 한 대목인 줄\"\n'거울 앞에서 꼭 읽어보라'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261202-ljmtweet/v1/07.jpg",
+  "cap": "media/20261202-ljmtweet/cand/k_dtend.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 20,
+  "src": "디지털타임스(12.2)",
+  "title": "반대 해석도 있다\n'여권에 자성 주문한 메시지'"
+ }
 ]
