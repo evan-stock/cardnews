@@ -1,0 +1,38 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261202-jensenoath/02.jpg",
+  "cap": "media/20261202-jensenoath/cand/cap_epa.jpg",
+  "theme": "dark",
+  "src": "12.1 미 의회 도착 · EPA/연합뉴스",
+  "title": "의회 비공개 조사 12시간\n선서 후 '칩 중국행' 인정"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-jensenoath/04.jpg",
+  "cap": "media/20261202-jensenoath/cand/c_np1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "theme": "dark",
+  "src": "뉴스핌(12.2) 기사 화면",
+  "title": "그동안 '사실 아니다'더니\n12시간 증언 끝에 '처음 시인'"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-jensenoath/05.jpg",
+  "cap": "media/20261202-jensenoath/cand/c_nw.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "theme": "dark",
+  "src": "뉴스웍스(12.2) 기사 화면",
+  "title": "위원장 \"안보 문제 '고의로 무시'\"\n스파이 의혹 여성에게 폰·PC까지"
+ }
+]
