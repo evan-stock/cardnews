@@ -1,0 +1,17 @@
+ERROR: [twitter] 2128001042025713782: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+사진 받음 p1_4.jpg
+사진 받음 p1_5.jpg
+영상 없는 글(사진만): https://x.com/crypto_146827/status/2128001042025713782
+total 1472
+drwxr-xr-x 2 runner runner    4096 Dec  2 12:04 .
+drwxr-xr-x 3 runner runner    4096 Dec  2 12:04 ..
+-rw-r--r-- 1 runner runner     276 Dec  2 12:04 log.txt
+-rw-r--r-- 1 runner runner 1192554 Dec  2 12:04 p1_1.jpg
+-rw-r--r-- 1 runner runner   43746 Dec  2 12:04 p1_2.jpg
+-rw-r--r-- 1 runner runner   19834 Dec  2 12:04 p1_3.jpg
+-rw-r--r-- 1 runner runner   91933 Dec  2 12:04 p1_4.jpg
+-rw-r--r-- 1 runner runner  134275 Dec  2 12:04 p1_5.jpg
+-rw-r--r-- 1 runner runner     820 Dec  2 12:04 x1.json
