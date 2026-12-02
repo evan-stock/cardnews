@@ -2,7 +2,7 @@
  "id": "20261202-buffett2",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-02T09:38:09.714346+09:00",
  "publish_at": "2026-12-02T09:38:09.714413+09:00",
  "topic": "워런 버핏 별세(향년 96세), 버크셔 해서웨이 12.1 공식 발표 (흑백 표지 재게시)",
@@ -68,5 +68,8 @@
   "media/20261202-buffett2/05.jpg",
   "media/20261202-buffett2/06.jpg"
  ],
- "tg_msg": 3338
+ "tg_msg": 3338,
+ "ig_media_id": "18056193464740387",
+ "permalink": "https://www.instagram.com/p/DgbSTewIxa9/",
+ "published_at": "2026-12-02T09:39:35.872318+09:00"
 }
