@@ -8,7 +8,7 @@ SRC = f'{D}/video/v1.mp4'; CROP = 'crop=570:380:75:0'
 FB = 'assets/fonts/Pretendard-Black.otf'; FM = 'assets/fonts/Pretendard-Medium.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'
 Y = (255, 216, 77); BY0, BH = 660, 720
 TAG = '성매매 벌금형 10년 만에'
-L = ['벌금 200만원 내고', '10년 만에 지나', '"그런 일 안 했다"']
+L = ['지나, 벌금형은 인정', '그런데 10년 만에', '"그런 일 안 했다"']
 
 
 def top():
