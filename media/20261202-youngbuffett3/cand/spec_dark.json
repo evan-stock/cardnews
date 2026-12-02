@@ -1,0 +1,86 @@
+[
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/02.jpg",
+  "cap": "media/20261202-youngbuffett3/cand/p1_3.jpg",
+  "sub": "10대 · 대공황 시절",
+  "src": "'Penn Pics' 1948년 11월호 표지(컬러 복원) · 내용: 포천·PBS",
+  "title": "'35살까지 백만장자 되겠다'\n10대 때부터 '큰소리' 쳤다",
+  "body": "대공황 시절 10대 소년이\n“35살 전에 100만 달러를 벌겠다”고 장담했다고 전해진다.\n실제로 14살에 첫 세금 신고서를 낼 만큼 일찍 돈을 벌었다."
+ },
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/03.jpg",
+  "cap": "media/20261202-youngbuffett3/cand/p1_4.jpg",
+  "sub": "와튼 2년 · 하버드 불합격",
+  "src": "젊은 시절 버핏(컬러 복원) · 내용: 머니위크·네브래스카대",
+  "title": "와튼 수업 '시시하다'며 떠나고\n하버드 떨어지자 그레이엄에게",
+  "body": "와튼은 “교수에게 더 배울 게 없다”며 2년 만에 떠났다고 한다.\n하버드 경영대학원은 그를 떨어뜨렸다.\n그는 “증권 분석”의 저자 그레이엄이 가르치는 컬럼비아대로 갔다."
+ },
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/04.jpg",
+  "cap": "media/20261202-youngbuffett3/cand/p1_1.jpg",
+  "sub": "26살 · 투자조합 시작",
+  "src": "젊은 시절 버핏(컬러 복원) · 내용: 와튼 날리지(2009)",
+  "title": "'4% 못 넘기면 한 푼도 안 받는다'\n자기 돈 100달러로 펀드 시작",
+  "body": "가족·지인 돈 10만5000달러에 자기 돈은 단 100달러.\n연 4%를 못 넘기면 한 푼도 안 받고, 넘긴 이익의 절반만 가져갔다.\n손실의 4분의 1도 자기가 떠안겠다고 했다.",
+  "cap_crop": [
+   0,
+   560,
+   1320,
+   1420
+  ]
+ },
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/05.jpg",
+  "cap": "media/20261202-youngbuffett3/cand/bench.png",
+  "sub": "34살 · 1964년 버크셔 해서웨이",
+  "src": "젊은 시절 버핏(원 촬영자 미상) · 내용: CNBC(2010.10.18) 버핏 인터뷰",
+  "title": "버핏 스스로 꼽은 '최악의 투자'\n그게 버크셔의 시작이었다",
+  "body": "직물 회사 사장이 약속한 주식 매입가를 8분의 1달러 깎자\n“이게 나를 화나게 했다” 버핏은 경영권을 사서 사장을 해고했다.\n“내가 산 가장 멍청한 주식” 그 회사가 버크셔 해서웨이다.",
+  "cap_crop": [
+   0,
+   200,
+   1170,
+   1000
+  ]
+ },
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/06.jpg",
+  "cap": "media/20261202-youngbuffett3/cand/p2_crop.jpg",
+  "sub": "38살 · 1969년 주식 광풍",
+  "src": "젊은 시절 버핏(컬러 복원) · 내용: 버핏 투자조합 서한(1969.5.29)·와튼 날리지",
+  "title": "모두가 주식에 미쳤을 때 펀드 해산\n'모르는 게임은 안 한다'",
+  "body": "주식 광풍이 한창이던 1969년, 투자조합을 해산하고 돈을 돌려줬다.\n“이해 못 하는 게임으로 좋은 기록을 망치고 싶지 않다”\n12년 동안 연평균 31%를 번 펀드였다."
+ },
+ {
+  "kind": "single",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "out": "media/20261202-youngbuffett3/cand/dark/07.jpg",
+  "cap": "media/20261202-buffett/cand/wb_ku.jpg",
+  "cap_crop": [
+   0,
+   120,
+   1395,
+   1028
+  ],
+  "sub": "그 청년의 마지막",
+  "src": "사진: Mark Hirschey(위키미디어 공용, CC BY-SA 2.0) · 내용: 버크셔 1986년 주주서한",
+  "title": "“남들이 탐욕스러울 때 두려워하라”\n그 기질은 '20대'에 이미 있었다",
+  "body": "1969년 펀드를 닫은 버핏은 버크셔를 지주회사로 키웠다.\n털코트에 시가를 물던 청년은 “오마하의 현인”이 됐고\n2026년 12월 1일, 96세로 세상을 떠났다."
+ }
+]
