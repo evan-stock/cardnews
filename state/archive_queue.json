@@ -35,58 +35,6 @@
   ]
  },
  {
-  "id": "20261124-inverse",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261124-inverse/01.jpg",
-   "media/20261124-inverse/02.jpg",
-   "media/20261124-inverse/03.jpg",
-   "media/20261124-inverse/04.jpg",
-   "media/20261124-inverse/05.jpg",
-   "media/20261124-inverse/06.jpg"
-  ]
- },
- {
-  "id": "20261124-jensenhq",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261124-jensenhq/01.jpg",
-   "media/20261124-jensenhq/01.mp4",
-   "media/20261124-jensenhq/01_overlay.png",
-   "media/20261124-jensenhq/02.jpg",
-   "media/20261124-jensenhq/02.mp4",
-   "media/20261124-jensenhq/02_overlay.png",
-   "media/20261124-jensenhq/03.jpg",
-   "media/20261124-jensenhq/04.jpg"
-  ]
- },
- {
-  "id": "20261124-yhwdivorce",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261124-yhwdivorce/01.jpg",
-   "media/20261124-yhwdivorce/02.jpg",
-   "media/20261124-yhwdivorce/03.jpg",
-   "media/20261124-yhwdivorce/04.jpg",
-   "media/20261124-yhwdivorce/05.jpg",
-   "media/20261124-yhwdivorce/06.jpg",
-   "media/20261124-yhwdivorce/07.jpg"
-  ]
- },
- {
-  "id": "20261124-yhwdivorce-v2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261124-yhwdivorce-v2/01.jpg",
-   "media/20261124-yhwdivorce-v2/02.jpg",
-   "media/20261124-yhwdivorce-v2/03.jpg",
-   "media/20261124-yhwdivorce-v2/04.jpg",
-   "media/20261124-yhwdivorce-v2/05.jpg",
-   "media/20261124-yhwdivorce-v2/06.jpg",
-   "media/20261124-yhwdivorce-v2/07.jpg"
-  ]
- },
- {
   "id": "20261125-johuidae",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -626,6 +574,151 @@
    "media/20261201-isaacpost/08.mp4",
    "media/20261201-isaacpost/09.mp4",
    "media/20261201-isaacpost/10.mp4"
+  ]
+ },
+ {
+  "id": "20261202-buffett",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-buffett/01.jpg",
+   "media/20261202-buffett/02.jpg",
+   "media/20261202-buffett/03.jpg",
+   "media/20261202-buffett/04.jpg",
+   "media/20261202-buffett/05.jpg",
+   "media/20261202-buffett/06.jpg",
+   "media/20261202-buffett/all.jpg"
+  ]
+ },
+ {
+  "id": "20261202-buffett2",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-buffett2/01.jpg",
+   "media/20261202-buffett2/02.jpg",
+   "media/20261202-buffett2/03.jpg",
+   "media/20261202-buffett2/04.jpg",
+   "media/20261202-buffett2/05.jpg",
+   "media/20261202-buffett2/06.jpg"
+  ]
+ },
+ {
+  "id": "20261202-choitaesung",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-choitaesung/01.jpg",
+   "media/20261202-choitaesung/02.jpg",
+   "media/20261202-choitaesung/03.jpg",
+   "media/20261202-choitaesung/04.jpg",
+   "media/20261202-choitaesung/05.jpg",
+   "media/20261202-choitaesung/06.jpg",
+   "media/20261202-choitaesung/07.jpg",
+   "media/20261202-choitaesung/08.jpg",
+   "media/20261202-choitaesung/all.jpg"
+  ]
+ },
+ {
+  "id": "20261202-claudefbi",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-claudefbi/01.jpg",
+   "media/20261202-claudefbi/02.jpg",
+   "media/20261202-claudefbi/03.jpg",
+   "media/20261202-claudefbi/04.jpg",
+   "media/20261202-claudefbi/05.jpg",
+   "media/20261202-claudefbi/06.jpg",
+   "media/20261202-claudefbi/07.jpg",
+   "media/20261202-claudefbi/08.jpg",
+   "media/20261202-claudefbi/all.jpg"
+  ]
+ },
+ {
+  "id": "20261202-claudefbi2",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-claudefbi2/01.jpg",
+   "media/20261202-claudefbi2/02.jpg",
+   "media/20261202-claudefbi2/03.jpg",
+   "media/20261202-claudefbi2/04.jpg",
+   "media/20261202-claudefbi2/05.jpg",
+   "media/20261202-claudefbi2/06.jpg",
+   "media/20261202-claudefbi2/07.jpg",
+   "media/20261202-claudefbi2/08.jpg"
+  ]
+ },
+ {
+  "id": "20261202-geumpu",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-geumpu/01.jpg",
+   "media/20261202-geumpu/02.mp4",
+   "media/20261202-geumpu/03.jpg",
+   "media/20261202-geumpu/04.jpg",
+   "media/20261202-geumpu/05.jpg",
+   "media/20261202-geumpu/06.jpg",
+   "media/20261202-geumpu/07.jpg"
+  ]
+ },
+ {
+  "id": "20261202-gna-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-gna-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261202-jensenoath",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-jensenoath/01.jpg",
+   "media/20261202-jensenoath/02.jpg",
+   "media/20261202-jensenoath/03.jpg",
+   "media/20261202-jensenoath/04.jpg",
+   "media/20261202-jensenoath/05.jpg",
+   "media/20261202-jensenoath/06.jpg",
+   "media/20261202-jensenoath/07.jpg",
+   "media/20261202-jensenoath/all.jpg"
+  ]
+ },
+ {
+  "id": "20261202-ljmtweet",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-ljmtweet/01.jpg",
+   "media/20261202-ljmtweet/02.jpg",
+   "media/20261202-ljmtweet/03.jpg",
+   "media/20261202-ljmtweet/04.jpg",
+   "media/20261202-ljmtweet/05.jpg",
+   "media/20261202-ljmtweet/06.jpg",
+   "media/20261202-ljmtweet/07.jpg"
+  ]
+ },
+ {
+  "id": "20261202-yhw",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-yhw/01.jpg",
+   "media/20261202-yhw/02.mp4",
+   "media/20261202-yhw/03.jpg",
+   "media/20261202-yhw/04.jpg",
+   "media/20261202-yhw/05.jpg",
+   "media/20261202-yhw/06.jpg",
+   "media/20261202-yhw/07.jpg",
+   "media/20261202-yhw/all.jpg"
+  ]
+ },
+ {
+  "id": "20261202-youngbuffett3",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261202-youngbuffett3/01.jpg",
+   "media/20261202-youngbuffett3/02.jpg",
+   "media/20261202-youngbuffett3/03.jpg",
+   "media/20261202-youngbuffett3/04.jpg",
+   "media/20261202-youngbuffett3/05.jpg",
+   "media/20261202-youngbuffett3/06.jpg",
+   "media/20261202-youngbuffett3/07.jpg",
+   "media/20261202-youngbuffett3/08.jpg",
+   "media/20261202-youngbuffett3/all.jpg"
   ]
  }
 ]
