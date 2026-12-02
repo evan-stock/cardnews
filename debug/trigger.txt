@@ -1,5 +1,5 @@
-get 20261202-jensenoath https://commons.wikimedia.org/wiki/Special:FilePath/Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg?width=1600 jh_stanford.jpg
-get 20261202-jensenoath https://commons.wikimedia.org/wiki/Special:FilePath/P20251119DT-0030.jpg?width=2000 jh_wh1119.jpg
-get 20261202-jensenoath https://commons.wikimedia.org/wiki/Special:FilePath/P20260929DT-1541_(55560393492).jpg?width=2000 jh_wh0929.jpg
-get 20261202-jensenoath https://commons.wikimedia.org/wiki/Special:FilePath/Gregory_Meeks,_official_portrait,_115th_congress_(3x4_cropped).jpg?width=1000 meeks_face.jpg
-get 20261202-jensenoath https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|url&format=json&titles=File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg|P20251119DT-0030.jpg|P20260929DT-1541_(55560393492).jpg|Gregory_Meeks,_official_portrait,_115th_congress_(3x4_cropped).jpg meta.json
+shot 20261202-ljmtweet https://www.dt.co.kr/article/12098512 dt_ljs desk clean noimg
+get 20261202-ljmtweet https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Lee%20Jae-myung%20president%202025&srnamespace=6&srlimit=30&format=json commons_search.json
+get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a2348ea2424c1fb3.webp rw1_a.webp
+get 20261202-ljmtweet https://i1.ruliweb.com/img/26/12/02/1a2348ea4204c1fb3.webp rw1_b.webp
+get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a23421b40b4c1fb3.webp rw2_a.webp
