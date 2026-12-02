@@ -1,0 +1,17 @@
+[
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/02.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_3.jpg","cap_crop":[0,0,1320,1250],"sub":"18살 · 1948년 와튼스쿨",
+  "src":"'Penn Pics' 1948년 11월호 표지(컬러 복원)","title":"대학 잡지 표지 장식한 와튼생\n2년 만에 고향 '네브래스카대'로"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/03.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_4.jpg","cap_crop":[0,150,1320,1350],"sub":"20살 · 하버드 불합격",
+  "src":"젊은 시절 버핏(컬러 복원) · 내용: 머니위크·와튼 날리지","title":"하버드에 떨어지자\n'가치 투자' 그레이엄 찾아갔다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/04.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/wh_fund.jpg","sub":"20대 중반 · 투자조합 시작",
+  "src":"와튼 날리지(2009) 기사 화면","title":"내 돈 '100달러'로 펀드 시작\n4% 넘게 벌 때만 수익 절반"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/05.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/cnbc_cap.jpg","sub":"30대 · 1964년 버크셔 해서웨이",
+  "src":"CNBC(2010.10.18) 기사 화면","title":"약속보다 '8분의 1달러' 깎은 사장\n화나서 회사 사들이고 해고했다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/06.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_1.jpg","cap_crop":[0,100,1320,1300],"sub":"38살 · 1969년 투자조합 해산",
+  "src":"젊은 시절 버핏(컬러 복원) · 내용: 버핏 투자조합 서한(1969.5.29)","title":"모두가 주식에 미쳤을 때 펀드 해산\n'모르는 게임은 안 한다'"}
+]
