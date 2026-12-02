@@ -1,8 +1,7 @@
-shot 20261202-hycheat https://www.khan.co.kr/article/202612012134001 khan desk clean noimg
-shot 20261202-hycheat https://www.hankyung.com/article/2026120129077 hk desk clean noimg
-shot 20261202-hycheat https://www.nocutnews.co.kr/news/6615622 nocut desk clean noimg
-shot 20261202-hycheat https://www.insight.co.kr/news/584381 insight desk clean noimg
-shot 20261202-hycheat https://www.etoday.co.kr/news/view/2655497 etoday desk clean noimg
-shot 20261202-hycheat https://www.hankyung.com/article/2026120129077 hkphoto desk clean
-shot 20261202-hycheat https://www.nocutnews.co.kr/news/6615622 nocutphoto desk clean
-get 20261202-hycheat https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=Hanyang+University+building&gsrnamespace=6&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1600&format=json commons.json
+shot 20261202-yhw https://www.spotvnews.co.kr/news/articleView.html?idxno=1023010 spotv desk clean noimg
+shot 20261202-yhw https://www.spotvnews.co.kr/news/articleView.html?idxno=1023010 spotvphoto desk clean
+shot 20261202-yhw https://tvreport.co.kr/entertainment/article/1086006/ tvr desk clean noimg
+shot 20261202-yhw https://tvreport.co.kr/entertainment/article/1086006/ tvrphoto desk clean
+shot 20261202-yhw https://www.mt.co.kr/entertainment/2026/12/02/2026120206182213005 mt desk clean noimg
+shot 20261202-yhw https://www.mt.co.kr/entertainment/2026/12/02/2026120206182213005 mtphoto desk clean
+shot 20261202-yhw https://en.seoul.co.kr/news/entertainment/starinterN/2026/12/02/20261202500108 seoul desk clean noimg
