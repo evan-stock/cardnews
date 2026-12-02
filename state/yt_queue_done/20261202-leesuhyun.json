@@ -1,0 +1,39 @@
+{
+ "id": "20261202-leesuhyun",
+ "finished_at": "2026-12-02T23:51:42+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=d4zxHlKjEH8",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-leesuhyun/video/y1.mp4",
+   "mb": 24.3,
+   "view_count": 14611,
+   "title": "中유학생 도쿄 전철역 살인에…'의인 이수현' 25년 만에 재조명 / 연합뉴스 (Yonhapnews)"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=_eWspoNqHsQ",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-leesuhyun/video/y2.mp4",
+   "mb": 35.9,
+   "view_count": 155560,
+   "title": "\"잊지 않겠습니다\" 신오쿠보역 고 이수현 의인 25주기｜지금 이 뉴스"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=8ojoIC2Xj2c",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-leesuhyun/video/y3.mp4",
+   "mb": 11.2,
+   "view_count": 3000,
+   "title": "일본 도쿄서 '의인' 이수현 25주기 추도식 개최 / 연합뉴스TV (YonhapnewsTV)"
+  }
+ ]
+}
