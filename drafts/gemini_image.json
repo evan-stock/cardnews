@@ -1,25 +1,25 @@
 {
- "_for": "20261202-claudefbi AI 표지 다시(사용자: AI 티 나지 않게 현실적인 사진으로)",
+ "_for": "20261202-claudefbi 표지 다시(사용자 참고: 노트북 앞 머리 감싼 남자 + 폭탄 말풍선 + 경찰차 불빛, 실사)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "cfbi_real1",
+   "name": "cfbi_ref1",
    "aspect": "4:5",
    "refs": [],
-   "prompt": "Vertical 4:5 candid documentary photo taken on a smartphone, natural and unstaged, slightly grainy, ordinary exposure. Late morning daylight in the hallway of an ordinary older South Korean apartment building (beige walls, green-painted floor, a steel front door with a digital door lock, a shoe rack and a delivery box beside it). Two Korean uniformed police officers in navy uniforms and reflective vests stand at the half-open apartment door talking to someone inside who is not visible; further down the corridor a third officer in black tactical gear waits. Seen from behind and from the side so no faces are visible. Looks like a real news photo or a neighbor's phone snapshot, realistic textures, slight motion blur, imperfect framing. The bottom 40% of the frame is the plain dim corridor floor, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+   "prompt": "Vertical 4:5 realistic photo, looks like a real candid photograph, natural skin texture, slight film grain, believable lighting, not CGI, not illustration. Night, a small dark Korean apartment room. A Korean man in his 40s in a dark hoodie sits at a desk, elbows on the desk, both hands gripping his head in regret and panic, face turned down and mostly hidden by his hands and shadow. In front of him an open laptop screen glows white: a simple AI chat app, on the screen one chat bubble containing only a black cartoon bomb emoji with a lit fuse, and a typing indicator with three dots. On the laptop screen above the bubble, an orange asterisk-shaped sunburst logo next to the word 'Claude' in a black serif font. Outside the window behind him, blurred red and blue police car lights flash on a patrol car roof in the parking lot. Shallow depth of field, focus on his hands and the laptop. Mood: 'what have I done', regret and dread. The bottom 40% of the frame must be dark and simple (desk edge and shadow) to leave room for text. No other text, no watermark."
   },
   {
-   "name": "cfbi_real2",
+   "name": "cfbi_ref2",
    "aspect": "4:5",
    "refs": [],
-   "prompt": "Vertical 4:5 realistic smartphone photo, unstaged, natural indoor light from a window, ordinary white balance, slight noise. An ordinary South Korean apartment living room at midday: a cheap desk with a laptop open to a plain chat app screen (blurred, unreadable), a half-empty coffee cup, a phone charger. A middle-aged man's back and shoulder in a grey hoodie, seated, turning toward the front door, face not visible. Through the open front door in the background, two Korean police officers in navy uniforms are slightly out of focus. Feels like a real moment, not a movie, realistic clutter, imperfect composition. The bottom 40% is the plain floor and desk shadow, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+   "prompt": "Vertical 4:5 realistic photo, looks like a real candid photograph, natural skin texture, slight film grain, believable lighting, not CGI, not illustration. Night, a small dark Korean apartment room. A Korean man in his 40s in a dark hoodie sits at a desk, elbows on the desk, both hands gripping his head in regret and panic, face turned down and mostly hidden by his hands and shadow. In front of him an open laptop screen glows white: a simple AI chat app, on the screen one chat bubble containing only a black cartoon bomb emoji with a lit fuse, and a typing indicator with three dots. No logos and no readable words on the screen. Behind him, through the window, the blurred red and blue light bar of a Korean police car flashes, reflecting on the wall and on his hands. Shallow depth of field. Mood: regret and dread. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."
   },
   {
-   "name": "cfbi_real3",
+   "name": "cfbi_ref3",
    "aspect": "4:5",
    "refs": [],
-   "prompt": "Vertical 4:5 realistic news photograph, natural daylight, documentary style, slightly overcast. Outside an ordinary high-rise apartment complex in Gyeonggi-do, South Korea, late morning: a Korean police patrol car (white and blue with a yellow stripe, generic) parked at the building entrance and a black police special forces van behind it; two officers walking toward the lobby, seen from behind. Bicycles and shop signs blurred in the background (unreadable). Ordinary colors, realistic textures, like a wire-service news photo. The bottom 40% is plain asphalt and shadow, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+   "prompt": "Vertical 4:5 realistic photo, candid, natural skin texture, slight grain, not CGI. Over-the-shoulder shot from behind a Korean man in a dark hoodie holding his head with one hand in shock, looking at an open laptop; the screen shows a simple AI chat window with a single chat bubble containing a black cartoon bomb emoji with a lit fuse (no readable words, no logos). In the foreground, out of focus, the red and blue light bar of a police car is visible through a dark window, casting colored light into the room. Mood: the moment he realizes it was not a joke. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."
   }
  ]
 }
