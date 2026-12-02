@@ -1,11 +1,11 @@
 {
- "_for": "20261202-jensenoath 표지: 베이징 공급망 박람회 당복 젠슨 황 실제 사진(AP/뉴시스)을 4:5 세로로 꽉 채우게 확장 (2026-12-02 사용자 지시)",
+ "_for": "20261202-jensenoath 표지: 4:5 확장 사진을 오성홍기 배경 + 씩 웃는 표정으로 패러디 합성 (2026-12-02 사용자 지시)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "jh_cn_out1", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_src.jpg"],
-   "prompt": "Outpaint this exact photo into a sharp, clean, high-resolution 4:5 vertical image that fills the whole frame. Keep the same man with the exact same face, silver hair, glasses, both hands adjusting his glasses, the dark traditional Chinese tang-style jacket with light grey cuffs, the two microphones, the white podium with the blue Chinese characters and 'China International Supply Chain Expo' text exactly as they are. Do not change his identity, pose or the text. Naturally extend the scene: above, more of the plain bright red stage backdrop; below, the rest of the white podium front down to the stage floor. Same lighting and color. No new text, no logos, no watermark."},
-  {"name": "jh_cn_out2", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_src.jpg"],
-   "prompt": "Extend this exact photo to a full 4:5 vertical frame in high resolution. Same man, same face, glasses, hands at his glasses, same dark tang jacket, same microphones and the same white podium sign with blue text. Do not alter his face or the sign text. Fill the extra space at top with the same red backdrop and at the bottom with the lower part of the podium and a dark stage floor. Natural press photo look, no added text, no logos, no watermark."}
+  {"name": "jh_smirk1", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_4x5.jpg"],
+   "prompt": "Edit this exact photo. Keep the same man, same identity, silver hair, glasses, dark tang jacket, hands on his glasses, microphones and the white podium with its blue text exactly as they are. Change only two things: 1) replace the plain red backdrop with a large, slightly waving red Chinese national flag (five yellow stars in the upper left) filling the background, dramatic studio lighting; 2) change his expression into a sly, knowing smirk, one corner of the mouth raised, eyes peeking over the glasses toward the camera, as if a long-hidden secret is finally revealed. Photorealistic, high resolution, same color grading. No added text, no logos, no watermark."},
+  {"name": "jh_smirk2", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_cn_4x5.jpg"],
+   "prompt": "Photorealistic edit of this exact photo in 4:5. Same man, same face and identity, same glasses, same tang jacket, same podium and microphones and same sign text. Background becomes a huge Chinese five-star red flag filling the frame behind him. He lowers his glasses slightly with both hands and gives a subtle mischievous grin straight at the camera, a 'my hidden side' look. Keep lighting natural, high resolution. No added text, no logos, no watermark."}
  ]
 }
