@@ -1,23 +1,41 @@
 {
- "_for": "20261203-kwakfit 표지: 영상 속 가격 자막을 지우고 4:5로 곽튜브를 가운데 둔 깨끗한 원본 장면(2026-12-03)",
+ "_for": "20261202-uro 반반 표지: 왼쪽 엄재두 원장 얼굴(원본 장면 화질 개선), 오른쪽 얼굴 안 나오는 신랑신부(2026-12-03)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "kwak_clean1",
-   "aspect": "4:5",
+   "name": "uro_doc_10b",
+   "aspect": "9:16",
    "refs": [
-    "state/gemini_image/refs/kwak_src.jpg"
+    "state/gemini_image/refs/uro_10b.jpg"
    ],
-   "prompt": "Edit this exact video still. Remove ALL overlaid caption text and graphics (the yellow 'HOW MUCH' title, the white price list lines, the dashed line and the total) and the dark sidebar strip on the far right, and fill those areas naturally with the same white draped curtain, wooden floor and wall that are behind them. Reframe to a 4:5 vertical photo with the man centered, full body from head to sneakers visible with a little floor below. Keep the man completely unchanged: same face, identity, expression, glasses, hand gesture, black jacket, jeans and sneakers. Photorealistic, natural light, high resolution. No added text, no logos, no watermark."
+   "prompt": "Use this exact video still of the man. Create a high-resolution photorealistic vertical 9:16 portrait of the SAME man: keep his face, identity, glasses, hair, expression and black t-shirt exactly unchanged, his face centered horizontally and placed in the upper-middle of the frame, head and shoulders plus upper chest visible, same grey wall and beige sofa background extended naturally. Sharpen and denoise, natural skin texture, no beautification. No text, no subtitles, no logos, no watermark."
   },
   {
-   "name": "kwak_clean2",
-   "aspect": "4:5",
+   "name": "uro_doc_05a",
+   "aspect": "9:16",
    "refs": [
-    "state/gemini_image/refs/kwak_src.jpg"
+    "state/gemini_image/refs/uro_05a.jpg"
    ],
-   "prompt": "Photorealistic cleanup of this exact frame. Erase every piece of on-screen text on the right half and the black bar at the bottom and right edge, restoring the plain cream curtain and wood floor. Output 4:5 portrait, the same man standing in the center, entire body visible, unchanged face, pose, clothes and shoes. No new objects, no text, no watermark."
+   "prompt": "Use this exact video still of the man. Create a high-resolution photorealistic vertical 9:16 portrait of the SAME man: keep his face, identity, glasses, hair, expression and black t-shirt exactly unchanged, his face centered horizontally and placed in the upper-middle of the frame, head and shoulders plus upper chest visible, same grey wall and beige sofa background extended naturally. Sharpen and denoise, natural skin texture, no beautification. No text, no subtitles, no logos, no watermark."
+  },
+  {
+   "name": "uro_doc_15b",
+   "aspect": "9:16",
+   "refs": [
+    "state/gemini_image/refs/uro_15b.jpg"
+   ],
+   "prompt": "Use this exact video still of the man. Create a high-resolution photorealistic vertical 9:16 portrait of the SAME man: keep his face, identity, glasses, hair, expression and black t-shirt exactly unchanged, his face centered horizontally and placed in the upper-middle of the frame, head and shoulders plus upper chest visible, same grey wall and beige sofa background extended naturally. Sharpen and denoise, natural skin texture, no beautification. No text, no subtitles, no logos, no watermark."
+  },
+  {
+   "name": "uro_wed1",
+   "aspect": "9:16",
+   "prompt": "Photorealistic Korean wedding photo, vertical 9:16. A bride in a white wedding dress holding a small bouquet and a groom in a black tuxedo standing side by side, close together, facing the camera. Framed from the chin down so NEITHER face is visible (crop just below the lips), showing their torsos and joined hands. Soft studio light, clean bright background, shallow depth of field, high resolution, real photograph look. No text, no logos, no watermark."
+  },
+  {
+   "name": "uro_wed2",
+   "aspect": "9:16",
+   "prompt": "Photorealistic Korean wedding photo, vertical 9:16. A bride in a white wedding dress holding a small bouquet and a groom in a black tuxedo standing side by side outdoors in a garden, arms linked, facing the camera. Framed from the chin down so NEITHER face is visible (crop just below the lips), showing their torsos and joined hands. Soft studio light, clean bright background, shallow depth of field, high resolution, real photograph look. No text, no logos, no watermark."
   }
  ]
 }
