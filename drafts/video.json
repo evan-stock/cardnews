@@ -1,1 +1,1 @@
-{"id":"20261202-uro","frames":0,"args":"--write-info-json","urls":["https://www.youtube.com/watch?v=s9UcWRj8XBw"]}
+{"id":"20261202-igref","frames":0,"args":"--ignore-no-formats-error --skip-download --write-thumbnail --write-info-json -o thumbnail:media/20261202-igref/video/p%(playlist_index)02d.%(ext)s -o infojson:media/20261202-igref/video/p%(playlist_index)02d","urls":["https://www.instagram.com/p/DgbHAYBlHRu/"]}
