@@ -1,0 +1,61 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261202-yhw/02.jpg",
+  "cap": "media/20261202-yhw/cand/c02.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "케이스타뉴스(12.2) 단독 기사 화면",
+  "title": "오늘 오전 서교동 작업실 앞\n신원 미상 인물과 '몸싸움'"
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261202-yhw/03.jpg",
+  "src": "사진: 케이스타뉴스 제보 영상",
+  "frames": [
+   {
+    "img": "media/20261202-yhw/cand/ph2.jpg",
+    "fy": 0.35,
+    "sub": "상의를 벗은 채\n상대와 '뒤엉킨' 양홍원"
+   },
+   {
+    "img": "media/20261202-yhw/cand/ph1.jpg",
+    "fy": 0.3,
+    "sub": "길바닥까지 이어진 몸싸움\n결국 시민 '신고'로 경찰 출동"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261202-yhw/04.jpg",
+  "cap": "media/20261202-yhw/cand/c04.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "케이스타뉴스(12.2) 단독 기사 화면",
+  "title": "목격자 \"오늘은 아침부터\n길에서 '옷을 벗고' 싸움을\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261202-yhw/05.jpg",
+  "cap": "media/20261202-yhw/cand/c05.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "케이스타뉴스(12.2) 단독 기사 화면",
+  "title": "소속사는 답이 없었고\n다른 매체엔 '확인 중'"
+ }
+]
