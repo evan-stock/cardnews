@@ -1,1 +1,1 @@
-{"id":"20261202-igvid","frames":0,"args":"--write-info-json","urls":["https://www.instagram.com/p/DgZz9LEEwmP/"]}
+{"id":"20261202-igvid","frames":0,"args":"--ignore-no-formats-error --skip-download --write-thumbnail --write-info-json -o thumbnail:media/20261202-igvid/video/p%(playlist_index)02d.%(ext)s -o infojson:media/20261202-igvid/video/p%(playlist_index)02d","urls":["https://www.instagram.com/p/DgZz9LEEwmP/"]}
