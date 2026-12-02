@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/02.jpg",
+  "cap": "media/20261202-buffett96/cand/p1930.jpg",
+  "sub": "1930년 · 버핏 0살 · 대공황",
+  "src": "1929년 10월 대폭락 날 뉴욕증권거래소 앞(퍼블릭 도메인)",
+  "title": "대공황 한복판에 태어났다\n주가가 '89%' 빠지던 시절"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/03.jpg",
+  "cap": "media/20261202-buffett96/cand/p1941.jpg",
+  "sub": "1942년 · 11살 · 2차 세계대전",
+  "src": "진주만 공습(1941.12, 미 국립문서보관소)",
+  "title": "전쟁 중 산 첫 주식, 40달러에 팔았더니\n그 뒤 '200달러'까지 올랐다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/04.jpg",
+  "cap": "media/20261202-buffett96/cand/p1950.png",
+  "sub": "1950년 · 19살 · 6·25 전쟁",
+  "src": "인천상륙작전(1950.9, 미 해군)",
+  "title": "6·25 터진 해 하버드에 떨어지고\n'스승 그레이엄'을 찾아갔다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/05.jpg",
+  "cap": "media/20261202-buffett96/cand/p1969.jpg",
+  "sub": "1969년 · 38살 · 달 착륙",
+  "src": "아폴로 11호 달 착륙(1969.7, NASA)",
+  "title": "인류가 달에 간 해\n주식 광풍 속 '펀드를 접었다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/06.jpg",
+  "cap": "media/20261202-buffett96/cand/p1973.jpg",
+  "sub": "1973년 · 43살 · 1차 오일쇼크",
+  "src": "'기름 없음' 팻말 붙인 주유소(1973.11, 미 국립문서보관소)",
+  "title": "주가 반토막 난 오일쇼크 때\n'워싱턴포스트' 주식을 샀다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/07.jpg",
+  "cap": "media/20261202-buffett96/cand/p1987.png",
+  "sub": "1987년 · 57살 · 블랙먼데이",
+  "src": "1987년 다우지수(위키미디어 공용)",
+  "title": "하루 22.6% 폭락 이듬해\n'코카콜라' 10억 달러어치 샀다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/08.jpg",
+  "cap": "media/20261202-buffett96/cand/p2000.png",
+  "sub": "2000년 · 69살 · 닷컴 버블",
+  "src": "나스닥 지수 1994~2004(위키미디어 공용)",
+  "title": "기술주 안 사서 '한물갔다' 조롱\n거품 꺼지자 '재평가' 받았다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/09.jpg",
+  "cap": "media/20261202-buffett96/cand/p2008.jpg",
+  "sub": "2008년 · 78살 · 글로벌 금융위기",
+  "src": "리먼브러더스 본사(위키미디어 공용, David Shankbone)",
+  "title": "모두 도망칠 때 골드만삭스에\n'50억 달러'를 넣었다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/10.jpg",
+  "cap": "media/20261202-buffett96/cand/p2020.jpg",
+  "sub": "2020년 · 89살 · 코로나19",
+  "src": "텅 빈 뉴욕 거리(2020.3, 위키미디어 공용)",
+  "title": "\"내가 틀렸기를 바란다\"며\n'항공주'를 전부 팔았다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 600,
+  "out": "media/20261202-buffett96/11.jpg",
+  "cap": "media/20261202-buffett96/cand/pb_2015.jpg",
+  "sub": "2026년 12월 1일 · 96살",
+  "src": "워런 버핏(2015, 미 상무부)",
+  "title": "대공황부터 AI 시대까지 버틴 96년\n'오마하의 현인' 잠들다"
+ }
+]
