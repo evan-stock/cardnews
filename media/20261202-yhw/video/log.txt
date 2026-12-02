@@ -75,3 +75,23 @@ drwxr-xr-x 4 runner runner    4096 Dec  2 03:50 ..
 -rw-r--r-- 1 runner runner 3438785 Dec  2 03:50 v1.mp4
 -rw-r--r-- 1 runner runner     546 Dec  2 03:50 v2.description
 -rw-r--r-- 1 runner runner    1237 Dec  2 03:50 v2.info.json
+total 3944
+drwxr-xr-x 2 runner runner    4096 Dec  2 04:21 .
+drwxr-xr-x 4 runner runner    4096 Dec  2 04:21 ..
+-rw-r--r-- 1 runner runner    4722 Dec  2 04:21 log.txt
+-rw-r--r-- 1 runner runner   11796 Dec  2 04:21 p01.info.json
+-rw-r--r-- 1 runner runner   70490 Dec  2 04:21 p01.jpg
+-rw-r--r-- 1 runner runner   10634 Dec  2 04:21 p01.webp
+-rw-r--r-- 1 runner runner   11624 Dec  2 04:21 p02.info.json
+-rw-r--r-- 1 runner runner  195806 Dec  2 04:21 p02.jpg
+-rw-r--r-- 1 runner runner   11796 Dec  2 04:21 p03.info.json
+-rw-r--r-- 1 runner runner   19448 Dec  2 04:21 p03.jpg
+-rw-r--r-- 1 runner runner   11796 Dec  2 04:21 p04.info.json
+-rw-r--r-- 1 runner runner   18911 Dec  2 04:21 p04.jpg
+-rw-r--r-- 1 runner runner   11639 Dec  2 04:21 p05.info.json
+-rw-r--r-- 1 runner runner  177513 Dec  2 04:21 p05.jpg
+-rw-r--r-- 1 runner runner      51 Dec  2 04:21 v1.description
+-rw-r--r-- 1 runner runner     787 Dec  2 04:21 v1.info.json
+-rw-r--r-- 1 runner runner 3438785 Dec  2 04:21 v1.mp4
+-rw-r--r-- 1 runner runner     546 Dec  2 04:21 v2.description
+-rw-r--r-- 1 runner runner    1237 Dec  2 04:21 v2.info.json
