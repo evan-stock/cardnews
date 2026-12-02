@@ -1,0 +1,17 @@
+[
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":800,"top":110,"out":"media/20261202-youngbuffett3/02.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_3.jpg","sub":"10대 · 대공황 시절",
+  "src":"'Penn Pics' 1948년 11월호 표지(컬러 복원)","title":"'35살까지 백만장자 되겠다'\n10대 때부터 '큰소리' 쳤다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":800,"top":110,"out":"media/20261202-youngbuffett3/03.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_4.jpg","sub":"와튼 2년 · 하버드 불합격",
+  "src":"젊은 시절 버핏(컬러 복원)","title":"와튼 수업 '시시하다'며 떠나고\n하버드 떨어지자 그레이엄에게"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":800,"top":110,"out":"media/20261202-youngbuffett3/04.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p1_1.jpg","sub":"26살 · 투자조합 시작",
+  "src":"젊은 시절 버핏(컬러 복원)","title":"'4% 못 넘기면 한 푼도 안 받는다'\n자기 돈 100달러로 펀드 시작"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":720,"out":"media/20261202-youngbuffett3/05.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/cnbc_cap.jpg","sub":"34살 · 1964년 버크셔 해서웨이",
+  "src":"CNBC(2010.10.18) 기사 화면","title":"약속보다 '8분의 1달러' 깎은 사장\n화나서 회사 사들이고 해고했다"},
+ {"kind":"single","theme":"light","fit":"contain","box_bg":[255,255,255],"cap_max_h":800,"top":110,"out":"media/20261202-youngbuffett3/06.jpg",
+  "cap":"media/20261202-youngbuffett3/cand/p2_crop.jpg","sub":"38살 · 1969년 주식 광풍",
+  "src":"젊은 시절 버핏(컬러 복원) · 내용: 버핏 투자조합 서한(1969.5.29)","title":"모두가 주식에 미쳤을 때 펀드 해산\n'모르는 게임은 안 한다'"}
+]
