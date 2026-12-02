@@ -1,0 +1,18 @@
+{
+ "id": "20261202-yhw",
+ "finished_at": "2026-12-02T19:59:21+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=tTuYf3eWXlY",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-yhw/video/y1.mp4",
+   "mb": 31.0,
+   "error": "403 The rule did not run because of a timeout.",
+   "view_count": 294982,
+   "title": "[단독] 양홍원, 길거리서 웃통 벗고 거친 몸싸움...경찰 앞 흡연까지 ‘충격 현장’"
+  }
+ ]
+}
