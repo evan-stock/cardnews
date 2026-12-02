@@ -31,11 +31,11 @@ def cap(i, small, b1, b2):
 
 
 SP = json.load(open(f'{D}/lines.json'))  # 1막: 실제 말 시간 [(t0,t1,b1,b2)]
-INFO = [  # 2막: 정보(정지 화면 + 천천히 확대), 장면당 3.2초
-    (8.0, '2016년 · 법원 약식명령', '성매매 혐의 벌금 200만원,', '다투지 않고 받아들였다'),
-    (11.0, '지나 설명 (12월 1일 인터뷰)', '회사 믿고 시키는 대로 서명,', '"남자친구도 있었다"'),
-    (4.0, '누리꾼 반응 (OSEN 보도)', '"판결문을 공개해봐라"', '"세월 지났다고 이제 와서?"'),
-    (15.0, '지금은', '밴쿠버에서 10년,', '내년 초 신곡 공개 예정'),
+INFO = [  # 2막: 정보(실제 움직이는 영상, 소리는 끔), 장면당 3.2초. 컷마다 화면 크기를 바꿔 1막과 달라 보이게
+    (6.0, '2016년 · 법원 약식명령', '성매매 혐의 벌금 200만원,', '다투지 않고 받아들였다'),
+    (10.0, '지나 설명 (12월 1일 인터뷰)', '회사 믿고 시키는 대로 서명,', '"남자친구도 있었다"'),
+    (13.6, '누리꾼 반응 (OSEN 보도)', '"판결문을 공개해봐라"', '"세월 지났다고 이제 와서?"'),
+    (16.8, '지금은', '밴쿠버에서 10년,', '내년 초 신곡 공개 예정'),
 ]
 top()
 SPK_END = SP['end']
@@ -54,8 +54,8 @@ segs.append(f'{R}/s0.mp4')
 # 2막
 for k, (ft, small, b1, b2) in enumerate(INFO, 1):
     ci = 100 + k; cap(ci, small, b1, b2); dur = 3.2
-    fc = (f"[0:v]{CROP},scale=2160:1440:flags=lanczos,zoompan=z='1+0.0006*on':x='iw/2-(iw/zoom/2)':y='ih/3-(ih/zoom/3)':d={int(dur*30)}:s=1080x{BH}:fps=30,"
-          f"setsar=1,pad=1080:1920:0:{BY0}:black[b0];[b0][1:v]overlay[b1];[b1][2:v]overlay[vo]")
+    cr = 'crop=500:333:110:12' if k % 2 else CROP
+    fc = (f"[0:v]{cr},scale=1080:{BH}:flags=lanczos,setsar=1,pad=1080:1920:0:{BY0}:black[b0];[b0][1:v]overlay[b1];[b1][2:v]overlay[vo]")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ft), '-i', SRC, '-i', f'{R}/top.png', '-i', f'{R}/cap{ci}.png',
                     '-f', 'lavfi', '-t', str(dur), '-i', 'anullsrc=r=48000:cl=stereo',
                     '-filter_complex', fc, '-map', '[vo]', '-map', '3:a', '-frames:v', str(int(dur * 30)), '-t', str(dur),
