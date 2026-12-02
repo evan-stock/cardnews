@@ -2,7 +2,7 @@
  "id": "20261202-claudefbi2",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-02T22:37:12.091343+09:00",
  "publish_at": "2026-12-02T22:37:12.091412+09:00",
  "topic": "AI(클로드)에 '본사 폭파하겠다' 메시지 → 앤트로픽이 FBI 전달 → FBI 공조 요청으로 남양주 40대 집에 경찰 출동(12.2) (표지 v2: 실제 MBC 화면 + 보도 제목 캡처 + 구어체 재게시)",
@@ -75,5 +75,8 @@
   "media/20261202-claudefbi2/07.jpg",
   "media/20261202-claudefbi2/08.jpg"
  ],
- "tg_msg": 3380
+ "tg_msg": 3380,
+ "ig_media_id": "18109387037563834",
+ "permalink": "https://www.instagram.com/p/Dgcrds9FpUf/",
+ "published_at": "2026-12-02T22:38:37.918398+09:00"
 }
