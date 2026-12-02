@@ -1,23 +1,23 @@
 {
- "_for": "20261202-leesuhyun 표지: 좌(용의자)·우(이수현) 세로 반반 + 가운데 페이드 대비, 얼굴 유지 (2026-12-03 사용자 지시)",
+ "_for": "20261202-uro 반반 표지(가운데 페이드) 마지막 화질 개선(2026-12-03)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "leesu_cov1",
+   "name": "uro_fade_hq1",
    "aspect": "4:5",
    "refs": [
-    "state/gemini_image/refs/leesu_split.jpg"
+    "state/gemini_image/refs/uro_half_fade_raw.jpg"
    ],
-   "prompt": "Edit this exact image (4:5 portrait). It is a split cover: LEFT man and RIGHT man, joined by a soft vertical fade in the middle. Keep BOTH faces exactly as they are: same identity, same facial features, same expressions, same hair, same proportions. Do not redraw, beautify, age or restyle either face. Keep the left man on the left and the right man on the right at the same size and position. Make the two halves contrast like a movie poster: LEFT side cold, harsh, desaturated blue-gray light like police camera flashes at night, darker shadows; RIGHT side warm, soft golden backlight with a gentle glow, dignified and calm like a memorial portrait. Blend the middle seam into a smooth smoky dark gradient so the two halves melt into each other. Extend both men naturally downward (shoulders, left in a white hoodie, right in a dark suit and tie) and let the lower 35% of the image fade into deep near-black for headline text. Clean up video noise, VHS lines and the photo-frame edge on the right; keep it photorealistic and sharp. No text, no letters, no logos, no watermark."
+   "prompt": "Enhance the image quality of this exact photo. Keep the composition exactly: the man on the left, the bride and groom on the right, and the soft fade blending between them in the middle. Keep every person, pose, clothing and background unchanged, and keep the man's face and identity exactly the same (glasses, hair, expression, face shape). Only upscale, sharpen, denoise and remove compression artifacts with natural matching color. Do not show the bride's or groom's faces. No text, no logos, no watermark, no borders, no hard dividing line."
   },
   {
-   "name": "leesu_cov2",
+   "name": "uro_fade_hq2",
    "aspect": "4:5",
    "refs": [
-    "state/gemini_image/refs/leesu_split.jpg"
+    "state/gemini_image/refs/uro_half_fade_raw.jpg"
    ],
-   "prompt": "Edit this exact image (4:5 portrait). It is a split cover: LEFT man and RIGHT man, joined by a soft vertical fade in the middle. Keep BOTH faces exactly as they are: same identity, same facial features, same expressions, same hair, same proportions. Do not redraw, beautify, age or restyle either face. Keep the left man on the left and the right man on the right at the same size and position. Cinematic contrast: left half tinted cold teal with a faint red police-light rim, right half bathed in warm amber light with very soft bokeh of white memorial flowers far behind him. Smooth vertical fade blend in the center. Extend their bodies naturally downward and darken the bottom third to almost black for text. Remove noise and the photo frame border, photorealistic, sharp. No text, no logos, no watermark."
+   "prompt": "Enhance the image quality of this exact photo. Keep the composition exactly: the man on the left, the bride and groom on the right, and the soft fade blending between them in the middle. Keep every person, pose, clothing and background unchanged, and keep the man's face and identity exactly the same (glasses, hair, expression, face shape). Only upscale, sharpen, denoise and remove compression artifacts with natural matching color. Do not show the bride's or groom's faces. No text, no logos, no watermark, no borders, no hard dividing line."
   }
  ]
 }
