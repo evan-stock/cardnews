@@ -2,7 +2,7 @@
  "id": "20261202-jensenoath",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-02T22:34:17.624497+09:00",
  "publish_at": "2026-12-02T22:34:17.624570+09:00",
  "topic": "젠슨 황 12.1 미 하원 외교위·중국특위 12시간 비공개 조사, 선서 후 '일부 칩 중국 우회 반출' 인정(미크스 성명), 문자 삭제·백악관 연회장 기부 진술, 12.3 상원 공개 청문회",
@@ -72,5 +72,8 @@
   "media/20261202-jensenoath/06.jpg",
   "media/20261202-jensenoath/07.jpg"
  ],
- "tg_msg": 3371
+ "tg_msg": 3371,
+ "ig_media_id": "18270916999307507",
+ "permalink": "https://www.instagram.com/p/DgctKn9Ee4E/",
+ "published_at": "2026-12-02T22:53:30.506838+09:00"
 }
