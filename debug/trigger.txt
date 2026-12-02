@@ -1,6 +1,4 @@
-shot 20261202-jensenoath https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/ meeks desk clean
-shot 20261202-jensenoath https://www.newspim.com/news/view/20261202000995 newspim desk clean noimg narrow
-shot 20261202-jensenoath https://www.newsworks.co.kr/news/articleView.html?idxno=905313 newsworks desk clean noimg narrow
-shot 20261202-jensenoath https://www.coxnews.co.kr/news/articleView.html?idxno=7106 cox desk clean noimg narrow
-shot 20261202-jensenoath https://en.wikipedia.org/wiki/Jensen_Huang wiki_jensen desk
-shot 20261202-jensenoath https://en.wikipedia.org/wiki/Gregory_Meeks wiki_meeks desk
+get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a2348ea2424c1fb3.webp rw1_a.webp
+get 20261202-ljmtweet https://i1.ruliweb.com/img/26/12/02/1a2348ea4204c1fb3.webp rw1_b.webp
+get 20261202-ljmtweet https://i2.ruliweb.com/img/26/12/02/1a23421b40b4c1fb3.webp rw2_a.webp
+get 20261202-ljmtweet https://i2.ruliweb.com/cmt/26/12/02/1a234254d164b7d3b.png rw2_cmt.png
