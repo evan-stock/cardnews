@@ -1,0 +1,169 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261202-claudefbi/02.jpg",
+  "src": "영상: MBC뉴스(12.2)",
+  "frames": [
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 23,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "지난달 24일\n'클로드'와 대화하며"
+   },
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 26.5,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "\"너네 본사 찾아가 '폭파하겠다'\n폭발물을 화물로 부치겠다\""
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261202-claudefbi/03.jpg",
+  "src": "영상: MBC뉴스(12.2)",
+  "frames": [
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 33.5,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "앤트로픽이 메시지와 정보를\nFBI에 '곧바로' 넘겼다"
+   },
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 40.5,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "FBI는 '국제 공조'로\n한국 경찰청에 전달"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261202-claudefbi/04.jpg",
+  "src": "영상: MBC뉴스(12.2)",
+  "frames": [
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 44,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "IP 주소 추적으로\n'신원과 주소' 파악"
+   },
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 51,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "만일에 대비해\n'경찰특공대'까지 출동 대기"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-claudefbi/05.jpg",
+  "video": "media/20261202-claudefbi/video/y1.mp4",
+  "t": 61.5,
+  "crop": [
+   620,
+   120,
+   1920,
+   932
+  ],
+  "src": "영상: MBC뉴스(12.2)",
+  "title": "\"'장난으로' 욕한 것\"\n입건은 아직, 처벌은 '법리 검토' 중"
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261202-claudefbi/06.jpg",
+  "src": "영상: MBC뉴스(12.2)",
+  "frames": [
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 82.5,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "위험한 대화가 감지되면\n'수사기관에 통보'"
+   },
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 103.5,
+    "crop": [
+     60,
+     0,
+     1452,
+     870
+    ],
+    "sub": "긴급 상황엔 사용자 정보를\n'공개할 수 있다'(이용 약관)"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261202-claudefbi/07.jpg",
+  "src": "영상: MBC뉴스(12.2)",
+  "frames": [
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 89.5,
+    "crop": [
+     380,
+     190,
+     1500,
+     890
+    ],
+    "sub": "10월 미국에선 '총격' 글 쓴 여성이\n앤트로픽 신고로 '기소'"
+   },
+   {
+    "video": "media/20261202-claudefbi/video/y1.mp4",
+    "t": 107,
+    "crop": [
+     240,
+     0,
+     1632,
+     870
+    ],
+    "sub": "미국 언론 \"챗봇은\n개인 '일기장'이 아니다\""
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-claudefbi/08.jpg",
+  "cap": "media/20261202-claudefbi/cand/c_comments.jpg",
+  "fit": "contain",
+  "src": "MBC뉴스 인스타그램 댓글(12.2)",
+  "title": "\"다 저장돼서 읽어볼 수 있는 거네\"\n댓글엔 '불안'이 쏟아졌다"
+ }
+]
