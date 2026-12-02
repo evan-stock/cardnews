@@ -33,6 +33,10 @@ if _a and _a[0] in ("shot", "get"):
                       document.querySelectorAll('div,section,aside').forEach(e => { if (!e.innerText.trim() && !e.querySelector('img,svg,video') && e.getBoundingClientRect().height > 40) kill(e); });
                     }""", "noimg" in a[4:])
                     pg.wait_for_timeout(800)
+                if "narrow" in a[4:]:  # 'shot ... desk clean noimg narrow' = 기사 본문 칸을 좁혀(가로 600) 줄을 짧게 → 캡처 카드에서 글씨가 커 보이게(2026.12.02, 본문 칸이 넓은 매체용)
+                    pg.add_style_tag(content="#article-view-content-div,.article-body,.article_body,#articleBody,article .content{max-width:600px!important;width:600px!important}"
+                                             ".heading,.article-head-title,h1,h3.heading{max-width:620px!important}")
+                    pg.wait_for_timeout(800)
                 if "font" in a[4:]:  # 'shot <id> <url> <이름> font' = 앱처럼 보이게 Pretendard 글꼴로 바꿔 찍기(2026.11.22)
                     import base64
                     fr = base64.b64encode(open("assets/fonts/Pretendard-Medium.otf", "rb").read()).decode()
