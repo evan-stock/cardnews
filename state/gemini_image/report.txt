@@ -1,2 +1,2 @@
-yb_gas1: 성공 (gemini-2.5-flash-image)
-yb_gas2: 성공 (gemini-2.5-flash-image)
+jh_cn_out1: 성공 (gemini-2.5-flash-image)
+jh_cn_out2: 성공 (gemini-2.5-flash-image)
