@@ -4,14 +4,14 @@ from PIL import Image
 from cardnews.render import render
 D = "media/20261202-claudefbi/"
 C = {
- "E": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\" 치자\n'경찰'이 문 앞에 왔다"),
- "F": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\" 했더니\n8일 뒤 '경찰'이 왔다"),
- "G": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\"\n그러자 '경찰'이 찾아왔다"),
+ "L": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\" 했더니\n'미국 FBI'까지 움직였다"),
+ "M": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\" 했더니\n결국 집에 '경찰' 출동"),
+ "N": ("ai_real1.jpg", "AI에 \"본사 폭파하겠다\" 했더니\n'FBI' 거쳐 집에 경찰 출동"),
 }
 for k, (p, t) in C.items():
     f = render([{"t": t, "b": "", "lay": "one", "image": D + "cand/" + p}], D + "tmp_" + k)
-    shutil.copy(f[0], D + f"cand/realcover3_{k}.jpg"); shutil.rmtree(D + "tmp_" + k)
-ims = [Image.open(D + f"cand/realcover3_{k}.jpg").resize((432, 540)) for k in C]
+    shutil.copy(f[0], D + f"cand/realcover5_{k}.jpg"); shutil.rmtree(D + "tmp_" + k)
+ims = [Image.open(D + f"cand/realcover5_{k}.jpg").resize((432, 540)) for k in C]
 c = Image.new("RGB", (442 * 3 - 10, 540), (40, 40, 40))
 for i, im in enumerate(ims): c.paste(im, (i * 442, 0))
-c.save(D + "cand/realcover3_compare.jpg", quality=90)
+c.save(D + "cand/realcover5_compare.jpg", quality=90)
