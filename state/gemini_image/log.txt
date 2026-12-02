@@ -1,5 +1,5 @@
 이미지 모델: ['gemini-2.5-flash-image', 'gemini-3-pro-image-preview', 'gemini-3-pro-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image']
 후보 모델: ['gemini-2.5-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3-pro-image-preview', 'gemini-3-pro-image', 'gemini-3.1-flash-lite-image']
-jho_cover1: 성공 (gemini-2.5-flash-image)
-jho_cover2: 성공 (gemini-2.5-flash-image)
-jho_cover3: 성공 (gemini-2.5-flash-image)
+cfbi_cover1: 성공 (gemini-2.5-flash-image)
+cfbi_cover2: 성공 (gemini-2.5-flash-image)
+cfbi_cover3: 성공 (gemini-2.5-flash-image)
