@@ -1,6 +1,6 @@
 {
  "id": "20261203-kwakfit",
- "finished_at": "2026-12-02T23:47:57+0900",
+ "finished_at": "2026-12-02T23:56:56+0900",
  "results": [
   {
    "n": 1,
@@ -8,7 +8,7 @@
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "[download] Download completed"
+   "error": "파일이 너무 큼 129MB"
   }
  ]
 }
