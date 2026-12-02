@@ -1,6 +1,6 @@
 {
  "id": "20261203-kwakfit2",
- "finished_at": "2026-12-03T00:00:13+0900",
+ "finished_at": "2026-12-03T00:06:10+0900",
  "results": [
   {
    "n": 1,
@@ -8,7 +8,11 @@
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "파일이 너무 큼 129MB"
+   "file": "media/20261203-kwakfit2/video/y1.mp4",
+   "mb": 58.8,
+   "error": "재시도 실패",
+   "view_count": 558220,
+   "title": "돈 주고 이런 걸 샀다고?(with 곽준빈, 찰스엔터, 송하빈)"
   }
  ]
 }
