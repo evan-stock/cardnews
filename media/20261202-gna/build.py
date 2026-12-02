@@ -44,7 +44,7 @@ inputs = ['-ss', '0', '-t', str(SPK_END), '-i', SRC, '-i', f'{R}/top.png']
 fc = (f"[0:v]{CROP},scale=1080:{BH}:flags=lanczos,setsar=1,pad=1080:1920:0:{BY0}:black[b0];[b0][1:v]overlay[b1]")
 last = 'b1'
 for j, (t0, t1, b1, b2) in enumerate(SP['lines']):
-    cap(j, '지나 · 유튜브 인터뷰 (12월 1일)', b1, b2); inputs += ['-i', f'{R}/cap{j}.png']
+    cap(j, '지나 · 유튜브 인터뷰 (12월 1일, 영어 번역)', b1, b2); inputs += ['-i', f'{R}/cap{j}.png']
     fc += f";[{last}][{2 + j}:v]overlay=enable='between(t,{t0},{t1})'[c{j}]"; last = f'c{j}'
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc + f";[{last}]setsar=1[vo]", '-map', '[vo]', '-map', '0:a',
                 '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p',
