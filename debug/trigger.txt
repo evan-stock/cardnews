@@ -1,2 +1,5 @@
-shot 20261202-buffett https://en.wikipedia.org/wiki/Greg_Abel abelwiki
-get 20261202-buffett https://en.wikipedia.org/api/rest_v1/page/summary/Greg_Abel abel_summary.json
+shot 20261202-namfamily https://www.fnnews.com/news/202612011056029359 fn desk clean noimg
+shot 20261202-namfamily https://www.sportsseoul.com/news/read/1653265 ss desk clean noimg
+shot 20261202-namfamily https://biz.heraldcorp.com/article/10955788 heraldA desk clean noimg
+shot 20261202-namfamily https://biz.heraldcorp.com/article/10955581 heraldB desk clean noimg
+shot 20261202-namfamily https://www.wikitree.co.kr/articles/1179232 wikitree desk clean noimg
