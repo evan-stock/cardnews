@@ -1,0 +1,19 @@
+total 73948
+drwxr-xr-x 2 runner runner     4096 Dec  2 14:56 .
+drwxr-xr-x 3 runner runner     4096 Dec  2 14:55 ..
+-rw-r--r-- 1 runner runner    72650 Dec  2 14:56 img1.webp
+-rw-r--r-- 1 runner runner   128293 Dec  2 14:56 img2.jpg
+-rw-r--r-- 1 runner runner   145424 Dec  2 14:56 img3.jpg
+-rw-r--r-- 1 runner runner   129756 Dec  2 14:56 img4.jpg
+-rw-r--r-- 1 runner runner    60064 Dec  2 14:56 img5.jpg
+-rw-r--r-- 1 runner runner    97461 Dec  2 14:56 img6.jpg
+-rw-r--r-- 1 runner runner    50610 Dec  2 14:56 img7.jpg
+-rw-r--r-- 1 runner runner    49847 Dec  2 14:56 img8.jpg
+-rw-r--r-- 1 runner runner    73851 Dec  2 14:56 img9.jpg
+-rw-r--r-- 1 runner runner        0 Dec  2 14:56 log.txt
+-rw-r--r-- 1 runner runner     2631 Dec  2 14:55 y1.info.json
+-rw-r--r-- 1 runner runner 25518042 Dec  2 14:55 y1.mp4
+-rw-r--r-- 1 runner runner     1410 Dec  2 14:55 y2.info.json
+-rw-r--r-- 1 runner runner 37623956 Dec  2 14:55 y2.mp4
+-rw-r--r-- 1 runner runner     1517 Dec  2 14:55 y3.info.json
+-rw-r--r-- 1 runner runner 11730206 Dec  2 14:55 y3.mp4
