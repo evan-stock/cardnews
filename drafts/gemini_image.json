@@ -1,11 +1,11 @@
 {
- "_for": "20261202-choitaesung 표지 화질 보정: 원본 영상 장면(사용자 녹화본) 자막 제거·선명하게 (2026-12-02)",
+ "_for": "20261202-yhw 양홍원 표지: 케이스타뉴스 사진을 4:5 세로로 꽉 채우기 (2026-12-02 사용자 지시)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "choi_cover_hd1", "aspect": "4:5", "refs": ["state/gemini_image/refs/choi_cover_src.jpg"],
-   "prompt": "Restore and upscale this exact photo to a sharp, clean, high-resolution 4:5 vertical image. Keep the same man, the exact same face, expression, glasses, hair, plaid shirt, the award plaque and the flower bouquet, same pose, same framing and same green background. Do not change his identity or features. Remove only the overlaid Korean subtitle text across the lower middle of the image and naturally fill in the shirt, plaque and flowers behind it. Remove compression blur and noise, natural photographic detail. No text, no letters, no logos, no watermark."},
-  {"name": "choi_cover_hd2", "aspect": "4:5", "refs": ["state/gemini_image/refs/choi_cover_src2.jpg"],
-   "prompt": "Restore and upscale this exact photo to a sharp, clean, high-resolution 4:5 vertical image. Keep the same man, the exact same face, expression, glasses, hair, plaid shirt, the award plaque and the flower bouquet, same pose, same framing and same green background. Do not change his identity or features. Remove only the overlaid Korean subtitle text across the lower part of the image and naturally fill in the shirt, plaque and flowers behind it. Remove compression blur and noise, natural photographic detail. No text, no letters, no logos, no watermark."}
+  {"name": "yhw_cover1", "aspect": "4:5", "refs": ["state/gemini_image/refs/yhw_cover_src.jpg"],
+   "prompt": "Extend and upscale this exact photo into a sharp, clean, high-resolution 4:5 vertical image that fills the whole frame. Keep the same shirtless young man, the exact same face, hairstyle, expression, body and pose, the black pants, the person in a black jacket on the right, the street, yellow road line, red bike lane and the out-of-focus metal railings/cables in the foreground. Do not change his identity or features. Naturally extend the scene above and below (more street and asphalt above, his legs and the road below). Keep the slightly hazy, candid, shot-from-above-through-railings look of a witness video still. Remove compression blur and noise. No text, no letters, no logos, no watermark."},
+  {"name": "yhw_cover2", "aspect": "4:5", "refs": ["state/gemini_image/refs/yhw_cover_src.jpg"],
+   "prompt": "Outpaint this exact photo to a full 4:5 vertical frame, sharp and high resolution. Same shirtless man with the same face, hair and pose, same black pants, same person in black on the right, same road with yellow line and red lane, same foreground railings. Do not alter his face or identity. Fill the extra space at the top and bottom with matching street and road. Candid CCTV-like witness footage feel, natural colors, slightly hazy. No text, no letters, no logos, no watermark."}
  ]
 }
