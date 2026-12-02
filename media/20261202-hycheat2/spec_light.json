@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/02.jpg",
+  "cap": "media/20261202-hycheat2/cand/c02.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "연합뉴스(12.1) 기사 화면",
+  "title": "몸엔 초소형 카메라, 폰은 화장실\n감독관은 '화장실' 다녀온 걸 수상히 봤다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/03.jpg",
+  "cap": "media/20261202-hycheat2/cand/c03.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "연합뉴스(12.2) 기사 화면",
+  "title": "한양대가 처음이 아니었다\n'성균관대·가천대'에서도 했다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/04.jpg",
+  "cap": "media/20261202-hycheat2/cand/c04.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "머니투데이(12.2) 기사 화면",
+  "title": "가천대 시험 본 그날 한양대까지\n'일주일 새' 세 번",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/05.jpg",
+  "cap": "media/20261202-hycheat2/cand/c05.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "연합뉴스(12.2) 기사 화면",
+  "title": "시작은 세무사 수석의\n'AI 부정행위' 뉴스였다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/06.jpg",
+  "cap": "media/20261202-hycheat2/cand/c06.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "머니투데이(12.2) 기사 화면",
+  "title": "그렇게까지 하고도\n합격선엔 '크게' 못 미쳤다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/07.jpg",
+  "cap": "media/20261202-hycheat2/cand/c07.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "머니투데이(12.2) 기사 화면",
+  "title": "금속탐지기·앞치마까지 썼는데\n'어떻게' 뚫렸는지 아직 모른다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261202-hycheat2/08.jpg",
+  "cap": "media/20261202-hycheat2/cand/c08.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "연합뉴스(12.2) 기사 화면",
+  "title": "\"수험생들에게 미안하지 않냐\" 묻자\n작은 목소리로 '죄송하다'",
+  "theme": "light"
+ }
+]
