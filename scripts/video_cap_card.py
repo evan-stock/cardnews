@@ -242,7 +242,10 @@ def single(s):
     fsub = F("SemiBold", 32)
     sub_h = 58 if s.get("sub") else 0
     src_h = 14 + 24
-    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (73 * (len(tl) - 1) + 52 if tl else 0)
+    fb = F("Medium", 34)  # 선택 body(2026.12.02): 굵은 줄 아래 회색 번역·설명 줄(캡처가 영어 원문일 때)
+    bl = fix_quotes(wrap(d, s["body"], fb, 900)) if s.get("body") else []
+    body_h = 40 + 52 * len(bl) if bl else 0
+    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (73 * (len(tl) - 1) + 52 if tl else 0) + body_h
     y = s.get("top") or round(675 - group / 2)
     if s.get("sub"):
         w = d.textlength(s["sub"], font=fsub)
@@ -277,6 +280,10 @@ def single(s):
         else:
             draw_rich_center(d, W / 2, y + i * 73, ln, ft)
     end = y + 73 * (len(tl) - 1) + 52 if tl else by + 40
+    for i, ln in enumerate(bl):
+        draw_rich_center(d, W / 2, end + 40 + i * 52, ln, fb, base=(88, 90, 96) if light else (200, 200, 206))
+    if bl:
+        end += body_h
     if end > H - 100:
         print("경고: 글이 로고와 겹칠 수 있음", end)
     logo(im, 0, H - 78, 40, center=True, dark=light)
