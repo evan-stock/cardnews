@@ -115,7 +115,7 @@ function oneCover(c,s){/* 한 장 승부 표지: 사진 꽉 + 하단 어둡게 +
  const F1='"'+(s.f1||'PretendardSB')+'",'+F,M1=W-160;let sz1=Math.round(szB*(s.k1||.85));c.font='400 '+sz1+'px '+F1;while(sz1>44&&c.measureText(l1).width>M1){sz1-=2;c.font='400 '+sz1+'px '+F1}
  const lb=LOGO&&LOGO.naturalWidth?54:0,base=H-118-lb;let y=base-(rest.length-1)*szB*1.2;
  c.save();c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=12;
- if(l1){c.font='400 '+sz1+'px '+F1;try{c.letterSpacing='-1px'}catch(e){};c.fillStyle='rgba(255,255,255,.92)';c.textAlign='center';c.fillText(l1,W/2,y-szB*1.08);try{c.letterSpacing='0px'}catch(e){}}
+ if(l1){c.font='400 '+sz1+'px '+F1;try{c.letterSpacing='-1px'}catch(e){};c.fillStyle='rgba(255,255,255,.92)';c.textAlign='center';if(/['‘’]/.test(l1))rich(c,l1,W/2,y-szB*1.08,'center','rgba(255,255,255,.92)','#FFD84D',{q:false});else c.fillText(l1,W/2,y-szB*1.08);try{c.letterSpacing='0px'}catch(e){}}
  c.font='400 '+szB+'px '+FT;rest.forEach((l,k)=>rich(c,l,W/2,y+k*szB*1.2,'center','#fff','#FFD84D',qs));c.restore();
  if(lb){const h=lb,w=LOGO.naturalWidth*h/LOGO.naturalHeight;c.globalAlpha=.95;c.drawImage(LOGO,(W-w)/2,H-62-h,w,h);c.globalAlpha=1}}
 function oneEnd(c,s,im){/* 한 장 승부 표지 짝 CTA: 흐린 사진 + 굵은 문구 + 얇은 한 줄 + 외곽선 팔로우 + 하단 로고 */
