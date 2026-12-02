@@ -1,13 +1,11 @@
 {
- "_for": "20261202-jensenoath 젠슨 황 '칩 중국행 인정' AI 표지: 중국이 나오는 젠슨 황 (2026-12-02 사용자 지시)",
+ "_for": "20261202-youngbuffett3 젊은 버핏 '대출까지 받아 몰빵' 장 아래 그림, 얼굴 안 보이게 (2026-12-02 사용자 지시 '만들어서 써')",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "jho_cn1", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
-   "prompt": "Vertical 4:5 hyper-realistic photojournalism image, movie-poster tension. The same man from the reference photo (same face, silver swept-back hair, glasses, black leather jacket) stands in the foreground, half-turned, glancing back over his shoulder with a tense, guarded expression. Behind him a huge red Chinese national flag with yellow stars hangs and fills the background, lit dramatically. In his hand he holds a glowing green AI GPU chip (no logos) partly hidden behind his back. Strong red background light versus cold blue rim light on his face. Shallow depth of field, focus on his face and the chip. Mood: caught red-handed. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
-  {"name": "jho_cn2", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
-   "prompt": "Vertical 4:5 hyper-realistic news-photo style image. The same man from the reference photo (same face, silver hair, glasses, black leather jacket) walks through a night street in Beijing with red lanterns and a large red Chinese flag with yellow stars glowing behind him, neon signs blurred. Stacks of green AI server chips (no logos) are being loaded into an unmarked cargo truck behind him. He looks straight ahead, serious and uneasy. Strong red-orange glow versus cold blue shadows, wet pavement reflections. Mood: 'so it really went to China'. The bottom 40% must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
-  {"name": "jho_cn3", "aspect": "4:5", "refs": ["state/gemini_image/refs/jh_ref.jpg"],
-   "prompt": "Vertical 4:5 hyper-realistic portrait, cinematic. The same man from the reference photo (same face, silver hair, glasses, black leather jacket) close-up, centered, staring at the camera with a tight, uncomfortable expression. The background is split down the middle: left half a cold blue US congressional hearing room, right half a deep red Chinese flag with yellow stars. Small green AI chips (no logos) float and drift from the left side to the red side behind him. Dramatic lighting, red and blue contrast on his face. The bottom 40% must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
+  {"name": "yb_loan1", "aspect": "16:9",
+   "prompt": "Horizontal 16:9 vintage 1951 black-and-white documentary photograph, grainy film look, high detail. Close-up on a wooden bank desk: a young man's hand (face NOT visible, only hand and white shirt cuff with a dark suit sleeve) signing a bank loan document with a fountain pen. Next to it a fanned stack of old 1950s stock certificates with ornate engraved borders and a few dollar bills, an old brass desk lamp. Dramatic side light, tense all-in mood. No readable text, no letters, no logos, no watermark."},
+  {"name": "yb_loan2", "aspect": "16:9",
+   "prompt": "Horizontal 16:9 vintage early-1950s black-and-white photograph, grainy film. A thin young man in a 1950s suit and glasses seen from behind (face NOT visible) at a stockbroker's counter, pushing a thick stack of cash across the counter, a chalk stock quotation board blurred in the background. Dramatic, reckless all-in mood. No readable text, no letters, no logos, no watermark."}
  ]
 }
