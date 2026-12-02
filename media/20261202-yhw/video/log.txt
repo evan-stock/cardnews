@@ -51,3 +51,27 @@ drwxr-xr-x 3 runner runner    4096 Dec  2 03:39 ..
 -rw-r--r-- 1 runner runner 3438785 Dec  2 03:39 v1.mp4
 -rw-r--r-- 1 runner runner     546 Dec  2 03:39 v2.description
 -rw-r--r-- 1 runner runner    1237 Dec  2 03:39 v2.info.json
+WARNING: [youtube] tTuYf3eWXlY: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] tTuYf3eWXlY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=tTuYf3eWXlY
+total 3940
+drwxr-xr-x 2 runner runner    4096 Dec  2 03:50 .
+drwxr-xr-x 4 runner runner    4096 Dec  2 03:50 ..
+-rw-r--r-- 1 runner runner    3604 Dec  2 03:50 log.txt
+-rw-r--r-- 1 runner runner   11796 Dec  2 03:50 p01.info.json
+-rw-r--r-- 1 runner runner   70490 Dec  2 03:50 p01.jpg
+-rw-r--r-- 1 runner runner   10634 Dec  2 03:50 p01.webp
+-rw-r--r-- 1 runner runner   11624 Dec  2 03:50 p02.info.json
+-rw-r--r-- 1 runner runner  195806 Dec  2 03:50 p02.jpg
+-rw-r--r-- 1 runner runner   11796 Dec  2 03:50 p03.info.json
+-rw-r--r-- 1 runner runner   19448 Dec  2 03:50 p03.jpg
+-rw-r--r-- 1 runner runner   11796 Dec  2 03:50 p04.info.json
+-rw-r--r-- 1 runner runner   18911 Dec  2 03:50 p04.jpg
+-rw-r--r-- 1 runner runner   11639 Dec  2 03:50 p05.info.json
+-rw-r--r-- 1 runner runner  177513 Dec  2 03:50 p05.jpg
+-rw-r--r-- 1 runner runner      51 Dec  2 03:50 v1.description
+-rw-r--r-- 1 runner runner     787 Dec  2 03:50 v1.info.json
+-rw-r--r-- 1 runner runner 3438785 Dec  2 03:50 v1.mp4
+-rw-r--r-- 1 runner runner     546 Dec  2 03:50 v2.description
+-rw-r--r-- 1 runner runner    1237 Dec  2 03:50 v2.info.json
