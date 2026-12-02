@@ -2,7 +2,7 @@
  "id": "20261202-geumpu",
  "slot": "morning",
  "slot_label": "오전",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-02T09:58:28.033786+09:00",
  "publish_at": "2026-12-02T09:58:28.033786+09:00",
  "topic": "양홍원과 이혼한 원현주, 첫 근황 영상에서 딸 루아 근황 공개(원현주 인스타그램 12.1)",
@@ -40,5 +40,8 @@
   "media/20261202-geumpu/05.jpg",
   "media/20261202-geumpu/06.jpg",
   "media/20261202-geumpu/07.jpg"
- ]
+ ],
+ "ig_media_id": "18135386026809145",
+ "permalink": "https://www.instagram.com/p/DgbU2o9ESVY/",
+ "published_at": "2026-12-02T10:01:45.125050+09:00"
 }
