@@ -1,0 +1,36 @@
+{
+ "id": "20261202-leesuhyun2",
+ "finished_at": "2026-12-02T23:52:55+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=aN45Q4pl5xc",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=kKTbpFj_fFk",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-leesuhyun2/video/y2.mp4",
+   "mb": 10.9,
+   "view_count": 23302,
+   "title": "「確実に殺せると思った」JR馬喰町駅女子大学生突き落とし事件 逮捕の中国籍の20歳男 ホームに電車が入ってくる場所の近くで犯行の理由供述｜TBS NEWS DIG"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=Mhru0D1oBcQ",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261202-leesuhyun2/video/y3.mp4",
+   "mb": 20.3,
+   "view_count": 24099,
+   "title": "【逮捕の中国籍の男】JR馬喰町駅で突き落とされ女性死亡  ｢男性だったら押していなかった｣"
+  }
+ ]
+}
