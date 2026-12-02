@@ -1,13 +1,25 @@
 {
- "_for": "20261202-claudefbi 클로드 '본사 폭파' 메시지 → FBI 공조 → 남양주 경찰 출동 AI 표지 (2026-12-02 사용자 지시)",
+ "_for": "20261202-claudefbi AI 표지 다시(사용자: AI 티 나지 않게 현실적인 사진으로)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "cfbi_cover1", "aspect": "4:5", "refs": [],
-   "prompt": "Vertical 4:5 hyper-realistic photojournalism image, movie-poster tension. Night, a dark Korean apartment living room seen from behind a man (face not visible, hooded silhouette) sitting at a desk with a laptop. The laptop screen glows with a generic chat window (no readable text, no logos). Behind him, through the half-open front door, harsh red and blue police lights flood in, and the shadows of armed tactical officers in helmets are cast across the wall. He has just turned his head toward the door, frozen. Strong contrast between cold blue screen light and red-blue emergency lights. Mood: 'wait, they read that?' shock and dread. The bottom 40% of the frame must be dark and simple (shadowed floor) to leave room for text. No faces, no text, no letters, no logos, no watermark."},
-  {"name": "cfbi_cover2", "aspect": "4:5", "refs": [],
-   "prompt": "Vertical 4:5 hyper-realistic photo, movie-poster tension. Extreme close-up of a glowing laptop chat window on a dark desk (generic interface, no readable text, no logos); a man's hand (face not shown) has just pressed Enter. From the screen, a beam of light shoots upward and turns into a glowing red alert line racing across a dark world map from the USA to South Korea, ending at a single apartment window that glows red. Red and cold blue contrast, light streaks frozen by a fast shutter. Mood: one angry message traveling across the ocean to your home. The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
-  {"name": "cfbi_cover3", "aspect": "4:5", "refs": [],
-   "prompt": "Vertical 4:5 hyper-realistic news-photo style image. A Korean apartment corridor at night, seen from inside the apartment through a door peephole fisheye view: two Korean police officers and a tactical officer in a black helmet stand at the door, one knocking, red and blue lights reflecting on the corridor walls. In the foreground, slightly blurred, a laptop on a shoe cabinet still shows a glowing chat window (no readable text, no logos). Cold blue and red contrast. Mood: tense, 'is this really happening because of what I typed?'. Faces of officers not clearly visible (shadowed by caps and helmet). The bottom 40% of the frame must be dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
+  {
+   "name": "cfbi_real1",
+   "aspect": "4:5",
+   "refs": [],
+   "prompt": "Vertical 4:5 candid documentary photo taken on a smartphone, natural and unstaged, slightly grainy, ordinary exposure. Late morning daylight in the hallway of an ordinary older South Korean apartment building (beige walls, green-painted floor, a steel front door with a digital door lock, a shoe rack and a delivery box beside it). Two Korean uniformed police officers in navy uniforms and reflective vests stand at the half-open apartment door talking to someone inside who is not visible; further down the corridor a third officer in black tactical gear waits. Seen from behind and from the side so no faces are visible. Looks like a real news photo or a neighbor's phone snapshot, realistic textures, slight motion blur, imperfect framing. The bottom 40% of the frame is the plain dim corridor floor, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+  },
+  {
+   "name": "cfbi_real2",
+   "aspect": "4:5",
+   "refs": [],
+   "prompt": "Vertical 4:5 realistic smartphone photo, unstaged, natural indoor light from a window, ordinary white balance, slight noise. An ordinary South Korean apartment living room at midday: a cheap desk with a laptop open to a plain chat app screen (blurred, unreadable), a half-empty coffee cup, a phone charger. A middle-aged man's back and shoulder in a grey hoodie, seated, turning toward the front door, face not visible. Through the open front door in the background, two Korean police officers in navy uniforms are slightly out of focus. Feels like a real moment, not a movie, realistic clutter, imperfect composition. The bottom 40% is the plain floor and desk shadow, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+  },
+  {
+   "name": "cfbi_real3",
+   "aspect": "4:5",
+   "refs": [],
+   "prompt": "Vertical 4:5 realistic news photograph, natural daylight, documentary style, slightly overcast. Outside an ordinary high-rise apartment complex in Gyeonggi-do, South Korea, late morning: a Korean police patrol car (white and blue with a yellow stripe, generic) parked at the building entrance and a black police special forces van behind it; two officers walking toward the lobby, seen from behind. Bicycles and shop signs blurred in the background (unreadable). Ordinary colors, realistic textures, like a wire-service news photo. The bottom 40% is plain asphalt and shadow, simple, leaving room for text. No text, no letters, no logos, no watermark, no cinematic lighting, no neon, no color grading."
+  }
  ]
 }
