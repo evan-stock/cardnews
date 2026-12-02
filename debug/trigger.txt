@@ -1,4 +1,3 @@
-get 20261202-jensenoath https://img.hankyung.com/photo/202507/AD.41197124.1.jpg cn_tang1.jpg
-get 20261202-jensenoath https://img.hankyung.com/photo/202507/AD.41189652.1.jpg cn_tang2.jpg
-get 20261202-jensenoath https://img1.newsis.com/2025/07/16/NISI20250716_0000493491_web.jpg cn_newsis.jpg
-get 20261202-jensenoath https://img.hankyung.com/photo/202507/AD.41189650.1.jpg cn_reuters.jpg
+get 20261202-jensenoath https://www.ddaily.co.kr/photos/2026/12/02/2026120207114173522_l.jpg cap_yna.jpg
+get 20261202-jensenoath https://cdn.pointe.co.kr/news/photo/202612/88778_120361_234.png cap_epa.png
+get 20261202-jensenoath https://cdn.pointe.co.kr/news/photo/202612/88778_120360_110.png cap_leave.png
