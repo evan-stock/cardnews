@@ -1,0 +1,15 @@
+ERROR: [twitter] 2127982389448278396: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+사진 받음 p1_4.jpg
+영상 없는 글(사진만): https://x.com/didengshengwu/status/2127982389448278396
+total 812
+drwxr-xr-x 2 runner runner   4096 Dec  2 10:04 .
+drwxr-xr-x 3 runner runner   4096 Dec  2 10:04 ..
+-rw-r--r-- 1 runner runner    253 Dec  2 10:04 log.txt
+-rw-r--r-- 1 runner runner 198037 Dec  2 10:04 p1_1.jpg
+-rw-r--r-- 1 runner runner 163067 Dec  2 10:04 p1_2.jpg
+-rw-r--r-- 1 runner runner 319031 Dec  2 10:04 p1_3.jpg
+-rw-r--r-- 1 runner runner 130702 Dec  2 10:04 p1_4.jpg
+-rw-r--r-- 1 runner runner   1637 Dec  2 10:04 x1.json
