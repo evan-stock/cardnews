@@ -1,23 +1,19 @@
 {
- "_for": "20261202-leesuhyun 표지 이수현 영정 사진 화질 복원(얼굴 그대로)",
+ "_for": "20261203-toiletmeal 표지 AI 이미지(호텔 화장실 바닥에서 밥 먹는 부모)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "lee_restore1",
-   "aspect": "5:4",
-   "refs": [
-    "state/gemini_image/refs/lee_src.png"
-   ],
-   "prompt": "Photo restoration of this exact old 2001 TV-footage frame of a memorial portrait photo. Restore ONLY image quality: remove VHS noise, scan lines, blur and color cast, sharpen to a clean high-resolution studio portrait photo. The person's identity must stay 100% identical: same face shape, same eyes, eyebrows, nose, mouth, ears, same short spiky hairstyle and hairline, same expression, same age, same dark suit, white shirt and tie, same pose and framing. Do not beautify, do not change hair, do not make him look like a different person. Keep the flowers and frame around him. No text, no logos, no watermark."
+   "name": "toilet_cover1",
+   "aspect": "4:5",
+   "refs": [],
+   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. The mother holds a finger to her lips saying shh while the father lifts noodles with chopsticks, both whispering and smiling. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
   },
   {
-   "name": "lee_restore2",
-   "aspect": "5:4",
-   "refs": [
-    "state/gemini_image/refs/lee_src.png"
-   ],
-   "prompt": "Photo restoration of this exact old 2001 TV-footage frame of a memorial portrait photo. Restore ONLY image quality: remove VHS noise, scan lines, blur and color cast, sharpen to a clean high-resolution studio portrait photo. The person's identity must stay 100% identical: same face shape, same eyes, eyebrows, nose, mouth, ears, same short spiky hairstyle and hairline, same expression, same age, same dark suit, white shirt and tie, same pose and framing. Do not beautify, do not change hair, do not make him look like a different person. Keep the flowers and frame around him. No text, no logos, no watermark. Minimal changes, preserve every facial detail exactly; this is a restoration, not a redraw."
+   "name": "toilet_cover2",
+   "aspect": "4:5",
+   "refs": [],
+   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. Both lean toward the door crack, holding chopsticks, frozen mid-bite, checking if the baby woke up, eyes wide. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
   }
  ]
 }
