@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/02.jpg",
+  "cap": "media/20261203-chestphone/v2/c_02.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "에브리타임 게시글(온라인 커뮤니티 확산) 화면",
+  "title": "'여자가 숨기기 유리하다'\n대학 커뮤니티에 돌던 '음모론'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/03.jpg",
+  "cap": "media/20261203-chestphone/v2/c_03.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "에브리타임 게시글(온라인 커뮤니티 확산) 화면",
+  "title": "댓글 반응도 '설마'\n'금속탐지기도 애매할 텐데'",
+  "theme": "light",
+  "box_bg": [
+   255,
+   255,
+   255
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/04.jpg",
+  "cap": "media/20261203-chestphone/v2/c_04.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "그런데 고등학교 시험장에서\n'진짜로' 벌어졌다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/05.jpg",
+  "cap": "media/20261203-chestphone/v2/c_05.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "1학기 기말고사 치던 고1\n폰 2대는 '가슴 부위'에",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/06.jpg",
+  "cap": "media/20261203-chestphone/v2/c_06.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "시험지 찍는 모습을\n감독 교사가 '목격'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/07.jpg",
+  "cap": "media/20261203-chestphone/v2/c_07.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "'여교사 휴게실'로 데려가\n스스로 꺼내게 했다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/08.jpg",
+  "cap": "media/20261203-chestphone/v2/c_08.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "학교가 아버지에게\n'부정행위 사실'을 알렸다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/09.jpg",
+  "cap": "media/20261203-chestphone/v2/c_09.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "아버지가 고소한 건\n평소 알던 '부장 교사'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/10.jpg",
+  "cap": "media/20261203-chestphone/v2/c_10.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "경찰은 '무혐의'\n학교는 '교권 침해'로 신고",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/v2/11.jpg",
+  "cap": "media/20261203-chestphone/v2/c_11.jpg",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "OBS 뉴스픽 화면",
+  "title": "그런데 교권보호위원회는\n'교권 침해 아니다'",
+  "theme": "light"
+ }
+]
