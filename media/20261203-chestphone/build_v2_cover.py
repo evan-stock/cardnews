@@ -10,7 +10,7 @@ def bg(src, box, out, h=1000):
     cv = Image.new("RGB", (1080, 1350), (8, 8, 10))
     m = Image.new("L", (1080, h), 255); g = Image.linear_gradient("L").resize((1080, 260)).point(lambda v: 255 - v)
     m.paste(g, (0, h - 260)); cv.paste(im, (0, 0), m); cv.save(V + f"cover_bg_{out}.jpg", quality=95)
-bg("s05b", (500, 40, 1080, 470), "A")       # OBS: 가슴 부위 폰 2대 그림(동그라미 확대)
+bg("s05b", (500, 70, 1080, 470), "A")       # OBS: 가슴 부위 폰 2대 그림(동그라미 확대)
 bg("s04", (0, 74, 1080, 430), "B")         # OBS 뉴스픽 표지: 시험장 감독 장면(흐림 처리된 실제 사진)
 bg("s07a", (330, 60, 1080, 520), "C")      # OBS: 여교사 휴게실, 폰 2대 든 교사
 T = "결국 이번에 현실이 됐다는\n'부정행위 음모론'"
