@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/02.jpg",
+  "cap": "media/20261203-chestphone/cand/c02.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "아시아경제(12.3) 기사 화면",
+  "title": "1학기 기말고사 시험지를\n'가슴에 숨긴 폰 2대'로 찍었다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/03.jpg",
+  "cap": "media/20261203-chestphone/cand/c03.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "아시아경제(12.3) 기사 화면",
+  "title": "교사 둘이 데려간 곳은\n'여교사 휴게실'이었다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/04.jpg",
+  "cap": "media/20261203-chestphone/cand/c04.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "데일리안(12.3) 기사 화면",
+  "title": "적발 사실을 알리자\n아버지는 '부장 교사만' 고소했다",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/05.jpg",
+  "cap": "media/20261203-chestphone/cand/c05.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "데일리안(12.3) 기사 화면",
+  "title": "경찰은 '무혐의'\n그런데 교권 침해도 '아니다'",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/06.jpg",
+  "cap": "media/20261203-chestphone/cand/c06.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "아시아경제(12.3) 기사 화면",
+  "title": "교직원 70여 명이\n'다시 봐 달라' 탄원서",
+  "theme": "light"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-chestphone/07.jpg",
+  "cap": "media/20261203-chestphone/cand/c07.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "데일리안(12.3) 기사 화면",
+  "title": "내신 감독은 수능처럼 세게\n교사들은 '법적 분쟁'부터 걱정",
+  "theme": "light"
+ }
+]
