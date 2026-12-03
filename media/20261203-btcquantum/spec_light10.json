@@ -3,37 +3,37 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h02.jpg",
-  "cap": "media/20261203-btcquantum/cand/herald_lead.png",
-  "pad": 30,
+  "cap": "media/20261203-btcquantum/cand/upbit_1h_c.png",
+  "pad": 0,
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "헤럴드경제(12.3) 기사 화면",
+  "src": "업비트 비트코인 1시간 차트(12.3 오후 9시 35분)",
   "title": "12월 3일 밤, 비트코인이\n하루 만에 '11%' 떡락\n강제청산만 '2조 원' 넘게 터짐",
-  "cap_crop": [
-   0,
-   0,
-   1142,
-   400
-  ],
-  "cap_max_h": 560
+  "cap_max_h": 700
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h03.jpg",
-  "cap": "media/20261203-btcquantum/cand/herald_nsa.png",
-  "pad": 30,
+  "cap": "media/20261203-btcquantum/cand/nsa_press.png",
+  "pad": 0,
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "헤럴드경제(12.3) 기사 화면",
+  "src": "미국 국가안보국(NSA) 보도자료(12.2) 화면",
   "title": "이유는 전날 나온 미국 NSA 발표\nAI 회사들이 '암호를 흔들 만한 걸'\n찾아서 정부한테만 몰래 알려줬대",
-  "cap_max_h": 560
+  "cap_max_h": 560,
+  "cap_crop": [
+   0,
+   165,
+   1339,
+   896
+  ]
  },
  {
   "kind": "single",
@@ -54,7 +54,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h05.jpg",
-  "cap": "media/20261203-btcquantum/cand/x_prince.png",
+  "cap": "media/20261203-btcquantum/cand/x_prince_ko.png",
   "pad": 24,
   "box_bg": [
    0,
@@ -69,16 +69,22 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h06.jpg",
-  "cap": "media/20261203-btcquantum/cand/wiki_wallet.png",
-  "pad": 30,
+  "cap": "media/20261203-btcquantum/cand/x_whale.png",
+  "pad": 20,
   "box_bg": [
-   255,
-   255,
-   255
+   0,
+   0,
+   0
   ],
-  "src": "위키트리(12.3) 기사 화면",
+  "src": "웨일 얼럿(12.3) 게시물",
   "title": "그리고 폭락하던 바로 그때\n17년 동안 꿈쩍도 안 하던\n'비트코인 초창기 지갑'이 움직임\n왜 옮겼는지는 아무도 모름",
-  "cap_max_h": 500
+  "cap_max_h": 700,
+  "cap_crop": [
+   0,
+   0,
+   1148,
+   702
+  ]
  },
  {
   "kind": "single",
@@ -114,15 +120,21 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h09.jpg",
-  "cap": "media/20261203-btcquantum/cand/wiki_prince.png",
-  "pad": 30,
+  "cap": "media/20261203-btcquantum/cand/x_prince_drill.png",
+  "pad": 24,
   "box_bg": [
-   255,
-   255,
-   255
+   0,
+   0,
+   0
   ],
-  "src": "위키트리(12.3) 기사 화면",
+  "src": "매튜 프린스 클라우드플레어 CEO(12.3) 게시물",
   "title": "프린스 CEO의 마지막 한마디\n\"망한 건 아니야\n근데 '이제 연습 아니다'\"",
-  "cap_max_h": 560
+  "cap_max_h": 560,
+  "cap_crop": [
+   0,
+   0,
+   1186,
+   335
+  ]
  }
 ]
