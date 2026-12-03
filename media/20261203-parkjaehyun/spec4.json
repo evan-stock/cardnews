@@ -6,26 +6,26 @@
   "frames": [
    {
     "img": "media/20261203-parkjaehyun/cand/s281.jpg",
-    "sub": "서프라이즈 한 회 출연료가\n'40만 원'이 안 됐어요"
+    "sub": "한 회 출연료 '40만 원' 이하로\n버티다 결국 자취를 감춰버림"
    },
    {
     "img": "media/20261203-parkjaehyun/cand/s290.jpg",
-    "sub": "한 달에 '150' 얼마…\n제가 제일 많이 받았어요"
+    "sub": "20년 넘게 얼굴을 알렸지만\n한 달 수입은 '150만 원' 남짓"
    }
   ]
  },
  {
   "kind": "stack",
   "out": "media/20261203-parkjaehyun/cand/h03.jpg",
-  "src": "영상: MBN '특종세상'(25.8.28)",
+  "src": "영상: TV조선 'X의 사생활'(26.3.17)",
   "frames": [
    {
-    "img": "media/20261203-parkjaehyun/cand/s196.jpg",
-    "sub": "'재연 배우'라는 그 호칭을\n굉장히 싫어했어요"
+    "img": "media/20261203-parkjaehyun/cand/s246.jpg",
+    "sub": "그 뒤 대리운전과 보험까지\n생계를 위해 전부 뛰어들었고"
    },
    {
-    "img": "media/20261203-parkjaehyun/cand/s213.jpg",
-    "sub": "저 혼자였다면 꾸준히 했을 수도…\n'먹여 살려야 될' 가족이 있고"
+    "img": "media/20261203-parkjaehyun/cand/s898.jpg",
+    "sub": "엎친 데 덮친 격으로 아내와는\n결혼 '7년' 만에 이혼을 겪었고"
    }
   ]
  },
@@ -35,27 +35,27 @@
   "src": "영상: MBN '특종세상'(25.8.28)",
   "frames": [
    {
-    "img": "media/20261203-parkjaehyun/cand/s266.jpg",
-    "sub": "아빠 또 전화할게\n'사랑해'"
+    "img": "media/20261203-parkjaehyun/cand/s315.jpg",
+    "sub": "하지만 그를 더 아프게 한 건\n'선천성 심장병'을 앓는 딸이었음"
    },
    {
-    "img": "media/20261203-parkjaehyun/cand/s299.jpg",
-    "sub": "못난 아빠 만나 가지고\n'고생'하는 거 같아서"
+    "img": "media/20261203-parkjaehyun/cand/s266.jpg",
+    "sub": "영상통화로 딸 얼굴을 볼 때마다\n참았던 '눈물'이 터져 나왔음"
    }
   ]
  },
  {
   "kind": "stack",
   "out": "media/20261203-parkjaehyun/cand/h05.jpg",
-  "src": "영상: MBN '특종세상'(25.8.28)",
+  "src": "영상: TV조선 'X의 사생활'(26.3.17)",
   "frames": [
    {
-    "img": "media/20261203-parkjaehyun/cand/s304.jpg",
-    "sub": "건강한 몸을 주지도 못했죠"
+    "img": "media/20261203-parkjaehyun/cand/s058.jpg",
+    "sub": "그는 지금 '4평'짜리 원룸에서\n홀로 밑바닥부터 버티고 있음"
    },
    {
-    "img": "media/20261203-parkjaehyun/cand/s315.jpg",
-    "sub": "선천성으로 수술을\n'네 번' 정도 크게 했는데"
+    "img": "media/20261203-parkjaehyun/cand/s662.jpg",
+    "sub": "배우 시절 잡아본 적 없던 국자도\n딸 생각에 손에서 놓지 않음"
    }
   ]
  },
@@ -65,21 +65,28 @@
   "src": "영상: TV조선 'X의 사생활'(26.3.17)",
   "frames": [
    {
-    "img": "media/20261203-parkjaehyun/cand/s058.jpg",
-    "sub": "회사에서 마련해 준\n제 '숙소'입니다"
+    "img": "media/20261203-parkjaehyun/cand/s1023.jpg",
+    "sub": "사업으로 무너진 한 번 빼곤\n양육비는 '한 번도' 거르지 않음"
    },
    {
-    "img": "media/20261203-parkjaehyun/cand/s662.jpg",
-    "sub": "일이 시작되면 주방에서\n거의 안 나가요"
+    "img": "media/20261203-parkjaehyun/cand/s1050.jpg",
+    "sub": "전처와도 지금 딸을 위해\n'친구처럼' 지내는 중"
    }
   ]
  },
  {
-  "kind": "single",
+  "kind": "stack",
   "out": "media/20261203-parkjaehyun/cand/h07.jpg",
-  "src": "영상: 킴베오커피 인스타그램(26.11.27)",
-  "cap_sub": "50은 끝이 아니라\n'인생 후반전의 시작'",
-  "title": "50살, 베트남 카페에서\n다시 '신입'이 됐다",
-  "img": "media/20261203-parkjaehyun/cand/s_k15.jpg"
+  "src": "영상: MBN '특종세상'(25.8.28)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s176.jpg",
+    "sub": "일요일마다 우리를 웃게 했던\n'익숙한 얼굴'"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s299.jpg",
+    "sub": "딸을 위해 자존심까지 굽힌 아빠\n그 어떤 배역보다 '위대한 이름'"
+   }
+  ]
  }
 ]
