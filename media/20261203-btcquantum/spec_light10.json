@@ -11,13 +11,28 @@
    255
   ],
   "src": "업비트 비트코인 1시간 차트(12.3 오후 9시 35분)",
-  "title": "12월 3일 밤 비트코인 하루 '11%' 폭락\n강제청산만 '2조 원' 넘게 터졌다",
+  "title": "12월 3일 밤 비트코인 하루 '11%' 폭락\n시작은 '일주일 전' 블로그 글 하나였다",
   "cap_max_h": 700
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261203-btcquantum/cand/h03.jpg",
+  "cap": "media/20261203-btcquantum/cand/aaronson_title.png",
+  "pad": 0,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "스콧 애런슨 블로그 Shtetl-Optimized(11.25) 화면",
+  "title": "양자컴퓨터 석학 스콧 애런슨의 글 제목은\n'HOLY SHIT' 네 번\n\"AI 연구소들이 암호 깰 '폭탄'을 쥐고 있다\"",
+  "cap_max_h": 700
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261203-btcquantum/cand/h04.jpg",
   "cap": "media/20261203-btcquantum/cand/nsa_press.png",
   "pad": 0,
   "box_bg": [
@@ -26,7 +41,7 @@
    255
   ],
   "src": "미국 국가안보국(NSA) 보도자료(12.2) 화면",
-  "title": "전날 나온 미국 NSA 발표\nAI 기업들이 '암호 관련 발견'을\n정부에만 먼저 알렸다",
+  "title": "소문은 12월 2일 사실로 확인됐다\n미국 NSA \"AI 기업들이 '암호 관련 발견'을\n정부에 비공개로 알려왔다\"",
   "cap_max_h": 560,
   "cap_crop": [
    0,
@@ -38,7 +53,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/h04.jpg",
+  "out": "media/20261203-btcquantum/cand/h05.jpg",
   "cap": "media/20261203-btcquantum/cand/x_cloudflare_ko.png",
   "pad": 24,
   "box_bg": [
@@ -47,13 +62,13 @@
    0
   ],
   "src": "클라우드플레어 공식 계정(12.3) 게시물",
-  "title": "몇 시간 뒤 빅테크 8곳 공동성명\n'양자내성암호'로 서둘러 바꿔야 한다",
+  "title": "몇 시간 뒤 빅테크 8곳이 한목소리를 냈다\n\"'양자내성암호'로 최대한 빨리 바꿔야\"",
   "cap_max_h": 500
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/h05.jpg",
+  "out": "media/20261203-btcquantum/cand/h06.jpg",
   "cap": "media/20261203-btcquantum/cand/x_prince_ko.png",
   "pad": 24,
   "box_bg": [
@@ -62,23 +77,8 @@
    0
   ],
   "src": "매튜 프린스 클라우드플레어 CEO(12.3) 게시물",
-  "title": "클라우드플레어 CEO \"브리핑 받았다\"\n'중대한 사안'이지만 자세히는 못 밝혀",
+  "title": "클라우드플레어 CEO는 한술 더 떴다\n\"브리핑 받았다, '중대한 사안'이다\"\n무슨 내용인지는 끝내 밝히지 않았다",
   "cap_max_h": 560
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261203-btcquantum/cand/h06.jpg",
-  "cap": "media/20261203-btcquantum/cand/aaronson_title.png",
-  "pad": 0,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "스콧 애런슨 블로그 Shtetl-Optimized(11.25) 화면",
-  "title": "일주일 전 양자컴퓨터 석학 스콧 애런슨\n블로그 제목은 'HOLY SHIT' 네 번\n\"AI 연구소들이 '폭탄'을 쥐고 있다\"",
-  "cap_max_h": 700
  },
  {
   "kind": "single",
@@ -92,7 +92,7 @@
    0
   ],
   "src": "일론 머스크(12.3) 게시물",
-  "title": "모두 불안해하던 그때 머스크의 한마디\n\"네 비트코인은 안전해요 '(지금은요)'\"",
+  "title": "공포가 번지던 밤 머스크는 농담을 던졌다\n\"네 비트코인 안전해요 '(지금은요)'\"",
   "cap_max_h": 560
  },
  {
@@ -107,7 +107,7 @@
    0
   ],
   "src": "일론 머스크(12.3) 답글",
-  "title": "\"대체 뭘 본 거냐\"는 질문에\n머스크의 답은 \"'피할 수 없는 것'\"",
+  "title": "\"대체 뭘 본 거냐\"는 질문이 달리자\n머스크의 답은 \"'피할 수 없는 것'\"",
   "cap_max_h": 560
  },
  {
@@ -122,7 +122,7 @@
    0
   ],
   "src": "매튜 프린스 클라우드플레어 CEO(12.3) 게시물",
-  "title": "프린스 CEO \"끝난 건 아니다\"\n하지만 \"이제 '훈련'이 아니다\"",
+  "title": "결국 프린스 CEO가 덧붙인 말\n\"끝난 건 아니다\n하지만 이제 '훈련'이 아니다\"",
   "cap_max_h": 560,
   "cap_crop": [
    0,
