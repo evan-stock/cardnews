@@ -2,7 +2,7 @@
  "id": "20261203-btcquantum",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-03T22:13:50.816878+09:00",
  "publish_at": "2026-12-03T22:13:50.816944+09:00",
  "topic": "AI 암호 해독 공포·빅테크 PQC 공동성명에 비트코인 하루 11% 폭락(머스크 '당분간은 안전')",
@@ -93,5 +93,8 @@
   "media/20261203-btcquantum/09.jpg",
   "media/20261203-btcquantum/10.jpg"
  ],
- "tg_msg": 3429
+ "tg_msg": 3429,
+ "ig_media_id": "18137508418822977",
+ "permalink": "https://www.instagram.com/p/DgfNkmOFAkS/",
+ "published_at": "2026-12-03T22:14:37.666045+09:00"
 }
