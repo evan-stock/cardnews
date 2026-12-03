@@ -2,7 +2,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g02.jpg",
+  "out": "media/20261203-btcquantum/cand/h02.jpg",
   "cap": "media/20261203-btcquantum/cand/herald_lead.png",
   "pad": 30,
   "box_bg": [
@@ -11,14 +11,20 @@
    255
   ],
   "src": "헤럴드경제(12.3) 기사 화면",
-  "sub": "12월 3일 밤",
-  "title": "하루 새 '11%' 폭락\n24시간 청산만 '17억 달러'",
-  "cap_max_h": 900
+  "sub": "12월 3일 밤, 코인 시장",
+  "title": "비트코인이 하루 새\n'11%' 폭락했다",
+  "body": "업비트에서도 하루 만에 9% 넘게 빠졌고\n24시간 동안 청산된 돈만 17억 달러\n시작은 하루 전, 미국 정부의 발표였다",
+  "cap_crop": [
+   0,
+   0,
+   1142,
+   400
+  ]
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g03.jpg",
+  "out": "media/20261203-btcquantum/cand/h03.jpg",
   "cap": "media/20261203-btcquantum/cand/herald_nsa.png",
   "pad": 30,
   "box_bg": [
@@ -27,13 +33,14 @@
    255
   ],
   "src": "헤럴드경제(12.3) 기사 화면",
-  "sub": "하루 전, 미국 정부 발표",
-  "title": "NSA \"AI 기업들이\n'비공개로' 알려왔다\""
+  "sub": "12월 2일, 미국 정부",
+  "title": "NSA \"AI 기업들이 몰래\n'암호 약점'을 알려왔다\"",
+  "body": "당장 위협은 아니라면서도\n양자컴퓨터로도 못 푸는 \"양자내성암호\"로\n서둘러 바꾸라고 권고했다"
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g04.jpg",
+  "out": "media/20261203-btcquantum/cand/h04.jpg",
   "cap": "media/20261203-btcquantum/cand/x_cloudflare.png",
   "pad": 24,
   "box_bg": [
@@ -42,14 +49,15 @@
    0
   ],
   "src": "클라우드플레어 공식 계정(12.3) 게시물",
-  "sub": "몇 시간 뒤",
-  "title": "빅테크 8곳이 한목소리\n\"암호 '최대한 빨리' 바꿔라\"",
-  "body": "아마존·앤트로픽·애플·클라우드플레어·구글·MS·오픈AI·오라클"
+  "sub": "몇 시간 뒤, 빅테크가 움직였다",
+  "title": "아마존·애플·구글·오픈AI까지\n8곳이 '한목소리'",
+  "body": "\"정부 지침을 강력히 지지한다\n암호를 가능한 한 빨리 바꿔야 한다\"",
+  "cap_max_h": 500
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g05.jpg",
+  "out": "media/20261203-btcquantum/cand/h05.jpg",
   "cap": "media/20261203-btcquantum/cand/x_prince.png",
   "pad": 24,
   "box_bg": [
@@ -58,14 +66,14 @@
    0
   ],
   "src": "매튜 프린스 클라우드플레어 CEO(12.3) 게시물",
-  "sub": "클라우드플레어 CEO",
-  "title": "\"브리핑을 받았다\n'큰일'인 건 맞다\"",
-  "body": "무시하지 마라. 아직 세부 내용은 말할 수 없다"
+  "sub": "그런데 이 성명보다 더 무서운 건",
+  "title": "클라우드플레어 CEO의 한마디\n\"브리핑 받았다, '큰일' 맞다\"",
+  "body": "\"RSA·타원곡선 암호는 다 영향받는다고 봐라\"\n타원곡선은 비트코인 지갑을 지키는 암호다\n코인 투자자들이 겁먹은 이유다"
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g06.jpg",
+  "out": "media/20261203-btcquantum/cand/h06.jpg",
   "cap": "media/20261203-btcquantum/cand/wiki_wallet.png",
   "pad": 30,
   "box_bg": [
@@ -74,14 +82,16 @@
    255
   ],
   "src": "위키트리(12.3) 기사 화면",
-  "sub": "급락하던 바로 그 시각",
-  "title": "17년 잠들어 있던\n'사토시 시대' 지갑이 깨어났다"
+  "sub": "그리고 급락하던 바로 그 시각",
+  "title": "17년 잠들어 있던\n'사토시 시대' 지갑이 깨어났다",
+  "body": "비트코인 초창기 지갑 3곳과 10년 된 지갑이\n24분 사이 잇따라 움직였다\n왜 옮겼는지는 알려지지 않았다",
+  "cap_max_h": 500
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g07.jpg",
-  "cap": "media/20261203-btcquantum/cand/x_musk_fornow_m.png",
+  "out": "media/20261203-btcquantum/cand/h07.jpg",
+  "cap": "media/20261203-btcquantum/cand/x_musk_fornow_ko_m.png",
   "pad": 24,
   "box_bg": [
    0,
@@ -89,14 +99,15 @@
    0
   ],
   "src": "일론 머스크(12.3) 게시물",
-  "sub": "그리고 머스크",
-  "title": "\"네 비트코인은 안전해\n'(당분간은)'\""
+  "sub": "불안이 커지자 머스크가 한마디",
+  "title": "\"네 BTC는 안전해요\n'(지금은요)'\"",
+  "body": "그록이 \"아직 뚫을 컴퓨터는 없다\"고 답하자\n그 답을 인용하며 웃는 이모지를 달았다"
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g08.jpg",
-  "cap": "media/20261203-btcquantum/cand/x_musk_inevitable.png",
+  "out": "media/20261203-btcquantum/cand/h08.jpg",
+  "cap": "media/20261203-btcquantum/cand/x_musk_inevitable_ko.png",
   "pad": 24,
   "box_bg": [
    0,
@@ -104,13 +115,14 @@
    0
   ],
   "src": "일론 머스크(12.3) 답글",
-  "sub": "\"그들이 대체 뭘 본 거냐\"는 질문에",
-  "title": "머스크의 답\n\"'피할 수 없는 것'\""
+  "sub": "\"그들은 대체 뭘 본 걸까?\"라는 질문에",
+  "title": "머스크의 답은\n\"'피할 수 없는 것'\"",
+  "body": "브리핑을 받았다는 기업들이\n무엇을 봤는지는 아직 공개되지 않았다"
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261203-btcquantum/cand/g09.jpg",
+  "out": "media/20261203-btcquantum/cand/h09.jpg",
   "cap": "media/20261203-btcquantum/cand/wiki_prince.png",
   "pad": 30,
   "box_bg": [
@@ -120,6 +132,8 @@
   ],
   "src": "위키트리(12.3) 기사 화면",
   "sub": "프린스 CEO가 덧붙인 말",
-  "title": "\"망한 건 아니다\n하지만 '더는 훈련이 아니다'\""
+  "title": "\"망한 건 아니다\n하지만 '더는 훈련이 아니다'\"",
+  "body": "코인을 빼낼 수 있다는 공개된 증거는 아직 없다\n하지만 \"지금은\"이 언제까지인지는 아무도 모른다",
+  "cap_max_h": 900
  }
 ]
