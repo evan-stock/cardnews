@@ -1,0 +1,85 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261203-parkjaehyun/cand/h02.jpg",
+  "src": "영상: TV조선 'X의 사생활'(26.3.17)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s281.jpg",
+    "sub": "서프라이즈 한 회 출연료가\n'40만 원'이 안 됐어요"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s290.jpg",
+    "sub": "한 달에 '150' 얼마…\n제가 제일 많이 받았어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-parkjaehyun/cand/h03.jpg",
+  "src": "영상: MBN '특종세상'(25.8.28)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s196.jpg",
+    "sub": "'재연 배우'라는 그 호칭을\n굉장히 싫어했어요"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s213.jpg",
+    "sub": "저 혼자였다면 꾸준히 했을 수도…\n'먹여 살려야 될' 가족이 있고"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-parkjaehyun/cand/h04.jpg",
+  "src": "영상: MBN '특종세상'(25.8.28)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s266.jpg",
+    "sub": "아빠 또 전화할게\n'사랑해'"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s299.jpg",
+    "sub": "못난 아빠 만나 가지고\n'고생'하는 거 같아서"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-parkjaehyun/cand/h05.jpg",
+  "src": "영상: MBN '특종세상'(25.8.28)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s304.jpg",
+    "sub": "건강한 몸을 주지도 못했죠"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s315.jpg",
+    "sub": "선천성으로 수술을\n'네 번' 정도 크게 했는데"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261203-parkjaehyun/cand/h06.jpg",
+  "src": "영상: TV조선 'X의 사생활'(26.3.17)",
+  "frames": [
+   {
+    "img": "media/20261203-parkjaehyun/cand/s058.jpg",
+    "sub": "회사에서 마련해 준\n제 '숙소'입니다"
+   },
+   {
+    "img": "media/20261203-parkjaehyun/cand/s662.jpg",
+    "sub": "일이 시작되면 주방에서\n거의 안 나가요"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261203-parkjaehyun/cand/h07.jpg",
+  "src": "영상: 킴베오커피 인스타그램(26.11.27)",
+  "cap_sub": "50은 끝이 아니라\n'인생 후반전의 시작'",
+  "title": "50살, 베트남 카페에서\n다시 '신입'이 됐다",
+  "img": "media/20261203-parkjaehyun/cand/s_k15.jpg"
+ }
+]

@@ -214,7 +214,7 @@ def single(s):
     im = glow_bg() if dark else Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
     bx, bw = 110, 860
-    if s.get("video"):
+    if s.get("video") or s.get("img"):  # img = 이미 뽑아 둔 영상 장면(브라우저 캡처 등)
         cap = frame_img(s, (bw, s.get("box_h", 537)))
         if s.get("cap_sub"):  # 참고 B 12장처럼 장면 안 말자막
             cap = shade(cap, alpha=130)
