@@ -2,7 +2,7 @@
  "id": "20261203-chestphone",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-03T22:14:04.205818+09:00",
  "publish_at": "2026-12-03T22:14:04.205818+09:00",
  "topic": "시험 중 가슴에 폰 숨긴 고1 적발 교사, 학부모에게 강제추행·아동학대 고소당해…경찰 무혐의에도 교권보호위 '교권 침해 아냐'",
@@ -43,5 +43,8 @@
   "media/20261203-chestphone/09.jpg",
   "media/20261203-chestphone/10.jpg",
   "media/20261203-chestphone/11.jpg"
- ]
+ ],
+ "ig_media_id": "18120850445095579",
+ "permalink": "https://www.instagram.com/p/DgfNu8dIIVy/",
+ "published_at": "2026-12-03T22:16:33.404028+09:00"
 }
