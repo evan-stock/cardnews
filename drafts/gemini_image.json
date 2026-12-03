@@ -1,13 +1,13 @@
 {
- "_for": "20261203-chestphone 표지 AI 사진(고교 시험 감독 장면, 실제 사건 장면 아님)",
+ "_for": "20261203-chestphone v2 표지 실사풍 AI 사진(사용자 요청). 몸 부각 없이 손·소품 위주, 얼굴 안 나옴",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
-  {"name": "exam_cover1", "aspect": "4:5", "refs": [],
-   "prompt": "Realistic editorial news photo, Korean high school classroom during a final exam, rows of students in navy school uniforms bent over answer sheets, seen from the back of the room, a female teacher proctor standing in the aisle looking down sharply at one desk, a smartphone lying face-down on the classroom floor in the foreground, tense atmosphere, natural daylight from windows, shallow depth of field, Canon 35mm photo look. Faces not identifiable, no text, no logos, no watermark."},
-  {"name": "exam_cover2", "aspect": "4:5", "refs": [],
-   "prompt": "Realistic editorial news photo, close-up of a smartphone dropped on the floor of a Korean high school classroom between desks during an exam, exam papers and pencil case on the desk above, blurred students in school uniforms in the background, a teacher's legs and shoes standing next to it, dramatic natural window light, photojournalism style. No readable text, no logos, no watermark."},
-  {"name": "exam_cover3", "aspect": "4:5", "refs": [],
-   "prompt": "Realistic editorial news photo of an empty Korean high school classroom after school, an exam answer sheet and two smartphones placed side by side on the teacher's desk as confiscated items, chalkboard and desks in the background softly blurred, late afternoon light, somber mood, photojournalism style. No readable text, no logos, no watermark."}
+  {"name": "real_cover1", "aspect": "4:5", "refs": [],
+   "prompt": "Photorealistic documentary photo, tight close-up of a student's hand secretly sliding a black smartphone into the inner pocket of a navy Korean school uniform blazer, only the camera lens of the phone peeking out of the pocket, exam answer sheet and pencil on a classroom desk in the foreground, blurred classroom with students taking an exam in the background, tense candid moment, natural window light, shot on 50mm, shallow depth of field. No face visible, modest framing focused on hand, phone and blazer pocket only. No text, no logos, no watermark."},
+  {"name": "real_cover2", "aspect": "4:5", "refs": [],
+   "prompt": "Photorealistic candid news photo taken from the side during a Korean high school exam: a student's hand holding a smartphone half hidden under the edge of a navy school blazer, the phone camera pointed at an exam paper on the desk, a teacher proctor's blurred figure walking down the aisle in the background, dramatic natural light, photojournalism, 35mm. Face not shown, framing on desk, paper, hand and phone. No text, no logos, no watermark."},
+  {"name": "real_cover3", "aspect": "4:5", "refs": [],
+   "prompt": "Photorealistic close-up photo of two smartphones being pulled out from inside a navy Korean school uniform blazer by a student's hand, one phone with its camera lens facing the viewer, a teacher's hand in a dark suit sleeve reaching out palm-up in front of it, exam papers on a desk below, tense confiscation moment, natural light, shallow depth of field. No faces visible, modest framing focused on hands and phones. No text, no logos, no watermark."}
  ]
 }
