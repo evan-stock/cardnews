@@ -1,2 +1,2 @@
-toilet_cover1: 성공 (gemini-2.5-flash-image)
-toilet_cover2: 성공 (gemini-2.5-flash-image)
+toilet_closed1: 성공 (gemini-2.5-flash-image)
+toilet_closed2: 성공 (gemini-2.5-flash-image)
