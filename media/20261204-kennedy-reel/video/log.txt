@@ -8,3 +8,13 @@ drwxr-xr-x 3 runner runner     4096 Dec  3 23:43 ..
 -rw-r--r-- 1 runner runner     1019 Dec  3 23:43 x1.json
 -rw-r--r-- 1 runner runner      648 Dec  3 23:43 x2.json
 -rw-r--r-- 1 runner runner      769 Dec  3 23:43 x3.json
+total 32316
+drwxr-xr-x 2 runner runner     4096 Dec  3 23:49 .
+drwxr-xr-x 3 runner runner     4096 Dec  3 23:49 ..
+-rw-r--r-- 1 runner runner      511 Dec  3 23:49 log.txt
+-rw-r--r-- 1 runner runner 10157097 Dec  3 23:49 v1.mp4
+-rw-r--r-- 1 runner runner  2831456 Dec  3 23:49 v2.mp4
+-rw-r--r-- 1 runner runner 20071165 Dec  3 23:49 v3.mp4
+-rw-r--r-- 1 runner runner     1019 Dec  3 23:49 x1.json
+-rw-r--r-- 1 runner runner      648 Dec  3 23:49 x2.json
+-rw-r--r-- 1 runner runner      769 Dec  3 23:49 x3.json
