@@ -1,19 +1,21 @@
 {
- "_for": "20261203-toiletmeal 표지 AI 이미지(호텔 화장실 바닥에서 밥 먹는 부모)",
+ "_for": "20261203-toiletmeal 표지 문 닫힌 버전(아기 안 보이게)",
  "model": "gemini-2.5-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "toilet_cover1",
+   "name": "toilet_closed1",
    "aspect": "4:5",
-   "refs": [],
-   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. The mother holds a finger to her lips saying shh while the father lifts noodles with chopsticks, both whispering and smiling. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
+   "refs": [
+    "state/gemini_image/refs/toilet_ref.png"
+   ],
+   "prompt": "Edit this photo: the bathroom door must be fully CLOSED. Remove the open doorway, the dark hotel room and the bed with the sleeping baby completely; replace them with a closed white bathroom door and bathroom wall tiles, so no baby and no bed are visible anywhere. Keep the same young couple in pajamas sitting on the towel on the bathroom floor next to the toilet, the same food (instant noodles, sashimi, fried chicken, beer, soju), the mother with her finger on her lips saying shh, the father eating noodles, same warm dim light, same camera angle, realistic phone photo. Vertical 4:5. No text, no logos, no watermark."
   },
   {
-   "name": "toilet_cover2",
+   "name": "toilet_closed2",
    "aspect": "4:5",
    "refs": [],
-   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. Both lean toward the door crack, holding chopsticks, frozen mid-bite, checking if the baby woke up, eyes wide. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
+   "prompt": "Candid realistic smartphone photo at night inside a small Korean hotel bathroom with the door fully closed. A tired young Korean couple in their early 30s in pajamas sit cross-legged on a bath towel on the beige tiled floor right next to the toilet, quietly eating a late dinner from takeout containers on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The mother holds a finger to her lips saying shh while glancing nervously at the closed door, the father freezes mid-bite holding noodles with chopsticks. Only the bathroom is visible, no bedroom, no bed, no baby. Warm dim yellow light, slightly grainy, natural, emotional and a little funny. Vertical 4:5, the couple and the floor meal fill the frame. No text, no logos, no watermark."
   }
  ]
 }
