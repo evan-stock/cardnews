@@ -1,19 +1,18 @@
 {
- "_for": "20261203-toiletmeal 표지 AI 이미지(호텔 화장실 바닥에서 밥 먹는 부모)",
- "model": "gemini-2.5-flash-image",
+ "_for": "20261203-parkjaehyun 표지: 갈색 자켓 사진을 4:5 세로로 꽉 채우기(사용자 지시)",
  "style": "",
  "prompts": [
   {
-   "name": "toilet_cover1",
+   "name": "pj_brown_full1",
    "aspect": "4:5",
-   "refs": [],
-   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. The mother holds a finger to her lips saying shh while the father lifts noodles with chopsticks, both whispering and smiling. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
+   "refs": ["state/gemini_image/pj_brown_ref.jpg"],
+   "prompt": "Outpaint and restore this exact photo into a vertical 4:5 portrait. Keep the man's face, hairstyle, expression, brown wool jacket, white collar shirt, patterned scarf and pink sweater exactly the same person and identical, do not change his face. Extend the canvas downward so his upper body and brown jacket continue naturally to the bottom edge (show down to the waist), and extend slightly on the left and top with the same dark navy studio background and the green bamboo leaves on the right. His face should sit in the upper third of the frame. Make it sharp, high resolution, clean photo quality, natural lighting. No text, no captions, no logos, no watermark."
   },
   {
-   "name": "toilet_cover2",
+   "name": "pj_brown_full2",
    "aspect": "4:5",
-   "refs": [],
-   "prompt": "Candid realistic smartphone photo, shot from slightly above at night inside a small Korean hotel bathroom. A tired young Korean couple in their early 30s, wearing pajamas, sit cross-legged on a bath towel spread on the beige tiled bathroom floor right next to the toilet, quietly eating a late dinner from takeout containers laid on the floor: a tray of sashimi, fried chicken, a cup of instant noodles, cans of beer and a bottle of soju. The bathroom door is open just a crack and through the gap you can see the dark hotel room where a baby is sleeping on the bed. Both lean toward the door crack, holding chopsticks, frozen mid-bite, checking if the baby woke up, eyes wide. Warm yellow bathroom light, slightly grainy phone photo, natural, emotional and a little funny. Vertical 4:5 framing, the floor meal and the couple fill the frame. No text, no logos, no watermark, no captions."
+   "refs": ["state/gemini_image/pj_brown_ref.jpg"],
+   "prompt": "Expand this photo to a vertical 4:5 frame without changing the person. Same man, same face, same brown jacket, same pose, same dark navy background with bamboo leaves on the right. Add more of his brown jacket and torso below so the photo fills the whole tall frame, keep his head near the top third, centered slightly left. Upscale and sharpen to a crisp, high quality portrait photo. No text, no logos, no watermark."
   }
  ]
 }
