@@ -7,10 +7,10 @@ EXE = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') or ['/opt/p
 BrowserType.launch = lambda self, **k: _l(self, executable_path=EXE, **k)
 from cardnews.render import render
 D = "media/20261203-toiletmeal/"
-P = D + "cand/photo_cover.jpg"
-C = {"A": "아기랑 간 호텔 여행\n부모들은 '여기서' 밥 먹었다",
-     "B": "애 재우고 숨어든 곳\n호텔 '화장실 바닥' 저녁",
-     "C": "우리 엄마아빠도 그랬다\n호텔 '화장실'에서 먹은 밥"}
+P = D + "cand/ai1.png"  # 제미나이 생성(참고 이미지)
+C = {"A": "애 낳기 전엔 몰랐다\n호텔 화장실의 '진짜 용도'",
+     "B": "부모들이 호텔 화장실에서\n밥 먹는 '진짜 이유'",
+     "C": "아기랑 호텔 가면\n부모는 '변기 옆'에서 먹는다"}
 cta = {"t": "우리 엄마아빠도\n'화장실'에서 먹었을지 몰라요", "b": "오늘은 사랑한다고 한마디 어때요", "image": P}
 for k, t in C.items():
     f = render([{"t": t, "b": "", "lay": "one", "image": P}, cta], D + "tmp_" + k)
