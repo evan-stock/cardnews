@@ -1,1 +1,2 @@
-jensen_seat_hq: 성공 (gemini-2.5-flash-image)
+jensen_seat_up1: 성공 (gemini-3-pro-image)
+jensen_seat_up2: 성공 (gemini-3-pro-image)
