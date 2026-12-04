@@ -218,6 +218,12 @@ def one(d):
     mode = d.get("mode", "collect")
     if mode == "collect" or not (base / "cand").exists() and any(not str(x).startswith("http") for x in d.get("images", [])):
         collect(d, base)
+    if mode == "send":  # 2026-12-04 사고: 다른 브랜치가 같은 원고를 다시 밀어 이미 올린 게시물이 한 번 더 올라감
+        from .common import load_post
+        old = load_post(d["id"]) or {}
+        if old.get("status") == "published":
+            print(f"{d['id']} 는 이미 게시됨({old.get('permalink', '')}): 다시 보내지 않고 렌더만 함")
+            mode = "render"
     if mode in ("render", "send"):
         (build_reel if d.get("format") == "reel" else build)(d, base, mode == "send")
 
