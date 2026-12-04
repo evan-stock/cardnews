@@ -326,7 +326,13 @@ def k_reactions(im, s):
 def k_boxes(im, s):
     """흰 박스 반응 모음(2026.11.29 사용자 요청: 반응을 캡처 대신 박스에 글로). 테두리는 브랜드 노랑."""
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]
+    light = s.get("theme") == "light"  # 2026.12.04: 6번 흰 배경 양식 게시물 안에 넣는 반응 장(미색 바탕 + 노란 박스)
+    if light and s.get("sub"):
+        fs = F("SemiBold", 32)
+        d.text((CX - d.textlength(s["sub"], font=fs) / 2, s["_y0"]), s["sub"], font=fs, fill=(90, 92, 98))
+        y = s["_y0"] + 32 + 50
+    else:
+        y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]
     f = F("Black", s.get("size", 42))
     lh = round(f.size * 1.36)
     bw, pad = 900, 34
@@ -350,10 +356,12 @@ KINDS = {"boxes": k_boxes, "number": k_number, "versus": k_versus, "bars": k_bar
 def main():
     for s in json.load(open(sys.argv[1], encoding="utf-8")):
         s["_y0"] = 200  # 1차로 그려 높이를 잰 뒤 세로 가운데로 다시 그림
-        _, end = KINDS[s["kind"]](background(s.get("bg")), s)
+        light = s.get("theme") == "light"
+        base = (lambda: Image.new("RGB", (W, H), (247, 246, 242))) if light else (lambda: background(s.get("bg")))
+        _, end = KINDS[s["kind"]](base(), s)
         s["_y0"] = max(90, round((1250 - (end - 200)) / 2))
-        im, _ = KINDS[s["kind"]](background(s.get("bg")), s)
-        logo(im, 0, H - 78, 40, center=True)
+        im, _ = KINDS[s["kind"]](base(), s)
+        logo(im, 0, H - 78, 40, center=True, dark=light)
         Path(s["out"]).parent.mkdir(parents=True, exist_ok=True)
         im.save(s["out"], quality=93)
         print(s["out"])
