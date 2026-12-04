@@ -26,3 +26,15 @@ total 16
 drwxr-xr-x 2 runner runner 4096 Dec  4 00:15 .
 drwxr-xr-x 5 runner runner 4096 Dec  4 00:15 ..
 -rw-r--r-- 1 runner runner 4916 Dec  4 00:16 log.txt
+total 53512
+drwxr-xr-x 2 runner runner    4096 Dec  4 00:30 .
+drwxr-xr-x 5 runner runner    4096 Dec  4 00:27 ..
+-rw-r--r-- 1 runner runner    5073 Dec  4 00:27 log.txt
+-rw-r--r-- 1 runner runner 6056306 Dec  4 00:28 v1.mp4
+-rw-r--r-- 1 runner runner 6057063 Dec  4 00:28 v2.mp4
+-rw-r--r-- 1 runner runner 9104284 Dec  4 00:28 v3.mp4
+-rw-r--r-- 1 runner runner 7036202 Dec  4 00:29 v4.mp4
+-rw-r--r-- 1 runner runner 7119413 Dec  4 00:29 v5.mp4
+-rw-r--r-- 1 runner runner 6537203 Dec  4 00:29 v6.mp4
+-rw-r--r-- 1 runner runner 7472642 Dec  4 00:29 v7.mp4
+-rw-r--r-- 1 runner runner 5384700 Dec  4 00:30 v8.mp4
