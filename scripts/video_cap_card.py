@@ -238,15 +238,16 @@ def single(s):
             box.paste(cap, (pad, pad))
             cap = box
     bh = cap.height
-    ft = F("Black", 66 if big else 54)
-    lh = 86 if big else 73
+    ft = F("Black", 80 if big else 54)
+    lh = 100 if big else 73
     tl = fix_quotes(wrap(d, s.get("title", ""), ft, 1000 if big else 900)) if s.get("title") else []
-    fsub = F("ExtraBold", 40) if big else F("SemiBold", 32)
+    fsub = F("ExtraBold", 44) if big else F("SemiBold", 32)
     if big:  # 글·로고와 겹치지 않게 캡처 높이를 줄인다(위쪽부터 남김)
         text_h = (170 if s.get("sub") else 80) + (lh * (len(tl) - 1) + 52 if tl else 0)
-        max_bh = H - 140 - 40 - text_h
+        max_bh = H - 200 - 40 - text_h
         if bh > max_bh:
-            cap = cap.crop((0, 0, cap.width, max_bh))
+            top = (bh - max_bh) if s.get("keep") == "bottom" else (bh - max_bh) // 2 if s.get("keep") == "center" else 0
+            cap = cap.crop((0, top, cap.width, top + max_bh))
             bh = max_bh
     sub_h = 58 if s.get("sub") else 0
     src_h = 14 + 24
@@ -256,7 +257,7 @@ def single(s):
     group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (lh * (len(tl) - 1) + 52 if tl else 0) + body_h
     if big:
         group = bh + (170 if s.get("sub") else 80) + (lh * (len(tl) - 1) + 52 if tl else 0)
-    y = s.get("top") or (max(40, round(640 - group / 2)) if big else round(675 - group / 2))
+    y = s.get("top") or (max(40, round(610 - group / 2)) if big else round(675 - group / 2))
     if s.get("sub") and not big:
         w = d.textlength(s["sub"], font=fsub)
         d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)

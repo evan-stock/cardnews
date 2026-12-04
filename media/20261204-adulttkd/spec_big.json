@@ -5,7 +5,7 @@
   "out": "media/20261204-adulttkd/cand/big_h02.jpg",
   "cap": "media/20261204-adulttkd/cand/msg_hi.png",
   "fit": "contain",
-  "cap_max_h": 860,
+  "cap_max_h": 2000,
   "box_bg": [
    255,
    255,
@@ -13,14 +13,15 @@
   ],
   "src": "아람태권도 관장 스레드(12.1) 속 문자 사진",
   "sub": "온라인에 돈 직장인의 태권도 문의",
-  "title": "태권도 배우면 회사에서\n'집까지' 태워주냐는 문의 ㅋㅋ",
+  "title": "회사에서 집까지\n'태워주냐는' 문의 ㅋㅋ",
   "cap_crop": [
    0,
    250,
    444,
    763
   ],
-  "size": "big"
+  "size": "big",
+  "keep": "center"
  },
  {
   "kind": "single",
@@ -36,7 +37,7 @@
   "cap_max_h": 960,
   "src": "아람태권도 관장 스레드(12.1) 화면",
   "sub": "이걸 본 진짜 태권도 관장님",
-  "title": "\"노란 차로 퇴근 픽업하면\n'성인반 등록'하실 건가요?\"",
+  "title": "\"노란 차로 퇴근 픽업\n해드리면 '등록'하실래요?\"",
   "size": "big"
  },
  {
