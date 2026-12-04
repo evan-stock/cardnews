@@ -42,12 +42,35 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261204-adulttkd/cand/h05.jpg",
-  "cap": "media/20261204-adulttkd/cand/hawon.jpg",
+  "cap": "media/20261204-adulttkd/cand/hawon_hi.png",
   "fit": "cover",
   "box_h": 700,
-  "src": "사진: 아람태권도 제공",
+  "src": "아람태권도 관장 스레드(12.3) 영상 화면",
   "sub": "\"진짜 하원 차량 운행합니다\"",
   "title": "발차기로 다리 풀려도\n'집 앞까지' 데려다준다",
   "body": "하원은 관장 퇴근길 따라, 등원은 초등부 노선과 맞을 때만"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/h06.jpg",
+  "cap": "media/20261204-adulttkd/cand/react.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "pad": 10,
+  "cap_max_h": 900,
+  "src": "아람태권도 관장 스레드 인용 글 화면(아이디 가림)",
+  "sub": "전국에서 쏟아진 반응",
+  "title": "\"순천에는 어른 데려가실\n태권도장 '없나요'\"",
+  "cap_crop": [
+   0,
+   0,
+   542,
+   545
+  ]
  }
 ]
