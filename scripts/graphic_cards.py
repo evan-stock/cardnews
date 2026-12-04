@@ -327,12 +327,7 @@ def k_boxes(im, s):
     """흰 박스 반응 모음(2026.11.29 사용자 요청: 반응을 캡처 대신 박스에 글로). 테두리는 브랜드 노랑."""
     d = ImageDraw.Draw(im)
     light = s.get("theme") == "light"  # 2026.12.04: 6번 흰 배경 양식 게시물 안에 넣는 반응 장(미색 바탕 + 노란 박스)
-    if light and s.get("sub"):
-        fs = F("SemiBold", 32)
-        d.text((CX - d.textlength(s["sub"], font=fs) / 2, s["_y0"]), s["sub"], font=fs, fill=(90, 92, 98))
-        y = s["_y0"] + 32 + 50
-    else:
-        y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]
+    y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]  # 꼬리표는 흰 배경에서도 노란 칩 그대로
     f = F("Black", s.get("size", 42))
     lh = round(f.size * 1.36)
     bw, pad = 900, 34
