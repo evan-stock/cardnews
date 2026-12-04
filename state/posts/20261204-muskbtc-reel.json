@@ -1,0 +1,36 @@
+{
+ "id": "20261204-muskbtc-reel",
+ "format": "reel",
+ "status": "approved",
+ "manual": true,
+ "created_at": "2026-12-04T17:16:26+09:00",
+ "publish_at": "2026-12-04T17:16:26+09:00",
+ "decided_at": "2026-12-04T17:16:26+09:00",
+ "topic": "비트코인 폭락날 테슬라 주총에서 머스크 '비트코인 장기 미래는 좋다' 발언 띠형 릴스(btcquantum 후속)",
+ "category": "경제",
+ "slot": "evening",
+ "sources": [
+  {
+   "publisher": "테슬라 2026 연례 주주총회 공식 중계(Tesla Live)",
+   "date": "2026-12-03"
+  },
+  {
+   "publisher": "비트코인매거진",
+   "date": "2026-12-03",
+   "url": "https://bitcoinmagazine.com/news/elon-musk-bitcoin-long-term-future"
+  },
+  {
+   "publisher": "디지털투데이",
+   "date": "2026-12-04",
+   "url": "https://www.digitaltoday.co.kr/en/view/135077/musk-says-bitcoin-long-term-outlook-good-at-tesla-shareholder-meeting"
+  }
+ ],
+ "files": [
+  "media/20261204-muskbtc-reel/reel.mp4"
+ ],
+ "cover": "media/20261204-muskbtc-reel/reel_cover.jpg",
+ "credits": [
+  "영상: 테슬라 2026 연례 주주총회 공식 중계(Tesla Live)"
+ ],
+ "caption_full": "비트코인이 폭락한 날, 주주총회 무대에 선 머스크가 \"지금 사도 되냐\"는 질문을 받았습니다.\n\n12월 3일(현지) 미국 텍사스 오스틴에서 열린 테슬라 2026 연례 주주총회. 머스크는 \"투자 조언은 조심해야 한다\"면서도 \"내 생각엔 비트코인의 장기적인 미래는 좋다\"고 답했습니다. 비트코인을 두고는 \"훌륭한 설계, 아주 잘 만들어진 희소성\"이라고 했습니다.\n\n✔️ 같은 날 비트코인은 5만 910달러까지 떨어져 2024년 8월 이후 가장 낮은 가격을 찍었습니다. AI·양자컴퓨터가 비트코인 암호를 뚫을 수 있다는 공포가 번진 탓입니다.\n✔️ 테슬라는 9월 말 기준 비트코인 1만 1,509개를 갖고 있습니다. 3일 저녁 시세로 약 6억 1,500만 달러(약 8천억 원)어치입니다.\n✔️ 머스크는 주총 당일 새벽 자기 SNS에 \"네 비트코인은 안전해(아직은)\"라는 글도 올렸습니다.\n✔️ 테슬라는 2021년 비트코인으로 차를 살 수 있게 했다가 그해 5월 채굴의 화석연료 사용을 이유로 중단한 적이 있습니다.\n\n다음엔 '양자컴퓨터가 진짜 비트코인을 뚫을 수 있나' 이어서 올립니다.\n\n당신이라면 지금 비트코인, 사겠습니까?\n\n출처: 테슬라 공식 주주총회 중계(Tesla Live), 비트코인매거진, 디지털투데이\n\n#비트코인 #일론머스크 #테슬라 #양자컴퓨터 #코인"
+}
