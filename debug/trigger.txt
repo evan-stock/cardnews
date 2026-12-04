@@ -1,3 +1,2 @@
-get 20261204-satoshi https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Satoshi_Nakamoto_in_Budapest.jpg?width=2000 bust1.jpg
-get 20261204-satoshi https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Satoshi_Nakamoto_in_Budapest2.jpg?width=2000 bust2.jpg
-get 20261204-satoshi https://commons.wikimedia.org/w/api.php?action=query&titles=File:Bust_of_Satoshi_Nakamoto_in_Budapest.jpg|File:Bust_of_Satoshi_Nakamoto_in_Budapest2.jpg&prop=imageinfo&iiprop=extmetadata&format=json meta.json
+shot 20261204-satoshi https://m.dcinside.com/board/stockus/18694491 dcm
+shot 20261204-satoshi https://gall.dcinside.com/mgallery/board/view/?id=stockus&no=18694491 dcd desk
