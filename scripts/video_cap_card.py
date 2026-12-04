@@ -213,7 +213,8 @@ def single(s):
     dark = s.get("theme") == "dark"
     im = glow_bg() if dark else Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
-    bx, bw = 110, 860
+    big = s.get("size") == "big"  # 2026.12.04 사용자 요청: 캡처 크게(가로 1000) + 아래 짧은 한 줄 + 큰 두 줄
+    bx, bw = (40, 1000) if big else (110, 860)
     if s.get("video"):
         cap = frame_img(s, (bw, s.get("box_h", 537)))
         if s.get("cap_sub"):  # 참고 B 12장처럼 장면 안 말자막
@@ -237,17 +238,26 @@ def single(s):
             box.paste(cap, (pad, pad))
             cap = box
     bh = cap.height
-    ft = F("Black", 54)
-    tl = fix_quotes(wrap(d, s.get("title", ""), ft, 900)) if s.get("title") else []
-    fsub = F("SemiBold", 32)
+    ft = F("Black", 66 if big else 54)
+    lh = 86 if big else 73
+    tl = fix_quotes(wrap(d, s.get("title", ""), ft, 1000 if big else 900)) if s.get("title") else []
+    fsub = F("ExtraBold", 40) if big else F("SemiBold", 32)
+    if big:  # 글·로고와 겹치지 않게 캡처 높이를 줄인다(위쪽부터 남김)
+        text_h = (170 if s.get("sub") else 80) + (lh * (len(tl) - 1) + 52 if tl else 0)
+        max_bh = H - 140 - 40 - text_h
+        if bh > max_bh:
+            cap = cap.crop((0, 0, cap.width, max_bh))
+            bh = max_bh
     sub_h = 58 if s.get("sub") else 0
     src_h = 14 + 24
     fb = F("Medium", 34)  # 선택 body(2026.12.02): 굵은 줄 아래 회색 번역·설명 줄(캡처가 영어 원문일 때)
     bl = fix_quotes(wrap(d, s["body"], fb, 900)) if s.get("body") else []
     body_h = 40 + 52 * len(bl) if bl else 0
-    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (73 * (len(tl) - 1) + 52 if tl else 0) + body_h
-    y = s.get("top") or round(675 - group / 2)
-    if s.get("sub"):
+    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (lh * (len(tl) - 1) + 52 if tl else 0) + body_h
+    if big:
+        group = bh + (170 if s.get("sub") else 80) + (lh * (len(tl) - 1) + 52 if tl else 0)
+    y = s.get("top") or (max(40, round(640 - group / 2)) if big else round(675 - group / 2))
+    if s.get("sub") and not big:
         w = d.textlength(s["sub"], font=fsub)
         d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)
         y += sub_h
@@ -274,12 +284,16 @@ def single(s):
         tw = d.textlength(s["src"], font=fs)
         d.text((bx + bw - 10 - tw, by + 14), s["src"], font=fs, fill=(140, 142, 148) if light else MU)
     y = by + 80
+    if big and s.get("sub"):  # 큰 캡처형: 소제목은 캡처 아래 굵은 한 줄(상황), 그 아래 큰 두 줄(핵심)
+        w = d.textlength(s["sub"], font=fsub)
+        d.text((W / 2 - w / 2, by + 52), s["sub"], font=fsub, fill=(24, 24, 28) if light else WHITE)
+        y = by + 52 + 40 + 78
     for i, ln in enumerate(tl):
         if light:
-            draw_rich_center(d, W / 2, y + i * 73, ln, ft, base=(24, 24, 28), marker=True)
+            draw_rich_center(d, W / 2, y + i * lh, ln, ft, base=(24, 24, 28), marker=True)
         else:
-            draw_rich_center(d, W / 2, y + i * 73, ln, ft)
-    end = y + 73 * (len(tl) - 1) + 52 if tl else by + 40
+            draw_rich_center(d, W / 2, y + i * lh, ln, ft)
+    end = y + lh * (len(tl) - 1) + 52 if tl else by + 40
     for i, ln in enumerate(bl):
         draw_rich_center(d, W / 2, end + 40 + i * 52, ln, fb, base=(88, 90, 96) if light else (200, 200, 206))
     if bl:

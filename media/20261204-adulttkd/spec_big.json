@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/big_h02.jpg",
+  "cap": "media/20261204-adulttkd/cand/msg_hi.png",
+  "fit": "contain",
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "아람태권도 관장 스레드(12.1) 속 문자 사진",
+  "sub": "온라인에 돈 직장인의 태권도 문의",
+  "title": "태권도 배우면 회사에서\n'집까지' 태워주냐는 문의 ㅋㅋ",
+  "cap_crop": [
+   0,
+   250,
+   444,
+   763
+  ],
+  "size": "big"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/big_h03.jpg",
+  "cap": "media/20261204-adulttkd/cand/thr_orig.png",
+  "pad": 0,
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "cap_max_h": 960,
+  "src": "아람태권도 관장 스레드(12.1) 화면",
+  "sub": "이걸 본 진짜 태권도 관장님",
+  "title": "\"노란 차로 퇴근 픽업하면\n'성인반 등록'하실 건가요?\"",
+  "size": "big"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/big_h04.jpg",
+  "cap": "media/20261204-adulttkd/cand/thr_thanks.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "pad": 22,
+  "cap_max_h": 820,
+  "src": "아람태권도 관장 스레드 화면 · 문의 건수: 파이낸셜뉴스(12.4)",
+  "sub": "글 하나로 조회수 143만",
+  "title": "며칠 새 성인반 문의\n'20건' 넘게 들어옴",
+  "size": "big"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/big_h05.jpg",
+  "cap": "media/20261204-adulttkd/cand/hawon_hi.png",
+  "fit": "cover",
+  "box_h": 820,
+  "src": "아람태권도 관장 스레드 영상 화면",
+  "sub": "농담 아니고 진짜 운행 중",
+  "title": "운동 끝나면 노란 차로\n'집 앞까지' 데려다줌",
+  "size": "big"
+ }
+]
