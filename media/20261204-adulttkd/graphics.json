@@ -1,0 +1,11 @@
+[{"kind":"faces","out":"media/20261204-adulttkd/cand/h03.jpg","bg":"media/20261204-adulttkd/cand/cover.jpg","sub":"관장이 직접 답했다",
+  "rows":[{"face":"media/20261204-adulttkd/cand/press02.jpg","crop":[440,520,800,880],"name":"아람태권도 관장","role":"대구 달서구 도원동","t":"진짜 노란 차로 퇴근 픽업해드리면 성인반 등록하실 건가요?","side":"left"},
+          {"face":"media/20261204-adulttkd/cand/press02.jpg","crop":[440,520,800,880],"name":"아람태권도 관장","role":"같은 글 댓글","t":"대신 야근하시면 제가 회사로 직접 전화해서 '결석 사유'를 여쭤봅니다","side":"right"}],
+  "title":"학부모 상담 말투 그대로\n'직장인 버전'","note":"출처: 아람태권도 관장 스레드 2026.12.01"},
+ {"kind":"number","out":"media/20261204-adulttkd/cand/h04.jpg","bg":"media/20261204-adulttkd/cand/cover.jpg","sub":"농담인 줄 알았는데","big":"20","unit":"건+","desc":"며칠 만에 들어온 성인반 문의, 체험 수업 예약까지",
+  "title":"관장 글 두 개 조회수는\n'240만' 회","note":"출처: 파이낸셜뉴스 2026.12.04"},
+ {"kind":"timeline","out":"media/20261204-adulttkd/cand/h06.jpg","bg":"media/20261204-adulttkd/cand/cover.jpg","head":"성인반 저녁 '8시'",
+  "rows":[{"d":"8:00","t":"스트레칭","s":"굳은 몸부터 푼다"},{"d":"수업","t":"발차기·품새","s":"기본기부터 차근차근"},{"d":"마무리","t":"미트 차기","s":"스트레스 푸는 시간"},{"d":"끝나면","t":"간식·회식","s":"크리스마스엔 떡볶이 파티·마니또"}],
+  "note":"회원 10여 명, 대부분 20~30대 직장인·대학생 / 출처: 한국경제 2026.12.04"},
+ {"kind":"number","out":"media/20261204-adulttkd/cand/h07.jpg","bg":"media/20261204-adulttkd/cand/cover.jpg","sub":"버스로 다니던 30대 직장인 회원","big":"1","unit":"단","desc":"성인반에서 검은띠까지 땄다",
+  "title":"부산 관장도 화답\n\"동래구는 '제가 픽업'\"","note":"출처: 한국경제·파이낸셜뉴스 2026.12.04"}]
