@@ -2,9 +2,9 @@
  "id": "20261204-adulttkd",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "published",
- "created_at": "2026-12-04T20:02:38.909661+09:00",
- "publish_at": "2026-12-04T20:02:38.909728+09:00",
+ "status": "approved",
+ "created_at": "2026-12-04T20:14:46.039671+09:00",
+ "publish_at": "2026-12-04T20:14:46.039730+09:00",
  "topic": "대구 태권도장 관장 '직장인 퇴근 픽업' 글 240만 조회, 성인반 문의 쇄도",
  "category": "생활",
  "core": "",
@@ -59,7 +59,7 @@
   "아람태권도 관장 스레드 화면"
  ],
  "manual": true,
- "decided_at": "2026-12-04T20:02:38.909731+09:00",
+ "decided_at": "2026-12-04T20:14:46.039732+09:00",
  "files": [
   "media/20261204-adulttkd/01.jpg",
   "media/20261204-adulttkd/02.jpg",
@@ -68,8 +68,5 @@
   "media/20261204-adulttkd/05.jpg",
   "media/20261204-adulttkd/06.jpg"
  ],
- "tg_msg": 3455,
- "ig_media_id": "18051053843633218",
- "permalink": "https://www.instagram.com/p/DghjWg5mwQI/",
- "published_at": "2026-12-04T20:03:27.557811+09:00"
+ "tg_msg": 3463
 }
