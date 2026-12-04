@@ -15,6 +15,14 @@
 - reactions: 누리꾼 반응.   items:["댓글\\n둘째 줄"] 흰 상자+노란 테두리에 굵은 검정 글(실제 댓글만)
 - boxes    : 흰 박스 글 모음.  items:["반응 글", ...] (노랑 테두리, 최대 5), size(글자 크기, 기본 42)
 - capture  : 캡처 + 딱지.     cap, cap_crop(선택), stamp(노란 테두리 딱지 글)
+(2026.12.04 홍스 최신형, 위 왼쪽 kicker+head 제목 + 둥근 패널. 정보 정리 장은 이쪽을 우선)
+- table    : 표.             rows:[{"k":"항목","v":"'값'"}], foot(패널 안 회색 마지막 줄, 선택)
+- checks   : 체크리스트.      items:["버스 우회 '100개 이하'", ...] (노란 원 체크)
+- comments : 실제 댓글 캡처.  caps:[{"cap","crop"}] 흰 카드 왼쪽·오른쪽 지그재그
+- summary  : 한 장 요약.      groups:[["줄","'강조' 줄"],...] 문단 묶음 + quote/who(노란 세로 막대 인용, 맨 아래)
+- rundown  : 총정리 목록.     가운데 kicker+head(둘째 줄 노랑) + rows:[{"d":"3월","t":"이름","s":"회색 설명"}] 세로선·노란 고리 점
+- numbered : 번호 목록.       items:[...], hl:[5](노랑 강조 번호). bg 없이 검정이 기본
+  공통: kicker(노란 작은 줄), head(굵은 제목, '강조' 노랑), note(패널 아래 회색)
 공통: out, bg(배경 사진), sub, title, note
 """
 import json
@@ -344,19 +352,190 @@ def k_boxes(im, s):
     return im, footer(im, s, y + 30)
 
 
+# ── 2026.12.04 홍스 최신 게시물(서울 도심 마라톤 6~8장) 반영: 왼쪽 위 제목 + 둥근 패널 장 ──
+# 위 왼쪽: 노란 작은 꼬리말(kicker, SemiBold 34) → 굵은 제목 2줄(Black 68, 줄간격 84, '강조' 노랑).
+# 아래: 반투명 둥근 패널(x 60~1020, 둥글기 28) 안에 표(table) / 체크리스트(checks), 또는 실제 댓글 캡처 지그재그(comments).
+# 패널 아래 회색 각주(note). 홍스는 꼬리말이 주황이지만 우리 강조색은 노랑만 쓴다. 로고는 우리 규칙대로 아래 가운데.
+LX, PX0, PX1 = 80, 60, W - 60
+SOFT = (214, 216, 222)
+LINE = (62, 64, 70)
+
+
+def head_left(d, s, y=170):
+    if s.get("kicker"):
+        d.text((LX, y), s["kicker"], font=F("SemiBold", 34), fill=YE)
+        y += 62
+    f = F("Black", 68)
+    for ln in fix_quotes(wrap(d, s.get("head", ""), f, W - LX * 2)):
+        rich_left(d, LX, y, ln, f)
+        y += 84
+    return y + 66
+
+
+def rich_right(d, x1, y, text, font):
+    rich_left(d, x1 - d.textlength(plain(text), font=font), y, text, font)
+
+
+def note_left(im, s, y):
+    d = ImageDraw.Draw(im)
+    if s.get("note"):
+        rich_left(d, LX, y, s["note"], F("Medium", 28), base=(150, 154, 162))
+        y += 44
+    if y > H - 100:
+        print("경고: 로고와 겹칠 수 있음", s["out"], y)
+    return y
+
+
+def k_table(im, s):
+    """표: rows [{"k":"서울시 공동주최","v":"'3개'"}], foot(패널 안 마지막 회색 줄, '강조' 노랑, 선택)"""
+    d = ImageDraw.Draw(im)
+    y0 = head_left(d, s)
+    rh, pad = 108, 26
+    h = pad * 2 + rh * len(s["rows"]) + (84 if s.get("foot") else 0)
+    im = panel(im, (PX0, y0, PX1, y0 + h), r=28, fill=(30, 31, 34, 225))
+    d = ImageDraw.Draw(im)
+    y = y0 + pad
+    fk, fv = F("Medium", 36), F("ExtraBold", 40)
+    for i, r in enumerate(s["rows"]):
+        d.text((PX0 + 44, y + 32), r["k"], font=fk, fill=SOFT)
+        rich_right(d, PX1 - 44, y + 30, r["v"], fv)
+        if i < len(s["rows"]) - 1 or s.get("foot"):
+            d.line((PX0 + 44, y + rh, PX1 - 44, y + rh), fill=LINE, width=2)
+        y += rh
+    if s.get("foot"):
+        rich_left(d, PX0 + 44, y + 26, s["foot"], F("Medium", 32), base=(170, 174, 182))
+    return im, note_left(im, s, y0 + h + 34)
+
+
+def check_icon(d, cx, cy, r=25):
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=YE)
+    d.line([(cx - 12, cy + 1), (cx - 3, cy + 10), (cx + 13, cy - 9)], fill=(20, 20, 22), width=6, joint="curve")
+
+
+def k_checks(im, s):
+    """체크리스트: items ["버스 우회 노선 '100개 이하'", ...] (최대 6)"""
+    d = ImageDraw.Draw(im)
+    y0 = head_left(d, s)
+    rh, pad = 104, 30
+    h = pad * 2 + rh * len(s["items"])
+    im = panel(im, (PX0, y0, PX1, y0 + h), r=28, fill=(30, 31, 34, 225))
+    d = ImageDraw.Draw(im)
+    f = F("ExtraBold", 40)
+    for i, it in enumerate(s["items"]):
+        cy = y0 + pad + i * rh + rh // 2
+        check_icon(d, PX0 + 72, cy)
+        rich_left(d, PX0 + 122, cy - 26, it, f)
+    return im, note_left(im, s, y0 + h + 34)
+
+
+def k_comments(im, s):
+    """실제 댓글 캡처 지그재그: caps [{"cap","crop"(선택)}] 2~4개. 흰 카드(가로 740)를 왼쪽·오른쪽 번갈아 쌓는다."""
+    d = ImageDraw.Draw(im)
+    y = head_left(d, s) - 10
+    cw = 740
+    for i, c in enumerate(s["caps"]):
+        cap = Image.open(c["cap"]).convert("RGB")
+        if c.get("crop"):
+            cap = cap.crop(tuple(c["crop"]))
+        cap = cap.resize((cw, round(cap.height * cw / cap.width)), Image.LANCZOS)
+        x = PX0 if i % 2 == 0 else PX1 - cw
+        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rectangle((x + 8, y + 10, x + cw + 8, y + cap.height + 10), fill=(0, 0, 0, 120))
+        im = Image.alpha_composite(im.convert("RGBA"), sh.filter(ImageFilter.GaussianBlur(10))).convert("RGB")
+        im.paste(cap, (x, y))
+        y += cap.height + 34
+    return im, note_left(im, s, y + 6)
+
+
+def k_summary(im, s):
+    """한 장 요약(홍스 '이지영 한 장 요약' 8장): 위 왼쪽 kicker+head → 문단 묶음(groups: [["줄1","'강조' 줄2"], ...], Medium 38)
+    → 맨 아래 노란 세로 막대 인용(quote, who)."""
+    d = ImageDraw.Draw(im)
+    y = head_left(d, s) + 10
+    f = F("Medium", 38)
+    for g in s.get("groups", []):
+        for ln in g:
+            rich_left(d, LX, y, ln, f, base=SOFT)
+            y += 70
+        y += 46
+    if s.get("quote"):
+        fq = F("ExtraBold", 38)
+        ql = wrap(d, s["quote"], fq, W - LX * 2 - 40)
+        qh = 60 * len(ql) + (50 if s.get("who") else 0)
+        qy = max(y + 10, H - 150 - qh)
+        d.rectangle((LX, qy, LX + 8, qy + qh), fill=YE)
+        for i, ln in enumerate(ql):
+            d.text((LX + 36, qy + i * 60), ln, font=fq, fill=WHITE)
+        if s.get("who"):
+            d.text((LX + 36, qy + 60 * len(ql) + 8), "— " + s["who"], font=F("Medium", 28), fill=(150, 154, 162))
+        y = qy + qh + 20
+    return im, note_left(im, s, y)
+
+
+def k_rundown(im, s):
+    """총정리(홍스 '9개 중 몇 개 먹어봤어?' 12장): 가운데 kicker + 굵은 제목(둘째 줄 노랑) →
+    세로 노란 선 + 노란 고리 점 목록. rows: [{"d":"3월","t":"이름","s":"회색 설명"}] 최대 9."""
+    d = ImageDraw.Draw(im)
+    y = 170
+    if s.get("kicker"):
+        fk = F("SemiBold", 34)
+        d.text((CX - d.textlength(s["kicker"], font=fk) / 2, y), s["kicker"], font=fk, fill=YE)
+        y += 64
+    fh = F("Black", 58)
+    for i, ln in enumerate(s.get("head", "").split("\n")):
+        draw_rich_center(d, CX, y, ln if (i == 0 or "'" in ln) else "'" + ln + "'", fh)
+        y += 78
+    y += 50
+    n = len(s["rows"])
+    rh = min(92, (H - 170 - y) // max(n, 1))
+    xd, xl = 250, 220
+    d.line((xd, y + rh // 2, xd, y + rh * (n - 1) + rh // 2), fill=(150, 128, 50), width=3)
+    fd, ft, fs = F("SemiBold", 32), F("ExtraBold", 44), F("Medium", 28)
+    for r in s["rows"]:
+        cy = y + rh // 2
+        d.text((xl - d.textlength(r["d"], font=fd), cy - 20), r["d"], font=fd, fill=SOFT)
+        d.ellipse((xd - 15, cy - 15, xd + 15, cy + 15), fill=(12, 12, 14), outline=YE, width=5)
+        d.ellipse((xd - 6, cy - 6, xd + 6, cy + 6), fill=YE)
+        d.text((xd + 44, cy - 28), r["t"], font=ft, fill=WHITE)
+        if r.get("s"):
+            d.text((xd + 44 + d.textlength(r["t"], font=ft) + 20, cy - 12), r["s"], font=fs, fill=(170, 174, 182))
+        y += rh
+    return im, note_left(im, s, y + 20)
+
+
+def k_numbered(im, s):
+    """번호 목록(홍스 '출산 후 남편이 꼭 챙겨야 할 신청'): 검정 바탕 위 왼쪽 굵은 제목 → 1. 2. … 목록(Medium 37),
+    hl(강조할 번호, 1부터) 줄은 노란 SemiBold. 배경 사진 없이 검정이 기본."""
+    d = ImageDraw.Draw(im)
+    y = head_left(d, s, y=150) + 20
+    f, fh = F("Medium", 37), F("SemiBold", 37)
+    hl = set(s.get("hl", []))
+    for i, it in enumerate(s["items"], 1):
+        on = i in hl
+        for j, ln in enumerate(wrap(d, f"{i}.  {it}", fh if on else f, W - LX * 2)):
+            d.text((LX + (0 if j == 0 else 46), y), plain(ln), font=fh if on else f, fill=YE if on else WHITE)
+            y += 62
+        y += 20
+    return im, note_left(im, s, y + 10)
+
+
+V2 = {"table", "checks", "comments", "summary", "rundown", "numbered"}
+
+
 KINDS = {"boxes": k_boxes, "number": k_number, "versus": k_versus, "bars": k_bars, "timeline": k_timeline,
-         "quote": k_quote, "faces": k_quote_faces, "reports": k_reports, "capture": k_capture, "reactions": k_reactions}
+         "quote": k_quote, "faces": k_quote_faces, "reports": k_reports, "capture": k_capture, "reactions": k_reactions,
+         "table": k_table, "checks": k_checks, "comments": k_comments,
+         "summary": k_summary, "rundown": k_rundown, "numbered": k_numbered}
 
 
 def main():
     for s in json.load(open(sys.argv[1], encoding="utf-8")):
-        s["_y0"] = 200  # 1차로 그려 높이를 잰 뒤 세로 가운데로 다시 그림
-        light = s.get("theme") == "light"
-        base = (lambda: Image.new("RGB", (W, H), (247, 246, 242))) if light else (lambda: background(s.get("bg")))
-        _, end = KINDS[s["kind"]](base(), s)
-        s["_y0"] = max(90, round((1250 - (end - 200)) / 2))
-        im, _ = KINDS[s["kind"]](base(), s)
-        logo(im, 0, H - 78, 40, center=True, dark=light)
+        s["_y0"] = 200  # 1차로 그려 높이를 잰 뒤 세로 가운데로 다시 그림(V2 유형은 위 왼쪽 제목 고정이라 그대로)
+        if s["kind"] not in V2:
+            _, end = KINDS[s["kind"]](background(s.get("bg")), s)
+            s["_y0"] = max(90, round((1250 - (end - 200)) / 2))
+        im, _ = KINDS[s["kind"]](background(s.get("bg")), s)
+        logo(im, 0, H - 78, 40, center=True)
         Path(s["out"]).parent.mkdir(parents=True, exist_ok=True)
         im.save(s["out"], quality=93)
         print(s["out"])

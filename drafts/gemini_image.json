@@ -1,11 +1,11 @@
 {
- "_for": "20261204-adulttkd 성인 태권도 표지(일반인 얼굴 대신 AI 장면)",
+ "_for": "20261204-satoshi 표지(해적왕 처형 장면 패러디, 사토시 흉상 모습)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "adulttkd_cover1", "aspect": "4:5", "refs": [],
-   "prompt": "Photorealistic Korean news photo, evening in a quiet residential street in Daegu, South Korea. A bright yellow Korean taekwondo academy shuttle minivan (the kind used to pick up kids) is parked at the curb with its sliding door open. Three Korean office workers in their late 20s and 30s, wearing white taekwondo doboks with colored belts over which they carry office bags and suit jackets, are laughing as they climb into the van after class. Warm street lights, slight motion, candid documentary style, natural skin texture, shot on 35mm. Faces natural and not famous. No text, no logos, no letters on the van, no watermark."},
-  {"name": "adulttkd_cover2", "aspect": "4:5", "refs": [],
-   "prompt": "Photorealistic candid photo at night: a Korean salaryman in a navy suit with a lanyard ID badge stands in front of a glass office building entrance, waving happily at a bright yellow Korean taekwondo academy minivan pulling up to pick him up. Through the open van window a smiling young Korean taekwondo instructor in a white dobok waves back. Cinematic but realistic, warm city lights, shallow depth of field, documentary news photo look. No text, no logos, no letters anywhere, no watermark."}
+  {"name": "satoshi_pirateking1", "aspect": "4:5", "refs": ["state/gemini_image/ref_satoshi_bust.jpg"],
+   "prompt": "Colored Japanese shonen manga panel, dramatic low angle. A legendary pirate king stands on a wooden execution platform in a huge town square, hands bound behind his back, two crossed swords held by executioners in front of his chest, grinning defiantly. He wears a long crimson pirate captain coat with gold trim. His head is the Satoshi Nakamoto statue from the reference image: a smooth reflective gold faceless mask face inside a bronze hood, with a bronze bitcoin coin emblem on his chest. A massive crowd below raises fists toward him, speed lines, clouds, dramatic sky. Bold ink lines, vivid manga coloring. Leave the bottom fifth of the image as darker crowd area with no important details. No text, no letters, no speech bubbles, no watermark."},
+  {"name": "satoshi_pirateking2", "aspect": "4:5", "refs": ["state/gemini_image/ref_satoshi_bust.jpg"],
+   "prompt": "Epic colored manga illustration, close-up from slightly below of a pirate king on an execution scaffold just before his execution, smiling boldly, wearing a crimson captain coat with gold buttons and a black cape, two crossed sword blades in front of him. His head is the Satoshi Nakamoto statue from the reference: a shiny gold mirror-like faceless mask face framed by a bronze hood, bitcoin symbol coin on the chest. Behind him a blue sky with radiating speed lines and a cheering crowd silhouette far below. Strong ink outlines, cel shading, shonen manga style. Keep the lower fifth of the frame simple and dark. No text, no letters, no speech bubbles, no watermark."}
  ]
 }

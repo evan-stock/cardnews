@@ -45,6 +45,15 @@ jobs:
         id: now
         run: |
           ids=$(python -c "import json;d=json.load(open('drafts/current.json'));d=d if isinstance(d,list) else [d];print(' '.join(x['id'] for x in d if x.get('publish_now') and x.get('mode')=='send' and x.get('format')!='reel'))")
+          # 2026-12-04 사고: 다른 채팅 브랜치에 남은 원고가 다시 밀려 같은 게시물이 두 번 올라감 → main 에서만, 이미 게시된 건 건너뜀
+          if [ "$GITHUB_REF_NAME" != "main" ]; then echo "main 이 아니라 바로 게시 건너뜀: $GITHUB_REF_NAME"; ids=""; fi
+          git fetch -q origin main || true
+          keep=""
+          for id in $ids; do
+            st=$(git show "origin/main:state/posts/$id.json" 2>/dev/null | python -c "import json,sys;print(json.load(sys.stdin).get('status',''))" 2>/dev/null)
+            if [ "$st" = "published" ]; then echo "$id 이미 게시됨: 건너뜀"; else keep="$keep $id"; fi
+          done
+          ids=$(echo $keep)
           echo "ids=$ids" >> $GITHUB_OUTPUT
           for id in $ids; do python -m cardnews.main publish --id "$id" || true; done
           if [ -n "$ids" ]; then
