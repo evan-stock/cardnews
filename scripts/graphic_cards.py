@@ -19,6 +19,9 @@
 - table    : 표.             rows:[{"k":"항목","v":"'값'"}], foot(패널 안 회색 마지막 줄, 선택)
 - checks   : 체크리스트.      items:["버스 우회 '100개 이하'", ...] (노란 원 체크)
 - comments : 실제 댓글 캡처.  caps:[{"cap","crop"}] 흰 카드 왼쪽·오른쪽 지그재그
+- summary  : 한 장 요약.      groups:[["줄","'강조' 줄"],...] 문단 묶음 + quote/who(노란 세로 막대 인용, 맨 아래)
+- rundown  : 총정리 목록.     가운데 kicker+head(둘째 줄 노랑) + rows:[{"d":"3월","t":"이름","s":"회색 설명"}] 세로선·노란 고리 점
+- numbered : 번호 목록.       items:[...], hl:[5](노랑 강조 번호). bg 없이 검정이 기본
   공통: kicker(노란 작은 줄), head(굵은 제목, '강조' 노랑), note(패널 아래 회색)
 공통: out, bg(배경 사진), sub, title, note
 """
@@ -442,12 +445,85 @@ def k_comments(im, s):
     return im, note_left(im, s, y + 6)
 
 
-V2 = {"table", "checks", "comments"}
+def k_summary(im, s):
+    """한 장 요약(홍스 '이지영 한 장 요약' 8장): 위 왼쪽 kicker+head → 문단 묶음(groups: [["줄1","'강조' 줄2"], ...], Medium 38)
+    → 맨 아래 노란 세로 막대 인용(quote, who)."""
+    d = ImageDraw.Draw(im)
+    y = head_left(d, s) + 10
+    f = F("Medium", 38)
+    for g in s.get("groups", []):
+        for ln in g:
+            rich_left(d, LX, y, ln, f, base=SOFT)
+            y += 70
+        y += 46
+    if s.get("quote"):
+        fq = F("ExtraBold", 38)
+        ql = wrap(d, s["quote"], fq, W - LX * 2 - 40)
+        qh = 60 * len(ql) + (50 if s.get("who") else 0)
+        qy = max(y + 10, H - 150 - qh)
+        d.rectangle((LX, qy, LX + 8, qy + qh), fill=YE)
+        for i, ln in enumerate(ql):
+            d.text((LX + 36, qy + i * 60), ln, font=fq, fill=WHITE)
+        if s.get("who"):
+            d.text((LX + 36, qy + 60 * len(ql) + 8), "— " + s["who"], font=F("Medium", 28), fill=(150, 154, 162))
+        y = qy + qh + 20
+    return im, note_left(im, s, y)
+
+
+def k_rundown(im, s):
+    """총정리(홍스 '9개 중 몇 개 먹어봤어?' 12장): 가운데 kicker + 굵은 제목(둘째 줄 노랑) →
+    세로 노란 선 + 노란 고리 점 목록. rows: [{"d":"3월","t":"이름","s":"회색 설명"}] 최대 9."""
+    d = ImageDraw.Draw(im)
+    y = 170
+    if s.get("kicker"):
+        fk = F("SemiBold", 34)
+        d.text((CX - d.textlength(s["kicker"], font=fk) / 2, y), s["kicker"], font=fk, fill=YE)
+        y += 64
+    fh = F("Black", 58)
+    for i, ln in enumerate(s.get("head", "").split("\n")):
+        draw_rich_center(d, CX, y, ln if (i == 0 or "'" in ln) else "'" + ln + "'", fh)
+        y += 78
+    y += 50
+    n = len(s["rows"])
+    rh = min(92, (H - 170 - y) // max(n, 1))
+    xd, xl = 250, 220
+    d.line((xd, y + rh // 2, xd, y + rh * (n - 1) + rh // 2), fill=(150, 128, 50), width=3)
+    fd, ft, fs = F("SemiBold", 32), F("ExtraBold", 44), F("Medium", 28)
+    for r in s["rows"]:
+        cy = y + rh // 2
+        d.text((xl - d.textlength(r["d"], font=fd), cy - 20), r["d"], font=fd, fill=SOFT)
+        d.ellipse((xd - 15, cy - 15, xd + 15, cy + 15), fill=(12, 12, 14), outline=YE, width=5)
+        d.ellipse((xd - 6, cy - 6, xd + 6, cy + 6), fill=YE)
+        d.text((xd + 44, cy - 28), r["t"], font=ft, fill=WHITE)
+        if r.get("s"):
+            d.text((xd + 44 + d.textlength(r["t"], font=ft) + 20, cy - 12), r["s"], font=fs, fill=(170, 174, 182))
+        y += rh
+    return im, note_left(im, s, y + 20)
+
+
+def k_numbered(im, s):
+    """번호 목록(홍스 '출산 후 남편이 꼭 챙겨야 할 신청'): 검정 바탕 위 왼쪽 굵은 제목 → 1. 2. … 목록(Medium 37),
+    hl(강조할 번호, 1부터) 줄은 노란 SemiBold. 배경 사진 없이 검정이 기본."""
+    d = ImageDraw.Draw(im)
+    y = head_left(d, s, y=150) + 20
+    f, fh = F("Medium", 37), F("SemiBold", 37)
+    hl = set(s.get("hl", []))
+    for i, it in enumerate(s["items"], 1):
+        on = i in hl
+        for j, ln in enumerate(wrap(d, f"{i}.  {it}", fh if on else f, W - LX * 2)):
+            d.text((LX + (0 if j == 0 else 46), y), plain(ln), font=fh if on else f, fill=YE if on else WHITE)
+            y += 62
+        y += 20
+    return im, note_left(im, s, y + 10)
+
+
+V2 = {"table", "checks", "comments", "summary", "rundown", "numbered"}
 
 
 KINDS = {"boxes": k_boxes, "number": k_number, "versus": k_versus, "bars": k_bars, "timeline": k_timeline,
          "quote": k_quote, "faces": k_quote_faces, "reports": k_reports, "capture": k_capture, "reactions": k_reactions,
-         "table": k_table, "checks": k_checks, "comments": k_comments}
+         "table": k_table, "checks": k_checks, "comments": k_comments,
+         "summary": k_summary, "rundown": k_rundown, "numbered": k_numbered}
 
 
 def main():
