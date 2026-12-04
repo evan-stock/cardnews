@@ -1,0 +1,167 @@
+{
+ "out_dir": "media/20261204-techspeed-7/out",
+ "slides": [
+  {
+   "kind": "file",
+   "file": "cand/cover_one.jpg"
+  },
+  {
+   "kind": "talk",
+   "top": "불을 다루던 인류가 '농사 짓기까지'\n걸린 시간, 무려 '약 99만 년'",
+   "img": "../20261204-techspeed/cand/plow.jpg",
+   "bubbles": [
+    {
+     "text": "이제 좀\n심어볼까..",
+     "x": 850,
+     "y": 500,
+     "size": 40
+    }
+   ],
+   "note": "사진: 센네젬 무덤 벽화(퍼블릭 도메인)",
+   "punch": "99만 년 동안 뭐 한 거임 ㅋㅋ"
+  },
+  {
+   "kind": "talk",
+   "top": "농사→철기 '8,800년', 철기→인쇄술 '2,650년'\n인쇄술→'와트 증기기관' '320년'",
+   "imgs": [
+    {
+     "img": "../20261204-techspeed/cand/guten.jpg",
+     "box": [
+      70,
+      460,
+      460,
+      600
+     ],
+     "fit": "cover",
+     "fy": 0.5
+    },
+    {
+     "img": "../20261204-techspeed/cand/watt.jpg",
+     "box": [
+      550,
+      460,
+      460,
+      600
+     ],
+     "fit": "cover",
+     "fx": 0.5
+    }
+   ],
+   "punch": "여기서부터 슬슬 빨라지기 시작함",
+   "note": "연도는 학계 추정·대표 사건 기준"
+  },
+  {
+   "kind": "talk",
+   "top": "증기기관에서 에디슨 '첫 상업 발전소'까지\n딱 '113년' 걸림 (1769→1882)",
+   "img": "cand/edison.jpg",
+   "bubbles": [
+    {
+     "text": "불 켜졌다",
+     "x": 820,
+     "y": 520,
+     "size": 42
+    }
+   ],
+   "note": "사진: 토머스 에디슨(퍼블릭 도메인)",
+   "punch": "도시에 전깃불 들어오기까지 113년",
+   "box": [
+    90,
+    440,
+    900,
+    650
+   ]
+  },
+  {
+   "kind": "talk",
+   "top": "발전소에서 첫 전자 컴퓨터 '에니악'까지\n이번엔 '64년' (1882→1946)",
+   "img": "cand/eniac.jpg",
+   "full": true,
+   "bubbles": [
+    {
+     "text": "이게 컴퓨터\n한 대임",
+     "x": 860,
+     "y": 540,
+     "size": 40
+    }
+   ],
+   "note": "사진: 에니악, 미 육군(퍼블릭 도메인)",
+   "punch": "방 하나를 꽉 채운 첫 컴퓨터 ㄷㄷ"
+  },
+  {
+   "kind": "talk",
+   "top": "에니악에서 '월드와이드웹' 공개까지 45년\n웹 공개에서 '아이폰'까지는 '16년'",
+   "imgs": [
+    {
+     "img": "cand/next.jpg",
+     "box": [
+      60,
+      470,
+      470,
+      520
+     ],
+     "fit": "cover"
+    },
+    {
+     "img": "cand/iphone.jpg",
+     "box": [
+      550,
+      470,
+      470,
+      520
+     ],
+     "fit": "cover",
+     "fx": 0.4
+    }
+   ],
+   "bubbles": [
+    {
+     "text": "이게 세계 첫\n웹 서버",
+     "x": 300,
+     "y": 470,
+     "size": 36
+    }
+   ],
+   "note": "사진: Coolcaesar(CC BY-SA 3.0), Blake Patterson(CC BY 2.0)",
+   "punch": "인터넷이 손안에 들어옴"
+  },
+  {
+   "kind": "talk",
+   "top": "아이폰에서 '챗GPT'까지 '15년'\n물어보면 대답하는 기계가 나옴",
+   "img": "cand/chatgpt.jpg",
+   "bubbles": [
+    {
+     "text": "숙제 좀\n해줘",
+     "x": 830,
+     "y": 500,
+     "size": 40
+    }
+   ],
+   "punch": "여기까진 다들 아는 얘기"
+  },
+  {
+   "kind": "talk",
+   "top": "근데 챗GPT 나온 지 '3년 반' 만에\nAI가 '80년 된 수학 추측'을 뒤집음",
+   "img": "cand/erdos.jpg",
+   "bubbles": [
+    {
+     "text": "내 추측이..?",
+     "x": 300,
+     "y": 480,
+     "size": 40
+    }
+   ],
+   "note": "오픈AI 발표(2026.5.20), 외부 수학자 검토 · 사진: Kmhkmh(CC BY 3.0) · 그래프: David Eppstein(CC0)",
+   "punch": "1946년 에르되시 '평면 단위 거리' 추측 반증"
+  },
+  {
+   "kind": "talk",
+   "top": "정리하면 간격이 이렇게 줄어듦\n320년 → 113년 → 64년 → … → '3년 반'",
+   "img": "cand/chart.jpg",
+   "punch": "다음 혁명까지는 몇 년일까? 댓글 ㄱㄱ"
+  },
+  {
+   "kind": "file",
+   "file": "cand/cta_one.jpg"
+  }
+ ]
+}
