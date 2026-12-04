@@ -24,3 +24,16 @@ drwxr-xr-x 4 runner runner   4096 Dec  4 13:10 ..
 -rw-r--r-- 1 runner runner 508524 Dec  4 13:10 p1_2.jpg
 -rw-r--r-- 1 runner runner    543 Dec  4 13:10 x1.json
 -rw-r--r-- 1 runner runner    678 Dec  4 13:10 x2.json
+ERROR: [twitter] 2128832995201335788: No video could be found in this tweet
+사진 받음 p1_1.jpg
+영상 없는 글(사진만): https://x.com/dig_kunita/status/2128832995201335788
+total 1364
+drwxr-xr-x 2 runner runner   4096 Dec  4 13:26 .
+drwxr-xr-x 5 runner runner   4096 Dec  4 13:26 ..
+-rw-r--r-- 1 runner runner 208299 Dec  4 13:26 img2.jpg
+-rw-r--r-- 1 runner runner 235476 Dec  4 13:26 img3.jpg
+-rw-r--r-- 1 runner runner   1509 Dec  4 13:26 log.txt
+-rw-r--r-- 1 runner runner 416001 Dec  4 13:26 p1_1.jpg
+-rw-r--r-- 1 runner runner 508524 Dec  4 13:26 p1_2.jpg
+-rw-r--r-- 1 runner runner    543 Dec  4 13:26 x1.json
+-rw-r--r-- 1 runner runner    679 Dec  4 13:26 x2.json
