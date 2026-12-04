@@ -1,13 +1,19 @@
 {
- "_for": "20261204-jensenhear 표지(사용자 준 400x300 사진) 화질 올리기",
- "model": "gemini-2.5-flash-image",
+ "_for": "20261204-jensenhear 표지 화질 개선 2차(같은 구도 4:5 크롭을 그대로 선명하게)",
+ "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
   {
-   "name": "jensen_seat_hq",
+   "name": "jensen_seat_up1",
    "aspect": "4:5",
-   "refs": ["state/gemini_image/refs/jensen_seat.png"],
-   "prompt": "Restore and upscale this exact news photo to high resolution, sharp and clean. Keep the man in the center exactly the same: same face, same glasses, same grey hair, same expression, same dark suit, white shirt and blue tie, same microphone and name card in front. Keep the people sitting behind him and the hearing room the same. Vertical 4:5 framing centered on him, extend the background naturally only where needed. Do not change any person's face. No text, no logos, no watermark."
+   "refs": ["state/gemini_image/refs/jensen_seat45.png"],
+   "prompt": "Super-resolution of this exact photo. Output the SAME image at high resolution: identical framing, identical crop, identical camera distance, identical pose, every person in exactly the same position and size. Only remove blur, JPEG artifacts and noise and restore fine detail (hair strands, skin texture, glasses frames, suit fabric, tie pattern). Do not zoom out, do not add or remove anything, do not change the face, expression or identity of anyone. Photorealistic news photo."
+  },
+  {
+   "name": "jensen_seat_up2",
+   "aspect": "4:5",
+   "refs": ["state/gemini_image/refs/jensen_seat45.png"],
+   "prompt": "Upscale and sharpen this photograph exactly as it is. Keep the composition pixel-aligned with the input: the man fills the same area of the frame, background people unchanged. Restore sharp natural detail only. No changes to faces, no reframing, no new elements, no text."
   }
  ]
 }
