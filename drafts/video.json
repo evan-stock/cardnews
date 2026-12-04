@@ -1,9 +1,14 @@
 {
- "id": "20261204-jensenhear-src",
+ "id": "20261204-jensenhear",
  "urls": [
-  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#html",
-  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=1645-1690",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=2288-2332",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=2715-2780",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=5205-5258",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=10672-10718",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=5878-5928",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=6096-6152",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#sec=7402-7447"
  ],
- "format": "worst[height>=240]/worst",
- "frames": 20
+ "frames": 0
 }
