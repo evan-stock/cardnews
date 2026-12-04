@@ -1,19 +1,11 @@
 {
- "_for": "20261204-jensenhear 표지 화질 개선 2차(같은 구도 4:5 크롭을 그대로 선명하게)",
+ "_for": "20261204-adulttkd 성인 태권도 표지(일반인 얼굴 대신 AI 장면)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {
-   "name": "jensen_seat_up1",
-   "aspect": "4:5",
-   "refs": ["state/gemini_image/refs/jensen_seat45.png"],
-   "prompt": "Super-resolution of this exact photo. Output the SAME image at high resolution: identical framing, identical crop, identical camera distance, identical pose, every person in exactly the same position and size. Only remove blur, JPEG artifacts and noise and restore fine detail (hair strands, skin texture, glasses frames, suit fabric, tie pattern). Do not zoom out, do not add or remove anything, do not change the face, expression or identity of anyone. Photorealistic news photo."
-  },
-  {
-   "name": "jensen_seat_up2",
-   "aspect": "4:5",
-   "refs": ["state/gemini_image/refs/jensen_seat45.png"],
-   "prompt": "Upscale and sharpen this photograph exactly as it is. Keep the composition pixel-aligned with the input: the man fills the same area of the frame, background people unchanged. Restore sharp natural detail only. No changes to faces, no reframing, no new elements, no text."
-  }
+  {"name": "adulttkd_cover1", "aspect": "4:5", "refs": [],
+   "prompt": "Photorealistic Korean news photo, evening in a quiet residential street in Daegu, South Korea. A bright yellow Korean taekwondo academy shuttle minivan (the kind used to pick up kids) is parked at the curb with its sliding door open. Three Korean office workers in their late 20s and 30s, wearing white taekwondo doboks with colored belts over which they carry office bags and suit jackets, are laughing as they climb into the van after class. Warm street lights, slight motion, candid documentary style, natural skin texture, shot on 35mm. Faces natural and not famous. No text, no logos, no letters on the van, no watermark."},
+  {"name": "adulttkd_cover2", "aspect": "4:5", "refs": [],
+   "prompt": "Photorealistic candid photo at night: a Korean salaryman in a navy suit with a lanyard ID badge stands in front of a glass office building entrance, waving happily at a bright yellow Korean taekwondo academy minivan pulling up to pick him up. Through the open van window a smiling young Korean taekwondo instructor in a white dobok waves back. Cinematic but realistic, warm city lights, shallow depth of field, documentary news photo look. No text, no logos, no letters anywhere, no watermark."}
  ]
 }
