@@ -335,7 +335,8 @@ def k_boxes(im, s):
         lines = wrap(d, it, f, bw - pad * 2 - 16)
         bh = pad * 2 + lh * len(lines) - (lh - f.size) + 6
         d.rectangle((x0, y, x0 + bw, y + bh), fill=YE)
-        d.rectangle((x0 + 9, y + 9, x0 + bw - 9, y + bh - 9), fill=WHITE)
+        if s.get("fill") != "yellow":  # "fill":"yellow" = 노란 박스 통째(2026.12.04 사용자 '노란박스')
+            d.rectangle((x0 + 9, y + 9, x0 + bw - 9, y + bh - 9), fill=WHITE)
         for i, ln in enumerate(lines):
             d.text((x0 + pad + 4, y + pad + i * lh - 4), ln, font=f, fill=(12, 12, 14))
         y += bh + 30
