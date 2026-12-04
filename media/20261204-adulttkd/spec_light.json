@@ -41,11 +41,29 @@
  {
   "kind": "single",
   "theme": "light",
+  "out": "media/20261204-adulttkd/cand/h04.jpg",
+  "cap": "media/20261204-adulttkd/cand/thr_thanks.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "pad": 22,
+  "cap_max_h": 600,
+  "src": "아람태권도 관장 스레드 화면 · 문의 건수: 파이낸셜뉴스(12.4)",
+  "sub": "자고 일어나니 100만 뷰",
+  "title": "\"진짜 성인반 있나요?\"\n며칠 새 문의 '20건' 넘게",
+  "body": "회원은 대부분 20~30대 직장인, 버스로 다니던 회원은 1단까지"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261204-adulttkd/cand/h05.jpg",
   "cap": "media/20261204-adulttkd/cand/hawon_hi.png",
   "fit": "cover",
   "box_h": 700,
-  "src": "아람태권도 관장 스레드(12.3) 영상 화면",
+  "src": "아람태권도 관장 스레드 영상 화면",
   "sub": "\"진짜 하원 차량 운행합니다\"",
   "title": "발차기로 다리 풀려도\n'집 앞까지' 데려다준다",
   "body": "하원은 관장 퇴근길 따라, 등원은 초등부 노선과 맞을 때만"
