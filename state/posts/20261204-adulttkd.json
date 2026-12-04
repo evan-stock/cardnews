@@ -2,7 +2,7 @@
  "id": "20261204-adulttkd",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-04T20:02:38.909661+09:00",
  "publish_at": "2026-12-04T20:02:38.909728+09:00",
  "topic": "대구 태권도장 관장 '직장인 퇴근 픽업' 글 240만 조회, 성인반 문의 쇄도",
@@ -68,5 +68,8 @@
   "media/20261204-adulttkd/05.jpg",
   "media/20261204-adulttkd/06.jpg"
  ],
- "tg_msg": 3455
+ "tg_msg": 3455,
+ "ig_media_id": "18051053843633218",
+ "permalink": "https://www.instagram.com/p/DghjWg5mwQI/",
+ "published_at": "2026-12-04T20:03:27.557811+09:00"
 }
