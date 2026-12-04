@@ -28,6 +28,8 @@ jobs:
               *download.gallery.brightcove.com*) curl -sSL -A "Mozilla/5.0" -o media/$id/video/v$i.mp4 "$u" || true ;;
               *upload.wikimedia.org*|*thumb.wikimedia.org*|*i.namu.wiki*|*bugsm.co.kr*|*foxweather.com/static*|*images.foxweather.com*|*gtv-cdn.com*|*.jpg|*.jpeg|*.png|*.webp|*.gif|*.mp3) ext="${u##*.}"; ext="${ext%%\?*}"; curl -sSL -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36" -e "https://namu.wiki/" -o media/$id/video/img$i.$ext "$u" || true ;;
               *.mp4*) curl -sSL -A "Mozilla/5.0" -o media/$id/video/v$i.mp4 "$u" || true ;;
+              *"#asec="*)  # 2026.12.04: 긴 영상에서 소리만(받아쓰기로 발언 위치 찾기용, 24kbps 모노 mp3)
+                yt-dlp -q --no-playlist --download-sections "*${u##*#asec=}" -f "ba/b" -x --audio-format mp3 --postprocessor-args "ExtractAudio:-ac 1 -b:a 24k" -o "media/$id/video/a$i.%(ext)s" "${u%%#asec=*}" 2>>media/$id/video/log.txt || echo "실패: $u" >> media/$id/video/log.txt ;;
               *"#sec="*)  # 2026.12.04: 긴 영상(청문회 생중계 등)에서 구간만 받기. 주소 끝에 #sec=시작-끝(초), 예: ...watch?v=ID#sec=4280-4300
                 yt-dlp -q --no-playlist --download-sections "*${u##*#sec=}" --force-keyframes-at-cuts -f "bv*[height<=1080]+ba/b" --merge-output-format mp4 -o "media/$id/video/v$i.%(ext)s" "${u%%#sec=*}" 2>>media/$id/video/log.txt || echo "실패: $u" >> media/$id/video/log.txt ;;
               *x.com/*/status/*|*twitter.com/*/status/*)  # 2026.10.25: yt-dlp가 '영상 없음'으로 자주 실패 → fxtwitter/vxtwitter 예비 경로. 게시물 정보(x$i.json)는 항상 저장
