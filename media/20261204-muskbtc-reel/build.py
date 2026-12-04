@@ -40,5 +40,5 @@ subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f";[{last}]
 fr=f'{R}/cover_frame.jpg'
 subprocess.run(['ffmpeg','-v','error','-y','-ss','8.0','-i',SRC,'-frames:v','1','-vf',f'crop={CROP},scale=1080:{BH}',fr],check=True)
 bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','비트코인 사도돼요?\n머스크의 대답','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','비트코인 폭락날\n"지금 사도 돼요?"\n머스크의 대답','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
 print('done')
