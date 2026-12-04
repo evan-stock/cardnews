@@ -16,7 +16,7 @@ import os
 import shutil
 import sys
 
-from .common import MEDIA, ROOT, now, save_post, slot_time
+from .common import MEDIA, ROOT, load_post, now, save_post, slot_time
 from .images import BROWSER_UA, _good_image, press_images
 
 import requests
@@ -181,6 +181,11 @@ def build(d, base, send):
     if not send:
         return
     pid, slot = d["id"], d.get("slot", "lunch")
+    prev = load_post(pid)
+    if prev and prev.get("status") in ("published", "publishing"):
+        # 2026-12-04: 이미 올라간 원고를 다시 렌더해도 상태를 approved로 덮어쓰지 않는다(덮어쓰면 또 게시 대상이 됨)
+        print("이미 게시된 원고라 렌더만 하고 게시 상태는 그대로 둠:", pid, prev.get("permalink"))
+        return
     credits = list(dict.fromkeys(d.get("photo_credits", [])))
     post = {"id": pid, "slot": slot, "slot_label": SLOT_LABEL.get(slot, slot), "status": "pending",
             "created_at": now().isoformat(), "publish_at": slot_time(slot).isoformat(),
