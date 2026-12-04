@@ -1,14 +1,9 @@
 {
- "id": "20261204-jensenhear",
+ "id": "20261204-jensenhear-src",
  "urls": [
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=4280-4302",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=4924-4952",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=5352-5402",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=7842-7878",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=13310-13338",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=8515-8548",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=8732-8775",
-  "https://www.youtube.com/watch?v=KHXsEA4Pg18#sec=10040-10068"
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls#html",
+  "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
  ],
- "frames": 0
+ "format": "worst[height>=240]/worst",
+ "frames": 20
 }
