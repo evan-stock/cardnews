@@ -6,7 +6,7 @@ D='media/20261204-musknpc-reel'; R=f'{D}/cand'; SRC=f'{D}/video/y1.mp4'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720; CROP='1620:1080:270:0'
 SEG=[(12.9,49.5),(67.1,78.7)]  # 원본 안 초: 질문~석궁 / 'AI가 대화 더 잘해'
-TAG='머스크 인터뷰'; L=['대화 수준이 NPC급인','인간들']
+TAG='머스크 인터뷰'; L=['대화 수준이','NPC급인 인간들']
 def top():
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
     lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); o=(3-len(L))*88; im.alpha_composite(lg,(70,238+o))
