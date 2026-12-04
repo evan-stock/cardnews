@@ -48,6 +48,11 @@ jobs:
       TELEGRAM_CHAT_ID_LIFE: ${{ secrets.TELEGRAM_CHAT_ID_LIFE }}
     steps:
       - uses: actions/checkout@v4
+      # 2026.12.04 중복 게시 방지: 줄 서서 기다린 실행은 '예약 당시' 커밋으로 받아진다.
+      # 앞 실행이 이미 게시하고 published로 바꿔 둔 걸 모르고 approved로 보고 또 올렸다(20261204-musknpc-reel).
+      # 실행 직전에 main 최신 상태로 맞춘다.
+      - name: 최신 main 상태로 맞추기
+        run: git pull --ff-only origin "${GITHUB_REF_NAME}"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
