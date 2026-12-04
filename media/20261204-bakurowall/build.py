@@ -11,7 +11,7 @@ D = "media/20261204-bakurowall/"
 h = Image.open(D + "cand/huff.png").convert("RGB").crop((0, 0, 1250, 455))
 c = Image.new("RGB", (1290, 495), (255, 255, 255)); c.paste(h, (20, 20)); c.save(D + "cand/c3.jpg", quality=94)
 T = "중국 유학생 살인 사건 후\n도쿄 승강장에 '생긴 변화'"
-cta = {"t": "스크린도어 없는 역에선\n'한 걸음 뒤에서' 기다리세요", "b": "해외 화제·안전 정보는 오늘의쓸모에서", "image": D + "cand/cover.jpg"}
+cta = {"t": "범인은 한 명이었는데\n바뀐 건 '모두의' 출근길", "b": "일본 여행 가는 친구에게 보내주세요", "image": D + "cand/cover.jpg"}
 f = render([{"t": T, "b": "", "lay": "one", "image": D + "cand/cover.jpg"}, cta], D + "tmp")
 shutil.copy(f[0], D + "01.jpg"); shutil.copy(f[1], D + "06.jpg"); shutil.rmtree(D + "tmp")
 S = [
