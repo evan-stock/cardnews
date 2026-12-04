@@ -13,8 +13,8 @@ for y in range(650, 1350):
     g[y, :, 3] = int(min(1, (y - 650) / 450) * 235)
 ov = Image.alpha_composite(ov, Image.fromarray(g)); d = ImageDraw.Draw(ov)
 f1, f2 = V.F("Medium", 58), V.F("Black", 92)
-d.text((540, 1060), "불륜·밀수 질문 폭탄 맞고", font=f1, fill=(255, 255, 255), anchor="mm")
-parts = [("'공개처형'", V.YE), (" 당한 젠슨 황", (255, 255, 255))]
+d.text((540, 1060), "미 상원 청문회서 불륜 질문까지", font=f1, fill=(255, 255, 255), anchor="mm")
+parts = [("공개처형", V.YE), (" 당한 젠슨 황", (255, 255, 255))]
 w = sum(d.textlength(t, font=f2) for t, _ in parts); x = 540 - w / 2
 for t, c in parts:
     d.text((x, 1160), t, font=f2, fill=c, anchor="lm"); x += d.textlength(t, font=f2)
