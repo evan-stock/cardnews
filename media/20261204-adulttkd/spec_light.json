@@ -1,4 +1,59 @@
-[{"kind":"single","theme":"light","out":"media/20261204-adulttkd/cand/h02.jpg","cap":"media/20261204-adulttkd/cand/press18.jpg","pad":20,"box_bg":[255,255,255],"cap_max_h":700,
-  "src":"아람태권도 관장 스레드(12.1) 화면","sub":"시작은 온라인에 돌던 문자 한 통","title":"\"회사까지 데리러 왔다가\n'집까지' 데려다주시나요?\""},
- {"kind":"single","theme":"light","out":"media/20261204-adulttkd/cand/h05.jpg","cap":"media/20261204-adulttkd/cand/hawon.jpg","fit":"cover","box_h":700,
-  "src":"사진: 아람태권도 제공","sub":"\"진짜 하원 차량 운행합니다\"","title":"발차기로 다리 풀려도\n'집 앞까지' 데려다준다"}]
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/h02.jpg",
+  "cap": "media/20261204-adulttkd/cand/msg.jpg",
+  "fit": "contain",
+  "cap_max_h": 720,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "온라인에 퍼진 문자 사진(아람태권도 관장 스레드 12.1 화면)",
+  "sub": "요즘 온라인에 돈다는 문자 한 통",
+  "title": "\"회사까지 데리러 왔다가\n'집까지' 데려다주시나요?\"",
+  "cap_crop": [
+   40,
+   290,
+   570,
+   720
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/h03.jpg",
+  "cap": "media/20261204-adulttkd/cand/press18.jpg",
+  "pad": 24,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 300,
+  "src": "아람태권도 관장 스레드(12.1) 화면",
+  "sub": "진짜 태권도 관장이 답했다",
+  "title": "\"진짜 노란 차로 퇴근 픽업하면\n'성인반 등록'하실 건가요?\"",
+  "cap_crop": [
+   0,
+   0,
+   600,
+   122
+  ],
+  "body": "\"대신 야근하시면 제가 회사로 직접 전화해서 결석 사유를 여쭤봅니다\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261204-adulttkd/cand/h05.jpg",
+  "cap": "media/20261204-adulttkd/cand/hawon.jpg",
+  "fit": "cover",
+  "box_h": 700,
+  "src": "사진: 아람태권도 제공",
+  "sub": "\"진짜 하원 차량 운행합니다\"",
+  "title": "발차기로 다리 풀려도\n'집 앞까지' 데려다준다",
+  "body": "하원은 관장 퇴근길 따라, 등원은 초등부 노선과 맞을 때만"
+ }
+]
