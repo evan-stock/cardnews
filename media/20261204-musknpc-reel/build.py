@@ -6,14 +6,14 @@ D='media/20261204-musknpc-reel'; R=f'{D}/cand'; SRC=f'{D}/video/y1.mp4'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720; CROP='1620:1080:270:0'
 SEG=[(12.9,49.5),(67.1,78.7)]  # 원본 안 초: 질문~석궁 / 'AI가 대화 더 잘해'
-TAG='머스크 인터뷰'; L=['사람·로봇 구분법','묻자 돌아온 대답','"다들 NPC 같아"']
+TAG='머스크 인터뷰'; L=['대화 수준이 NPC급인','인간들']
 def top():
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
-    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); im.alpha_composite(lg,(70,238))
+    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); o=(3-len(L))*88; im.alpha_composite(lg,(70,238+o))
     f=ImageFont.truetype(FX,34); tw=d.textlength(TAG,font=f)
-    d.rounded_rectangle((70,310,70+tw+36,362),radius=8,fill=Y); d.text((88,336),TAG,font=f,fill=(0,0,0),anchor='lm')
+    d.rounded_rectangle((70,310+o,70+tw+36,362+o),radius=8,fill=Y); d.text((88,336+o),TAG,font=f,fill=(0,0,0),anchor='lm')
     f=ImageFont.truetype(FB,78)
-    for i,l in enumerate(L): d.text((70,433+i*88),l,font=f,fill=Y if i==2 else (255,255,255),anchor='ls')
+    for i,l in enumerate(L): d.text((70,433+o+i*88),l,font=f,fill=Y if i==len(L)-1 else (255,255,255),anchor='ls')
     d.text((1010,BY0+BH-18),'영상: Tablet Magazine',font=ImageFont.truetype(FM,26),fill=(230,230,230),anchor='rs',stroke_width=2,stroke_fill=(0,0,0))
     im.save(f'{R}/top.png')
 def cap(i,small,b1,b2):
@@ -54,5 +54,5 @@ subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f";[{last}]
 fr=f'{R}/cover_frame.jpg'
 subprocess.run(['ffmpeg','-v','error','-y','-ss','32.0','-i',SRC,'-frames:v','1','-vf',f'crop={CROP},scale=1080:{BH}',fr],check=True)
 bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','머스크 피셜\n"많은 사람이\nNPC 같아요"','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','대화 수준이\nNPC급인\n인간들','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
 print('done')
