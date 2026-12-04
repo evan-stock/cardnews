@@ -104,3 +104,43 @@ drwxr-xr-x 8 runner runner     4096 Dec  4 04:40 ..
 -rw-r--r-- 1 runner runner 51137433 Dec  4 04:42 v9.mp4
 재압축: media/20261204-jensenhear/video/v10.mp4 560.000000초 → 800k
 60MB 넘어 삭제: media/20261204-jensenhear/video/v10.mp4 63M
+total 222960
+drwxr-xr-x 2 runner runner     4096 Dec  4 04:59 .
+drwxr-xr-x 8 runner runner     4096 Dec  4 04:57 ..
+-rw-r--r-- 1 runner runner 25414197 Dec  4 04:57 a3.mp3
+-rw-r--r-- 1 runner runner    77294 Dec  4 04:57 a3.srt
+-rw-r--r-- 1 runner runner   587372 Dec  4 04:57 a3.words.json
+-rw-r--r-- 1 runner runner 37574397 Dec  4 04:57 a4.mp3
+-rw-r--r-- 1 runner runner    99808 Dec  4 04:57 a4.srt
+-rw-r--r-- 1 runner runner   854991 Dec  4 04:57 a4.words.json
+-rw-r--r-- 1 runner runner 13279605 Dec  4 04:57 a5.mp3
+-rw-r--r-- 1 runner runner    32484 Dec  4 04:57 a5.srt
+-rw-r--r-- 1 runner runner   299525 Dec  4 04:57 a5.words.json
+-rw-r--r-- 1 runner runner     9415 Dec  4 04:57 log.txt
+-rw-r--r-- 1 runner runner  6056306 Dec  4 04:57 v1.mp4
+-rw-r--r-- 1 runner runner     1123 Dec  4 04:57 v1.srt
+-rw-r--r-- 1 runner runner     8162 Dec  4 04:57 v1.words.json
+-rw-r--r-- 1 runner runner 31271145 Dec  4 04:58 v10.mp4
+-rw-r--r-- 1 runner runner 12742766 Dec  4 04:59 v11.mp4
+-rw-r--r-- 1 runner runner  6057063 Dec  4 04:57 v2.mp4
+-rw-r--r-- 1 runner runner      987 Dec  4 04:57 v2.srt
+-rw-r--r-- 1 runner runner     7554 Dec  4 04:57 v2.words.json
+-rw-r--r-- 1 runner runner  9104284 Dec  4 04:57 v3.mp4
+-rw-r--r-- 1 runner runner     1313 Dec  4 04:57 v3.srt
+-rw-r--r-- 1 runner runner    11342 Dec  4 04:57 v3.words.json
+-rw-r--r-- 1 runner runner  7036202 Dec  4 04:57 v4.mp4
+-rw-r--r-- 1 runner runner      827 Dec  4 04:57 v4.srt
+-rw-r--r-- 1 runner runner     7378 Dec  4 04:57 v4.words.json
+-rw-r--r-- 1 runner runner  7119413 Dec  4 04:57 v5.mp4
+-rw-r--r-- 1 runner runner     1002 Dec  4 04:57 v5.srt
+-rw-r--r-- 1 runner runner    10044 Dec  4 04:57 v5.words.json
+-rw-r--r-- 1 runner runner  6537203 Dec  4 04:57 v6.mp4
+-rw-r--r-- 1 runner runner     1054 Dec  4 04:57 v6.srt
+-rw-r--r-- 1 runner runner     8433 Dec  4 04:57 v6.words.json
+-rw-r--r-- 1 runner runner  7472642 Dec  4 04:57 v7.mp4
+-rw-r--r-- 1 runner runner     1555 Dec  4 04:57 v7.srt
+-rw-r--r-- 1 runner runner    11241 Dec  4 04:57 v7.words.json
+-rw-r--r-- 1 runner runner  5384700 Dec  4 04:57 v8.mp4
+-rw-r--r-- 1 runner runner      846 Dec  4 04:57 v8.srt
+-rw-r--r-- 1 runner runner     7454 Dec  4 04:57 v8.words.json
+-rw-r--r-- 1 runner runner 51137433 Dec  4 04:57 v9.mp4
