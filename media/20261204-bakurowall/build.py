@@ -10,7 +10,7 @@ D = "media/20261204-bakurowall/"
 # cand/c1·c2 = 원글 사진 1·2(원본), c4 = 작성자 추가 사진(오른쪽 모자 쓴 사람 모자이크 추가), c5 = 댓글 화면(이름·아이디·프로필 모자이크)
 h = Image.open(D + "cand/huff.png").convert("RGB").crop((0, 0, 1250, 455))
 c = Image.new("RGB", (1290, 495), (255, 255, 255)); c.paste(h, (20, 20)); c.save(D + "cand/c3.jpg", quality=94)
-T = "여대생 떠밀려 숨진 도쿄 그 역\n여자들이 '벽에 붙었다'"
+T = "중국 유학생 살인 사건 후\n도쿄 승강장에 '생긴 변화'"
 cta = {"t": "스크린도어 없는 역에선\n'한 걸음 뒤에서' 기다리세요", "b": "해외 화제·안전 정보는 오늘의쓸모에서", "image": D + "cand/cover.jpg"}
 f = render([{"t": T, "b": "", "lay": "one", "image": D + "cand/cover.jpg"}, cta], D + "tmp")
 shutil.copy(f[0], D + "01.jpg"); shutil.copy(f[1], D + "06.jpg"); shutil.rmtree(D + "tmp")
