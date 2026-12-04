@@ -2,7 +2,7 @@
  {
   "id": "20261204-adulttkd",
   "slot": "evening",
-  "mode": "send",
+  "mode": "render",
   "topic": "대구 태권도장 관장 '직장인 퇴근 픽업' 글 240만 조회, 성인반 문의 쇄도",
   "category": "생활",
   "images": [
@@ -70,7 +70,6 @@
     "date": "2026.12.04"
    }
   ],
-  "publish_now": true,
   "photo_credits": [
    "AI 생성 이미지(표지)",
    "아람태권도 관장 스레드 화면"
