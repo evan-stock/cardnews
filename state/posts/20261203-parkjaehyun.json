@@ -2,7 +2,7 @@
  "id": "20261203-parkjaehyun",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "created_at": "2026-12-04T09:28:48.892124+09:00",
  "publish_at": "2026-12-04T09:28:48.892192+09:00",
  "topic": "서프라이즈 재연배우 박재현이 사라진 이유(출연료 40만원·월 150만원·이혼·딸 선천성 심장병·4평 원룸)",
@@ -91,5 +91,8 @@
   "media/20261203-parkjaehyun/09.jpg",
   "media/20261203-parkjaehyun/10.jpg"
  ],
- "tg_msg": 3444
+ "tg_msg": 3444,
+ "ig_media_id": "18144989716725233",
+ "permalink": "https://www.instagram.com/p/Dgga2x_AGN8/",
+ "published_at": "2026-12-04T09:29:58.558945+09:00"
 }
