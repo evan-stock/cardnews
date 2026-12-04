@@ -261,7 +261,53 @@ def pch(p):
     return (p.get("yt") or {}).get("channel")
 
 
+def claim_publish(post):
+    """2026-12-04 중복 게시 방지(하루 두 번 겹쳐 올라감: 다른 브랜치 push 재게시, 줄 서 있던 예약 실행 재게시).
+    올리기 직전에 main 최신 기록을 받아 이미 게시(중)이면 거절하고, 아니면 'publishing'으로 바꿔 main에 먼저 push한다.
+    push는 앞서기(fast-forward)만 되므로 두 실행이 동시에 와도 한쪽만 성공하고, 진 쪽은 다시 받아 보고 건너뛴다.
+    GitHub Actions 밖(로컬)에서는 검사하지 않는다."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return True
+    ref = os.environ.get("GITHUB_REF_NAME", "")
+    if ref != "main":
+        print(f"게시는 main에서만 합니다. 지금 브랜치: {ref} → 건너뜀:", post["id"])
+        return False
+    import subprocess
+    import time
+    run = lambda *a: subprocess.run(list(a), cwd=str(ROOT), capture_output=True, text=True)
+    git = ("git", "-c", "user.name=cardnews-bot", "-c", "user.email=cardnews-bot@users.noreply.github.com")
+    path = os.path.relpath(str(ROOT / "state" / "posts" / f"{post['id']}.json"), str(ROOT))
+    for i in range(6):
+        r = run(*git, "pull", "--rebase", "--autostash", "--no-tags", "origin", "main")
+        if r.returncode != 0:
+            run("git", "rebase", "--abort")
+            print("최신 main 받기 실패:", r.stderr[-300:])
+            time.sleep(5 * (i + 1))
+            continue
+        cur = load_post(post["id"]) or {}
+        if cur.get("status") in ("published", "publishing"):
+            print("main 기록상 이미 게시(중)이라 건너뜀:", post["id"], cur.get("status"), cur.get("permalink"))
+            post.clear(); post.update(cur)
+            return False
+        post["status"] = "publishing"
+        post["claimed_at"] = now().isoformat()
+        save_post(post)
+        c = run(*git, "commit", "-m", f"cardnews: 게시 시작 {post['id']}", "--", path)
+        if c.returncode != 0:
+            print("게시 시작 기록 커밋 실패:", c.stdout[-300:], c.stderr[-300:])
+            return False
+        if run("git", "push", "origin", "HEAD:main").returncode == 0:
+            return True
+        run("git", "reset", "-q", "HEAD~1")
+        run("git", "checkout", "--", path)
+        time.sleep(3 * (i + 1))
+    print("게시 시작 기록을 main에 올리지 못해 이번에는 게시하지 않음:", post["id"])
+    return False
+
+
 def do_publish(post):
+    if not claim_publish(post):
+        return
     with tg.channel(pch(post)):
         return _do_publish(post)
 
