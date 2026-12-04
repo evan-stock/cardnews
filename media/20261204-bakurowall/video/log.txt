@@ -1,0 +1,13 @@
+ERROR: [twitter] 2128781939670913285: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+영상 없는 글(사진만): https://x.com/dig_kunita/status/2128781939670913285
+total 1380
+drwxr-xr-x 2 runner runner   4096 Dec  4 13:06 .
+drwxr-xr-x 3 runner runner   4096 Dec  4 13:06 ..
+-rw-r--r-- 1 runner runner 208299 Dec  4 13:06 img2.jpg
+-rw-r--r-- 1 runner runner 235476 Dec  4 13:06 img3.jpg
+-rw-r--r-- 1 runner runner    204 Dec  4 13:06 log.txt
+-rw-r--r-- 1 runner runner 435879 Dec  4 13:06 p1_1.jpg
+-rw-r--r-- 1 runner runner 508524 Dec  4 13:06 p1_2.jpg
+-rw-r--r-- 1 runner runner    685 Dec  4 13:06 x1.json
