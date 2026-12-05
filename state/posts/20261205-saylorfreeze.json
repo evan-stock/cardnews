@@ -2,7 +2,7 @@
  "id": "20261205-saylorfreeze",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-05T15:48:56.653082+09:00",
  "publish_at": "2026-12-05T15:48:56.653082+09:00",
  "topic": "세일러 '잃어버린 코인 영구 동결' 주장: 사토시 110만 BTC 논란",
@@ -75,5 +75,8 @@
   "media/20261205-saylorfreeze/07.jpg",
   "media/20261205-saylorfreeze/08.jpg"
  ],
- "claimed_at": "2026-12-05T15:51:09.151742+09:00"
+ "claimed_at": "2026-12-05T15:51:09.151742+09:00",
+ "ig_media_id": "17995352037088289",
+ "permalink": "https://www.instagram.com/p/DgjrW1Gm03R/",
+ "published_at": "2026-12-05T15:52:22.524508+09:00"
 }
