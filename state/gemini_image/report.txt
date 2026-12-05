@@ -1,2 +1,3 @@
-fearbtc_cover1: 성공 (gemini-3-pro-image)
-fearbtc_cover2: 성공 (gemini-3-pro-image)
+sunung_cat_books: 성공 (gemini-3-pro-image)
+sunung_cat_report: 성공 (gemini-3-pro-image)
+sunung_cat_speed: 성공 (gemini-3-pro-image)
