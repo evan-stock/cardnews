@@ -1,0 +1,107 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/02.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/tw1c.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "sub": "12월 4일 세일러가 올린 글",
+  "src": "출처: 마이클 세일러 엑스(12.4)",
+  "title": "\"잃어버린 코인은\n'영구히' 유통에서 빼야\"",
+  "body": "양자 도약은 네트워크를 더 단단하게 하고 희소성을 키울 것이다. 취약한 서명은 단계적으로 없애고, 정당한 주인의 지출 권리는 지키며, 잃어버린 코인은 영구히 유통에서 뺄 것으로 본다."
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/03.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/arkham_head.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "src": "출처: 아캄 인텔리전스 화면(12.4)",
+  "title": "가장 큰 잃어버린 코인은\n사토시 몫 '110만 개'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/04.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/tw2c.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "sub": "5시간 뒤 덧붙인 글",
+  "src": "출처: 마이클 세일러 엑스(12.5)",
+  "title": "\"잃어버린 키가\n'도둑의 횡재'가 되면 안 된다\"",
+  "body": "키가 없으면 코인도 내 것이 아니다. 오래 안 움직였다고 잃어버린 건 아니다. 양자 시대 업그레이드는 키 주인의 권리를 지켜야지, 잃어버린 키를 도둑의 횡재로 만들면 안 된다."
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/05.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/strategy.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "src": "출처: 스트래티지 홈페이지(11.30 기준)",
+  "title": "근데 이 말 한 사람이\n비트코인 '85만 개' 쥔 큰손"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/06.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/wow.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "한국경제TV(12.5) 기사 화면",
+  "title": "평균 단가 7만 5천 달러인데\n지금은 '4만 8천 달러'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/07.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/replies.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "src": "세일러 글에 달린 댓글(12.4)",
+  "title": "\"잃어버린 건지\n'누가' 정하냐\"",
+  "body": "\"잃어버린 건지 누가 정하냐, 어림없다\" / \"꺼져, 압수 없다\" / \"너 청산 안 당하게 하려고 창시자 코인을 없애진 않을 거야 ㅋㅋ\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-saylorfreeze/v6/08.jpg",
+  "cap": "media/20261205-saylorfreeze/cand/tw2025c.jpg",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "sub": "2025년 12월 17일 세일러 글",
+  "src": "출처: 마이클 세일러 엑스(2025.12.17)",
+  "title": "사실 1년 전에도\n\"'공급이 줄어든다'\"",
+  "body": "양자컴퓨터는 비트코인을 깨뜨리지 못한다. 오히려 단단하게 한다. 네트워크는 업그레이드되고, 살아 있는 코인은 옮겨 가고, 잃어버린 코인은 얼려진 채 남는다. 공급은 줄어든다."
+ }
+]
