@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261205-jensendecouple-reel'; R=f'{D}/cand'; SRC='media/20261205-jensendecouple-src/video/v1.mp4'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,608; CROP='1280:720:0:0'
-TAG='미 상원 청문회'; L=['지금 논란 중인','젠슨 황 발언']
+TAG='미 상원 청문회'; L=['찬반 갈린','젠슨 황 청문회 발언']
 SEG=[(98.85,103.4),(73.88,82.48),(86.26,103.4)]  # 원본 안 초: 미리보기 'Conceding half' / 이득 답변 / 반대=디커플링~끝
 END=round(sum(b-a for a,b in SEG),2)
 def top():
@@ -53,5 +53,5 @@ subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f";[{last}]
 fr=f'{R}/cover_frame.jpg'
 subprocess.run(['ffmpeg','-v','error','-y','-ss','100.5','-i',SRC,'-frames:v','1','-vf',f'crop={CROP},scale=1080:{BH}',fr],check=True)
 bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','지금 논란 중인\n젠슨 황\n발언','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','찬반 갈린\n젠슨 황\n청문회 발언','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
 print('done')
