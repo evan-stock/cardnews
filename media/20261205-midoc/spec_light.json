@@ -1,0 +1,116 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w02.jpg",
+  "cap": "media/20261205-midoc/cand/cap_row.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
+  "title": "병원 앱에 뜬 의사 정보\n입학전형 '정시 일반전형'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w03.jpg",
+  "cap": "media/20261205-midoc/cand/cap_list.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
+  "title": "목록에서 바로 보이는\n'학력고사' 딱지"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w04.jpg",
+  "cap": "media/20261205-midoc/cand/cap_site.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "믿닥 사이트 화면(12.05)",
+  "title": "앱 이름은 '믿닥'\n의사 28명·병원 27곳 등록"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w05.jpg",
+  "cap": "media/20261205-midoc/cand/cap_rule.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "중부일보(12.01) 기사 화면",
+  "title": "외국인 전형·해외 의대 졸업은\n'등록 불가'",
+  "cap_max_h": 700
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w06.jpg",
+  "cap": "media/20261205-midoc/cand/cap_cmt1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
+  "title": "정시냐 수시냐까지\n'골라 가겠다'는 반응"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w07.jpg",
+  "cap": "media/20261205-midoc/cand/cap_cmt2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
+  "title": "\"뭘로 인증받냐\"\n입학전형은 '본인 기재'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w08.jpg",
+  "cap": "media/20261205-midoc/cand/cap_both.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "중부일보(12.01) 기사 화면",
+  "title": "'알 권리'냐\n'외국인 차별'이냐",
+  "cap_max_h": 700
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w09.jpg",
+  "cap": "media/20261205-midoc/cand/cap_seven.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "중부일보(12.01) 기사 화면",
+  "title": "외국인 특별전형 의대 입학\n5년간 '단 7명'"
+ }
+]
