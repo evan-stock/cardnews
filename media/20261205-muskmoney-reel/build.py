@@ -8,9 +8,7 @@ FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf';
 Y=(255,216,77); BY0,BH=660,720; CROP='1620:1080:30:0'  # 오른쪽 아래 TESLA LIVE 글자 조각이 출처 표기와 겹쳐 왼쪽으로 옮김
 TAG='테슬라 주주총회'; L=['머스크 "돈은 의미 없어져"','그럼 테슬라 주식은?']
 # 원본 안 초(y1.mp4 기준, +4630 = 유튜브 원본 초)
-SEG=[(9.50,13.65),   # 질문: money won't really matter by 2036
-     (26.04,30.50),  # 질문: how do we think about Tesla stock? ... worth of a Tesla stock?
-     (100.85,112.98),# At that scale ... too clunky ... to use dollars. like using gold coins or something like that
+SEG=[(104.10,112.98),# v2(사용자: 질문 빼고 바로 시작) I think it will be ... too clunky ... to use dollars. like using gold coins or something like that
      (128.85,136.60),# that's why money in the conventional sense ... unlikely to be relevant
      (173.10,187.95),# in dollar terms the value of companies ... bigger than the U.S. economy
      (189.30,193.80)]# So, you know, Tesla shares will be worth a lot
@@ -41,9 +39,7 @@ def cap(i,small,b1,b2):
         d.text((70,y),l,font=f,fill=c,anchor='ls')
     im.save(f'{R}/cap{i}.png')
 C=[  # (출력 시작, 출력 끝, 작은 줄, 흰 줄, 노란 줄) 실제 말 구간(a1.words.json)에 맞춤
- (0,o(13.65),'주주 질문','"2036년엔 돈이','별 의미 없다고 하셨죠"'),
- (o(26.04),o(30.50),'주주 질문','그럼 테슬라 주식은','얼마나 가치가 있을까요?'),
- (o(100.85),o(109.30),'머스크 · 경제가 지금의 1,000배로 커지면','초지능이 달러를 쓰기엔','너무 거추장스러울 거예요'),
+ (0,o(109.30),'머스크 · 경제가 지금의 1,000배로 커지면','초지능이 달러를 쓰기엔','너무 거추장스러울 거예요'),
  (o(109.30),o(112.98),'머스크','금화로 거래하는 것과','비슷하겠죠'),
  (o(128.85),o(136.60),'머스크 · 그래서','지금 같은 의미의 돈은','아마 의미 없어질 거예요'),
  (o(173.10),o(181.80),'머스크 · 달러로 따지면','초지능·로봇을 잘 키우는','회사들의 가치는'),
