@@ -1,6 +1,0 @@
-total 179872
-drwxr-xr-x 2 runner runner      4096 Dec  2 04:26 .
-drwxr-xr-x 3 runner runner      4096 Dec  2 04:26 ..
--rw-r--r-- 1 runner runner         0 Dec  2 04:26 log.txt
--rw-r--r-- 1 runner runner 184178378 Dec  2 04:26 v1.mp4
-재압축: media/20261202-yhwrec2/video/v1.mp4 99.316667초 → 3964k
