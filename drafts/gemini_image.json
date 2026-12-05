@@ -1,11 +1,11 @@
 {
- "_for": "20261205-jtbc 표지(JTBC 대표 화면을 4:5 꽉 찬 사진으로 확장)",
+ "_for": "20261205-midoc 표지(국내 입학전형 의사만 보여주는 병원 앱 '믿닥')",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "jtbc_flag_full1", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Extend this exact photo to a vertical 4:5 frame (outpainting). Keep the existing scene unchanged: the semi-transparent Japanese flag waving across a rusty old corrugated metal door with peeling white paint, the brick wall and the blurred sign on the right. Extend upward with more of the same rusty metal wall and a weathered awning, and downward with the cracked concrete ground and the base of the old building in an old red-light district alley. Same lighting, same color grading, same photographic realism and slight blur, gloomy mood. Keep the bottom third darker. No text, no letters, no logos, no watermark, no people."},
-  {"name": "jtbc_flag_full2", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Recompose this photo as a full-bleed vertical 4:5 image: the large semi-transparent Japanese flag waving in front of the rusty old corrugated metal door of a 100-year-old building, brick wall at the right. Fill the whole frame naturally, flag in the upper half, rusty door and dark ground below. Keep it photorealistic like a TV news photo, same colors and textures as the reference, moody and slightly dark at the bottom. No text, no letters, no logos, no watermark, no people."}
+  {"name": "midoc_cover1", "aspect": "4:5",
+   "prompt": "Photorealistic editorial photo, vertical 4:5. Inside a modern Korean clinic, a doctor in a white coat with a stethoscope stands in the center, framed from the chin down to the waist so the face is not visible. A patient's hand in the foreground holds a large magnifying glass up to the doctor's blank white ID badge on the chest pocket, inspecting it suspiciously. Soft cold hospital lighting, shallow depth of field, tense investigative mood, slight teal color grade. Keep the bottom third darker for text. No text, no letters, no logos, no watermark."},
+  {"name": "midoc_cover2", "aspect": "4:5",
+   "prompt": "Photorealistic editorial photo, vertical 4:5. A Korean woman in her 30s sits in a clinic waiting room, lit by her smartphone screen, frowning and looking suspiciously at the phone; behind her a blurred consultation room door and a doctor in a white coat walking by (out of focus, face not recognizable). Cold fluorescent hospital light, cinematic, tense curious mood. The phone screen glows but shows no readable text. Keep the bottom third darker for text. No text, no letters, no logos, no watermark."}
  ]
 }
