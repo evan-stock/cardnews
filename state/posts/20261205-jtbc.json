@@ -2,7 +2,7 @@
  "id": "20261205-jtbc",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-05T15:17:34.166852+09:00",
  "publish_at": "2026-12-05T15:17:34.166918+09:00",
  "topic": "JTBC 단독(12.4): 영등포 집창촌 건물주 중 일본인, 일제강점기부터 대물림·해방 후 일본 귀국·가족 상속, 지난 8월까지 성매매 영업, 한국인 친척이 관리하며 월 100만원 넘는 월세, 경찰 입건·일본 국제공조 요청",
@@ -73,5 +73,8 @@
   "media/20261205-jtbc/09.jpg"
  ],
  "tg_msg": 3487,
- "claimed_at": "2026-12-05T15:17:40.116672+09:00"
+ "claimed_at": "2026-12-05T15:17:40.116672+09:00",
+ "ig_media_id": "18485958355137590",
+ "permalink": "https://www.instagram.com/p/DgjnjFBjnZN/",
+ "published_at": "2026-12-05T15:18:35.968790+09:00"
 }
