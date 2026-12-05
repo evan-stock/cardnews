@@ -1,0 +1,116 @@
+[
+ {
+  "kind": "capture",
+  "out": "media/20261205-cellgemma/cand/g1.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "같은 갑상선 암세포, 48시간 뒤",
+  "cap": "media/20261205-cellgemma/cand/f48.png",
+  "cap_crop": [
+   0,
+   0,
+   1920,
+   1010
+  ],
+  "cap_w": 960,
+  "cap_max_h": 620,
+  "stamp": "구글 딥마인드 공개 영상",
+  "title": "오른쪽만 암세포가 '사라졌다'",
+  "note": "출처: 구글 딥마인드 블로그 2026.12.01 (초록색이 갑상선 암세포)"
+ },
+ {
+  "kind": "summary",
+  "out": "media/20261205-cellgemma/cand/g2.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "kicker": "왜 이런 차이가 났나",
+  "head": "CAR-T는 '표적'이 없으면\n암세포를 그냥 지나친다",
+  "groups": [
+   [
+    "CAR-T는 환자의 면역세포를 고쳐",
+    "암을 직접 공격하게 만든 치료법입니다"
+   ],
+   [
+    "암세포 표면에 붙은 '표적 단백질'을 보고 찾아갑니다"
+   ],
+   [
+    "그런데 고형암은 이 표적이 적거나 아예 없어",
+    "CAR-T가 '암인 줄 모르고 지나칩니다'"
+   ]
+  ],
+  "note": "이번 연구의 표적은 GPNMB라는 단백질입니다"
+ },
+ {
+  "kind": "number",
+  "out": "media/20261205-cellgemma/cand/g3.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "구글 딥마인드가 공개한 AI '셀젬마'",
+  "big": "100만",
+  "unit": "회",
+  "desc": "유전자 약 2만 개 × 약물 1만 5천 개를 놓고 돌린 가상 실험",
+  "title": "표적을 끌어올릴 약을 'AI가 먼저' 골라냈다",
+  "note": "출처: 구글 딥마인드 블로그·연구 보고서 2026.12.01"
+ },
+ {
+  "kind": "checks",
+  "out": "media/20261205-cellgemma/cand/g4.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "kicker": "AI가 추린 10개 중 5개를 실제로 시험",
+  "head": "갑상선 암세포에서\n'3개'가 표적을 끌어올렸다",
+  "items": [
+   "NVP-BHG712 — 세 가지 세포주 '모두'에서 증가",
+   "마리마스타트 — 한 가지 세포주에서 증가",
+   "DMH-1 — 한 가지 세포주에서 증가"
+  ],
+  "note": "나머지 2개는 변화 없음 / 출처: 구글 딥마인드 연구 보고서"
+ },
+ {
+  "kind": "table",
+  "out": "media/20261205-cellgemma/cand/g5.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "kicker": "숫자로 보는 셀젬마",
+  "head": "컴퓨터 한 대에서\n'다 돌아갔다'",
+  "rows": [
+   {
+    "k": "학습한 세포 상태",
+    "v": "'5억 6,400만' 개"
+   },
+   {
+    "k": "가상 실험",
+    "v": "'100만' 회 이상"
+   },
+   {
+    "k": "돌려 본 유전자 × 약물",
+    "v": "'2만' × '1만 5천'"
+   },
+   {
+    "k": "실제로 시험한 약",
+    "v": "5개"
+   },
+   {
+    "k": "표적을 올린 약",
+    "v": "'3개'"
+   }
+  ],
+  "foot": "슈퍼컴퓨터 없이 GPU 한 장으로 돌아갑니다",
+  "note": "출처: 구글 딥마인드 2026.12.01"
+ },
+ {
+  "kind": "summary",
+  "out": "media/20261205-cellgemma/cand/g6.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "kicker": "그래서 '암 정복'인가",
+  "head": "아직은 '접시 위'에서\n벌어진 일이다",
+  "groups": [
+   [
+    "사람도 동물도 아닌 '세포주' 실험입니다"
+   ],
+   [
+    "갑상선암 한 종류, 표적 단백질 한 개에서만 확인됐습니다"
+   ],
+   [
+    "몇 달 걸리던 약물 찾기를 '컴퓨터로 먼저' 좁혔다는 게 핵심입니다"
+   ]
+  ],
+  "quote": "실험실 검증은 여전히 필수적이었다",
+  "who": "구글 딥마인드·펜실베이니아대 연구 보고서(2026.12.01)"
+ }
+]
