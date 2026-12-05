@@ -1,2 +1,1 @@
-shot 20261205-jtbc https://news.jtbc.co.kr/article/NB12331409 art desk clean
-shot 20261205-jtbc https://news.jtbc.co.kr/article/NB12331409 artm
+get 20261204-techspeed https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=campfire+night+flames&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist&iiurlwidth=1280&format=json s_camp.json
