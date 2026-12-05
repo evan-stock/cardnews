@@ -1,5 +1,10 @@
+"""6번 양식(흰 배경) 누리꾼 반응 장 (2026.12.05 사용자 확정: "6번 양식에서 누리꾼 반응 장 재구성해서 넣으라 하면 이렇게").
+실제 댓글을 노란 테두리 흰 박스(굵은 검정 Black 40)에 세로로 쌓고, 위 진한 회색 소제목 sub, 아래 검정 결론 title('강조' 노란 형광펜),
+회색 출처 note, 하단 가운데 검정 로고. 바탕 미색(247,246,242). spec은 graphic_cards.py reactions와 같다.
+사용: python scripts/react_light.py spec.json   예시: media/20261205-midoc/react.json"""
 import sys, json
-sys.path.insert(0, '/home/claude/cardnews/scripts')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from PIL import Image, ImageDraw
 from xpost_cards import W, H, YE, F
 from video_cap_card import wrap, plain, fix_quotes, draw_rich_center, logo
