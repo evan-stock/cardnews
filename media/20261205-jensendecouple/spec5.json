@@ -1,0 +1,177 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261205-jensendecouple/v5/02.jpg",
+  "video": "media/20261205-jensendecouple/video/v1.mp4",
+  "t": 5.0,
+  "crop": [
+   160,
+   0,
+   1420,
+   788
+  ],
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "sub": "공화당 케이티 브리트 의원의 질문",
+  "title": "중국 회사가 엔비디아 칩을\n'계속 쓰게 둬야 하나'?"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261205-jensendecouple/v5/03.jpg",
+  "video": "media/20261205-jensendecouple/video/v1.mp4",
+  "t": 12.5,
+  "crop": [
+   270,
+   0,
+   1530,
+   788
+  ],
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "sub": "젠슨 황 \"직접 갖는 것과 사실상 차이 없다\"",
+  "title": "\"해외 칩 원격으로 빌려 쓰는 건\n'이전 규정이 허용한 것'\""
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jensendecouple/v5/04.jpg",
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames": [
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 2.5,
+    "crop": [
+     160,
+     0,
+     1420,
+     788
+    ],
+    "sub": "그럼 중국이 못 쓰게\n'막아야' 할까요?"
+   },
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 0.6,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "막으면 장점도 있고,\n'단점도' 있습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jensendecouple/v5/05.jpg",
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames": [
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 4.5,
+    "crop": [
+     160,
+     0,
+     1420,
+     788
+    ],
+    "sub": "그 장단점, 20초 안에\n짧게 말해 주세요"
+   },
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 11.0,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "중국 포함 전 세계가 미국 기술 위에서\n산업을 굴리는 게 '미국에 이득'입니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jensendecouple/v5/06.jpg",
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames": [
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 18.8,
+    "crop": [
+     160,
+     0,
+     1420,
+     788
+    ],
+    "sub": "그럼 '막으면'요?"
+   },
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 20.5,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "막는 건 디커플링,\n'중국과 끊는 것'입니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jensendecouple/v5/07.jpg",
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames": [
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 23.5,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "중국 같은 나라와 끊는 순간"
+   },
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 28.5,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "세계 시장 '40, 50, 60%'를\n바로 중국에 내줍니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jensendecouple/v5/08.jpg",
+  "src": "영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames": [
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 32.6,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "세계 '절반'을 내주면"
+   },
+   {
+    "video": "media/20261205-jensendecouple/video/v1.mp4",
+    "t": 35.2,
+    "crop": [
+     270,
+     0,
+     1530,
+     788
+    ],
+    "sub": "'다시는 못 찾아옵니다'"
+   }
+  ]
+ }
+]
