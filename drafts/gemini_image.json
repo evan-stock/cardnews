@@ -1,15 +1,15 @@
 {
- "_for": "20261205-naesinnyang 표지 후보(내신 AI 커닝, 머리카락 속 초소형 카메라)",
+ "_for": "20261205-naesinnyang 표지 후보 2차(제목: 세무냥이 다음은 고등학생 / 이번엔 '내신냥이')",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "naesin_cam_hq", "aspect": "4:5", "refs": ["state/gemini_image/ref_naesin_cam.jpg"],
-   "prompt": "Recreate this exact photo in high resolution, sharp and clean: a tiny pinhole camera module on a thin flexible gold ribbon with red and black wires lying on a light wooden school desk next to an open Korean textbook, a small battery at the left edge. Same composition, same objects and positions, same daylight colors. Photorealistic, like a smartphone photo, crisp details. Keep the bottom third slightly darker. No text, no letters, no logos, no watermark, no people."},
-  {"name": "naesin_hair_exam", "aspect": "4:5",
-   "prompt": "Photorealistic close-up from behind and slightly to the side of a Korean high school student in navy school uniform sitting at a desk during an exam in a classroom, one hand lifting the hair at the forehead hairline, and a tiny black pinhole camera barely visible hidden among the hair strands. Exam paper and a pencil on the desk, blurred rows of other students and a wall clock in the background. Face not visible, only hair, ear and hand. Tense, cinematic news-photo mood, soft window light, darker bottom third for text. No text, no letters, no logos, no watermark."},
-  {"name": "naesin_hair_macro", "aspect": "4:5",
-   "prompt": "Extreme macro photograph of dark black hair at the forehead hairline with a tiny black pinhole camera lens, smaller than a fingernail, hidden between the hair strands, a few strands stiff with hairspray. Shallow depth of field, a blurred exam answer sheet with printed Korean multiple choice numbers in the background. Photorealistic, moody, dark bottom third for text. No face visible, no text overlay, no logos, no watermark."},
-  {"name": "naesin_exam_room", "aspect": "4:5",
-   "prompt": "Photorealistic Korean high school classroom during a midterm exam, viewed from the back of the room at desk height: rows of students in navy uniforms bent over exam papers, a teacher proctor walking between desks, wall clock and blackboard at the front, quiet tense atmosphere, late afternoon light. All faces turned away or blurred, nobody identifiable. Darker bottom third for text. No text, no letters, no logos, no watermark."}
+  {"name": "naesin_cat_exam", "aspect": "4:5",
+   "prompt": "Photorealistic image of a fluffy gray tabby cat wearing a tiny navy Korean high school uniform blazer with a white shirt collar, sitting upright at a wooden school desk in a classroom during an exam, paw on an exam paper with a pencil, looking sideways suspiciously. A tiny black pinhole camera with a thin wire is tucked into the fur on top of its head. Blurred rows of desks and a wall clock behind. Cinematic warm window light, slightly humorous but realistic, darker bottom third for text. No text, no letters, no logos, no watermark."},
+  {"name": "naesin_reportcard", "aspect": "4:5",
+   "prompt": "Photorealistic top-down photo of a Korean high school midterm report card printed on white paper lying on a wooden desk, a grade column filled with the number 1 for every subject except one row showing 3, a tiny black pinhole camera module with red and black wires lying on top of the paper, a mechanical pencil beside it. Soft daylight, shallow depth of field, darker bottom third for text. The printed text should be blurred and unreadable except the numbers. No logos, no watermark, no people."},
+  {"name": "naesin_metal_detector", "aspect": "4:5",
+   "prompt": "Photorealistic news-style photo in a Korean high school classroom before an exam: a teacher proctor in a cardigan scanning a student's head and hair with a handheld black security metal detector wand, the student in navy school uniform seen from behind with their face not visible, other students' desks with exam papers in the blurred background. Tense mood, natural light, darker bottom third for text. Nobody identifiable. No text, no letters, no logos, no watermark."},
+  {"name": "naesin_cat_hair", "aspect": "4:5",
+   "prompt": "Photorealistic close-up of a cat's head seen from behind at a classroom desk, with a tiny black pinhole camera lens hidden in the fur between its ears, an exam answer sheet and a pencil slightly blurred in front of it, rows of empty school desks in the background, dramatic moody light, darker bottom third for text. No text, no letters, no logos, no watermark."}
  ]
 }
