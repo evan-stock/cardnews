@@ -1,0 +1,77 @@
+[
+ {
+  "cap": "media/20261205-naesinnyang/cand/dc_orig_m2.png",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "src": "디시인사이드 학교 갤러리(11.30 원글, 삭제 뒤 재게시된 캡처)",
+  "title": "11월 30일 밤 올라온 인증글\n'수학 빼고 다 1등급'",
+  "cap_max_h": 860,
+  "kind": "single",
+  "out": "media/20261205-naesinnyang/02.jpg",
+  "fit": "contain",
+  "theme": "light"
+ },
+ {
+  "cap": "media/20261205-naesinnyang/cand/dc_cmt_m.png",
+  "box_bg": [
+   31,
+   31,
+   31
+  ],
+  "src": "같은 IP 작성자 댓글(12.2)",
+  "title": "이틀 뒤 직접 밝힌 방법\n'머리카락은 검사 안 하니까'",
+  "kind": "single",
+  "out": "media/20261205-naesinnyang/03.jpg",
+  "fit": "contain",
+  "theme": "light",
+  "cap_max_h": 760
+ },
+ {
+  "cap": "media/20261205-naesinnyang/cand/c_fn.png",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "파이낸셜뉴스(12.5) 기사 화면",
+  "title": "재학생 제보로 학교가 수사 의뢰\n경찰은 'IP 추적' 시작",
+  "kind": "single",
+  "out": "media/20261205-naesinnyang/04.jpg",
+  "fit": "contain",
+  "theme": "light",
+  "cap_max_h": 700
+ },
+ {
+  "cap": "media/20261205-naesinnyang/cand/c_korea2.png",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "대한민국 정책브리핑(11.24) 화면",
+  "title": "걸리면 그날 시험은\n'전 과목 0점'에 최대 퇴학",
+  "kind": "single",
+  "out": "media/20261205-naesinnyang/05.jpg",
+  "fit": "contain",
+  "theme": "light",
+  "cap_max_h": 760
+ },
+ {
+  "cap": "media/20261205-naesinnyang/cand/c_mtn.png",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MTN(11.16) 기사 화면",
+  "title": "세무사 수석의 AI 커닝 자백 이후\n시험마다 등장한 '냥이'",
+  "kind": "single",
+  "out": "media/20261205-naesinnyang/06.jpg",
+  "fit": "contain",
+  "theme": "light",
+  "cap_max_h": 700
+ }
+]
