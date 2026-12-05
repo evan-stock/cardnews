@@ -47,7 +47,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261205-midoc/cand/w06.jpg",
-  "cap": "media/20261205-midoc/cand/cap_cmtall.jpg",
+  "cap": "media/20261205-midoc/cand/cap_cmt1.jpg",
   "fit": "contain",
   "box_bg": [
    255,
@@ -55,8 +55,21 @@
    255
   ],
   "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
-  "title": "정시냐 수시냐까지\n'골라 가겠다'는 반응",
-  "cap_max_h": 800
+  "title": "정시냐 수시냐까지\n'골라 가겠다'는 반응"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-midoc/cand/w07.jpg",
+  "cap": "media/20261205-midoc/cand/cap_cmt2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 디시인사이드 실시간 베스트(12.05) 화면",
+  "title": "\"뭘로 인증받냐\"\n입학전형은 '본인 기재'"
  },
  {
   "kind": "single",
