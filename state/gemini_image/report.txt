@@ -1,2 +1,4 @@
-jtbc_flag_full1: 성공 (gemini-3-pro-image)
-jtbc_flag_full2: 성공 (gemini-3-pro-image)
+naesin_cam_hq: 성공 (gemini-3-pro-image)
+naesin_hair_exam: 성공 (gemini-3-pro-image)
+naesin_hair_macro: 성공 (gemini-3-pro-image)
+naesin_exam_room: 성공 (gemini-3-pro-image)
