@@ -3,7 +3,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-sunungnyang/cand/w02.jpg",
-  "cap": "media/20261206-sunungnyang/cand/cap_top.png",
+  "cap": "media/20261206-sunungnyang/cand/ul_top.png",
   "fit": "contain",
   "box_bg": [
    255,
@@ -18,7 +18,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-sunungnyang/cand/w03.jpg",
-  "cap": "media/20261206-sunungnyang/cand/cap_start.png",
+  "cap": "media/20261206-sunungnyang/cand/ul_start.png",
   "fit": "contain",
   "box_bg": [
    255,
@@ -33,7 +33,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-sunungnyang/cand/w04.jpg",
-  "cap": "media/20261206-sunungnyang/cand/cap_math.png",
+  "cap": "media/20261206-sunungnyang/cand/ul_math.png",
   "fit": "contain",
   "box_bg": [
    255,
@@ -48,7 +48,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-sunungnyang/cand/w05.jpg",
-  "cap": "media/20261206-sunungnyang/cand/cap_other.png",
+  "cap": "media/20261206-sunungnyang/cand/ul_other.png",
   "fit": "contain",
   "box_bg": [
    255,
@@ -63,7 +63,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-sunungnyang/cand/w06.jpg",
-  "cap": "media/20261206-sunungnyang/cand/cap_julpost.png",
+  "cap": "media/20261206-sunungnyang/cand/ul_julpost.png",
   "fit": "contain",
   "box_bg": [
    255,
