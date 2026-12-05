@@ -25,3 +25,10 @@ total 12
 drwxr-xr-x 2 runner runner 4096 Dec  5 05:34 .
 drwxr-xr-x 5 runner runner 4096 Dec  5 05:34 ..
 -rw-r--r-- 1 runner runner  857 Dec  5 05:34 log.txt
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] WGUVW8nnAJI: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=WGUVW8nnAJI
+total 12
+drwxr-xr-x 2 runner runner 4096 Dec  5 05:38 .
+drwxr-xr-x 5 runner runner 4096 Dec  5 05:38 ..
+-rw-r--r-- 1 runner runner 1614 Dec  5 05:38 log.txt
