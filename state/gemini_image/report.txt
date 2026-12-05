@@ -1,4 +1,4 @@
-naesin_cam_hq: 성공 (gemini-3-pro-image)
-naesin_hair_exam: 성공 (gemini-3-pro-image)
-naesin_hair_macro: 성공 (gemini-3-pro-image)
-naesin_exam_room: 성공 (gemini-3-pro-image)
+naesin_cat_exam: 성공 (gemini-3-pro-image)
+naesin_reportcard: 성공 (gemini-3-pro-image)
+naesin_metal_detector: 성공 (gemini-3-pro-image)
+naesin_cat_hair: 성공 (gemini-3-pro-image)
