@@ -1,16 +1,15 @@
 {
  "id": "20261205-jtbc",
- "finished_at": "2026-12-05T14:47:48+0900",
+ "finished_at": "2026-12-05T14:50:14+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=WGUVW8nnAJI",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20261205-jtbc/video/y1.mp4",
-   "mb": 31.0,
-   "error": "403 The rule did not run because of a timeout.",
+   "mb": 12.5,
    "view_count": 247723,
    "title": "[단독] 일제 때부터 대를 이어…영등포 집창촌 '일본인 건물주' / JTBC 뉴스룸"
   }
