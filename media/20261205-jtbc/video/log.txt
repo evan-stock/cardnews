@@ -1,0 +1,27 @@
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://news.jtbc.co.kr/article/NB12331409
+실패: https://news.jtbc.co.kr/article/NB12331409
+ERROR: [youtube] iVGhdX9DjV8: Video unavailable. This content isn’t available.
+실패: ytsearch1:JTBC
+ERROR: [generic] '단독' is not a valid URL
+실패: 단독
+ERROR: [generic] '일제' is not a valid URL
+실패: 일제
+ERROR: [generic] '때부터' is not a valid URL
+실패: 때부터
+ERROR: [generic] '대를' is not a valid URL
+실패: 대를
+ERROR: [generic] '이어' is not a valid URL
+실패: 이어
+ERROR: [generic] '영등포' is not a valid URL
+실패: 영등포
+ERROR: [generic] '집창촌' is not a valid URL
+실패: 집창촌
+ERROR: [generic] '일본인' is not a valid URL
+실패: 일본인
+ERROR: [generic] '건물주' is not a valid URL
+실패: 건물주
+total 12
+drwxr-xr-x 2 runner runner 4096 Dec  5 05:34 .
+drwxr-xr-x 5 runner runner 4096 Dec  5 05:34 ..
+-rw-r--r-- 1 runner runner  857 Dec  5 05:34 log.txt
