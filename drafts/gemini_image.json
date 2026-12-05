@@ -1,11 +1,15 @@
 {
- "_for": "20261205-jtbc 표지(JTBC 대표 화면을 4:5 꽉 찬 사진으로 확장)",
+ "_for": "20261205-naesinnyang 표지 후보(내신 AI 커닝, 머리카락 속 초소형 카메라)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "jtbc_flag_full1", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Extend this exact photo to a vertical 4:5 frame (outpainting). Keep the existing scene unchanged: the semi-transparent Japanese flag waving across a rusty old corrugated metal door with peeling white paint, the brick wall and the blurred sign on the right. Extend upward with more of the same rusty metal wall and a weathered awning, and downward with the cracked concrete ground and the base of the old building in an old red-light district alley. Same lighting, same color grading, same photographic realism and slight blur, gloomy mood. Keep the bottom third darker. No text, no letters, no logos, no watermark, no people."},
-  {"name": "jtbc_flag_full2", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Recompose this photo as a full-bleed vertical 4:5 image: the large semi-transparent Japanese flag waving in front of the rusty old corrugated metal door of a 100-year-old building, brick wall at the right. Fill the whole frame naturally, flag in the upper half, rusty door and dark ground below. Keep it photorealistic like a TV news photo, same colors and textures as the reference, moody and slightly dark at the bottom. No text, no letters, no logos, no watermark, no people."}
+  {"name": "naesin_cam_hq", "aspect": "4:5", "refs": ["state/gemini_image/ref_naesin_cam.jpg"],
+   "prompt": "Recreate this exact photo in high resolution, sharp and clean: a tiny pinhole camera module on a thin flexible gold ribbon with red and black wires lying on a light wooden school desk next to an open Korean textbook, a small battery at the left edge. Same composition, same objects and positions, same daylight colors. Photorealistic, like a smartphone photo, crisp details. Keep the bottom third slightly darker. No text, no letters, no logos, no watermark, no people."},
+  {"name": "naesin_hair_exam", "aspect": "4:5",
+   "prompt": "Photorealistic close-up from behind and slightly to the side of a Korean high school student in navy school uniform sitting at a desk during an exam in a classroom, one hand lifting the hair at the forehead hairline, and a tiny black pinhole camera barely visible hidden among the hair strands. Exam paper and a pencil on the desk, blurred rows of other students and a wall clock in the background. Face not visible, only hair, ear and hand. Tense, cinematic news-photo mood, soft window light, darker bottom third for text. No text, no letters, no logos, no watermark."},
+  {"name": "naesin_hair_macro", "aspect": "4:5",
+   "prompt": "Extreme macro photograph of dark black hair at the forehead hairline with a tiny black pinhole camera lens, smaller than a fingernail, hidden between the hair strands, a few strands stiff with hairspray. Shallow depth of field, a blurred exam answer sheet with printed Korean multiple choice numbers in the background. Photorealistic, moody, dark bottom third for text. No face visible, no text overlay, no logos, no watermark."},
+  {"name": "naesin_exam_room", "aspect": "4:5",
+   "prompt": "Photorealistic Korean high school classroom during a midterm exam, viewed from the back of the room at desk height: rows of students in navy uniforms bent over exam papers, a teacher proctor walking between desks, wall clock and blackboard at the front, quiet tense atmosphere, late afternoon light. All faces turned away or blurred, nobody identifiable. Darker bottom third for text. No text, no letters, no logos, no watermark."}
  ]
 }
