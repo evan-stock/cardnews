@@ -1,11 +1,11 @@
 {
- "_for": "20261204-satoshi 표지(해적왕 처형 장면 패러디, 사토시 흉상 모습)",
+ "_for": "20261205-jtbc 표지(JTBC 대표 화면을 4:5 꽉 찬 사진으로 확장)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "satoshi_pirateking1", "aspect": "4:5", "refs": ["state/gemini_image/ref_satoshi_bust.jpg"],
-   "prompt": "Colored Japanese shonen manga panel, dramatic low angle. A legendary pirate king stands on a wooden execution platform in a huge town square, hands bound behind his back, two crossed swords held by executioners in front of his chest, grinning defiantly. He wears a long crimson pirate captain coat with gold trim. His head is the Satoshi Nakamoto statue from the reference image: a smooth reflective gold faceless mask face inside a bronze hood, with a bronze bitcoin coin emblem on his chest. A massive crowd below raises fists toward him, speed lines, clouds, dramatic sky. Bold ink lines, vivid manga coloring. Leave the bottom fifth of the image as darker crowd area with no important details. No text, no letters, no speech bubbles, no watermark."},
-  {"name": "satoshi_pirateking2", "aspect": "4:5", "refs": ["state/gemini_image/ref_satoshi_bust.jpg"],
-   "prompt": "Epic colored manga illustration, close-up from slightly below of a pirate king on an execution scaffold just before his execution, smiling boldly, wearing a crimson captain coat with gold buttons and a black cape, two crossed sword blades in front of him. His head is the Satoshi Nakamoto statue from the reference: a shiny gold mirror-like faceless mask face framed by a bronze hood, bitcoin symbol coin on the chest. Behind him a blue sky with radiating speed lines and a cheering crowd silhouette far below. Strong ink outlines, cel shading, shonen manga style. Keep the lower fifth of the frame simple and dark. No text, no letters, no speech bubbles, no watermark."}
+  {"name": "jtbc_flag_full1", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
+   "prompt": "Extend this exact photo to a vertical 4:5 frame (outpainting). Keep the existing scene unchanged: the semi-transparent Japanese flag waving across a rusty old corrugated metal door with peeling white paint, the brick wall and the blurred sign on the right. Extend upward with more of the same rusty metal wall and a weathered awning, and downward with the cracked concrete ground and the base of the old building in an old red-light district alley. Same lighting, same color grading, same photographic realism and slight blur, gloomy mood. Keep the bottom third darker. No text, no letters, no logos, no watermark, no people."},
+  {"name": "jtbc_flag_full2", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
+   "prompt": "Recompose this photo as a full-bleed vertical 4:5 image: the large semi-transparent Japanese flag waving in front of the rusty old corrugated metal door of a 100-year-old building, brick wall at the right. Fill the whole frame naturally, flag in the upper half, rusty door and dark ground below. Keep it photorealistic like a TV news photo, same colors and textures as the reference, moody and slightly dark at the bottom. No text, no letters, no logos, no watermark, no people."}
  ]
 }
