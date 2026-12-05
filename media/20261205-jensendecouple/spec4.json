@@ -1,0 +1,14 @@
+[
+ {"kind":"stack","out":"media/20261205-jensendecouple/v4/02.jpg","src":"영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames":[{"video":"media/20261205-jensendecouple/video/v1.mp4","t":4.5,"crop":[160,0,1420,788],"sub":"20초 안에, 장점과 단점만\n짧게 말해 주세요"},
+            {"video":"media/20261205-jensendecouple/video/v1.mp4","t":11.0,"crop":[270,0,1530,788],"sub":"전 세계가 미국 기술 위에서 돌아가는 게\n'미국에 이득'입니다"}]},
+ {"kind":"stack","out":"media/20261205-jensendecouple/v4/03.jpg","src":"영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames":[{"video":"media/20261205-jensendecouple/video/v1.mp4","t":18.8,"crop":[160,0,1420,788],"sub":"그럼 '그 반대'는요?"},
+            {"video":"media/20261205-jensendecouple/video/v1.mp4","t":20.5,"crop":[270,0,1530,788],"sub":"반대는 디커플링,\n'중국과 끊는 것'입니다"}]},
+ {"kind":"stack","out":"media/20261205-jensendecouple/v4/04.jpg","src":"영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames":[{"video":"media/20261205-jensendecouple/video/v1.mp4","t":23.5,"crop":[270,0,1530,788],"sub":"중국 같은 나라와 끊는 순간"},
+            {"video":"media/20261205-jensendecouple/video/v1.mp4","t":28.5,"crop":[270,0,1530,788],"sub":"세계 시장 '40, 50, 60%'를\n바로 중국에 내줍니다"}]},
+ {"kind":"stack","out":"media/20261205-jensendecouple/v4/05.jpg","src":"영상: 미 상원 은행위원회 공식 중계(12.3)",
+  "frames":[{"video":"media/20261205-jensendecouple/video/v1.mp4","t":32.6,"crop":[270,0,1530,788],"sub":"세계 '절반'을 내주면"},
+            {"video":"media/20261205-jensendecouple/video/v1.mp4","t":35.2,"crop":[270,0,1530,788],"sub":"'다시는 못 찾아옵니다'"}]}
+]
