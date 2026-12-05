@@ -100,18 +100,34 @@ def number(d, y, big, unit, size, cx=W // 2):
     d.text((x + wb + 20, y + round(size * 0.42)), unit, font=fu, fill=YE)
 
 
-def col_h(v):
-    return 22 + 150 * math.log10(v) / 6
+def ratio_txt(prev, val):
+    r = prev / val
+    return f"직전의 1/{r:.0f}" if r >= 10 else f"직전의 1/{r:.1f}"
 
 
-def columns(d, i, grow):
-    """아래 막대 줄: 지난 단계는 회색, 지금 단계는 노랑으로 자란다(높이는 로그 눈금)."""
-    base = 1500
-    for k in range(i + 1):
-        h = col_h(STEPS[k][1]) * (grow if k == i else 1)
-        x = 112 + k * 80
-        d.rounded_rectangle((x, base - h, x + 56, base), 6, fill=YE if k == i else (92, 96, 104))
-    d.line((100, base + 3, 900, base + 3), fill=(60, 62, 68), width=2)
+def columns(d, i, grow, last=False):
+    """아래 막대 두 줄(실제 비율): 회색 = 직전 단계(꽉 찬 길이), 노랑 = 지금 단계(직전 대비 실제 길이)."""
+    x0, x1, y1, y2, bh = 110, 900, 1382, 1452, 46
+    val = STEPS[i][1]
+    fv = F("Black", 30)
+    if last:
+        y1, y2 = y1 + 40, y2 + 40
+    if i == 0:
+        w = (x1 - x0) * grow
+        d.rounded_rectangle((x0, y2, x0 + max(8, w), y2 + bh), 6, fill=YE)
+        return
+    prev = STEPS[i - 1][1]
+    d.rounded_rectangle((x0, y1, x1, y1 + bh), 6, fill=(92, 96, 104))
+    d.text((x0 + 16, y1 + 5), f"직전 단계 {fmt(prev)}년", font=fv, fill=(14, 14, 16))
+    w = max(6, (x1 - x0) * val / prev * grow)
+    d.rounded_rectangle((x0, y2, x0 + w, y2 + bh), 6, fill=YE)
+    vt = "3년 반" if val == 3.5 else f"{fmt(val)}년"
+    txt = f"{vt} · {ratio_txt(prev, val)}"
+    tw = d.textlength(txt, font=fv)
+    if x0 + w + 16 + tw <= x1 + 60:
+        d.text((x0 + w + 16, y2 + 5), txt, font=fv, fill=YE)
+    else:  # 막대가 길면 글자를 막대 안에
+        d.text((x0 + 16, y2 + 5), txt, font=fv, fill=(14, 14, 16))
 
 
 def tag(d, y, text, alpha_im=None):
@@ -161,11 +177,11 @@ def frame(t, P, BG, LG):
             number(d, 1092, "3", "년 반", size)
             ctext(d, 1298, "AI가 80년 수학 난제를 깨기까지", F("SemiBold", 40), WHITE)
             if u > 1.2:
-                ctext(d, 1530, "오픈AI 발표(2026.5) · 1946년 에르되시 추측 반증", F("Medium", 26), DIM)
+                ctext(d, 1560, "오픈AI 발표(2026.5) · 1946년 에르되시 추측 반증", F("Medium", 26), DIM)
         else:
             number(d, 1050, fmt(max(1, val * cnt)), "년", 190)
             ctext(d, 1290, rng, F("Medium", 38), MU)
-        columns(d, i, ease(u / (dur * 0.6)))
+        columns(d, i, ease(u / (dur * 0.6)), last)
         if last and u < 0.25:  # 급정지 번쩍
             fl = Image.new("RGB", im.size, (255, 255, 255))
             im = Image.blend(im, fl, 0.55 * (1 - u / 0.25))
