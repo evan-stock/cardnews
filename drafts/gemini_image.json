@@ -1,11 +1,11 @@
 {
- "_for": "20261205-jtbc 표지(JTBC 대표 화면을 4:5 꽉 찬 사진으로 확장)",
+ "_for": "20261205-fearbtc 표지(비트코인 폭락, 시장에 피와 공포)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "jtbc_flag_full1", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Extend this exact photo to a vertical 4:5 frame (outpainting). Keep the existing scene unchanged: the semi-transparent Japanese flag waving across a rusty old corrugated metal door with peeling white paint, the brick wall and the blurred sign on the right. Extend upward with more of the same rusty metal wall and a weathered awning, and downward with the cracked concrete ground and the base of the old building in an old red-light district alley. Same lighting, same color grading, same photographic realism and slight blur, gloomy mood. Keep the bottom third darker. No text, no letters, no logos, no watermark, no people."},
-  {"name": "jtbc_flag_full2", "aspect": "4:5", "refs": ["state/gemini_image/ref_jtbc_flag.jpg"],
-   "prompt": "Recompose this photo as a full-bleed vertical 4:5 image: the large semi-transparent Japanese flag waving in front of the rusty old corrugated metal door of a 100-year-old building, brick wall at the right. Fill the whole frame naturally, flag in the upper half, rusty door and dark ground below. Keep it photorealistic like a TV news photo, same colors and textures as the reference, moody and slightly dark at the bottom. No text, no letters, no logos, no watermark, no people."}
+  {"name": "fearbtc_cover1", "aspect": "4:5", "size": "2K",
+   "prompt": "Photorealistic news-style photo, vertical 4:5. A dark crypto trading room at night drenched in deep blood-red light. A large wall of monitors shows a huge red candlestick chart plunging straight down, with a cracked gold Bitcoin coin in the foreground on the desk. A young Korean office worker in a hoodie seen from behind, both hands gripping his head in panic, silhouetted against the red screens. Red light reflecting like spilled blood on the glossy desk. Cinematic, tense, horror mood, shallow depth of field. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."},
+  {"name": "fearbtc_cover2", "aspect": "4:5", "size": "2K",
+   "prompt": "Photorealistic editorial photo, vertical 4:5. A physical gold Bitcoin coin split in half and shattered on a black glossy floor, with dark red liquid like blood spreading around it, lit by harsh red light from falling red chart lines glowing in the dark background. Dramatic, ominous, market crash and fear mood. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."}
  ]
 }
