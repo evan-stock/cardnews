@@ -1,0 +1,234 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h02.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 30,
+    "crop": [
+     150,
+     90,
+     926,
+     575
+    ],
+    "sub": "굳게 닫힌 문을 '망치로' 부수고"
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 37,
+    "crop": [
+     300,
+     90,
+     1076,
+     575
+    ],
+    "sub": "\"영등포경찰서입니다\n저희 이 구역 '다 통제'했어요\""
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h03.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 44,
+    "crop": [
+     330,
+     90,
+     1106,
+     575
+    ],
+    "sub": "업주·이용자뿐 아니라\n'건물주'까지 수사"
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 52,
+    "crop": [
+     380,
+     90,
+     1156,
+     575
+    ],
+    "sub": "건물 소유주 가운데\n'일본인'도 있었습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h04.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 58,
+    "crop": [
+     370,
+     95,
+     1146,
+     580
+    ],
+    "sub": "\"뭔데 촬영하는 거죠?\n그냥 사는 '가정집'이에요\""
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 62,
+    "crop": [
+     250,
+     90,
+     1026,
+     575
+    ],
+    "sub": "안으로 들어가자\n작은 방들이 '다닥다닥'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h05.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 66,
+    "crop": [
+     250,
+     90,
+     1026,
+     575
+    ],
+    "sub": "\"2층 올라가는 곳인가요?\"\n\"'우리도 못 올라가'\""
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 70,
+    "crop": [
+     360,
+     90,
+     1136,
+     575
+    ],
+    "sub": "영등포 집창촌은 '100년 전'\n일제강점기에 형성"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h05b.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 75,
+    "crop": [
+     300,
+     90,
+     1076,
+     575
+    ],
+    "sub": "이 건물도 '당시부터' 성매매 업소로\n운영됐을 가능성이 크다"
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 18,
+    "crop": [
+     350,
+     105,
+     1062,
+     550
+    ],
+    "sub": "해방 때 일본인 재산은\n'국가 귀속'이 원칙인데"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h06.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 74,
+    "crop": [
+     300,
+     90,
+     1076,
+     575
+    ],
+    "sub": "건물주는 일본으로 돌아가고\n건물은 가족에게 '상속'"
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 80,
+    "crop": [
+     200,
+     90,
+     976,
+     575
+    ],
+    "sub": "대물림된 건물에서\n'지난 8월까지' 성매매 영업"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h07.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 90,
+    "crop": [
+     330,
+     90,
+     1106,
+     575
+    ],
+    "sub": "일본인 건물주 대신\n'한국인 친척'이 관리"
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 94,
+    "crop": [
+     360,
+     90,
+     1136,
+     575
+    ],
+    "sub": "업소에서 매달\n'100만 원 넘는' 월세"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261205-jtbc/cand/h08.jpg",
+  "src": "영상: JTBC 뉴스룸(12.4)",
+  "frames": [
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 104,
+    "crop": [
+     250,
+     90,
+     1026,
+     575
+    ],
+    "sub": "\"시에서도 연락이 잘 안 되나 봐\n'철거도 보상도' 받아야 하는데…\""
+   },
+   {
+    "video": "media/20261205-jtbc/video/y1.mp4",
+    "t": 110,
+    "crop": [
+     250,
+     90,
+     1026,
+     575
+    ],
+    "sub": "경찰, 일본 당국에 '국제공조' 요청\n한국으로 불러 조사 예정"
+   }
+  ]
+ }
+]
