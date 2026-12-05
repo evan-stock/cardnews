@@ -37,29 +37,67 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261205-fearbtc/cand/w05.jpg",
-  "cap": "media/20261205-fearbtc/cand/cap_hunter.png",
+  "cap": "media/20261205-fearbtc/cand/raw_whale.png",
+  "cap_crop": [
+   0,
+   0,
+   495,
+   620
+  ],
   "fit": "contain",
-  "src": "헤럴드경제(12.4) 기사·비트코인 매거진 영상 화면",
-  "title": "양자 공격 막을 기술 만든\n'개발자'마저 팔았다",
-  "cap_max_h": 760
+  "cap_max_h": 720,
+  "src": "웨일 얼럿 공식 텔레그램 채널 화면(12.5~6)",
+  "title": "17년 잠든 '고대 코인'이\n하룻밤 새 20번 넘게 깨어났다",
+  "body": "\"비트코인 50개 든 휴면 주소가 17년 만에 방금 움직였다\""
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261205-fearbtc/cand/w06.jpg",
-  "cap": "media/20261205-fearbtc/cand/raw_woo.png",
+  "cap": "media/20261205-fearbtc/cand/cap_satoshi.png",
   "fit": "contain",
-  "src": "블루밍비트(12.5) 기사 화면",
-  "title": "'바닥 확률 90%'라던 강세론자\n보유량 '80%' 던졌다"
+  "src": "디지털애셋(12.5) 기사 화면",
+  "title": "'사토시가 판다?'\n5분 새 '5.6%' 급락"
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261205-fearbtc/cand/w07.jpg",
+  "cap": "media/20261205-fearbtc/cand/raw_etf.png",
+  "fit": "contain",
+  "src": "토큰포스트(12.5) 기사 화면",
+  "title": "기관 돈도 빠졌다, 블랙록 ETF\n5거래일 '2조 4,470억' 유출"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w08.jpg",
+  "cap": "media/20261205-fearbtc/cand/cap_hunter.png",
+  "fit": "contain",
+  "src": "헤럴드경제(12.4) 기사·비트코인 매거진 영상 화면",
+  "title": "양자 공격 막을 기술 만든\n'헌터 비스트'마저 팔았다",
+  "cap_max_h": 760,
+  "sub": "BIP-360 공동 제안자 · 서마운트 시스템즈 창업자"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w09.jpg",
+  "cap": "media/20261205-fearbtc/cand/raw_woo.png",
+  "fit": "contain",
+  "src": "블루밍비트(12.5) 기사 화면",
+  "title": "'바닥 확률 90%'라던 강세론자\n보유량 '80%' 던졌다",
+  "sub": "유명 비트코인 강세론자 · 온체인 분석가 윌리 우"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w10.jpg",
   "cap": "media/20261205-fearbtc/cand/cap_algoran.png",
   "fit": "contain",
   "src": "유튜브 '알고란'(구독 12만) 커뮤니티 글",
   "title": "크립토 유튜버도\n'폭락 후에 팔았네요'",
-  "cap_max_h": 760
+  "cap_max_h": 760,
+  "sub": "가상자산 기자 출신 · 구독자 12만 유튜버 알고란"
  }
 ]
