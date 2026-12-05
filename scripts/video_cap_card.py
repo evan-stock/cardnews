@@ -213,7 +213,8 @@ def single(s):
     dark = s.get("theme") == "dark"
     im = glow_bg() if dark else Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
-    bx, bw = 110, 860
+    bw = s.get("box_w", 860)  # 글씨 작은 넓은 캡처는 box_w로 키움(2026.12.06)
+    bx = (W - bw) // 2
     if s.get("video"):
         cap = frame_img(s, (bw, s.get("box_h", 537)))
         if s.get("cap_sub"):  # 참고 B 12장처럼 장면 안 말자막
