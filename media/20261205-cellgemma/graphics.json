@@ -15,87 +15,77 @@
   "cap_max_h": 620,
   "stamp": "구글 딥마인드 공개 영상",
   "title": "오른쪽만 암세포가 '사라졌다'",
-  "note": "출처: 구글 딥마인드 블로그 2026.12.01 (초록색이 갑상선 암세포)"
+  "note": "초록색이 갑상선 암세포 / 출처: 구글 딥마인드 2026.12.01"
  },
  {
-  "kind": "summary",
+  "kind": "capture",
   "out": "media/20261205-cellgemma/cand/g2.jpg",
   "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
-  "kicker": "왜 이런 차이가 났나",
-  "head": "CAR-T는 '표적'이 없으면\n암세포를 그냥 지나친다",
-  "groups": [
-   [
-    "CAR-T는 환자의 면역세포를 고쳐",
-    "암을 직접 공격하게 만든 치료법입니다"
-   ],
-   [
-    "암세포 표면에 붙은 '표적 단백질'을 보고 찾아갑니다"
-   ],
-   [
-    "그런데 고형암은 이 표적이 적거나 아예 없어",
-    "CAR-T가 '암인 줄 모르고 지나칩니다'"
-   ]
-  ],
-  "note": "이번 연구의 표적은 GPNMB라는 단백질입니다"
+  "sub": "구글 딥마인드, 12월 1일",
+  "cap": "media/20261205-cellgemma/cand/cap_blog.jpg",
+  "cap_w": 920,
+  "cap_max_h": 620,
+  "title": "면역치료에 '버티던' 암세포를 다시 잡았다",
+  "note": "구글 딥마인드 블로그 화면"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261205-cellgemma/cand/g3.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "왜 안 들었나",
+  "cap": "media/20261205-cellgemma/cand/k_f5a.jpg",
+  "cap_w": 980,
+  "cap_max_h": 640,
+  "title": "CAR-T는 '표적'이 적으면 그냥 지나친다",
+  "note": "표적 단백질은 GPNMB / 그림: CellGemma 연구 보고서(한국어 설명 추가)"
  },
  {
   "kind": "number",
-  "out": "media/20261205-cellgemma/cand/g3.jpg",
-  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
-  "sub": "구글 딥마인드가 공개한 AI '셀젬마'",
-  "big": "100만",
-  "unit": "회",
-  "desc": "유전자 약 2만 개 × 약물 1만 5천 개를 놓고 돌린 가상 실험",
-  "title": "표적을 끌어올릴 약을 'AI가 먼저' 골라냈다",
-  "note": "출처: 구글 딥마인드 블로그·연구 보고서 2026.12.01"
- },
- {
-  "kind": "checks",
   "out": "media/20261205-cellgemma/cand/g4.jpg",
   "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
-  "kicker": "AI가 추린 10개 중 5개를 실제로 시험",
-  "head": "갑상선 암세포에서\n'3개'가 표적을 끌어올렸다",
-  "items": [
-   "NVP-BHG712 — 세 가지 세포주 '모두'에서 증가",
-   "마리마스타트 — 한 가지 세포주에서 증가",
-   "DMH-1 — 한 가지 세포주에서 증가"
-  ],
-  "note": "나머지 2개는 변화 없음 / 출처: 구글 딥마인드 연구 보고서"
- },
- {
-  "kind": "table",
-  "out": "media/20261205-cellgemma/cand/g5.jpg",
-  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
-  "kicker": "숫자로 보는 셀젬마",
-  "head": "컴퓨터 한 대에서\n'다 돌아갔다'",
-  "rows": [
-   {
-    "k": "학습한 세포 상태",
-    "v": "'5억 6,400만' 개"
-   },
-   {
-    "k": "가상 실험",
-    "v": "'100만' 회 이상"
-   },
-   {
-    "k": "돌려 본 유전자 × 약물",
-    "v": "'2만' × '1만 5천'"
-   },
-   {
-    "k": "실제로 시험한 약",
-    "v": "5개"
-   },
-   {
-    "k": "표적을 올린 약",
-    "v": "'3개'"
-   }
-  ],
-  "foot": "슈퍼컴퓨터 없이 GPU 한 장으로 돌아갑니다",
+  "sub": "AI 모델 '셀젬마'가 한 일",
+  "big": "100만",
+  "unit": "회",
+  "desc": "유전자 1만 9,880개 × 약물 1만 5,000개 가상 실험",
+  "title": "표적을 끌어올릴 약을 'AI가 먼저' 추렸다",
   "note": "출처: 구글 딥마인드 2026.12.01"
  },
  {
-  "kind": "summary",
+  "kind": "capture",
+  "out": "media/20261205-cellgemma/cand/g5.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "유전자 1만 9,880개 × 약물 1만 5,000개",
+  "cap": "media/20261205-cellgemma/cand/k_f5c_mid.jpg",
+  "cap_w": 960,
+  "cap_max_h": 620,
+  "title": "효과·독성까지 거르고 남은 후보 '5개'",
+  "note": "그림: CellGemma 연구 보고서(한국어 설명 추가)"
+ },
+ {
+  "kind": "capture",
   "out": "media/20261205-cellgemma/cand/g6.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "실제 실험은 이렇게",
+  "cap": "media/20261205-cellgemma/cand/k_f6a_2row.jpg",
+  "cap_w": 800,
+  "cap_max_h": 760,
+  "title": "약 먼저 48시간, 그다음 'CAR-T'",
+  "note": "그림: CellGemma 연구 보고서(한국어 설명 추가)"
+ },
+ {
+  "kind": "capture",
+  "out": "media/20261205-cellgemma/cand/g7.jpg",
+  "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
+  "sub": "진짜로 올라갔을까",
+  "cap": "media/20261205-cellgemma/cand/k_f5e.jpg",
+  "cap_w": 880,
+  "cap_max_h": 620,
+  "title": "5개 중 '3개'가 표적을 끌어올렸다",
+  "note": "갑상선 암세포주 B-CPAP, 나머지 2개는 변화 없음"
+ },
+ {
+  "kind": "summary",
+  "out": "media/20261205-cellgemma/cand/g8.jpg",
   "bg": "media/20261205-cellgemma/cand/cover_half.jpg",
   "kicker": "그래서 '암 정복'인가",
   "head": "아직은 '접시 위'에서\n벌어진 일이다",
