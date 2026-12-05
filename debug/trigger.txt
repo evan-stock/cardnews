@@ -1,1 +1,5 @@
-get 20261204-techspeed https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=campfire+night+flames&gsrnamespace=6&gsrlimit=12&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist&iiurlwidth=1280&format=json s_camp.json
+shot 20261205-midoc https://koreandoc.pages.dev/ midoc_m
+shot 20261205-midoc https://koreandoc.pages.dev/ midoc_d desk
+shot 20261205-midoc https://www.joongboo.com/news/articleView.html?idxno=363744129 jb_d desk clean noimg narrow
+shot 20261205-midoc https://www.joongboo.com/news/articleView.html?idxno=363744129 jb_m clean
+shot 20261205-midoc https://gall.dcinside.com/board/view/?id=dcbest&no=483973 dc_m
