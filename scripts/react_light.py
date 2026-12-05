@@ -17,7 +17,7 @@ for it in s["items"]:
     lines = []
     for para in it.split("\n"): lines += wrap(d, para, f, x1 - x0 - 64)
     blocks.append(lines)
-ft = F("Black", 54); tl = fix_quotes(wrap(d, s["title"], ft, 900))
+ft = F("Black", 54); tl = fix_quotes(wrap(d, s["title"], ft, 900)) if s.get("title") else []  # 결론 줄 없이도 됨(2026.12.06)
 total = 52 + 40 + sum(52 * len(b) + 52 + 26 for b in blocks) + 14 + 73 * len(tl) + 20 + 36
 y = max(80, round(640 - total / 2))
 # sub tag: dark gray text centered

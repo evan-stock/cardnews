@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-sunungnyang/cand/w02.jpg",
+  "cap": "media/20261206-sunungnyang/cand/cap_top.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "오르비 원글 화면(2026.01.25)",
+  "title": "작성자가 직접 올린 글 제목은\n'4개월간 25등급 올린 방법'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-sunungnyang/cand/w03.jpg",
+  "cap": "media/20261206-sunungnyang/cand/cap_start.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "오르비 원글 본문",
+  "title": "7월 중순 노베로 시작했는데\n그땐 '미분·적분'도 몰랐다고"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-sunungnyang/cand/w04.jpg",
+  "cap": "media/20261206-sunungnyang/cand/cap_math.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "오르비 원글 본문(공부 기록)",
+  "title": "그런데 4개월 동안 끝낸 책이\n개념서 '6일', 문제집 '1일'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-sunungnyang/cand/w05.jpg",
+  "cap": "media/20261206-sunungnyang/cand/cap_other.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 860,
+  "src": "오르비 원글 본문(공부 기록)",
+  "title": "다른 과목은 더 빨랐다\n영단어장 3권을 '이틀'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-sunungnyang/cand/w06.jpg",
+  "cap": "media/20261206-sunungnyang/cand/cap_julpost.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "src": "오르비 작성자 글(2026.07.11)",
+  "title": "이 속도가 의심받는 이유,\n7월엔 'AI 과외 프로그램'을 찾았다"
+ }
+]
