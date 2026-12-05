@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w02.jpg",
+  "cap": "media/20261205-fearbtc/cand/cap_cmc.png",
+  "fit": "contain",
+  "src": "코인마켓캡 공포·탐욕 지수 화면(12.5)",
+  "title": "코인 공포지수 100점 만점에\n'2점', 집계 이래 최저"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w03.jpg",
+  "cap": "media/20261205-fearbtc/cand/raw_g1m.png",
+  "cap_crop": [
+   0,
+   0,
+   1212,
+   750
+  ],
+  "fit": "contain",
+  "src": "구글 비트코인 시세 화면(12.6 0시 39분)",
+  "title": "한 달 전 1억 900만 원\n지금은 '반토막'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w04.jpg",
+  "cap": "media/20261205-fearbtc/cand/raw_herald.png",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "헤럴드경제(12.4) 기사 화면",
+  "title": "'양자컴이 뚫는다' 공포에\n하루 '3.2조 원' 강제 청산"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w05.jpg",
+  "cap": "media/20261205-fearbtc/cand/cap_hunter.png",
+  "fit": "contain",
+  "src": "헤럴드경제(12.4) 기사·비트코인 매거진 영상 화면",
+  "title": "양자 공격 막을 기술 만든\n'개발자'마저 팔았다",
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w06.jpg",
+  "cap": "media/20261205-fearbtc/cand/raw_woo.png",
+  "fit": "contain",
+  "src": "블루밍비트(12.5) 기사 화면",
+  "title": "'바닥 확률 90%'라던 강세론자\n보유량 '80%' 던졌다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261205-fearbtc/cand/w07.jpg",
+  "cap": "media/20261205-fearbtc/cand/cap_algoran.png",
+  "fit": "contain",
+  "src": "유튜브 '알고란'(구독 12만) 커뮤니티 글",
+  "title": "크립토 유튜버도\n'폭락 후에 팔았네요'",
+  "cap_max_h": 760
+ }
+]
