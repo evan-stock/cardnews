@@ -1,0 +1,51 @@
+{
+ "id": "20261206-juyeji",
+ "finished_at": "2026-12-06T15:48:30+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=y2n_Q8_t-Qw",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261206-juyeji/video/y1.mp4",
+   "mb": 3.9,
+   "view_count": 191341,
+   "title": "주예지, 직업비하 영상 / 수능 7등급 용접배워 호주 가라!!"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=eV2Jn99dkpg",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261206-juyeji/video/y2.mp4",
+   "mb": 7.0,
+   "view_count": 1035981,
+   "title": "스타강사 주예지 \"수학 7등급은 용접 배워야\"…논란 일자 사과"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=kFUMVbbqNdU",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261206-juyeji/video/y3.mp4",
+   "mb": 85.3,
+   "error": "502 Server Error",
+   "view_count": 40361,
+   "title": "\"등급 낮으면 용접 배워...\" 스타 강사 주예지 발언 '논란' / SBS / 실시간 e뉴스"
+  },
+  {
+   "n": 4,
+   "url": "https://www.youtube.com/watch?v=2cjjmp48HmU",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261206-juyeji/video/y4.mp4",
+   "mb": 4.2,
+   "view_count": 47775,
+   "title": "[대성마이맥] 수학의 주인공이 되는 시간｜ 수학 주예지T"
+  }
+ ]
+}
