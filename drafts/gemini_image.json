@@ -1,12 +1,12 @@
 {
- "_for": "20261206-blmmock 표지 재요청(동그라미 없이, 가해자 덜 눈에 띄게)",
+ "_for": "20261206-blmmock 표지 수정(시안1에서 동그라미 제거, 가해자 어둡게)",
  "model": "gemini-3-pro-image",
  "style": "",
- "refs": ["state/gemini_image/refs/blmmock/stomp.jpg","state/gemini_image/refs/blmmock/march.jpg","state/gemini_image/refs/blmmock/style_saylor.jpg"],
+ "refs": ["state/gemini_image/refs/blmmock/base1.jpg"],
  "prompts": [
-  {"name": "blmmock_cover3", "aspect": "4:5", "size": "2K",
-   "prompt": "Make an Instagram news cover (vertical 4:5) by compositing the provided real photos; do not redraw or change any person. Image 2 (the huge crowd marching on the Brooklyn Bridge, bridge tower visible) is the main subject: fill most of the frame with it, sharp and upscaled, with a dramatic deep red color grade like image 3. Image 1 (subway scene: a teen in a red jacket stomping on a man lying on the floor) is a secondary inset: place it smaller in the lower-left area, blended softly into the red-toned scene, slightly desaturated and darker so the attacker does NOT stand out; the man lying on the floor should remain visible. No circles, no frames, no borders. Keep the bottom 30% dark for a title. No text, no letters, no logos, no watermark."},
-  {"name": "blmmock_cover4", "aspect": "4:5", "size": "2K",
-   "prompt": "Make an Instagram news cover (vertical 4:5) by compositing the provided real photos; do not redraw or change any person. Background: image 2, the crowd marching on the Brooklyn Bridge, upscaled and sharp, deep red cinematic grade like image 3, darker vignette. Foreground: from image 1, the subway scene of a teen stomping on a man lying on the floor, faded in as a semi-transparent ghost overlay (about 40% opacity, monochrome red) in the upper-left sky area, so it reads as a memory behind the march rather than the main subject; the attacker must not stand out. No circles, no frames. Bottom 30% dark for a title. No text, no letters, no logos, no watermark."}
+  {"name": "blmmock_cover5", "aspect": "4:5", "size": "2K",
+   "prompt": "Edit this exact image. Keep the composition, background, bridge, crowd and the man lying on the floor exactly the same. Only two changes: 1) Completely remove the round circular portrait inset in the top-right corner and fill that area naturally with the red cloudy sky and buildings. 2) Make the jumping teenager in the red jacket much less prominent: darker, lower contrast, desaturated into a dark red silhouette that blends into the red-toned background, with no glow or highlight around him. Keep the man lying on the floor clearly visible. No text, no letters, no logos, no watermark."},
+  {"name": "blmmock_cover6", "aspect": "4:5", "size": "2K",
+   "prompt": "Edit this exact image. Keep everything the same except: 1) Remove the round circular portrait inset in the top-right corner and fill it naturally with the red sky. 2) Shrink the jumping teenager and the man on the floor to about 70% of their current size, keeping them in the lower-left, and darken the teenager into a dim, shadowy figure so he does not stand out, while the march on the Brooklyn Bridge becomes more visible. No text, no letters, no logos, no watermark."}
  ]
 }
