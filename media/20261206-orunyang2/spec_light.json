@@ -3,6 +3,38 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-orunyang2/cand/w02.jpg",
+  "cap": "media/20261206-orunyang2/cand/u_snap.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 원글(2026.01.25)",
+  "title": "공부법 글에서 '가장 먼저 고민한 것'은\n'시험지 넘기는 스냅의 최적 모션'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w03.jpg",
+  "cap": "media/20261206-orunyang2/cand/u_gore.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 원글(2026.01.25)",
+  "title": "수능 문학엔 '원전 고어·사어를 그대로'?\n'요즘 수능은 옛말도 풀어 준다'는 반박"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w04.jpg",
   "cap": "media/20261206-orunyang2/cand/u02.png",
   "fit": "contain",
   "box_bg": [
@@ -18,7 +50,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261206-orunyang2/cand/w03.jpg",
+  "out": "media/20261206-orunyang2/cand/w05.jpg",
   "cap": "media/20261206-orunyang2/cand/u03.png",
   "fit": "contain",
   "box_bg": [
@@ -34,7 +66,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261206-orunyang2/cand/w04.jpg",
+  "out": "media/20261206-orunyang2/cand/w06.jpg",
   "cap": "media/20261206-orunyang2/cand/u05.png",
   "fit": "contain",
   "box_bg": [
@@ -50,7 +82,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261206-orunyang2/cand/w05.jpg",
+  "out": "media/20261206-orunyang2/cand/w07.jpg",
   "cap": "media/20261206-orunyang2/cand/u06.png",
   "fit": "contain",
   "box_bg": [
@@ -66,7 +98,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261206-orunyang2/cand/w06.jpg",
+  "out": "media/20261206-orunyang2/cand/w08.jpg",
   "cap": "media/20261206-orunyang2/cand/u07.png",
   "fit": "contain",
   "box_bg": [
@@ -82,7 +114,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261206-orunyang2/cand/w07.jpg",
+  "out": "media/20261206-orunyang2/cand/w09.jpg",
   "cap": "media/20261206-orunyang2/cand/u08.png",
   "fit": "contain",
   "box_bg": [
