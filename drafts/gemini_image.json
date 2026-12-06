@@ -1,11 +1,12 @@
 {
- "_for": "20261206-heebab 표지(히밥 촬영 제안 단가 5천만원 논란, 양양 칼국숫집 사장)",
+ "_for": "20261206-blmmock 표지(실제 자료화면 합성)",
  "model": "gemini-3-pro-image",
  "style": "",
+ "refs": ["state/gemini_image/refs/blmmock/stomp.jpg","state/gemini_image/refs/blmmock/march.jpg","state/gemini_image/refs/blmmock/victim.jpg","state/gemini_image/refs/blmmock/style_saylor.jpg"],
  "prompts": [
-  {"name": "heebab_owner_phone", "aspect": "4:5", "size": "2K",
-   "prompt": "Photorealistic editorial photo, vertical 4:5. A Korean man in his early 30s wearing a dark apron and bandana stands in a small rustic Korean kalguksu noodle restaurant kitchen, huge steaming stockpots behind him. He stares at his smartphone in disbelief, mouth slightly open, eyebrows raised, one hand frozen holding a ladle. Warm tungsten light, steam in the air, cinematic, shallow depth of field. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."},
-  {"name": "heebab_proposal_paper", "aspect": "4:5", "size": "2K",
-   "prompt": "Photorealistic editorial photo, vertical 4:5. Close-up over the shoulder of a Korean restaurant owner in an apron sitting at a wooden table in his empty noodle shop after closing, holding a printed business proposal document with a large blurred price figure, a bowl of kalguksu noodles and a smartphone on the table. His face partly visible, shocked expression. Moody warm light, cinematic. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."}
+  {"name": "blmmock_cover1", "aspect": "4:5", "size": "2K",
+   "prompt": "Make an Instagram news-magazine cover (vertical 4:5) by compositing the provided real photos. Do NOT redraw or change any person; keep their faces, bodies, clothes and poses exactly as in the photos, only cut them out and upscale cleanly. Image 1: a teenager in a red jacket jumping to stomp on a man lying on a subway floor — this is the main subject: cut out the jumping teen AND the man lying on the floor together, sharp clean edges, place them large in the left-center. Image 2: thousands of people marching on the Brooklyn Bridge — use it as the background on the right side, slightly darkened. Image 3: the victim's portrait — place it small in the top-right corner inside a thin white-bordered circle. Image 4 is only a style reference: dramatic deep red tone, dark soft shadow glow behind the cut-out people, cinematic news look. Keep the bottom 30% dark and empty for a title. No text, no letters, no logos, no watermark."},
+  {"name": "blmmock_cover2", "aspect": "4:5", "size": "2K",
+   "prompt": "Make an Instagram news cover (vertical 4:5) from the provided real photos, split vertically into two halves with a smooth soft blend in the middle. Left half: image 1, the real subway scene of the teen in a red jacket stomping on the man lying on the floor — keep the people exactly as they are, upscale and sharpen, show both the jumping teen and the man on the floor. Right half: image 2, the real crowd march on the Brooklyn Bridge with the bridge tower visible, upscaled and sharp. Do not change or redraw any person. Slightly dramatic grading, dark vignette, bottom 30% dark for a title. No text, no letters, no logos, no watermark."}
  ]
 }
