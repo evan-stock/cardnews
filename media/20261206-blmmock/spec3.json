@@ -30,10 +30,10 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-blmmock/cand/z03.jpg",
-  "cap": "media/20261206-blmmock/cand/m_lance.png",
+  "cap": "media/20261206-blmmock/cand/v_lance.png",
   "fit": "contain",
-  "box_w": 567,
-  "cap_max_h": 930,
+  "box_w": 1010,
+  "cap_max_h": 900,
   "box_bg": [
    255,
    255,
@@ -46,17 +46,17 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261206-blmmock/cand/z04.jpg",
-  "cap": "media/20261206-blmmock/cand/m_melody.png",
+  "cap": "media/20261206-blmmock/cand/v_melody.png",
   "fit": "contain",
-  "box_w": 546,
-  "cap_max_h": 930,
+  "box_w": 1010,
+  "cap_max_h": 900,
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "Melody(@Melody211939673) 게시글, 12.06",
-  "title": "\"감옥 갈 텐데 '뭘 위해 행진?'\""
+  "src": "Melody(@Melody211939673) 게시글, 12.06 · 조회 120.8만",
+  "title": "\"어차피 감옥 갈 텐데 '뭘 위해 행진?'\"\n이 글 하나에만 조회수 120만"
  },
  {
   "kind": "single",
