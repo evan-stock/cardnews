@@ -1,0 +1,14 @@
+{
+ "id": "20261207-jeoningu",
+ "finished_at": "2026-12-07T01:09:42+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=sC9a-4EVxVU",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
