@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r02.jpg",
+  "cap": "media/20261206-orunyang2/cand/s1_ul_top.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 원글(2026.01.25)",
+  "title": "올해 1월 수험생 커뮤니티 오르비에\n'4개월간 25등급 올린 방법'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r03.jpg",
+  "cap": "media/20261206-orunyang2/cand/s1_ul_start.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 원글(2026.01.25)",
+  "title": "작년 7월 중순 노베이스로 시작,\n그땐 '미분·적분'도 몰랐다고"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r04.jpg",
+  "cap": "media/20261206-orunyang2/cand/s1_ul_math.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 원글(2026.01.25, 공부 기록)",
+  "title": "그런데 4개월 동안 끝낸 책이\n개념서 '6일', 문제집 '1일'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r05.jpg",
+  "cap": "media/20261206-orunyang2/cand/u_snap.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 원글(2026.01.25)",
+  "title": "공부하며 가장 먼저 고민한 건\n'시험지 넘기는 스냅의 최적 모션'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r06.jpg",
+  "cap": "media/20261206-orunyang2/cand/s1_ul_julpost.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 글(2026.07.11)",
+  "title": "그리고 7월엔 이런 질문글,\n'AI 과외 프로그램은 없나요?'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r07.jpg",
+  "cap": "media/20261206-orunyang2/cand/s2_ul02.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 글(2025.04.06, 작성자 것으로 지목)",
+  "title": "'7월 노베'라더니 작성자 글로 지목된\n작년 4월 디시 글엔 '서울대 보낼 자신'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r08.jpg",
+  "cap": "media/20261206-orunyang2/cand/u03.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 글(2026.03.07·2025.12.17, 작성자 것으로 지목)",
+  "title": "같은 디시 계정엔 '11213'과\n'지1 9→1등급 5일 컷' 글도"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r09.jpg",
+  "cap": "media/20261206-orunyang2/cand/s2_ul05.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 해명글(2026.12.06)",
+  "title": "의혹이 커지자 올린 해명글,\n'거짓말은 아니지만 호도했다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/r10.jpg",
+  "cap": "media/20261206-orunyang2/cand/u06.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 해명글(2026.12.06)",
+  "title": "해명 증거로 올린 인강 기록,\n진도율은 '2%·4%·11%'"
+ }
+]
