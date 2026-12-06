@@ -1,0 +1,8 @@
+ERROR: [Instagram] DgmD2OwTbPA: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+실패: https://www.instagram.com/share/__rcvqzYY
+total 2116
+drwxr-xr-x 2 runner runner    4096 Dec  6 10:48 .
+drwxr-xr-x 3 runner runner    4096 Dec  6 10:48 ..
+-rw-r--r-- 1 runner runner     280 Dec  6 10:48 log.txt
+-rw-r--r-- 1 runner runner  614194 Dec  6 10:48 page1.html
+-rw-r--r-- 1 runner runner 1537793 Dec  6 10:48 v2.mp4
