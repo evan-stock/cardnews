@@ -9,7 +9,7 @@ D = "media/20261206-orunyang/"
 A = "4개월 만에 25등급 '오르냥이'\n'AI 치팅' 의혹 일파만파"
 B = "'AI 치팅' 의혹 '오르냥이'\n해명할수록 '더 수상'"
 C = "수능 'AI 치팅' 의혹 '오르냥이'\n해명글 올리고 '삭제'"
-J = [(A, "orun_cheat_exam_phone"), (A, "orun_cheat_spycam"), (A, "orun_cheat_caught"), (B, "orun_cheat_exam_phone"), (C, "orun_cheat_exam_phone")]
+J = [(A, "orun_cheat_caught2")]
 for i, (T, k) in enumerate(J):
     f = render([{"t": T, "b": "", "lay": "one", "image": D + f"cand/{k}.jpg"}], D + f"tmp{i}")
     shutil.copy(f[0], D + f"cand/cheat{i+1}.jpg"); shutil.rmtree(D + f"tmp{i}")
