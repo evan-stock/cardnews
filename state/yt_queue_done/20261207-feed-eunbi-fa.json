@@ -1,0 +1,18 @@
+{
+ "id": "20261207-feed-eunbi-fa",
+ "finished_at": "2026-12-07T00:37:31+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=a9VE_DkdvGE",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261207-feed-eunbi-fa/video/y1.mp4",
+   "mb": 33.7,
+   "error": "403 Timed out validating the rule.",
+   "view_count": 106940,
+   "title": "240308 권은비 Full Ver. 4K 직캠 @대구대 신입생환영회"
+  }
+ ]
+}
