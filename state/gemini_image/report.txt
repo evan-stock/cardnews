@@ -1,3 +1,3 @@
-orun_cat_yarn: 성공 (gemini-3-pro-image)
-orun_cat_interrogation: 성공 (gemini-3-pro-image)
-orun_cat_phone_night: 성공 (gemini-3-pro-image)
+orun_cat_mugshot: 성공 (gemini-3-pro-image)
+orun_cat_hood_escape: 성공 (gemini-3-pro-image)
+orun_cat_police_lineup: 성공 (gemini-3-pro-image)
