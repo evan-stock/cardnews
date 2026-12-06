@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w3y04.png",
+  "cap": "media/20261206-asianlives/cand/ph4b.png",
+  "fit": "contain",
+  "box_w": 620,
+  "cap_max_h": 620,
+  "src": "15세 가해자 어머니가 뉴욕포스트에 건넨 지하철 영상",
+  "title": "열차 안에서 욕설하며 시비 걸다\n앉아 있던 그에게 '달려들었다'\n영상 뒤로 \"그가 죽어가\" 비명"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w3y10.png",
+  "cap": "media/20261206-asianlives/cand/ph10.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 620,
+  "src": "FreedomNews.TV 영상(12.05, 브루클린 다리)",
+  "title": "결국 브루클린 다리에 1만 명\n'\"맘다니는 어디 있나\"'"
+ }
+]

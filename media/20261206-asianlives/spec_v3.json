@@ -1,0 +1,83 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x02.jpg",
+  "cap": "media/20261206-asianlives/cand/victim.jpg",
+  "fit": "contain",
+  "cap_max_h": 600,
+  "src": "가족 모금 페이지 사진(폭스뉴스 게재)",
+  "title": "중국의 노모와 11살 아들 위해\n하루 11시간씩 일하던\n42세 셰프 '재키 량'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x03.jpg",
+  "cap": "media/20261206-asianlives/cand/stomp_hosp.jpg",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 600,
+  "src": "뉴욕포스트 공개 영상 장면 · 가족 모금 페이지 사진",
+  "title": "추수감사절 전날 퇴근길 지하철\n흑인 10대 3명이 '집단 폭행'\n12세는 쓰러진 머리를 '짓밟았다'\n그는 9일 만에 숨졌다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x05.jpg",
+  "cap": "media/20261206-asianlives/cand/nypd_girl_c.jpg",
+  "fit": "contain",
+  "box_w": 520,
+  "cap_max_h": 640,
+  "src": "NYPD 공개 CCTV(ABC7 보도) · 역할은 뉴욕포스트·폭스뉴스 보도",
+  "title": "붙잡힌 건 17세·15세·12세\n모두 '흑인 10대'였다\n12세가 첫 주먹, 17세가 함께 폭행\n15세는 열차 안에서 발길질"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x06.jpg",
+  "cap": "media/20261206-asianlives/cand/ul_hate.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 420,
+  "src": "뉴스위크(12.03) · 18개월은 브루클린 검사장(ABC7)",
+  "title": "그런데 검찰은 '증오범죄 혐의 없다'\n12세는 살인 유죄여도\n소년 법원에서 '최대 18개월'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x07.jpg",
+  "cap": "media/20261206-asianlives/cand/ul_mom.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 420,
+  "src": "폭스뉴스(뉴욕포스트 인터뷰 인용)",
+  "title": "15세 가해자 엄마는\n'\"딸은 발차기 한 번이 전부\"'\n\"혼수상태 만든 건 딸 아냐\"\n\"왜 흉악범처럼 기소하나\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x08.jpg",
+  "cap": "media/20261206-asianlives/cand/mamdani.jpg",
+  "fit": "contain",
+  "box_w": 620,
+  "cap_max_h": 600,
+  "src": "맘다니 시장(위키미디어 커먼즈) · 첫 입장 12.02(ABC뉴스·뉴스위크)",
+  "title": "평소 성명 빠르던 맘다니 시장\n첫 입장은 사건 '일주일 뒤'\n\"끔찍한 폭행, 기도하겠다\"가 전부"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/x09.jpg",
+  "cap": "media/20261206-asianlives/cand/versus2.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 1010,
+  "cap_max_h": 560,
+  "src": "날짜는 각 보도·게시 기준",
+  "title": "무슬림 여성 폭행엔 보도 '당일'\n아시안 셰프 폭행엔 보도 '4일 뒤'"
+ }
+]
