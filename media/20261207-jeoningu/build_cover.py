@@ -9,7 +9,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
     BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
 D = Path(__file__).resolve().parent
-T = "129만 경제 유튜버 \"내년은 더 다크\"\n댓글은 '인구신님 감사합니다'"
+T = "130만 경제 유튜버 전인구\n내년 경제 전망 '상당히 다크'"
 which = sys.argv[1] if len(sys.argv) > 1 else "all"
 ns = ["1", "2", "3"] if which == "all" else [which]
 slides = [{"t": T, "b": "", "lay": "one", "image": str(D / "cand" / f"ingu_god{n}.jpg")} for n in ns]
