@@ -1,0 +1,18 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w07c.jpg",
+  "cap": "media/20261206-asianlives/cand/versus2.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 1010,
+  "cap_max_h": 820,
+  "src": "날짜는 각 보도·게시 기준",
+  "title": "무슬림 여성 폭행엔 보도 '당일'\n아시안 셰프 폭행엔 보도 '4일 뒤'"
+ }
+]
