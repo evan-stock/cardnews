@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-juyeji/cand/w02.jpg",
+  "cap": "media/20261206-juyeji/cand/fm_everytime.png",
+  "cap_crop": [
+   30,
+   110,
+   900,
+   935
+  ],
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "cap_max_h": 900,
+  "box_w": 880,
+  "src": "대학생 커뮤니티 에브리타임(12.05)",
+  "title": "어제 대학생 커뮤니티에 올라온 '속보'\n'주예지 인강 복귀'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-juyeji/cand/w06.jpg",
+  "cap": "media/20261206-juyeji/cand/fm_photo2.png",
+  "cap_crop": [
+   0,
+   0,
+   940,
+   1060
+  ],
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 800,
+  "box_w": 680,
+  "src": "에펨코리아 게시물 사진(12.06)",
+  "title": "복귀 소식과 함께 다시 퍼진 최근 프로필\n댓글에선 '재평가' 얘기까지"
+ }
+]
