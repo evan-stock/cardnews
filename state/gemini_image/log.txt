@@ -1,5 +1,4 @@
 이미지 모델: ['gemini-2.5-flash-image', 'gemini-3-pro-image-preview', 'gemini-3-pro-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image']
 후보 모델: ['gemini-3-pro-image', 'gemini-2.5-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3-pro-image-preview', 'gemini-3.1-flash-lite-image']
-sunung_cat_books: 성공 (gemini-3-pro-image)
-sunung_cat_report: 성공 (gemini-3-pro-image)
-sunung_cat_speed: 성공 (gemini-3-pro-image)
+heebab_owner_phone: 성공 (gemini-3-pro-image)
+heebab_proposal_paper: 성공 (gemini-3-pro-image)
