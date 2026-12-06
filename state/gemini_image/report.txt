@@ -1,2 +1,2 @@
-blmmock_cover1: 성공 (gemini-3-pro-image)
-blmmock_cover2: 성공 (gemini-3.1-flash-image-preview)
+blmmock_cover3: 성공 (gemini-3-pro-image)
+blmmock_cover4: 성공 (gemini-3-pro-image)
