@@ -6,7 +6,7 @@ EXE = (glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome') or ['/opt/p
 BrowserType.launch = lambda self, **k: _l(self, executable_path=EXE, **k)
 from cardnews.render import render
 D = "media/20261206-orunyang/"
-T = "4개월 만에 25등급 그 수험생\n해명할수록 '구멍'이 커졌다"
+T = "4개월 만에 25등급 올렸다던\n'오르냥이', 해명할수록 꼬였다"
 K = ["sunung_cat_speed", "sunung_cat_books"]
 for k in K:
     f = render([{"t": T, "b": "", "lay": "one", "image": D + f"cand/{k}.jpg"}], D + "tmp" + k)
