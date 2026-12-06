@@ -50,6 +50,22 @@
  {
   "kind": "single",
   "theme": "light",
+  "out": "media/20261206-orunyang/cand/w045.jpg",
+  "cap": "media/20261206-orunyang/cand/ul045.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 댓글(12.06)",
+  "title": "디시에 글 '2만 6천 개' 썼다는 의혹엔\n'지우긴 했는데…'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261206-orunyang/cand/w05.jpg",
   "cap": "media/20261206-orunyang/cand/ul05.png",
   "fit": "contain",
@@ -94,6 +110,38 @@
   "box_w": 1010,
   "src": "오르비 댓글(12.06)",
   "title": "'회독 거의 안 해요'라더니\n얼마 뒤엔 '회독은 했다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang/cand/w0751.jpg",
+  "cap": "media/20261206-orunyang/cand/ul0751.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 작성자 글(2025.04.02)",
+  "title": "수능 7개월 전 디시에 쓴 글,\n'돈 궁할 때 방법: 대리시험'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang/cand/w0752.jpg",
+  "cap": "media/20261206-orunyang/cand/ul0752.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 작성자 글(2024.04.25)",
+  "title": "그 전해엔 스스로\n'맨날 거짓말하고…'"
  },
  {
   "kind": "single",
