@@ -1,4 +1,4 @@
-"""20261207-jeoningu 표지·CTA (1번 lay one). 안쪽 2~8장은 spec.json(4번 video_cap_card.py)."""
+"""20261207-jeoningu 표지 (1번 lay one, AI '인구신' 이미지). CTA 없음(사용자 지시). 사용: python build_cover.py [1|2|3|all]"""
 import os, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]
@@ -9,12 +9,11 @@ if os.path.exists("/opt/pw-browsers/chromium"):
     BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
 D = Path(__file__).resolve().parent
-cov = str(D / "cand" / "cover.jpg")
-slides = [
-    {"t": "129만 경제 유튜버 \"내년은 더 다크\"\n댓글창은 '감사합니다' 축제", "b": "", "lay": "one", "image": cov},
-    {"t": "'인구신'의 전망,\n이번에도 반대로 갈까요?", "b": "팔로우하면 매일 화제 소식", "image": cov},
-]
+T = "129만 경제 유튜버 \"내년은 더 다크\"\n댓글은 '인구신님 감사합니다'"
+which = sys.argv[1] if len(sys.argv) > 1 else "all"
+ns = ["1", "2", "3"] if which == "all" else [which]
+slides = [{"t": T, "b": "", "lay": "one", "image": str(D / "cand" / f"ingu_god{n}.jpg")} for n in ns]
 files = render(slides, str(D / "_r"))
-Path(files[0]).replace(D / "01.jpg")
-Path(files[1]).replace(D / "09.jpg")
+for n, f in zip(ns, files):
+    Path(f).replace(D / "cand" / f"cover_{n}.jpg")
 (D / "_r").rmdir()

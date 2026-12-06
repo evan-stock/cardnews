@@ -8,21 +8,21 @@
     "video": "media/20261207-jeoningu-a/video/y1.mp4",
     "t": 0.5,
     "crop": [
-     144,
-     0,
-     1136,
-     620
+     388,
+     40,
+     1092,
+     480
     ],
-    "sub": "주식 시장이 '난리'가 날 것 같죠"
+    "sub": "주식 시장이\n'난리'가 날 것 같죠"
    },
    {
     "video": "media/20261207-jeoningu-a/video/y1.mp4",
     "t": 3,
     "crop": [
-     144,
-     0,
-     1136,
-     620
+     388,
+     50,
+     1092,
+     490
     ],
     "sub": "주말 내내 '안 좋은 소식'들이\n너무 많이 나와 가지고"
    }
@@ -34,91 +34,115 @@
   "src": "영상: 전인구경제연구소(12.6)",
   "frames": [
    {
-    "video": "media/20261207-jeoningu-b/video/y1.mp4",
-    "t": 14,
+    "video": "media/20261207-jeoningu-c/video/y1.mp4",
+    "t": 9,
     "crop": [
-     144,
      0,
-     1136,
-     620
+     232,
+     640,
+     632
     ],
-    "sub": "이런 장에서는\n'짤짤이' 장밖에 없어요"
+    "sub": "양자 공포 때문에\n한 달 만에 '반토막'이 났다"
    },
    {
-    "video": "media/20261207-jeoningu-b/video/y1.mp4",
-    "t": 60,
+    "video": "media/20261207-jeoningu-c/video/y1.mp4",
+    "t": 14.5,
     "crop": [
-     144,
-     0,
-     1136,
-     620
+     348,
+     50,
+     1052,
+     490
     ],
-    "sub": "내년도 경제 전망은 작년보다\n좀 더 '다크'할 수도 있어요"
+    "sub": "바닥이다, 더 떨어진다\n'모르겠습니다'"
    }
   ]
  },
  {
-  "kind": "single",
+  "kind": "stack",
   "out": "media/20261207-jeoningu/04.jpg",
-  "cap": "media/20261207-jeoningu/cand/cm1.png",
-  "cap_crop": [
-   0,
-   0,
-   790,
-   530
-  ],
-  "fit": "contain",
-  "box_bg": [
-   15,
-   15,
-   15
-  ],
-  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
-  "title": "그런데 댓글창 분위기는 '정반대'\n'어두울수록' 감사하다는 사람들",
-  "box_w": 1000,
-  "cap_max_h": 860
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-d/video/y1.mp4",
+    "t": 6,
+    "crop": [
+     0,
+     272,
+     576,
+     632
+    ],
+    "sub": "분기 보고서도 지금\n'제출을 연기'했는데"
+   },
+   {
+    "video": "media/20261207-jeoningu-d/video/y1.mp4",
+    "t": 20,
+    "crop": [
+     448,
+     130,
+     1152,
+     570
+    ],
+    "sub": "이 자체가 '악재'라고\n봐야 될 것 같아요"
+   }
+  ]
  },
  {
-  "kind": "single",
+  "kind": "stack",
   "out": "media/20261207-jeoningu/05.jpg",
-  "cap": "media/20261207-jeoningu/cand/cm2.png",
-  "cap_crop": [
-   0,
-   0,
-   790,
-   615
-  ],
-  "fit": "contain",
-  "box_bg": [
-   15,
-   15,
-   15
-  ],
-  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
-  "title": "그가 하락을 말하면 오른다는\n이른바 '역지표' 밈 때문",
-  "box_w": 1000,
-  "cap_max_h": 860
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-e/video/y1.mp4",
+    "t": 14,
+    "crop": [
+     0,
+     30,
+     640,
+     430
+    ],
+    "sub": "디램 가격이 떨어지는 게\n'전혀 좋은 소식'들이 아닙니다"
+   },
+   {
+    "video": "media/20261207-jeoningu-e/video/y1.mp4",
+    "t": 69,
+    "crop": [
+     408,
+     50,
+     1112,
+     490
+    ],
+    "sub": "계속 이런 것들이\n'몰려서' 나오고 있다"
+   }
+  ]
  },
  {
-  "kind": "single",
+  "kind": "stack",
   "out": "media/20261207-jeoningu/06.jpg",
-  "cap": "media/20261207-jeoningu/cand/cm3.png",
-  "cap_crop": [
-   0,
-   0,
-   790,
-   660
-  ],
-  "fit": "contain",
-  "box_bg": [
-   15,
-   15,
-   15
-  ],
-  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
-  "cap_max_h": 860,
-  "title": "급기야 미래를 보는 사람,\n'인구신'이라는 별명까지",
-  "box_w": 1000
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-e/video/y1.mp4",
+    "t": 78,
+    "crop": [
+     0,
+     20,
+     640,
+     420
+    ],
+    "sub": "마지막으로 '쐐기'를 박은 게\n오픈AI랑 앤트로픽"
+   },
+   {
+    "video": "media/20261207-jeoningu-e/video/y1.mp4",
+    "t": 101,
+    "crop": [
+     0,
+     232,
+     640,
+     632
+    ],
+    "sub": "근데 지금 두 개가\n'다 실패'하고 있습니다"
+   }
+  ]
  },
  {
   "kind": "stack",
@@ -126,48 +150,56 @@
   "src": "영상: 전인구경제연구소(12.6)",
   "frames": [
    {
-    "video": "media/20261207-jeoningu-a/video/y1.mp4",
-    "t": 66,
+    "video": "media/20261207-jeoningu-b/video/y1.mp4",
+    "t": 60,
     "crop": [
-     144,
-     0,
-     1136,
-     620
+     388,
+     50,
+     1092,
+     490
     ],
-    "sub": "물론 '타이밍'을 제가\n많이 틀리는 거 맞아요"
+    "sub": "내년 경제 전망은 작년보다\n좀 더 '다크'할 수도 있어요"
    },
    {
-    "video": "media/20261207-jeoningu-a/video/y1.mp4",
-    "t": 62,
+    "video": "media/20261207-jeoningu-f/video/y1.mp4",
+    "t": 13,
     "crop": [
-     144,
-     0,
-     1136,
-     620
+     338,
+     60,
+     1042,
+     500
     ],
-    "sub": "남들 기분 좋은 얘기가 아니라\n'할 말은 해야' 된다고"
+    "sub": "7월에 삼성전자 하이닉스\n'웬만하면 다 팔았으면' 좋겠고"
    }
   ]
  },
  {
-  "kind": "single",
+  "kind": "stack",
   "out": "media/20261207-jeoningu/08.jpg",
-  "cap": "media/20261207-jeoningu/cand/cm4.png",
-  "cap_crop": [
-   0,
-   0,
-   820,
-   530
-  ],
-  "fit": "contain",
-  "box_bg": [
-   15,
-   15,
-   15
-  ],
-  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
-  "title": "그래서 웃음 섞인 '감사' 사이로\n'꿋꿋한 소신' 응원도",
-  "box_w": 1000,
-  "cap_max_h": 860
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 65,
+    "crop": [
+     388,
+     40,
+     1092,
+     480
+    ],
+    "sub": "물론 뭐 '타이밍'을"
+   },
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 67,
+    "crop": [
+     388,
+     50,
+     1092,
+     490
+    ],
+    "sub": "제가 '많이 틀리는' 거 맞아요"
+   }
+  ]
  }
 ]
