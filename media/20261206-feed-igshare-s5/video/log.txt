@@ -1,0 +1,8 @@
+total 5140
+drwxr-xr-x 2 runner runner    4096 Dec  6 11:02 .
+drwxr-xr-x 3 runner runner    4096 Dec  6 11:02 ..
+-rw-r--r-- 1 runner runner       0 Dec  6 11:02 log.txt
+-rw-r--r-- 1 runner runner 1416866 Dec  6 11:02 page1.html
+-rw-r--r-- 1 runner runner 1278009 Dec  6 11:02 page2.html
+-rw-r--r-- 1 runner runner 1214752 Dec  6 11:02 page3.html
+-rw-r--r-- 1 runner runner 1338972 Dec  6 11:02 page4.html
