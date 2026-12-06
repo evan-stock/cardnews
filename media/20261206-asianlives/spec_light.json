@@ -1,0 +1,83 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w02.jpg",
+  "cap": "media/20261206-asianlives/cand/victim.jpg",
+  "fit": "contain",
+  "cap_max_h": 620,
+  "src": "가족 모금 페이지 사진(폭스뉴스 게재)",
+  "title": "중국의 노모와 11살 아들 부양하던\n42세 셰프 '재키 량'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w03.jpg",
+  "cap": "media/20261206-asianlives/cand/hospital.jpg",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 620,
+  "src": "가족 모금 페이지 사진(폭스뉴스 게재)",
+  "title": "11시간 일하고 퇴근하던 지하철에서\n흑인 10대 3명에게 '집단 폭행'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w04.jpg",
+  "cap": "media/20261206-asianlives/cand/nypd_girl_m.jpg",
+  "fit": "contain",
+  "box_w": 620,
+  "cap_max_h": 700,
+  "src": "NYPD 공개 CCTV(ABC7 보도) · 미성년자 얼굴 모자이크 · 18개월은 브루클린 검사장(ABC7)",
+  "title": "붙잡힌 건 17·15·12세\n12세는 살인 유죄여도 '최대 18개월'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w05.jpg",
+  "cap": "media/20261206-asianlives/cand/nypd_girl_m.jpg",
+  "fit": "contain",
+  "box_w": 620,
+  "cap_max_h": 700,
+  "src": "NYPD 공개 CCTV(ABC7 보도) · 미성년자 얼굴 모자이크 · 검찰 답변은 뉴스위크(12.03)",
+  "title": "아시안 증오범죄 아니냐는 물음에\n검찰은 '증오범죄 혐의 없다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w06.jpg",
+  "cap": "media/20261206-asianlives/cand/stomp_m.jpg",
+  "fit": "contain",
+  "box_w": 760,
+  "cap_max_h": 720,
+  "src": "가해자 어머니가 뉴욕포스트에 건넨 영상 장면 · 얼굴 모자이크",
+  "title": "그런데 15세 가해자 엄마는\n'\"딸은 발차기 한 번이 전부\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w07.jpg",
+  "cap": "media/20261206-asianlives/cand/mamdani.jpg",
+  "fit": "contain",
+  "box_w": 620,
+  "cap_max_h": 620,
+  "src": "맘다니 시장(위키미디어 커먼즈) · 첫 입장 12.02(뉴스위크 보도)",
+  "title": "뉴욕시장 맘다니의 첫 입장은\n사건 '일주일 뒤'에 나왔다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-asianlives/cand/w07b.jpg",
+  "cap": "media/20261206-asianlives/cand/versus.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 1010,
+  "cap_max_h": 820,
+  "src": "뉴욕시장실 성명(2026.03.08) · 뉴스위크(12.03)",
+  "title": "자기 관저 앞 혐오 시위엔 '다음 날'\n아시안 셰프 폭행엔 '7일 뒤'"
+ }
+]
