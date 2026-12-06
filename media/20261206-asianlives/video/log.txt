@@ -15,3 +15,21 @@ drwxr-xr-x 3 runner runner      4096 Dec  6 05:07 ..
 재압축: media/20261206-asianlives/video/v2.mp4 110.689524초 → 3540k
 재압축: media/20261206-asianlives/video/v3.mp4 112.816304초 → 3470k
 재압축: media/20261206-asianlives/video/v1.mp4 112.816304초 → 3470k
+ERROR: [twitter] 2129348998867616033: No video could be found in this tweet
+받음 v5.mp4 12116KB (fxtwitter)
+total 225108
+drwxr-xr-x 2 runner runner     4096 Dec  6 05:46 .
+drwxr-xr-x 4 runner runner     4096 Dec  6 05:46 ..
+-rw-r--r-- 1 runner runner  6456300 Dec  6 05:46 c1.mp4
+-rw-r--r-- 1 runner runner  7187942 Dec  6 05:46 c8.mp4
+-rw-r--r-- 1 runner runner     1083 Dec  6 05:46 log.txt
+-rw-r--r-- 1 runner runner 51094594 Dec  6 05:46 v1.mp4
+-rw-r--r-- 1 runner runner 50838448 Dec  6 05:46 v2.mp4
+-rw-r--r-- 1 runner runner 51089984 Dec  6 05:46 v3.mp4
+-rw-r--r-- 1 runner runner 51385382 Dec  6 05:46 v4.mp4
+-rw-r--r-- 1 runner runner 12407143 Dec  6 05:46 v5.mp4
+-rw-r--r-- 1 runner runner      833 Dec  6 05:46 x1.json
+-rw-r--r-- 1 runner runner      776 Dec  6 05:46 x2.json
+-rw-r--r-- 1 runner runner      760 Dec  6 05:46 x3.json
+-rw-r--r-- 1 runner runner      771 Dec  6 05:46 x4.json
+-rw-r--r-- 1 runner runner      713 Dec  6 05:46 x5.json
