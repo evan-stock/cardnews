@@ -1,0 +1,9 @@
+total 130488
+drwxr-xr-x 2 runner runner      4096 Dec  6 05:49 .
+drwxr-xr-x 3 runner runner      4096 Dec  6 05:49 ..
+-rw-r--r-- 1 runner runner         0 Dec  6 05:49 log.txt
+-rw-r--r-- 1 runner runner 130009320 Dec  6 05:49 v1.mp4
+-rw-r--r-- 1 runner runner   3592159 Dec  6 05:49 v2.mp4
+-rw-r--r-- 1 runner runner      1621 Dec  6 05:49 x1.json
+-rw-r--r-- 1 runner runner      1169 Dec  6 05:49 x2.json
+재압축: media/20261206-asianlives-b/video/v1.mp4 110.689524초 → 3540k
