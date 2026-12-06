@@ -1,0 +1,74 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/02.jpg",
+  "cap": "media/20261207-gatesmusk/cap/mw_zero_u.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 30,
+  "src": "Moneywise(12.5) 기사 화면",
+  "title": "시작은 지난 7월 머스크의 이 말\nUSAID 끊어서 죽은 사람 '0명'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/03.jpg",
+  "cap": "media/20261207-gatesmusk/cap/mw_lie_u.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 30,
+  "src": "Moneywise(12.5) 기사 화면 · 이코노미스트 인터뷰",
+  "title": "그런데 12월 3일 게이츠가 정면으로\n'끔찍한 거짓말'이다",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/04.jpg",
+  "cap": "media/20261207-gatesmusk/cap/mw_hundreds_u.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 30,
+  "src": "Moneywise(12.5) 기사 화면",
+  "title": "원조가 끊겨 '수십만 명'이 죽었다\n머스크가 파쇄기에 넣었다며",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/05.jpg",
+  "cap": "media/20261207-gatesmusk/cap/goodguy_c.png",
+  "fit": "contain",
+  "src": "일론 머스크 본인 계정(12.5)",
+  "title": "머스크가 바로 받아쳤다\n'어떤 면으로 봐도 좋은 사람 아냐'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/06.jpg",
+  "cap": "media/20261207-gatesmusk/cap/scumbag_c.png",
+  "fit": "contain",
+  "src": "일론 머스크 본인 계정(12.6)",
+  "title": "다음 날엔 더 세졌다\n빌 게이츠는 '쓰레기 같은 놈'",
+  "box_w": 860
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/07.jpg",
+  "cap": "media/20261207-gatesmusk/cap/slush_c.png",
+  "fit": "contain",
+  "src": "일론 머스크 본인 계정(12.6)",
+  "title": "7분 뒤엔 돈 얘기까지 꺼냈다\nUSAID는 '게이츠의 비자금'",
+  "box_w": 860
+ }
+]
