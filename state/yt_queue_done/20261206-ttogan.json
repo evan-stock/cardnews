@@ -1,0 +1,14 @@
+{
+ "id": "20261206-ttogan",
+ "finished_at": "2026-12-06T15:53:02+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=UNAu-mPGVIU",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
