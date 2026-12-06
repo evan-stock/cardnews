@@ -1,14 +1,14 @@
 {
- "_for": "20261206-orunyang 표지 새 시안(냥이 유지)",
+ "_for": "20261206-orunyang 표지 범죄자 느낌 냥이",
  "model": "gemini-3-pro-image",
  "style": "",
  "refs": [],
  "prompts": [
-  {"name": "orun_cat_yarn", "aspect": "4:5", "size": "2K",
-   "prompt": "Vertical 4:5 hyper-realistic photo, cinematic tension. A grey tabby cat sitting at a cluttered study desk at night, completely tangled in a mess of bright red yarn that wraps around its paws, body and a pile of brand-new, untouched Korean exam workbooks and a spiral notebook. The cat looks startled and guilty, wide eyes staring at the camera, one paw frozen mid-air. Warm desk lamp light from the side versus cold blue monitor glow behind, shallow depth of field, focus on the cat's face and the red yarn. Mood: 'the more it explains, the more it gets tangled'. Bottom 40% of the frame dark and simple (dark desk surface) to leave room for text. No text, no letters, no logos, no watermark."},
-  {"name": "orun_cat_interrogation", "aspect": "4:5", "size": "2K",
-   "prompt": "Vertical 4:5 hyper-realistic photo like a film still. A grey tabby cat wearing a dark hoodie sits alone at a metal table in a dark interrogation room, a single harsh overhead lamp shining down on it. On the table: a tall stack of perfectly clean, unopened exam textbooks still in plastic wrap, and a smartphone. The cat looks nervous and sweaty, ears slightly back, eyes darting sideways. Strong contrast between the hot yellow lamp and cold blue darkness, dust in the light beam. Mood: shock and suspicion. Bottom 40% of the frame dark and empty to leave room for text. No text, no letters, no logos, no watermark."},
-  {"name": "orun_cat_phone_night", "aspect": "4:5", "size": "2K",
-   "prompt": "Vertical 4:5 hyper-realistic photo. Late at night in a dark bedroom, a grey tabby cat lies on a bed frantically typing on a glowing smartphone with both paws, face lit by the cold blue screen, expression panicked and defensive. Around it a messy floor of untouched exam workbooks scattered like in a hurried photo. Frozen motion, shallow depth of field, cold blue screen light versus a faint red alarm-clock glow. Mood: 'caught and making excuses'. Bottom 40% of the frame dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
+  {"name": "orun_cat_mugshot", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic police mugshot photo of a grey tabby cat in a dark hoodie, standing in front of a grey height-chart wall with horizontal lines, holding a blank black booking placard with both paws at chest level. Harsh flat flash lighting, slightly guilty sideways glare, smug but nervous expression, one ear bent. Gritty, realistic, like a real booking photo. Bottom 40% of the frame darker and simple to leave room for text. The placard must be completely blank. No text, no letters, no numbers, no logos, no watermark."},
+  {"name": "orun_cat_hood_escape", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic news-photo style image. A grey tabby cat wearing a black hoodie pulled low, black face mask under its nose and sunglasses, sneaking out of a dark exam hall at night, clutching a stack of exam papers under one arm, caught mid-step in a camera flash. Red and blue police lights reflect on the wet floor behind it, motion blur on the background, shallow depth of field, sharp focus on the cat's face. Mood: shocking 'caught in the act'. Bottom 40% of the frame dark and simple to leave room for text. No text, no letters, no logos, no watermark."},
+  {"name": "orun_cat_police_lineup", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic photo. A grey tabby cat in a dark hoodie sits handcuffed at a police station desk under a harsh fluorescent light, a tiny spy camera and wireless earbud in an evidence plastic bag on the table next to a pile of exam workbooks. The cat glares sideways defiantly, ears flat. Cold blue and green fluorescent tones, gritty documentary look, shallow depth of field. Bottom 40% of the frame dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
  ]
 }
