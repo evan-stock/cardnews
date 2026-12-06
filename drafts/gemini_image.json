@@ -1,13 +1,11 @@
 {
- "_for": "20261206-sunungnyang 표지(노베 4개월 25등급 후기, '냥이' 시리즈 고양이 표지 이어감)",
+ "_for": "20261206-heebab 표지(히밥 촬영 제안 단가 5천만원 논란, 양양 칼국숫집 사장)",
  "model": "gemini-3-pro-image",
  "style": "",
  "prompts": [
-  {"name": "sunung_cat_books", "aspect": "4:5", "size": "2K",
-   "prompt": "Photorealistic editorial photo, vertical 4:5. A fluffy grey tabby cat wearing a navy hoodie sits at a small study-cafe desk late at night, a towering, almost impossibly tall stack of thick Korean exam workbooks beside it reaching out of frame, an open laptop glowing with an online lecture video. The cat looks straight at the camera with a smug, too-calm expression, one paw resting on a pencil. Warm desk lamp light, dark room, cinematic, slightly suspicious mood. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."},
-  {"name": "sunung_cat_report", "aspect": "4:5", "size": "2K",
-   "prompt": "Photorealistic editorial photo, vertical 4:5. A fluffy grey tabby cat in a navy school uniform blazer proudly holding up a blank exam score report sheet with both paws toward the camera, sitting at a classroom desk piled with dozens of finished workbooks. Behind the cat, a blurred group of students stare at it with suspicion. Soft window light, shallow depth of field, slightly comic and suspicious mood. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."},
-  {"name": "sunung_cat_speed", "aspect": "4:5", "size": "2K",
-   "prompt": "Photorealistic editorial photo, vertical 4:5. A fluffy grey tabby cat with tiny reading glasses flipping through a thick workbook so fast the pages blur with motion, a second monitor playing an online lecture at high speed with motion blur, a wall calendar behind showing only a few days crossed out. Night-time study room, cool monitor glow mixed with warm lamp, cinematic. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."}
+  {"name": "heebab_owner_phone", "aspect": "4:5", "size": "2K",
+   "prompt": "Photorealistic editorial photo, vertical 4:5. A Korean man in his early 30s wearing a dark apron and bandana stands in a small rustic Korean kalguksu noodle restaurant kitchen, huge steaming stockpots behind him. He stares at his smartphone in disbelief, mouth slightly open, eyebrows raised, one hand frozen holding a ladle. Warm tungsten light, steam in the air, cinematic, shallow depth of field. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."},
+  {"name": "heebab_proposal_paper", "aspect": "4:5", "size": "2K",
+   "prompt": "Photorealistic editorial photo, vertical 4:5. Close-up over the shoulder of a Korean restaurant owner in an apron sitting at a wooden table in his empty noodle shop after closing, holding a printed business proposal document with a large blurred price figure, a bowl of kalguksu noodles and a smartphone on the table. His face partly visible, shocked expression. Moody warm light, cinematic. Bottom third darker for text. No readable text, no letters, no numbers, no logos, no watermark."}
  ]
 }
