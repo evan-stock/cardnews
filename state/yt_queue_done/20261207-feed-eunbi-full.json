@@ -1,0 +1,14 @@
+{
+ "id": "20261207-feed-eunbi-full",
+ "finished_at": "2026-12-07T00:21:42+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=a9VE_DkdvGE",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] File is larger than max-filesize (96093258 bytes > 94371840 bytes). Aborting."
+  }
+ ]
+}
