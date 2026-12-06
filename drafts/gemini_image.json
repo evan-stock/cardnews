@@ -1,12 +1,14 @@
 {
- "_for": "20261206-blmmock 표지 수정(시안1에서 동그라미 제거, 가해자 어둡게)",
+ "_for": "20261206-orunyang 표지 새 시안(냥이 유지)",
  "model": "gemini-3-pro-image",
  "style": "",
- "refs": ["state/gemini_image/refs/blmmock/base1.jpg"],
+ "refs": [],
  "prompts": [
-  {"name": "blmmock_cover5", "aspect": "4:5", "size": "2K",
-   "prompt": "Edit this exact image. Keep the composition, background, bridge, crowd and the man lying on the floor exactly the same. Only two changes: 1) Completely remove the round circular portrait inset in the top-right corner and fill that area naturally with the red cloudy sky and buildings. 2) Make the jumping teenager in the red jacket much less prominent: darker, lower contrast, desaturated into a dark red silhouette that blends into the red-toned background, with no glow or highlight around him. Keep the man lying on the floor clearly visible. No text, no letters, no logos, no watermark."},
-  {"name": "blmmock_cover6", "aspect": "4:5", "size": "2K",
-   "prompt": "Edit this exact image. Keep everything the same except: 1) Remove the round circular portrait inset in the top-right corner and fill it naturally with the red sky. 2) Shrink the jumping teenager and the man on the floor to about 70% of their current size, keeping them in the lower-left, and darken the teenager into a dim, shadowy figure so he does not stand out, while the march on the Brooklyn Bridge becomes more visible. No text, no letters, no logos, no watermark."}
+  {"name": "orun_cat_yarn", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic photo, cinematic tension. A grey tabby cat sitting at a cluttered study desk at night, completely tangled in a mess of bright red yarn that wraps around its paws, body and a pile of brand-new, untouched Korean exam workbooks and a spiral notebook. The cat looks startled and guilty, wide eyes staring at the camera, one paw frozen mid-air. Warm desk lamp light from the side versus cold blue monitor glow behind, shallow depth of field, focus on the cat's face and the red yarn. Mood: 'the more it explains, the more it gets tangled'. Bottom 40% of the frame dark and simple (dark desk surface) to leave room for text. No text, no letters, no logos, no watermark."},
+  {"name": "orun_cat_interrogation", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic photo like a film still. A grey tabby cat wearing a dark hoodie sits alone at a metal table in a dark interrogation room, a single harsh overhead lamp shining down on it. On the table: a tall stack of perfectly clean, unopened exam textbooks still in plastic wrap, and a smartphone. The cat looks nervous and sweaty, ears slightly back, eyes darting sideways. Strong contrast between the hot yellow lamp and cold blue darkness, dust in the light beam. Mood: shock and suspicion. Bottom 40% of the frame dark and empty to leave room for text. No text, no letters, no logos, no watermark."},
+  {"name": "orun_cat_phone_night", "aspect": "4:5", "size": "2K",
+   "prompt": "Vertical 4:5 hyper-realistic photo. Late at night in a dark bedroom, a grey tabby cat lies on a bed frantically typing on a glowing smartphone with both paws, face lit by the cold blue screen, expression panicked and defensive. Around it a messy floor of untouched exam workbooks scattered like in a hurried photo. Frozen motion, shallow depth of field, cold blue screen light versus a faint red alarm-clock glow. Mood: 'caught and making excuses'. Bottom 40% of the frame dark and simple to leave room for text. No text, no letters, no logos, no watermark."}
  ]
 }
