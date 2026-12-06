@@ -1,0 +1,109 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z02.jpg",
+  "cap": "media/20261206-blmmock/cand/stomp_hosp.jpg",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 600,
+  "src": "뉴욕포스트 공개 영상 장면 · 가족 모금 페이지 사진",
+  "title": "11월 25일 뉴욕 지하철\n흑인 10대 3명에게 맞아 숨진 '재키 량'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z02b.jpg",
+  "cap": "media/20261206-blmmock/cand/suspects3.jpg",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "온라인 커뮤니티 확산 이미지(원 게시자 미상) · 나이는 NYPD 발표",
+  "title": "붙잡힌 가해자는 '15세·12세·17세'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z03.jpg",
+  "cap": "media/20261206-blmmock/cand/v_lance.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "Lance(@CashflowinLP) 게시글, 12.06",
+  "title": "브루클린 다리 메운 '1만 명' 추모 행진에"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z04.jpg",
+  "cap": "media/20261206-blmmock/cand/v_melody.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "Melody(@Melody211939673) 게시글, 12.06 · 조회 120.8만",
+  "title": "이 글 조회수는 '120만'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z05.jpg",
+  "cap": "media/20261206-blmmock/cand/v_chris.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "Chris Cadence(@ChrisCadence) 게시 영상, 12.05",
+  "title": "흑인 인플루언서 \"아시아계가 '죽음을 이용'\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z06.jpg",
+  "cap": "media/20261206-blmmock/cand/v_daymo.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "F.B.A Daymo(@ComfortDam46443) 게시글, 12.06 · 조회 47.4만",
+  "title": "행진 영상 올리며 '\"이 X발 좀 봐\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/z07.jpg",
+  "cap": "media/20261206-blmmock/cand/v_red.png",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "FBA Red(@fbaredman)·F.B.A Daymo 게시글, 12.06",
+  "title": "\"짓밟은 게 백인이었으면 '안 나왔을 것'\""
+ }
+]
