@@ -1,0 +1,12 @@
+total 51588
+drwxr-xr-x 2 runner runner     4096 Dec  6 05:55 .
+drwxr-xr-x 3 runner runner     4096 Dec  6 05:55 ..
+-rw-r--r-- 1 runner runner        0 Dec  6 05:55 log.txt
+-rw-r--r-- 1 runner runner  2145488 Dec  6 05:55 v1.mp4
+-rw-r--r-- 1 runner runner  7795948 Dec  6 05:55 v2.mp4
+-rw-r--r-- 1 runner runner 42398065 Dec  6 05:55 v3.mp4
+-rw-r--r-- 1 runner runner   452778 Dec  6 05:55 v4.mp4
+-rw-r--r-- 1 runner runner     1558 Dec  6 05:55 x1.json
+-rw-r--r-- 1 runner runner     3622 Dec  6 05:55 x2.json
+-rw-r--r-- 1 runner runner      630 Dec  6 05:55 x3.json
+-rw-r--r-- 1 runner runner     1406 Dec  6 05:55 x4.json
