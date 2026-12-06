@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w02.jpg",
+  "cap": "media/20261206-orunyang2/cand/u02.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 댓글(2026.01.26)",
+  "title": "닉네임 바꾼 이유를 묻자\n'자주 쓰던 닉네임이라 퍼지기 싫어서'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w03.jpg",
+  "cap": "media/20261206-orunyang2/cand/u03.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 글(2026.03.07·2025.12.17, 작성자 것으로 지목)",
+  "title": "그 옛 닉네임 따라가 보니 디시엔\n'11213', '지1 9→1등급 5일 컷'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w04.jpg",
+  "cap": "media/20261206-orunyang2/cand/u05.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "디시인사이드 글(2025.12.26, 작성자 것으로 지목)",
+  "title": "수능 석 달 전 대화에선\n'수특수완이 뭔데? 문제집임?'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w05.jpg",
+  "cap": "media/20261206-orunyang2/cand/u06.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 해명글(2026.12.06)",
+  "title": "해명하며 올린 인강 기록,\n진도율은 '2%·4%·11%'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w06.jpg",
+  "cap": "media/20261206-orunyang2/cand/u07.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 댓글(2026.12.06)",
+  "title": "화작 선택자 책 더미에 언매 수특,\n'아는 분한테 받은 거예요'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-orunyang2/cand/w07.jpg",
+  "cap": "media/20261206-orunyang2/cand/u08.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "src": "오르비 작성자 댓글(2026.12.06)",
+  "title": "'지구본에서 나라 5개도 못 찍었다'던 말엔\n'왜 그렇게 썼는지 기억 안 나'"
+ }
+]
