@@ -1,0 +1,105 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x02.jpg",
+  "cap": "media/20261206-blmmock/cand/stomp_hosp.jpg",
+  "fit": "contain",
+  "box_w": 1010,
+  "cap_max_h": 600,
+  "src": "뉴욕포스트 공개 영상 장면 · 가족 모금 페이지 사진",
+  "title": "11월 25일 뉴욕 지하철에서\n흑인 10대 3명에게 '집단 폭행'\n42세 중국계 셰프 재키 량은\n9일 만에 끝내 숨졌다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x03.jpg",
+  "cap": "media/20261206-blmmock/cand/ul_lance.png",
+  "fit": "contain",
+  "cap_max_h": 620,
+  "src": "Lance(@CashflowinLP) 게시글, 12.06",
+  "title": "브루클린 다리 메운 '1만 명' 추모 행진\n그런데 쏟아진 반응은\n'\"이미 체포됐는데 정의를 더?\"'",
+  "box_w": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_crop": [
+   0,
+   0,
+   905,
+   448
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x04.jpg",
+  "cap": "media/20261206-blmmock/cand/ul_melody.png",
+  "fit": "contain",
+  "cap_max_h": 620,
+  "src": "Melody(@Melody211939673) 게시글, 12.06",
+  "title": "\"걔들 감옥 갈 거 다 아는데\n'뭘 위해 행진'하는 건데???\"\n이 글 조회수는 120만을 넘겼다",
+  "box_w": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_crop": [
+   0,
+   0,
+   896,
+   478
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x05.jpg",
+  "cap": "media/20261206-blmmock/cand/ul_chris.png",
+  "fit": "contain",
+  "cap_max_h": 560,
+  "src": "Chris Cadence(@ChrisCadence) 게시 영상, 12.05",
+  "title": "흑인 인플루언서 크리스 케이던스는\n\"아시아계가 그의 죽음을 이용해\n'아시아인 혐오가 더 심하다'는\n서사를 만든다\"",
+  "box_w": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x06.jpg",
+  "cap": "media/20261206-blmmock/cand/ul_daymo.png",
+  "fit": "contain",
+  "cap_max_h": 620,
+  "src": "F.B.A Daymo(@ComfortDam46443) 게시글, 12.06",
+  "title": "행진 영상을 퍼 나르며 \"이 X발 좀 봐\"\n'\"놈들이 우리 탓으로 돌리려 안달\"'\n\"우린 가만히 있지 않을 거야\"",
+  "box_w": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ]
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261206-blmmock/cand/x07.jpg",
+  "cap": "media/20261206-blmmock/cand/ul_red2.png",
+  "fit": "contain",
+  "cap_max_h": 620,
+  "src": "FBA Red(@fbaredman)·F.B.A Daymo 게시글, 12.06",
+  "title": "\"대체 뭘 위해 행진하는 거야?\"\n\"짓밟은 게 백인 애들이었으면\n'저렇게 밖에 안 나왔을 것'\"",
+  "box_w": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ]
+ }
+]
