@@ -1,0 +1,15 @@
+ERROR: [twitter] 2129374863538454760: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+사진 받음 p1_4.jpg
+영상 없는 글(사진만): https://x.com/blackcow1210/status/2129374863538454760
+total 440
+drwxr-xr-x 2 runner runner   4096 Dec  6 06:54 .
+drwxr-xr-x 3 runner runner   4096 Dec  6 06:54 ..
+-rw-r--r-- 1 runner runner    252 Dec  6 06:54 log.txt
+-rw-r--r-- 1 runner runner  95411 Dec  6 06:54 p1_1.jpg
+-rw-r--r-- 1 runner runner  87166 Dec  6 06:54 p1_2.jpg
+-rw-r--r-- 1 runner runner 118684 Dec  6 06:54 p1_3.jpg
+-rw-r--r-- 1 runner runner 126917 Dec  6 06:54 p1_4.jpg
+-rw-r--r-- 1 runner runner   1745 Dec  6 06:54 x1.json
