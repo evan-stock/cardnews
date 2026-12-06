@@ -1,0 +1,173 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261207-jeoningu/02.jpg",
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 0.5,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "주식 시장이 '난리'가 날 것 같죠"
+   },
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 3,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "주말 내내 '안 좋은 소식'들이\n너무 많이 나와 가지고"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-jeoningu/03.jpg",
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-b/video/y1.mp4",
+    "t": 14,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "이런 장에서는\n'짤짤이' 장밖에 없어요"
+   },
+   {
+    "video": "media/20261207-jeoningu-b/video/y1.mp4",
+    "t": 60,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "내년도 경제 전망은 작년보다\n좀 더 '다크'할 수도 있어요"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-jeoningu/04.jpg",
+  "cap": "media/20261207-jeoningu/cand/cm1.png",
+  "cap_crop": [
+   0,
+   0,
+   790,
+   530
+  ],
+  "fit": "contain",
+  "box_bg": [
+   15,
+   15,
+   15
+  ],
+  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
+  "title": "그런데 댓글창 분위기는 '정반대'\n'어두울수록' 감사하다는 사람들",
+  "box_w": 1000,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-jeoningu/05.jpg",
+  "cap": "media/20261207-jeoningu/cand/cm2.png",
+  "cap_crop": [
+   0,
+   0,
+   790,
+   615
+  ],
+  "fit": "contain",
+  "box_bg": [
+   15,
+   15,
+   15
+  ],
+  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
+  "title": "그가 하락을 말하면 오른다는\n이른바 '역지표' 밈 때문",
+  "box_w": 1000,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-jeoningu/06.jpg",
+  "cap": "media/20261207-jeoningu/cand/cm3.png",
+  "cap_crop": [
+   0,
+   0,
+   790,
+   660
+  ],
+  "fit": "contain",
+  "box_bg": [
+   15,
+   15,
+   15
+  ],
+  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
+  "cap_max_h": 860,
+  "title": "급기야 미래를 보는 사람,\n'인구신'이라는 별명까지",
+  "box_w": 1000
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-jeoningu/07.jpg",
+  "src": "영상: 전인구경제연구소(12.6)",
+  "frames": [
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 66,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "물론 '타이밍'을 제가\n많이 틀리는 거 맞아요"
+   },
+   {
+    "video": "media/20261207-jeoningu-a/video/y1.mp4",
+    "t": 62,
+    "crop": [
+     144,
+     0,
+     1136,
+     620
+    ],
+    "sub": "남들 기분 좋은 얘기가 아니라\n'할 말은 해야' 된다고"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-jeoningu/08.jpg",
+  "cap": "media/20261207-jeoningu/cand/cm4.png",
+  "cap_crop": [
+   0,
+   0,
+   820,
+   530
+  ],
+  "fit": "contain",
+  "box_bg": [
+   15,
+   15,
+   15
+  ],
+  "src": "출처: 유튜브 전인구경제연구소 영상 댓글(12.6) · 닉네임 가림",
+  "title": "그래서 웃음 섞인 '감사' 사이로\n'꿋꿋한 소신' 응원도",
+  "box_w": 1000,
+  "cap_max_h": 860
+ }
+]
