@@ -1,6 +1,0 @@
-total 8416
-drwxr-xr-x 2 runner runner    4096 Dec  4 07:42 .
-drwxr-xr-x 3 runner runner    4096 Dec  4 07:42 ..
--rw-r--r-- 1 runner runner       0 Dec  4 07:42 log.txt
--rw-r--r-- 1 runner runner 8603929 Dec  4 07:42 v1.mp4
--rw-r--r-- 1 runner runner     792 Dec  4 07:42 x1.json

@@ -35,70 +35,6 @@
   ]
  },
  {
-  "id": "20261128-sam7",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261128-sam7/01.jpg",
-   "media/20261128-sam7/02.jpg",
-   "media/20261128-sam7/03.jpg",
-   "media/20261128-sam7/04.jpg",
-   "media/20261128-sam7/05.jpg",
-   "media/20261128-sam7/06.jpg",
-   "media/20261128-sam7/07.jpg",
-   "media/20261128-sam7/08.jpg",
-   "media/20261128-sam7/09.jpg",
-   "media/20261128-sam7/10.jpg"
-  ]
- },
- {
-  "id": "20261129-fullaccel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261129-fullaccel/01.jpg",
-   "media/20261129-fullaccel/02.jpg",
-   "media/20261129-fullaccel/03.jpg",
-   "media/20261129-fullaccel/04.jpg",
-   "media/20261129-fullaccel/05.jpg"
-  ]
- },
- {
-  "id": "20261129-junwoo",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261129-junwoo/01.jpg",
-   "media/20261129-junwoo/02.jpg",
-   "media/20261129-junwoo/03.jpg",
-   "media/20261129-junwoo/04.jpg",
-   "media/20261129-junwoo/05.jpg",
-   "media/20261129-junwoo/06.jpg",
-   "media/20261129-junwoo/07.jpg",
-   "media/20261129-junwoo/08.jpg",
-   "media/20261129-junwoo/09.jpg",
-   "media/20261129-junwoo/s02.jpg",
-   "media/20261129-junwoo/s03.jpg",
-   "media/20261129-junwoo/s04.jpg",
-   "media/20261129-junwoo/s05.jpg",
-   "media/20261129-junwoo/s06.jpg",
-   "media/20261129-junwoo/s07.jpg",
-   "media/20261129-junwoo/s08.jpg"
-  ]
- },
- {
-  "id": "20261129-servebot",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261129-servebot/01.jpg",
-   "media/20261129-servebot/02.jpg",
-   "media/20261129-servebot/02.mp4",
-   "media/20261129-servebot/03.jpg",
-   "media/20261129-servebot/04.jpg",
-   "media/20261129-servebot/05.jpg",
-   "media/20261129-servebot/06.jpg",
-   "media/20261129-servebot/07.jpg",
-   "media/20261129-servebot/preview_all.jpg"
-  ]
- },
- {
   "id": "20261130-emma-reel",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -709,6 +645,52 @@
   ]
  },
  {
+  "id": "20261206-asianlives",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261206-asianlives/01.mp4",
+   "media/20261206-asianlives/02.jpg",
+   "media/20261206-asianlives/03.jpg",
+   "media/20261206-asianlives/04.mp4",
+   "media/20261206-asianlives/05.jpg",
+   "media/20261206-asianlives/06.jpg",
+   "media/20261206-asianlives/07.jpg",
+   "media/20261206-asianlives/08.jpg",
+   "media/20261206-asianlives/09.mp4"
+  ]
+ },
+ {
+  "id": "20261206-blmmock",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261206-blmmock/01.jpg",
+   "media/20261206-blmmock/02.jpg",
+   "media/20261206-blmmock/03.jpg",
+   "media/20261206-blmmock/04.jpg",
+   "media/20261206-blmmock/05.jpg",
+   "media/20261206-blmmock/06.jpg",
+   "media/20261206-blmmock/07.jpg",
+   "media/20261206-blmmock/08.jpg",
+   "media/20261206-blmmock/09.jpg"
+  ]
+ },
+ {
+  "id": "20261206-orunyang",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261206-orunyang/01.jpg",
+   "media/20261206-orunyang/02.jpg",
+   "media/20261206-orunyang/03.jpg",
+   "media/20261206-orunyang/04.jpg",
+   "media/20261206-orunyang/05.jpg",
+   "media/20261206-orunyang/06.jpg",
+   "media/20261206-orunyang/07.jpg",
+   "media/20261206-orunyang/08.jpg",
+   "media/20261206-orunyang/09.jpg",
+   "media/20261206-orunyang/10.jpg"
+  ]
+ },
+ {
   "id": "20261206-sunungnyang",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -720,6 +702,22 @@
    "media/20261206-sunungnyang/06.jpg",
    "media/20261206-sunungnyang/07.jpg",
    "media/20261206-sunungnyang/all.jpg"
+  ]
+ },
+ {
+  "id": "20261207-jeoningu",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-jeoningu/01.jpg",
+   "media/20261207-jeoningu/02.jpg",
+   "media/20261207-jeoningu/03.jpg",
+   "media/20261207-jeoningu/04.jpg",
+   "media/20261207-jeoningu/05.jpg",
+   "media/20261207-jeoningu/06.jpg",
+   "media/20261207-jeoningu/07.jpg",
+   "media/20261207-jeoningu/08.jpg",
+   "media/20261207-jeoningu/09.jpg",
+   "media/20261207-jeoningu/all.jpg"
   ]
  }
 ]
