@@ -23,7 +23,7 @@ d.ellipse((cx - dia // 2 - bd, cy - dia // 2 - bd, cx + dia // 2 + bd, cy + dia 
 base.paste(fr, (cx - dia // 2, cy - dia // 2), m)
 base.paste(person, (0, 0), person)
 base.save(D / "cand/cover_v5_bg.jpg", quality=95)
-slides = [{"t": "KBS 9시 뉴스 날씨 코너에\n'토르'가 나왔다", "b": "", "lay": "one", "image": str(D / "cand/cover_v5_bg.jpg")}]
+slides = [{"t": "\"제가 비구름 몰고 왔나요?\"\nKBS 기상캐스터 된 '토르'", "b": "", "lay": "one", "image": str(D / "cand/cover_v5_bg.jpg")}]
 f = render(slides, str(D / "_r"))[0]
 Path(f).replace(D / "01.jpg"); (D / "_r").rmdir()
 print("ok")
