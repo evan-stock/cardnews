@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261207-kingsplaza-reel'; R=f'{D}/cand'; V='media/20261207-kingsplaza/video'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720
-TAG='12월 5일 미국 뉴욕 브루클린'; L=['1살 아기 얼굴에','주먹 날리고','웃으며 떠난 남성']
+TAG='12월 5일 미국 뉴욕 브루클린'; L=['한국계 1살 아기 얼굴에','주먹 날리고','웃으며 떠난 남성']
 LOGOBLUR="split[a][b];[b]crop=470:135:490:0,boxblur=20:3[bl];[a][bl]overlay=490:0"
 # src, ss, 원본길이, 속도배수, vf 앞부분
 SEG=[(f'{V}/v3.mp4',0.0,7.2,1.0,'crop=870:580:60:140'),
@@ -63,5 +63,5 @@ if __name__=='__main__':
     fr=f'{R}/cover_frame.jpg'
     subprocess.run(['ffmpeg','-v','error','-y','-ss','19.0','-i',f'{V}/v3.mp4','-frames:v','1','-vf',LOGOBLUR+',crop=960:640:0:0,scale=1080:720:flags=lanczos',fr],check=True)
     bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','1살 아기 얼굴에\n주먹 날리고\n웃으며 떠났다','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','한국계 1살 아기\n얼굴에 주먹\n웃으며 떠났다','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
     print('done',END)
