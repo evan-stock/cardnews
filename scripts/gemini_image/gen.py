@@ -25,8 +25,13 @@ if _ml.status_code in (400, 401, 403, 429) and use_spare():
 models = _ml.json().get("models", [])
 img = [m["name"].split("/")[-1] for m in models if "image" in m["name"] and "generateContent" in m.get("supportedGenerationMethods", [])]
 print("이미지 모델:", img)
-order = [cfg.get("model")] if cfg.get("model") else []
-order += [m for m in img if "flash" in m and "lite" not in m] + [m for m in img if "pro" in m] + img
+# 2026-12-07 사용자: Pro 이미지 모델은 비싸서 허락 없이 쓰지 않는다. 원고에 "allow_pro": true 가 있을 때만 Pro 사용(대체 후보 포함).
+allow_pro = bool(cfg.get("allow_pro"))
+if not allow_pro: img = [m for m in img if "pro" not in m]
+want = cfg.get("model")
+if want and "pro" in want and not allow_pro: print("Pro 모델 요청 무시(allow_pro 없음):", want); want = None
+order = [want] if want else []
+order += [m for m in img if "flash" in m and "lite" not in m] + img
 cands = []
 for m in order:
     if m in img and m not in cands: cands.append(m)
@@ -45,7 +50,9 @@ for it in cfg["prompts"]:
     for model in [m for m in cands if m not in bad]:
         r = None
         for attempt in range(3):
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json=body, headers=H, timeout=300)
+            b = json.loads(json.dumps(body))
+            if "gemini-3" not in model: b["generationConfig"]["imageConfig"].pop("imageSize", None)  # 2K/4K 는 gemini-3 계열만
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json=b, headers=H, timeout=300)
             if r.status_code == 200: break
             print(it["name"], model, "HTTP", r.status_code, r.text[:160].replace("\n", " "))
             if r.status_code in (401, 403, 429) and use_spare(): continue
