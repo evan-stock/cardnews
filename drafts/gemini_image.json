@@ -1,25 +1,25 @@
 {
- "_for": "ㅋㅋ상회 2026-12-07 '○○ 특' 비교·결핍형 AI 이미지 시안 (외모·정병·열등감·돈) / 다시 뽑기 2장",
+ "_for": "ㅋㅋ상회 2026-12-07 '정병 포인트'(키·탈모·피부) 4분할 시안",
  "model": "gemini-3-pro-image",
  "style": "Photorealistic candid smartphone photo, natural lighting, ordinary everyday Korean people (not celebrities, not idols, not models). No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
   {
-   "name": "kkt_salary2",
-   "aspect": "9:16",
-   "size": "2K",
-   "prompt": "A group photo of six ordinary Korean office workers in their late 20s to 30s, men and women, standing close together on a crowded Seoul subway platform at 7:40 on a Monday morning in winter. Cheap black padded coats, lanyard ID badges, one holds a convenience store coffee. All look straight at the camera like zombies: completely dead, hollow, exhausted eyes, heavy dark circles and eye bags, pale greyish skin, messy hair, slumped shoulders, zero smiles, one yawning. Fluorescent station lighting, slightly greenish. Funny relatable meme group-photo composition, faces clearly visible."
-  },
-  {
-   "name": "kkt_m2b",
+   "name": "kkj_height",
    "aspect": "1:1",
    "size": "2K",
-   "prompt": "Portrait from chest up of a plain, completely average-looking ordinary Korean man aged 31 (young, full dark hair, no grey hair, no wrinkles), forgettable face, in a navy business suit with a corporate ID lanyard, standing in a big office building lobby, neutral polite smile."
+   "prompt": "A single square image divided into a clean 2x2 grid of four photos with thin white gutters. All four panels show the SAME person (same face, same clothes, same background, same pose and framing), only one thing changes between panels. Photorealistic smartphone photos, ordinary Korean person, not a celebrity. Absolutely no text, no numbers, no labels. Full-body shots on the same Seoul street: an ordinary Korean woman around 25 (160cm, white knit, jeans) stands next to her boyfriend, an ordinary Korean man around 27 (black padded jacket). Only the man's height changes. Top-left: he is about her height (165cm). Top-right: slightly taller (170cm). Bottom-left: noticeably taller (175cm). Bottom-right: much taller, she reaches his chin (183cm). Same facial expressions, both looking at camera."
   },
   {
-   "name": "kkt_m3b",
+   "name": "kkj_hair",
    "aspect": "1:1",
    "size": "2K",
-   "prompt": "Portrait from chest up of a clearly unattractive ordinary Korean man aged 34: chubby round face, small eyes behind thick glasses, greasy messy hair, acne scars, double chin, wearing a white doctor's coat with a stethoscope in a hospital corridor, awkward smile."
+   "prompt": "A single square image divided into a clean 2x2 grid of four photos with thin white gutters. All four panels show the SAME person (same face, same clothes, same background, same pose and framing), only one thing changes between panels. Photorealistic smartphone photos, ordinary Korean person, not a celebrity. Absolutely no text, no numbers, no labels. Head-and-shoulders front view of an ordinary Korean man around 30 in a grey hoodie, plain wall, neutral face, hair pushed back so the hairline is clearly visible. Only the hairline changes, progressing hair loss: Top-left: full thick hair, low straight hairline. Top-right: slight M-shaped receding temples. Bottom-left: deep M-shape and thinning crown on top. Bottom-right: very receded, mostly bald front with thin hair."
+  },
+  {
+   "name": "kkj_skin",
+   "aspect": "1:1",
+   "size": "2K",
+   "prompt": "A single square image divided into a clean 2x2 grid of four photos with thin white gutters. All four panels show the SAME person (same face, same clothes, same background, same pose and framing), only one thing changes between panels. Photorealistic smartphone photos, ordinary Korean person, not a celebrity. Absolutely no text, no numbers, no labels. Close-up bare-face front portraits of an ordinary Korean woman around 25 with hair tied back, headband, no makeup, plain bathroom mirror background, natural daylight. Only the skin condition changes: Top-left: perfectly clear glass skin. Top-right: a few small red pimples on the chin and visible pores on the nose. Bottom-left: many pimples on cheeks and forehead with redness. Bottom-right: severe cystic acne with red marks and dark spots all over the cheeks."
   }
  ]
 }
