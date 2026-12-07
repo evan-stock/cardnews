@@ -1,23 +1,25 @@
 {
- "_for": "ㅋㅋ상회 2026-12-07 '○○ 특' 비교·결핍형 AI 이미지 시안 (외모·정병·열등감·돈)",
+ "_for": "ㅋㅋ상회 2026-12-07 '○○ 특' 비교·결핍형 AI 이미지 시안 (외모·정병·열등감·돈) / 다시 뽑기 2장",
  "model": "gemini-3-pro-image",
  "style": "Photorealistic candid smartphone photo, natural lighting, ordinary everyday Korean people (not celebrities, not idols, not models). No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
-  {"name": "kkt_salary", "aspect": "4:5", "size": "2K",
-   "prompt": "A group photo of six ordinary Korean office workers in their late 20s to 30s, men and women, standing close together on a crowded Seoul subway platform at 7:40 on a Monday morning in winter. Cheap black padded coats, lanyard ID badges, one holds a convenience store coffee. All look straight at the camera with completely dead, exhausted, soulless eyes, dark circles, slight forced half-smiles. Fluorescent station lighting, slightly greenish. Funny relatable meme group-photo composition like 'average face of' photos, faces clearly visible."},
-  {"name": "kkt_room", "aspect": "4:5", "size": "2K",
-   "prompt": "Inside a small Korean one-room studio apartment at 3 pm, blackout curtains shut, room dim except a phone screen glow. A young person lies buried under a thick duvet on a mattress on the floor, only messy hair and one hand holding a smartphone visible. Around: stacked empty delivery food containers, a pile of unwashed clothes on a chair, half-empty energy drink cans, a laptop with a sticky note, scattered tissues, an untouched gym bag in the corner. Melancholic but slightly funny relatable mood, realistic."},
-  {"name": "kkt_insta", "aspect": "4:5", "size": "2K",
-   "prompt": "Bright stylish brunch at a trendy Seoul hotel lounge: four fashionable ordinary Korean women and men in their late 20s laughing and toasting with champagne glasses, pastel desserts, sunlight, an expensive-looking shopping bag on a chair. Instagram-perfect warm aesthetic photo."},
-  {"name": "kkt_reality", "aspect": "4:5", "size": "2K",
-   "prompt": "Same age ordinary Korean person (late 20s) sitting alone on the floor of a messy small studio apartment on a Sunday afternoon in the same pajamas, eating instant ramen straight from the pot, scrolling a phone with a blank envious expression. Laundry rack behind, grey daylight, unglamorous realistic smartphone photo."},
-  {"name": "kkt_m1", "aspect": "1:1", "size": "2K",
-   "prompt": "Portrait from chest up of a very handsome ordinary Korean man around 27, wearing a convenience store part-time worker vest over a hoodie, standing behind a convenience store counter, shy smile. Clean bright lighting."},
-  {"name": "kkt_m2", "aspect": "1:1", "size": "2K",
-   "prompt": "Portrait from chest up of a plain, average-looking ordinary Korean man around 32 in a navy business suit with a corporate ID lanyard, standing in a big office building lobby, neutral polite smile."},
-  {"name": "kkt_m3", "aspect": "1:1", "size": "2K",
-   "prompt": "Portrait from chest up of an unattractive, chubby ordinary Korean man around 35 with thick glasses and acne scars, wearing a white doctor's coat with a stethoscope, in a hospital corridor, awkward smile."},
-  {"name": "kkt_m4", "aspect": "1:1", "size": "2K",
-   "prompt": "Portrait from chest up of a balding ordinary Korean man around 52 with a big belly, wearing a golf polo shirt and a gold watch, holding a ring of many keys, standing in front of a small multi-story commercial building, smug grin."}
+  {
+   "name": "kkt_salary2",
+   "aspect": "9:16",
+   "size": "2K",
+   "prompt": "A group photo of six ordinary Korean office workers in their late 20s to 30s, men and women, standing close together on a crowded Seoul subway platform at 7:40 on a Monday morning in winter. Cheap black padded coats, lanyard ID badges, one holds a convenience store coffee. All look straight at the camera like zombies: completely dead, hollow, exhausted eyes, heavy dark circles and eye bags, pale greyish skin, messy hair, slumped shoulders, zero smiles, one yawning. Fluorescent station lighting, slightly greenish. Funny relatable meme group-photo composition, faces clearly visible."
+  },
+  {
+   "name": "kkt_m2b",
+   "aspect": "1:1",
+   "size": "2K",
+   "prompt": "Portrait from chest up of a plain, completely average-looking ordinary Korean man aged 31 (young, full dark hair, no grey hair, no wrinkles), forgettable face, in a navy business suit with a corporate ID lanyard, standing in a big office building lobby, neutral polite smile."
+  },
+  {
+   "name": "kkt_m3b",
+   "aspect": "1:1",
+   "size": "2K",
+   "prompt": "Portrait from chest up of a clearly unattractive ordinary Korean man aged 34: chubby round face, small eyes behind thick glasses, greasy messy hair, acne scars, double chin, wearing a white doctor's coat with a stethoscope in a hospital corridor, awkward smile."
+  }
  ]
 }
