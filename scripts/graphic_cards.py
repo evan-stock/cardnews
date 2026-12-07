@@ -40,12 +40,18 @@ PANEL = (24, 25, 28, 235)
 CX = W // 2
 
 
-def background(path):
+def background(path, s=None):
+    """s(장 spec)에 bg_dim(검정 덮는 정도, 기본 0.84)·bg_blur(기본 4)·bg_color(true면 컬러 유지) 를 주면 사진이 더 보인다(2026.12.07)."""
+    s = s or {}
     if not path:
         return Image.new("RGB", (W, H), BG)
     im = ImageOps.fit(Image.open(path).convert("RGB"), (W, H), centering=(0.5, 0.3))
-    im = ImageOps.grayscale(im).convert("RGB").filter(ImageFilter.GaussianBlur(4))
-    return Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), 0.84)
+    if not s.get("bg_color"):
+        im = ImageOps.grayscale(im).convert("RGB")
+    blur = s.get("bg_blur", 4)
+    if blur:
+        im = im.filter(ImageFilter.GaussianBlur(blur))
+    return Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), s.get("bg_dim", 0.84))
 
 
 def tag(d, y, text):
@@ -530,9 +536,9 @@ def main():
     for s in json.load(open(sys.argv[1], encoding="utf-8")):
         s["_y0"] = 200  # 1차로 그려 높이를 잰 뒤 세로 가운데로 다시 그림(V2 유형은 위 왼쪽 제목 고정이라 그대로)
         if s["kind"] not in V2:
-            _, end = KINDS[s["kind"]](background(s.get("bg")), s)
+            _, end = KINDS[s["kind"]](background(s.get("bg"), s), s)
             s["_y0"] = max(90, round((1250 - (end - 200)) / 2))
-        im, _ = KINDS[s["kind"]](background(s.get("bg")), s)
+        im, _ = KINDS[s["kind"]](background(s.get("bg"), s), s)
         logo(im, 0, H - 78, 40, center=True)
         Path(s["out"]).parent.mkdir(parents=True, exist_ok=True)
         im.save(s["out"], quality=93)
