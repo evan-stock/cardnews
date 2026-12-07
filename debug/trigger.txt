@@ -1,4 +1,7 @@
-get 20261208-aicall https://news.nate.com/view/20261202n36115 nate_jtbc.html
-get 20261208-aicall https://m.news.nate.com/view/20261202n36115 nate_jtbc_m.html
-get 20261208-aicall https://news.jtbc.co.kr/article/NB12331006 jtbc_article.html
-shot 20261208-aicall https://news.jtbc.co.kr/article/NB12331006 jtbc_article desk
+get 20261208-aicall https://heypop.kr/wp-content/uploads/2026/11/20261118_170703-pickle-characters-14.png pk_chars.png
+get 20261208-aicall https://storage.heypop.kr/assets/2026/11/19020232/20261118_170232-picclcl.jpg pk_hero.jpg
+get 20261208-aicall https://storage.heypop.kr/assets/2026/11/19020601/20261118_170559-pickle-screen-call-side333.jpg pk_call.jpg
+get 20261208-aicall https://www.ddaily.co.kr/photos/2026/11/03/2026110307352001149_l.jpg pk_dd1.jpg
+get 20261208-aicall https://www.ddaily.co.kr/photos/2026/11/03/2026110302564332848_l.jpeg pk_dd2.jpg
+get 20261208-aicall https://www.ddaily.co.kr/photos/2026/11/03/2026110303020507636_l.jpg pk_dd3.jpg
+get 20261208-aicall https://www.ddaily.co.kr/photos/2026/11/03/2026110303155094577_l.png pk_dd4.png
