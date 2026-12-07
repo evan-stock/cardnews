@@ -1,12 +1,12 @@
 [
- {"kind":"single","theme":"light","box_w":1000,"out":"media/20261208-perijove/cand/w02.jpg","cap":"media/20261208-perijove/cand/c2.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":900,
+ {"kind":"single","theme":"light","out":"media/20261208-perijove/cand/w02.jpg","cap":"media/20261208-perijove/cand/d2.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":900,
   "src":"걸프뉴스(12.07) 기사 화면","title":"한 달 전 18개국이었는데\n이번 주 '24개국'으로 번졌다"},
- {"kind":"single","theme":"light","box_w":1000,"out":"media/20261208-perijove/cand/w03.jpg","cap":"media/20261208-perijove/cand/c3.png","fit":"contain","box_bg":[255,255,255],
+ {"kind":"single","theme":"light","out":"media/20261208-perijove/cand/w03.jpg","cap":"media/20261208-perijove/cand/d3.png","fit":"contain","box_bg":[255,255,255],
   "src":"걸프뉴스(12.07) 기사 화면","title":"더 무서운 건 변한 방식\n'한 번에' 24군데가 바뀌었다"},
- {"kind":"single","theme":"light","box_w":1000,"out":"media/20261208-perijove/cand/w04.jpg","cap":"media/20261208-perijove/cand/c4.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":900,
+ {"kind":"single","theme":"light","out":"media/20261208-perijove/cand/w04.jpg","cap":"media/20261208-perijove/cand/d4.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":900,
   "src":"뉴스1(12.07) 기사 화면","title":"미국에선 5명 중 1명꼴\n'한국'에서도 이미 나왔다"},
- {"kind":"single","theme":"light","box_w":1000,"out":"media/20261208-perijove/cand/w05.jpg","cap":"media/20261208-perijove/cand/c5.png","fit":"contain","box_bg":[255,255,255],
+ {"kind":"single","theme":"light","out":"media/20261208-perijove/cand/w05.jpg","cap":"media/20261208-perijove/cand/d5.png","fit":"contain","box_bg":[255,255,255],
   "src":"뉴스1(12.07) 기사 화면","title":"질병청 답은 이랬다\n전파력은 세지만 '약은 듣는다'"},
- {"kind":"single","theme":"light","box_w":1000,"out":"media/20261208-perijove/cand/w06.jpg","cap":"media/20261208-perijove/cand/c6.png","fit":"contain","box_bg":[255,255,255],
+ {"kind":"single","theme":"light","out":"media/20261208-perijove/cand/w06.jpg","cap":"media/20261208-perijove/cand/d6.png","fit":"contain","box_bg":[255,255,255],
   "src":"뉴스1(12.07) 기사 화면","title":"그런데 지금 진짜 급한 건 독감\n유행 기준의 '3.7배'"}
 ]
