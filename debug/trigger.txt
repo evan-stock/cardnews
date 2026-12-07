@@ -1,8 +1,4 @@
-get 20261208-aicall https://i.ytimg.com/vi/Hxy0IsdYam4/maxresdefault.jpg yt_jtbc1.jpg
-get 20261208-aicall https://i.ytimg.com/vi/38tsneu-0us/maxresdefault.jpg yt_jtbc2.jpg
-get 20261208-aicall https://i.ytimg.com/vi/WVe21W9arZk/maxresdefault.jpg yt_pickle.jpg
-get 20261208-aicall https://www.youtube.com/watch?v=Hxy0IsdYam4 yt_jtbc1.html
-get 20261208-aicall https://www.youtube.com/watch?v=38tsneu-0us yt_jtbc2.html
-shot 20261208-aicall https://news.nate.com/view/20261202n36115 nate_jtbc desk
-shot 20261208-aicall https://m.news.nate.com/view/20261206n12286 nate_sigh desk
-shot 20261208-aicall https://apps.apple.com/kr/search?term=%ED%94%BC%ED%81%B4 appstore desk
+get 20261208-aicall https://news.nate.com/view/20261202n36115 nate_jtbc.html
+get 20261208-aicall https://m.news.nate.com/view/20261202n36115 nate_jtbc_m.html
+get 20261208-aicall https://news.jtbc.co.kr/article/NB12331006 jtbc_article.html
+shot 20261208-aicall https://news.jtbc.co.kr/article/NB12331006 jtbc_article desk
