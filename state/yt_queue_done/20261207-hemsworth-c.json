@@ -1,0 +1,30 @@
+{
+ "id": "20261207-hemsworth-c",
+ "finished_at": "2026-12-08T07:07:23+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://theqoo.net/hot/4430253074",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "ERROR: Unsupported URL: https://theqoo.net/hot/4430253074"
+  },
+  {
+   "n": 2,
+   "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=484734",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Got error: HTTP Error 503: Service Unavailable. Giving up after 10 retries"
+  },
+  {
+   "n": 3,
+   "url": "ytsearch3:헴스워스 감사합니다 우산 챙기시고 KBS 뉴스9 날씨",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Finished downloading playlist: 헴스워스 감사합니다 우산 챙기시고 KBS 뉴스9 날씨"
+  }
+ ]
+}
