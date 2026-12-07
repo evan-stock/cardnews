@@ -1,0 +1,7 @@
+WARNING: [youtube] AgMcX2yWKg4: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] AgMcX2yWKg4: This content isn’t available.
+실패: https://www.youtube.com/watch?v=AgMcX2yWKg4
+total 12
+drwxr-xr-x 2 runner runner 4096 Dec  7 15:40 .
+drwxr-xr-x 4 runner runner 4096 Dec  7 15:40 ..
+-rw-r--r-- 1 runner runner  255 Dec  7 15:40 log.txt
