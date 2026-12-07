@@ -1,25 +1,22 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 표지 아래 반: 전화하며 한숨 쉬는 피클 캐릭터(사용자 요청, flash)",
- "refs": [
-  "state/gemini_image/refs/pk_hero.jpg",
-  "state/gemini_image/refs/pk_chars_ref.jpg"
- ],
- "style": "Soft glossy 3D character render exactly like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights and no mouth. Keep the exact same character design and green color. It may have tiny stubby green hands. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark, no speech bubbles with text.",
+ "_for": "오늘의쓸모 20261208-aicall 좌우 반반 표지 왼쪽: 세로 피클 진상(사용자 요청, flash)",
+ "style": "Soft glossy 3D character render. Keep exactly the same green character, pose, expression and props as the reference image, but recompose as a tall vertical portrait frame with the whole character centered and fully inside the frame, plenty of headroom. No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
   {
-   "name": "pk_call1",
-   "aspect": "4:3",
-   "prompt": "The green clover blob character is on a phone call, holding a black smartphone pressed against its side with one stubby hand, the other hand on its hip like a demanding rude customer. Eyes half-lidded and rolled up in an exaggerated annoyed sigh, a small white puff of breath beside it. Sitting on a desk at night, dark moody background with soft blue bokeh. Character centered and large, filling most of the frame."
+   "name": "pk_tallB",
+   "aspect": "9:16",
+   "refs": [
+    "state/gemini_image/refs/pk_call2.png"
+   ],
+   "prompt": "Recompose the reference image (green blob in office chair, headset, waving hand dismissively, sighing puff) into a tall vertical portrait. Character centered, takes the middle 70% of the height, chair visible, dark office bokeh background."
   },
   {
-   "name": "pk_call2",
-   "aspect": "4:3",
-   "prompt": "The green clover blob character leaning back in a big office chair with a call-center headset on, talking into the microphone, eyes half-lidded in a bored exasperated sigh, one stubby hand waving dismissively like a pushy rude customer complaining on the phone, small white sigh puff. Dark background with soft bokeh of monitors. Character centered and large."
-  },
-  {
-   "name": "pk_call3",
-   "aspect": "4:3",
-   "prompt": "Close-up of the green clover blob character holding an old black telephone receiver to its side, eyes narrowed and half-lidded, letting out a long annoyed sigh shown as a white puff of breath, an angry little vein mark near the top. Dark moody blue background. Character fills the frame."
+   "name": "pk_tallC",
+   "aspect": "9:16",
+   "refs": [
+    "state/gemini_image/refs/pk_call3.png"
+   ],
+   "prompt": "Recompose the reference image (angry green blob holding black telephone receiver, sighing white puff, anger vein mark) into a tall vertical portrait. Character centered with its whole body visible, sitting on a desk next to an old black desk phone, dark moody blue background."
   }
  ]
 }
