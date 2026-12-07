@@ -12,7 +12,7 @@ FB='assets/fonts/Pretendard-Black.otf'; FX='assets/fonts/Pretendard-ExtraBold.ot
 Y=(255,216,77)
 L=['사람 손인 줄 알았던','테슬라 로봇 손 근황']
 # src, ss, dur, crop(9:16), 소리
-SEG=[(f'{V}/v1.mp4',0.0,5.9,'608:1080:620:0',False),
+SEG=[(f'{V}/v1.mp4',0.0,5.9,'BAND',False),
      (f'{V}/v2.mp4',4.0,3.4,'720:1280:0:0',True),
      (f'{V}/v2.mp4',9.0,4.6,'720:1280:0:0',True),
      (f'{V}/v4.mp4',23.0,2.9,'1080:1920:0:0',True),
@@ -55,7 +55,10 @@ if __name__=='__main__':
     top(); parts=[]
     for k,(src,ss,dur,crop,au) in enumerate(SEG):
         pk=f'{R}/seg{k}.mov'; parts.append(pk)
-        vf=f'crop={crop},scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p'
+        if crop=='BAND':  # 첫 장면 가로 티저는 띠형(검정 바탕 + 가운데 1080x720 띠, y=660)
+            vf='crop=1620:1080:150:0,scale=1080:720:flags=lanczos,pad=1080:1920:0:660:black,setsar=1,fps=30,format=yuv420p'
+        else:
+            vf=f'crop={crop},scale=1080:1920:flags=lanczos,setsar=1,fps=30,format=yuv420p'
         if au:
             cmd=['ffmpeg','-v','error','-y','-ss',str(ss),'-i',src,'-t',str(dur),'-vf',vf,'-af',f'volume=0.6,afade=t=in:d=0.05,afade=t=out:st={dur-0.08:.2f}:d=0.08,aresample=48000','-map','0:v','-map','0:a']
         else:
