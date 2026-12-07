@@ -1,2 +1,2 @@
-pk_rage1: 성공 (gemini-2.5-flash-image)
-pk_rage2: 성공 (gemini-2.5-flash-image)
+ai_rage1: 성공 (gemini-2.5-flash-image)
+ai_rage2: 성공 (gemini-2.5-flash-image)
