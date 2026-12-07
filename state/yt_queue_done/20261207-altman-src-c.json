@@ -1,0 +1,17 @@
+{
+ "id": "20261207-altman-src-c",
+ "finished_at": "2026-12-07T12:06:38+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261207-altman-src-c/video/y1.mp4",
+   "mb": 9.8,
+   "view_count": 184358,
+   "title": "Sam Altman on Why The Future is Getting Harder to Predict"
+  }
+ ]
+}
