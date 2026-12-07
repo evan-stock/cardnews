@@ -8,8 +8,8 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from cardnews.render import render
 from PIL import Image, ImageDraw, ImageFont
 D = Path(__file__).resolve().parent
-T = "제한 100km 고속도로에서 199km\n배 아프다던 운전자의 '최후'"
-for n in ("03", "04"):
+T = "고속도로 199km 질주\n배 아프다던 운전자의 '최후'"
+for n in ("03",):
     f = render([{"t": T, "b": "", "lay": "one", "image": str(D / "sc" / f"cover_g{n}.jpg")}], str(D / "_r"))[0]
     can = Image.open(f).convert("RGB"); os.remove(f); d = ImageDraw.Draw(can, "RGBA")
     ft = ImageFont.truetype(str(R / "assets/fonts/Pretendard-ExtraBold.otf"), 62)
