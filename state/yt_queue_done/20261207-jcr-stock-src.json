@@ -1,0 +1,14 @@
+{
+ "id": "20261207-jcr-stock-src",
+ "finished_at": "2026-12-07T13:37:53+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=hZSD9_fv-C4",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 102MB"
+  }
+ ]
+}
