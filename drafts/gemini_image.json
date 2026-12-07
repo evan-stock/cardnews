@@ -1,14 +1,25 @@
 {
- "_for": "오늘의쓸모 20261207-jsh3pump 표지: 아웃페인트본 2K 화질 개선(뭉개짐 해결), flash 3.1",
- "model": "gemini-3.1-flash-image",
- "refs": ["state/gemini_image/refs/jsh3_coverE_full.png", "state/gemini_image/refs/jsh3_coverE.jpg"],
- "style": "",
+ "_for": "오늘의쓸모 20261208-aicall 표지: 한숨 쉬는 피클 캐릭터(사용자 요청, 1번 키 재시도2, flash)",
+ "refs": [
+  "state/gemini_image/refs/pk_hero.jpg",
+  "state/gemini_image/refs/pk_chars_ref.jpg"
+ ],
+ "style": "Soft glossy 3D character render like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights, no mouth, no arms by default. Keep the exact same character design and green color. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
   {
-   "name": "jsh3_coverF_2k",
+   "name": "pk_sigh1",
    "aspect": "4:5",
-   "size": "2K",
-   "prompt": "Re-render the FIRST image as a crisp, high-resolution 2K photograph with exactly the same composition, framing, pose, colors and lighting. Use the SECOND image (the original video frame) as the reference for the woman's real face so her identity, eyes, eyebrows, nose, lips and expression stay exactly the same as the original. Make it look like a sharp DSLR photo: crisp detail in eyes, eyelashes, eyebrows, skin texture, fingers, hijab fabric weave and black clothing; no smudged, waxy or painted look. Keep the blurred job-fair background softly out of focus. Do not beautify, do not change age or ethnicity, do not add or remove anything. No text, no logos, no watermark, no borders."
+   "prompt": "The green clover blob character sits on an office desk holding a black telephone receiver against its side with a tiny stubby hand, eyes half-closed and droopy in an annoyed bored sigh, a small white puff of breath (sigh cloud) floating from it. Background: a slightly blurred Korean call center with cubicles and monitors, cool evening light. Character large in the center-upper part of the frame, lower third of frame darker and simpler for text overlay."
+  },
+  {
+   "name": "pk_sigh2",
+   "aspect": "4:5",
+   "prompt": "Close-up of the green clover blob character wearing a small call-center headset with microphone, eyes half-lidded and rolled slightly upward in an exaggerated exasperated sigh, a little white sigh cloud puff beside it. Dark moody blue background with soft bokeh of office monitors. Character fills the upper two thirds of the frame, lower third darker for text."
+  },
+  {
+   "name": "pk_sigh3",
+   "aspect": "4:5",
+   "prompt": "The green clover blob character lying slumped over a smartphone that shows an incoming call screen, eyes half-closed and droopy, letting out a big sigh shown as a small white puff cloud. Clean light grey studio background with soft shadow. Character large in the center-upper part, lower third empty plain background for text."
   }
  ]
 }
