@@ -1,13 +1,25 @@
 {
- "_for": "ㅋㅋ상회 2026-12-07 본가 생활비 50 (humor-cards jobs/2026-12-07-pann-living50, 사용자 'ai로' 요청)",
- "model": "gemini-3-pro-image",
- "style": "Photorealistic candid smartphone photo, natural lighting, ordinary Korean people (not celebrities). No text, no letters, no numbers, no logos, no watermark.",
+ "_for": "오늘의쓸모 20261208-aicall 표지: 한숨 쉬는 피클 캐릭터(사용자 요청)",
+ "refs": [
+  "media/20261208-aicall/cand/pk_hero.jpg",
+  "media/20261208-aicall/cand/pk_chars_ref.jpg"
+ ],
+ "style": "Soft glossy 3D character render like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights, no mouth, no arms by default. Keep the exact same character design and green color. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
-  {"name": "kk_living50_mom", "aspect": "4:5", "size": "2K",
-   "prompt": "Korean apartment dining room at dinner time. A middle-aged Korean mother (around 55, permed short hair, home cardigan) stands beside the table and holds one open palm out toward her son with a sly, smug smile, like a landlady collecting rent; her other hand holds a rice paddle. Her son (mid-20s, grey hoodie) sits at the table in front of a home-cooked Korean meal (rice, stew, side dishes), frozen with chopsticks in the air, eyes wide in shock. Both faces clearly visible in the lower two thirds. The top third of the frame is plain kitchen wall with empty space. Warm home lighting, funny meme mood."},
-  {"name": "kk_living50_oneroom", "aspect": "4:5", "size": "2K",
-   "prompt": "A tiny cramped Korean one-room studio apartment at night. A young Korean man (mid-20s, grey hoodie) sits alone on the floor at a small folding table eating instant cup noodles, tired empty expression. Clothes drying rack, piled boxes, single cold fluorescent light, gloomy bluish tone. Upper third of frame is plain wall space."},
-  {"name": "kk_living50_home", "aspect": "4:5", "size": "2K",
-   "prompt": "A cozy Korean family home at dinner. The same kind of young Korean man (mid-20s, grey hoodie) sits happily at the table full of home-cooked Korean dishes (rice, kimchi stew, grilled fish, many side dishes), cheeks full, blissful. Clean folded laundry stacked on the sofa behind him. Warm golden lighting. Upper third of frame is plain wall space."}
+  {
+   "name": "pk_sigh1",
+   "aspect": "4:5",
+   "prompt": "The green clover blob character sits on an office desk holding a black telephone receiver against its side with a tiny stubby hand, eyes half-closed and droopy in an annoyed bored sigh, a small white puff of breath (sigh cloud) floating from it. Background: a slightly blurred Korean call center with cubicles and monitors, cool evening light. Character large in the center-upper part of the frame, lower third of frame darker and simpler for text overlay."
+  },
+  {
+   "name": "pk_sigh2",
+   "aspect": "4:5",
+   "prompt": "Close-up of the green clover blob character wearing a small call-center headset with microphone, eyes half-lidded and rolled slightly upward in an exaggerated exasperated sigh, a little white sigh cloud puff beside it. Dark moody blue background with soft bokeh of office monitors. Character fills the upper two thirds of the frame, lower third darker for text."
+  },
+  {
+   "name": "pk_sigh3",
+   "aspect": "4:5",
+   "prompt": "The green clover blob character lying slumped over a smartphone that shows an incoming call screen, eyes half-closed and droopy, letting out a big sigh shown as a small white puff cloud. Clean light grey studio background with soft shadow. Character large in the center-upper part, lower third empty plain background for text."
+  }
  ]
 }
