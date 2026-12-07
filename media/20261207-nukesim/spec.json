@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/02.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 16,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "한쪽이 핵미사일을 쏘면\n상대는 '맞기 전에' 맞받아 쏜다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 26,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "미 잠수함 미사일은 '약 10분' 뒤 러시아에\n러시아 미사일은 몇 분 뒤 미국에"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/03.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 36.5,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "첫 공격은 하늘 높이 터뜨리는 'EMP'\n전자기기·전력망이 타버린다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 58,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "지상에서 쏜 대륙간탄도미사일은\n도착까지 '약 30분'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/04.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 77,
+    "crop": [
+     250,
+     0,
+     1210,
+     600
+    ],
+    "sub": "폭발마다 '태양 중심'만큼\n뜨거운 불덩이가 생긴다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 86,
+    "crop": [
+     250,
+     0,
+     1210,
+     600
+    ],
+    "sub": "가까이 있던 사람은 '증발'하고\n멀리 있으면 불이 붙고 눈이 먼다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/05.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 94,
+    "crop": [
+     250,
+     0,
+     1210,
+     600
+    ],
+    "sub": "영국·프랑스도 나토 조약으로 미국 편\n그래서 러시아는 '그들도' 친다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 108,
+    "crop": [
+     250,
+     0,
+     1210,
+     600
+    ],
+    "sub": "도시는 '화염 폭풍'에 휩싸이고\n아스팔트는 녹아 '불붙는 액체'가 된다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/06.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 138,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "그런데 최악은 폭발도 방사능도 아닌\n'핵겨울'이다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 144,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "검은 연기가 성층권까지 올라가\n'최대 10년' 햇빛을 가린다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/07.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 172,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "한여름에도 미국 캔자스 농지가\n'약 20도' 떨어지고"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 178,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "다른 지역은 '거의 두 배'\n더 추워진다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-nukesim/08.jpg",
+  "src": "영상: Future of Life Institute(2023.6)",
+  "frames": [
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 182.5,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "연구 결과 '50억 명 이상'이\n굶어 죽을 수 있다"
+   },
+   {
+    "video": "media/20261207-nukesim/video/v1.mp4",
+    "t": 188.5,
+    "crop": [
+     160,
+     0,
+     1120,
+     600
+    ],
+    "sub": "미국·유럽·러시아·중국은\n'약 99%'가 굶주림으로 숨진다"
+   }
+  ]
+ }
+]
