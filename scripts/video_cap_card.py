@@ -238,15 +238,17 @@ def single(s):
             box.paste(cap, (pad, pad))
             cap = box
     bh = cap.height
-    ft = F("Black", 54)
-    tl = fix_quotes(wrap(d, s.get("title", ""), ft, 900)) if s.get("title") else []
+    tsz = s.get("title_size", 54)  # 2026.12.07: 굵은 줄 크기 조절(bythepulse형 큰 글씨는 62)
+    tlh = round(tsz * 73 / 54)
+    ft = F("Black", tsz)
+    tl = fix_quotes(wrap(d, s.get("title", ""), ft, 960)) if s.get("title") else []
     fsub = F("SemiBold", 32)
     sub_h = 58 if s.get("sub") else 0
     src_h = 14 + 24
     fb = F("Medium", 34)  # 선택 body(2026.12.02): 굵은 줄 아래 회색 번역·설명 줄(캡처가 영어 원문일 때)
     bl = fix_quotes(wrap(d, s["body"], fb, 900)) if s.get("body") else []
     body_h = 40 + 52 * len(bl) if bl else 0
-    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (73 * (len(tl) - 1) + 52 if tl else 0) + body_h
+    group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (tlh * (len(tl) - 1) + 52 if tl else 0) + body_h
     y = s.get("top") or round(675 - group / 2)
     if s.get("sub"):
         w = d.textlength(s["sub"], font=fsub)
@@ -277,10 +279,10 @@ def single(s):
     y = by + 80
     for i, ln in enumerate(tl):
         if light:
-            draw_rich_center(d, W / 2, y + i * 73, ln, ft, base=(24, 24, 28), marker=True)
+            draw_rich_center(d, W / 2, y + i * tlh, ln, ft, base=(24, 24, 28), marker=True)
         else:
-            draw_rich_center(d, W / 2, y + i * 73, ln, ft)
-    end = y + 73 * (len(tl) - 1) + 52 if tl else by + 40
+            draw_rich_center(d, W / 2, y + i * tlh, ln, ft)
+    end = y + tlh * (len(tl) - 1) + 52 if tl else by + 40
     for i, ln in enumerate(bl):
         draw_rich_center(d, W / 2, end + 40 + i * 52, ln, fb, base=(88, 90, 96) if light else (200, 200, 206))
     if bl:
