@@ -1,0 +1,132 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261207-jsh3pump/02.jpg",
+  "src": "영상: 울산MBC 「안테바신2」",
+  "frames": [
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 9,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "아무래도 외모가 일단\n한국하고 다르다 보니까\n'이것도 벗고' 해야 되는데 가능할까요?"
+   },
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 16,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "어…\n'안 돼요'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-jsh3pump/03.jpg",
+  "src": "영상: 울산MBC 「안테바신2」",
+  "frames": [
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 21,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "그러면 호텔 분야에서는\n제약이 많이 따를 것 같은데 어떡해?"
+   },
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 28,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "우리는 무슬림 사람이니까\n계속 '히잡 써야' 되기 때문에"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-jsh3pump/04.jpg",
+  "src": "영상: 울산MBC 「안테바신2」",
+  "frames": [
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 36,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "내가 여기서 취직을 해야 되잖아요?\n'한국 문화에 들어가야' 되잖아요?"
+   },
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 49,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "그걸 자기가 어느 정도\n'맞춰야' 될 것 같은데 어떡해"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-jsh3pump/05.jpg",
+  "src": "영상: 울산MBC 「안테바신2」",
+  "frames": [
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 64,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "히잡은 무슬림 여성에게 있어\n'모든 것'을 상징하며"
+   },
+   {
+    "video": "media/20261207-jsh3pump/video/v1.mp4",
+    "t": 72,
+    "crop": [
+     175,
+     0,
+     980,
+     503
+    ],
+    "sub": "앞으로 직장을 구하는 데 있어서\n'가장 큰 고민' 중 하나일 것입니다"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-jsh3pump/06.jpg",
+  "video": "media/20261207-jsh3pump/video/v1.mp4",
+  "t": 75,
+  "crop": [
+   175,
+   0,
+   980,
+   503
+  ],
+  "src": "영상: 울산MBC 「안테바신2」(2024년 취업박람회)",
+  "title": "2022년 울산에 온 '아프간 특별기여자' 가족\n울산대에 다니며 한국 취업 준비"
+ }
+]
