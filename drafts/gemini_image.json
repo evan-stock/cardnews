@@ -1,15 +1,14 @@
 {
- "_for": "오늘의쓸모 20261207-jsh3pump 표지: 실제 영상 장면(480p) 4:5로 아래 확장+화질 개선, 1번 키(사용자 지시)",
- "key": 1,
- "refs": [
-  "state/gemini_image/refs/jsh3_coverE.jpg"
- ],
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 아웃페인트본 2K 화질 개선(뭉개짐 해결), flash 3.1",
+ "model": "gemini-3.1-flash-image",
+ "refs": ["state/gemini_image/refs/jsh3_coverE_full.png", "state/gemini_image/refs/jsh3_coverE.jpg"],
  "style": "",
  "prompts": [
   {
-   "name": "jsh3_coverE_full",
+   "name": "jsh3_coverF_2k",
    "aspect": "4:5",
-   "prompt": "Use this exact photo as the top part of a taller 4:5 vertical photo and extend (outpaint) it downward so the whole frame is filled edge to edge with a natural continuation of the same real scene: her black top and shoulders, the job-fair table edge and a sheet of paper in front of her, the same blurred job-fair background and lighting. At the same time upscale and restore it to sharp, high-resolution natural photographic quality. Keep the woman EXACTLY the same: identical face, identity, expression, eye direction, hand on her mouth, hijab folds and color, and keep her head at the same position near the top of the frame. Only remove blur, compression artifacts and noise and add realistic fine detail. Do not beautify, do not change age or ethnicity. No black areas, no borders, no text, no letters, no logos, no watermark."
+   "size": "2K",
+   "prompt": "Re-render the FIRST image as a crisp, high-resolution 2K photograph with exactly the same composition, framing, pose, colors and lighting. Use the SECOND image (the original video frame) as the reference for the woman's real face so her identity, eyes, eyebrows, nose, lips and expression stay exactly the same as the original. Make it look like a sharp DSLR photo: crisp detail in eyes, eyelashes, eyebrows, skin texture, fingers, hijab fabric weave and black clothing; no smudged, waxy or painted look. Keep the blurred job-fair background softly out of focus. Do not beautify, do not change age or ethnicity, do not add or remove anything. No text, no logos, no watermark, no borders."
   }
  ]
 }
