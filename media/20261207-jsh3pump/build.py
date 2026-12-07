@@ -25,13 +25,13 @@ CARDS = [  # (장, [(시각, 원본 자막), (시각, 원본 자막)])
 spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC,
          "frames": [{"video": V, "t": t, "crop": C, "sub": s} for t, s in fr]} for n, fr in CARDS]
 spec.append({"kind": "single", "out": str(D / "06.jpg"), "video": V, "t": 75, "crop": C,
-             "src": "영상: 울산MBC 「안테바신2」(2024년 취업박람회)",
-             "title": "2022년 울산에 온 '아프간 특별기여자' 가족\n울산대에 다니며 한국 취업 준비"})
+             "src": "영상: 울산MBC 「안테바신2」(2024년 부산 취업박람회)",
+             "title": "울산과학대 다니는 '아프간 출신' 조흐라 씨\n한국 취업 위해 박람회에 나섰다"})
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 COVER = "한국 면접에서 아프간 여성이 받은 질문\n'히잡 벗을 수 있어요?'"
 CTA = "히잡 쓰고 호텔 프런트\n'여러분 생각은?'"
 CTA_B = "다음엔 외국인 취업 실제 조건을 이어서 올립니다"
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/cover3.jpg")},
-                {"t": CTA, "b": CTA_B, "image": str(D / "cand/cover3.jpg")}], str(D / "_r"))
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/coverE_137.jpg")},
+                {"t": CTA, "b": CTA_B, "image": str(D / "cand/coverE_137.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).replace(D / "07.jpg"); (D / "_r").rmdir()
