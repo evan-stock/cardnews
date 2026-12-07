@@ -1,28 +1,29 @@
 {
- "_for": "20261207-jeoningu 표지(인구신, 세일러 표지처럼 누끼+그림자 강조)",
+ "_for": "20261207-gatesmusk 표지(머스크 vs 게이츠 대립)",
  "model": "gemini-3-pro-image",
  "style": "",
  "refs": [
-  "state/gemini_image/refs/jeoningu/f58.jpg"
+  "state/gemini_image/refs/gatesmusk/musk.jpg",
+  "state/gemini_image/refs/gatesmusk/gates.jpg"
  ],
  "prompts": [
   {
-   "name": "ingu_god1",
+   "name": "vs1",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Use the man in this reference photo. Keep his face, hairstyle, facial features and cream knit sweater exactly the same and clearly recognizable; do not beautify or change his identity. Cut him out from the room and make him a solemn 'god' figure for a humorous Korean meme magazine cover. Portrait 4:5, he is centered from chest up, slightly large, looking at the viewer with a calm, serious, slightly gloomy expression. Background: deep dark backdrop with a strong golden radial glow directly behind him, a thin glowing golden halo ring above/behind his head, soft divine light rays spreading outward. Strong dark drop shadow and dark vignette around his silhouette so the cut-out pops like a magazine cover. Lower third of the image fades to near black (space for text). Photorealistic, high detail, sharp face. No text, no letters, no logos, no watermark."
+   "prompt": "Use the two men in these reference photos: the first photo is Man A, the second photo is Man B. Keep both faces, hairstyles and features exactly the same and clearly recognizable; do not beautify or change identity. Photorealistic dramatic confrontation for a Korean news magazine cover, portrait 4:5. Man A on the left and Man B on the right, face to face in profile, foreheads close, glaring angrily at each other like a boxing weigh-in face-off. Man A has a smug sneer, Man B is visibly angry. Dark background split with cold blue light on the left and warm red light on the right, sparks between them. Leave clean empty space in the upper left corner and keep the lower third darker for text. No text, no letters, no logos, no watermark."
   },
   {
-   "name": "ingu_god2",
+   "name": "vs2",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Use the man in this reference photo. Keep his face, hairstyle, facial features and cream knit sweater exactly the same and clearly recognizable; do not beautify or change his identity. Cut him out from the room and make him a solemn 'god' figure for a humorous Korean meme magazine cover. Portrait 4:5, he is centered from chest up, slightly large, looking at the viewer with a calm, serious, slightly gloomy expression. Background: heavenly scene, glowing golden clouds and bright beams of light from above, a luminous golden halo behind his head, faint upward-pointing red stock candlestick chart glowing in the clouds behind him. Strong dark shadow around his cut-out silhouette for depth, darker edges. Lower third fades to near black (space for text). Photorealistic, sharp face. No text, no letters, no numbers, no logos, no watermark."
+   "prompt": "Use the two men in these reference photos: the first photo is Man A, the second photo is Man B. Keep both faces, hairstyles and features exactly the same and clearly recognizable; do not beautify or change identity. Photorealistic dramatic confrontation for a Korean news magazine cover, portrait 4:5. Man A in the left foreground turned three-quarters toward Man B, pointing at him and shouting with an aggressive expression. Man B on the right, slightly behind, frowning back with crossed arms, stern and offended. Moody dark studio background with red and blue rim lights, cinematic. Leave clean space at the top left and keep the lower third darker for text. No text, no letters, no logos, no watermark."
   },
   {
-   "name": "ingu_god3",
+   "name": "vs3",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Use the man in this reference photo. Keep his face, hairstyle, facial features and cream knit sweater exactly the same and clearly recognizable; do not beautify or change his identity. Cut him out from the room and make him a solemn 'god' figure for a humorous Korean meme magazine cover. Portrait 4:5, he is centered from chest up, slightly large, looking at the viewer with a calm, serious, slightly gloomy expression. Background: solid deep red-to-black radial gradient like a dramatic magazine cover, with a glowing golden halo ring behind his head and subtle golden light rays. Very strong soft black shadow behind and around the cut-out person to emphasize depth. Lower third dark (space for text). Photorealistic, sharp face. No text, no letters, no logos, no watermark."
+   "prompt": "Use the two men in these reference photos: the first photo is Man A, the second photo is Man B. Keep both faces, hairstyles and features exactly the same and clearly recognizable; do not beautify or change identity. Photorealistic dramatic confrontation for a Korean news magazine cover, portrait 4:5. Man A and Man B back to back, each turning his head to glare at the other over his shoulder, tense rivalry. Man A left with a mocking grin, Man B right with an angry glare. Dark background, a crack of lightning between them, red-blue split lighting. Leave empty space at the upper left and the lower third darker for text. No text, no letters, no logos, no watermark."
   }
  ]
 }
