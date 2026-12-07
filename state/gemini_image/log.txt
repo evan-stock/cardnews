@@ -1,41 +1,7 @@
 이미지 모델: ['gemini-2.5-flash-image', 'gemini-3-pro-image-preview', 'gemini-3-pro-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image']
 후보 모델: ['gemini-2.5-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image']
-pk_sigh1 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh2 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image-preview HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh3 gemini-3.1-flash-lite-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
-pk_sigh1: 실패
-pk_sigh2: 실패
-pk_sigh3: 실패
+speed_cov03 gemini-2.5-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
+예비 키로 바꿈
+speed_cov03: 성공 (gemini-2.5-flash-image)
+speed_cov06: 성공 (gemini-2.5-flash-image)
+speed_cov04: 성공 (gemini-2.5-flash-image)
