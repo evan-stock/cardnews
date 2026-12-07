@@ -11,18 +11,17 @@ FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf';
 Y=(255,216,77); BY0,BH=660,720
 TAG='12월 6일 일본 오사카'; L=['아침 7시 "쾅"','폭탄 터진 줄 알았다','하늘이 보라색으로']
 # src, ss, dur, crop(3:2), 소리 있음
-SEG=[(f'{V}/v1.mp4',0.8,3.8,'1017:678:189:0',True),
+SEG=[(f'{V}/v2.mp4',3.0,5.6,'720:480:0:360',True),
+     (f'{V}/v1.mp4',0.8,3.8,'1017:678:189:0',True),
      (f'{V}/v1.mp4',12.4,5.2,'1017:678:189:0',True),
-     (f'{V}/v2.mp4',0.0,9.4,'720:480:0:360',True),
      (f'{V}/v3.mp4',11.0,8.6,'1080:720:0:0',False)]
 OUT=[]; t=0
 for s in SEG: OUT.append(round(t,2)); t+=s[2]
 END=round(t,2)
 C=[
- (0,OUT[1],'12월 6일 오전 7시 1분 · 오사카 라이브카메라','비 오던 일요일 아침,','하늘이 하얗게 터졌다'),
- (OUT[1],OUT[2],'번쩍한 지 약 11초 뒤','"창문이 흔들렸다"','건물 울린 굉음'),
- (OUT[2],OUT[2]+3.1,'SNS에 퍼진 또 다른 영상(촬영자 미상)','잿빛이던 하늘이','굉음이 울리자…'),
- (OUT[2]+3.1,OUT[3],'SNS에 퍼진 또 다른 영상(촬영자 미상)','순식간에','온통 보라색으로'),
+ (0,OUT[1],'12월 6일 아침 · SNS에 퍼진 영상(촬영자 미상)','"쾅" 소리가 나더니','하늘이 온통 보라색'),
+ (OUT[1],OUT[2],'오전 7시 1분 · 오사카 라이브카메라','시내 카메라에도','하늘이 하얗게 번쩍'),
+ (OUT[2],OUT[3],'번쩍한 지 약 11초 뒤','"창문이 흔들렸다"','건물 울린 굉음'),
  (OUT[3],OUT[3]+4.2,'다른 라이브카메라 · 오전 7시 20분','20분 뒤 이 카메라엔','1분 넘게 보라색'),
  (OUT[3]+4.2,END,'오전 7시 고노하나구 낙뢰 기록(일본 기상 정보업체)','정체는 초강력 벼락?','보라색 이유는 아직 논란'),
 ]
@@ -50,7 +49,7 @@ if __name__=='__main__':
     top(); parts=[]
     for k,(src,ss,dur,crop,au) in enumerate(SEG):
         pk=f'{R}/seg{k}.mov'; parts.append(pk)
-        vf=f'crop={crop},scale=1080:{BH}:flags=lanczos,setsar=1,fps=30'
+        vf=f'crop={crop},scale=1080:{BH}:flags=lanczos,setsar=1,fps=30,format=yuv420p'
         if au:
             cmd=['ffmpeg','-v','error','-y','-ss',str(ss),'-i',src,'-t',str(dur),'-vf',vf,'-af',f'afade=t=in:d=0.04,afade=t=out:st={dur-0.06:.2f}:d=0.06,aresample=48000','-map','0:v','-map','0:a']
         else:
