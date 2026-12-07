@@ -1,0 +1,15 @@
+ERROR: [twitter] 2129660652281090266: No video could be found in this tweet
+사진 받음 p1_1.jpg
+영상 없는 글(사진만): https://x.com/NYPDTips/status/2129660652281090266
+total 3912
+drwxr-xr-x 2 runner runner    4096 Dec  7 04:18 .
+drwxr-xr-x 3 runner runner    4096 Dec  7 04:18 ..
+-rw-r--r-- 1 runner runner     179 Dec  7 04:18 log.txt
+-rw-r--r-- 1 runner runner  155533 Dec  7 04:18 p1_1.jpg
+-rw-r--r-- 1 runner runner  521287 Dec  7 04:18 v2.mp4
+-rw-r--r-- 1 runner runner 2163650 Dec  7 04:18 v3.mp4
+-rw-r--r-- 1 runner runner 1128470 Dec  7 04:18 v4.mp4
+-rw-r--r-- 1 runner runner    1090 Dec  7 04:18 x1.json
+-rw-r--r-- 1 runner runner     678 Dec  7 04:18 x2.json
+-rw-r--r-- 1 runner runner     745 Dec  7 04:18 x3.json
+-rw-r--r-- 1 runner runner     649 Dec  7 04:18 x4.json

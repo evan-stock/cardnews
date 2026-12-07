@@ -1,0 +1,22 @@
+{
+ "src": "fxtwitter",
+ "author": "ABC7NY",
+ "name": "Eyewitness News",
+ "date": "Sun Dec 06 03:00:11 +0000 2026",
+ "text": "Police are searching for the man who punched a 1-year-old child inside Kings Plaza Shopping Center in Brooklyn. The child suffered injuries to her head and lip.",
+ "views": 1196984,
+ "likes": 4770,
+ "retweets": 1500,
+ "quote": null,
+ "url": "https://x.com/ABC7NY/status/2129410544960512265",
+ "id": "2129410544960512265",
+ "videos": [
+  {
+   "url": "https://video.twimg.com/amplify_video/2129407987764584449/vid/avc1/1080x1920/WHSwPZTeFhWso8at.mp4?tag=16",
+   "w": 1080,
+   "h": 1920,
+   "dur": 7.382
+  }
+ ],
+ "errors": []
+}
