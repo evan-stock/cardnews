@@ -13,7 +13,7 @@ from cardnews.render import render
 from PIL import Image
 import sseol_mag_card as M
 
-T = "게이츠 \"끔찍한 거짓말\" 한마디에\n머스크 4일째 '막말 폭주'"
+T = "게이츠 \"머스크 탓에 수십만 명 사망\"\n머스크 \"빌 게이츠는 '쓰레기 같은 놈'\""
 # 말풍선 자리(1080x1350 기준): 머스크 머리 위쪽 빈 곳, 꼬리는 머스크 입 쪽
 BUB = {
     "vs1": {"text": "빌 게이츠는\n쓰레기 같은 놈", "x": 300, "y": 120, "size": 46, "w": 470, "h": 190, "tail": [260, 330]},
