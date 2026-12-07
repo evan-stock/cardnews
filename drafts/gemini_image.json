@@ -1,25 +1,15 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 표지: 한숨 쉬는 피클 캐릭터(사용자 요청, 1번 키 재시도, flash)",
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 실제 영상 장면(480p) 4:5로 아래 확장+화질 개선, 1번 키(사용자 지시)",
+ "key": 1,
  "refs": [
-  "state/gemini_image/refs/pk_hero.jpg",
-  "state/gemini_image/refs/pk_chars_ref.jpg"
+  "state/gemini_image/refs/jsh3_coverE.jpg"
  ],
- "style": "Soft glossy 3D character render like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights, no mouth, no arms by default. Keep the exact same character design and green color. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark.",
+ "style": "",
  "prompts": [
   {
-   "name": "pk_sigh1",
+   "name": "jsh3_coverE_full",
    "aspect": "4:5",
-   "prompt": "The green clover blob character sits on an office desk holding a black telephone receiver against its side with a tiny stubby hand, eyes half-closed and droopy in an annoyed bored sigh, a small white puff of breath (sigh cloud) floating from it. Background: a slightly blurred Korean call center with cubicles and monitors, cool evening light. Character large in the center-upper part of the frame, lower third of frame darker and simpler for text overlay."
-  },
-  {
-   "name": "pk_sigh2",
-   "aspect": "4:5",
-   "prompt": "Close-up of the green clover blob character wearing a small call-center headset with microphone, eyes half-lidded and rolled slightly upward in an exaggerated exasperated sigh, a little white sigh cloud puff beside it. Dark moody blue background with soft bokeh of office monitors. Character fills the upper two thirds of the frame, lower third darker for text."
-  },
-  {
-   "name": "pk_sigh3",
-   "aspect": "4:5",
-   "prompt": "The green clover blob character lying slumped over a smartphone that shows an incoming call screen, eyes half-closed and droopy, letting out a big sigh shown as a small white puff cloud. Clean light grey studio background with soft shadow. Character large in the center-upper part, lower third empty plain background for text."
+   "prompt": "Use this exact photo as the top part of a taller 4:5 vertical photo and extend (outpaint) it downward so the whole frame is filled edge to edge with a natural continuation of the same real scene: her black top and shoulders, the job-fair table edge and a sheet of paper in front of her, the same blurred job-fair background and lighting. At the same time upscale and restore it to sharp, high-resolution natural photographic quality. Keep the woman EXACTLY the same: identical face, identity, expression, eye direction, hand on her mouth, hijab folds and color, and keep her head at the same position near the top of the frame. Only remove blur, compression artifacts and noise and add realistic fine detail. Do not beautify, do not change age or ethnicity. No black areas, no borders, no text, no letters, no logos, no watermark."
   }
  ]
 }
