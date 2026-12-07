@@ -52,18 +52,24 @@ def B(it, n, total, out):  # 미색 바탕 신문형
     d.text((64, 60), '2027 달라지는 것', font=F('ExtraBold', 28), fill=INK)
     pg = f'{n:02d} / {total:02d}'; d.text((W-64-d.textlength(pg, font=F('Medium', 28)), 60), pg, font=F('Medium', 28), fill=GR)
     d.line((64, 112, W-64, 112), fill=INK, width=3)
-    ph = ImageOps.fit(Image.open(D/'ai'/it['img']).convert('RGB'), (W-128, 600), centering=(0.5, 0.4))
+    PW, PHh = W-128, 720
+    src = Image.open(D/'ai'/it['img']).convert('RGB')
+    ph = ImageOps.fit(src, (PW, PHh)).filter(ImageFilter.GaussianBlur(30))
+    ph = Image.blend(ph, Image.new('RGB', ph.size, BGc), 0.35)
+    full = src.resize((round(src.width * PHh / src.height), PHh), Image.LANCZOS)
+    ph.paste(full, ((PW - full.width)//2, 0))
     m = Image.new('L', ph.size, 0); ImageDraw.Draw(m).rounded_rectangle((0,0,*ph.size), 22, fill=255)
     im.paste(ph, (64, 146), m); d = ImageDraw.Draw(im)
     # 번호 딱지
     d.rounded_rectangle((88, 170, 88+118, 170+64), 14, fill=YE); f = F('Black', 40)
     d.text((88+59-d.textlength(f'{n:02d}', font=f)/2, 176), f'{n:02d}', font=f, fill=INK)
-    y = 786
-    d.text((64, y), it['when'], font=F('ExtraBold', 30), fill=(150, 112, 0)); y += 50
-    d.text((64, y), it['title'], font=F('Black', 58), fill=INK); y += 92
-    before_after(d, 64, y, it, F('Black', 76), F('ExtraBold', 40))
-    y += 118
-    for ln in wrap(d, it['desc'], F('Medium', 31), W-128): d.text((64, y), ln, font=F('Medium', 31), fill=(64,66,72)); y += 46
+    y = 892
+    d.text((64, y), it['when'], font=F('ExtraBold', 28), fill=(150, 112, 0))
+    tw = d.textlength(it['when'], font=F('ExtraBold', 28))
+    d.text((64 + tw + 16, y - 4), it['title'], font=F('Black', 36), fill=INK); y += 56
+    before_after(d, 64, y, it, F('Black', 70), F('ExtraBold', 38))
+    y += 104
+    for ln in wrap(d, it['desc'], F('Medium', 29), W-128): d.text((64, y), ln, font=F('Medium', 29), fill=(64,66,72)); y += 42
     d.line((64, 1196, W-64, 1196), fill=(210, 206, 198), width=2)
     d.text((64, 1210), it['src'], font=F('Medium', 22), fill=GR)
     logo(im, 0, H-70, 34, center=True, dark=True)
