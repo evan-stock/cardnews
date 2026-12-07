@@ -213,7 +213,8 @@ def single(s):
     dark = s.get("theme") == "dark"
     im = glow_bg() if dark else Image.new("RGB", (W, H), (247, 246, 242) if light else BG)
     d = ImageDraw.Draw(im)
-    bw = s.get("box_w", 860)  # 글씨 작은 넓은 캡처는 box_w로 키움(2026.12.06)
+    # 6번 흰 배경판 기본 크기(2026.12.07 사용자 확정, 참고 bythepulse 실측): 캡처 가로 1000, 굵은 줄 64. 다른 판은 860·54 그대로
+    bw = s.get("box_w", 1000 if light else 860)  # 글씨 작은 넓은 캡처는 box_w로 키움(2026.12.06)
     bx = (W - bw) // 2
     if s.get("video"):
         cap = frame_img(s, (bw, s.get("box_h", 537)))
@@ -238,7 +239,7 @@ def single(s):
             box.paste(cap, (pad, pad))
             cap = box
     bh = cap.height
-    tsz = s.get("title_size", 54)  # 2026.12.07: 굵은 줄 크기 조절(bythepulse형 큰 글씨는 62)
+    tsz = s.get("title_size", 64 if light else 54)  # 굵은 줄 글자 크기(줄 간격은 비례)
     tlh = round(tsz * 73 / 54)
     ft = F("Black", tsz)
     tl = fix_quotes(wrap(d, s.get("title", ""), ft, 960)) if s.get("title") else []
