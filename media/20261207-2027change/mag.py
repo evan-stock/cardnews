@@ -28,29 +28,29 @@ def card(it, n, total, out):
     pg = f'{n:02d} / {total:02d}'; f = F('Medium', 30)
     d.text((W - 70 - d.textlength(pg, font=f), 58), pg, font=f, fill=(220, 220, 220))
     # 큰 번호 + 시기·항목
-    y0 = 600
-    fn = F('Black', 230); num = f'{n:02d}'
-    d.text((58, y0 - 40), num, font=fn, fill=YE)
-    nx = 58 + d.textlength(num, font=fn) + 34
-    d.text((nx, y0 + 40), it['when'], font=F('ExtraBold', 36), fill=YE)
-    ft = F('Black', 72 if d.textlength(it['title'], font=F('Black', 72)) < W - nx - 60 else 58)
-    d.text((nx, y0 + 92), it['title'], font=ft, fill=(255, 255, 255))
+    y0 = 640
+    fn = F('Black', 150); num = f'{n:02d}'
+    d.text((64, y0 - 20), num, font=fn, fill=YE)
+    nx = 64 + d.textlength(num, font=fn) + 28
+    d.text((nx, y0 + 22), it['when'], font=F('ExtraBold', 30), fill=YE)
+    ft = F('Black', 56)
+    d.text((nx, y0 + 64), it['title'], font=ft, fill=(255, 255, 255))
     # 전 → 후
-    y = 900
+    y = 890
     d.line((70, y - 30, W - 70, y - 30), fill=(48, 50, 56), width=2)
-    fa = F('Black', 112)
+    fa = F('Black', 80)
     while d.textlength(it['after'], font=fa) > (W - 140 - (0 if not it.get('before') else 330)): fa = F('Black', fa.size - 6)
     x = 70
     if it.get('before'):
-        fb = F('ExtraBold', 52); wb = d.textlength(it['before'], font=fb)
-        by = y + (fa.size - 52) // 2 + 6
+        fb = F('ExtraBold', 40); wb = d.textlength(it['before'], font=fb)
+        by = y + (fa.size - 40) // 2 + 6
         d.text((x, by), it['before'], font=fb, fill=(130, 134, 142))
-        d.line((x - 4, by + 33, x + wb + 4, by + 33), fill=(130, 134, 142), width=4)
+        d.line((x - 4, by + 25, x + wb + 4, by + 25), fill=(130, 134, 142), width=4)
         x += wb + 24
-        d.text((x, by - 4), '→', font=F('ExtraBold', 56), fill=(130, 134, 142)); x += 80
+        d.text((x, by - 4), '→', font=F('ExtraBold', 42), fill=(130, 134, 142)); x += 62
     d.text((x, y), it['after'], font=fa, fill=YE)
     y += fa.size + 52
-    fd = F('Medium', 36)
+    fd = F('Medium', 33)
     for ln in wrap(d, it['desc'], fd, W - 140):
         d.text((70, y), ln, font=fd, fill=(225, 226, 230)); y += 54
     d.text((70, 1212), it['src'], font=F('Medium', 24), fill=(118, 122, 130))
