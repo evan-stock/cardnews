@@ -1,0 +1,114 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w02.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1123.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 760,
+  "src": "로버트 기요사키 X 게시물(11.23, X 한국어 번역)",
+  "title": "2주 전만 해도 '더 산다'던 부자아빠\n비트코인이 '초부유층' 만들어 준다며",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w03.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1202.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "기요사키 X 게시물(12.2, X 한국어 번역)",
+  "title": "나흘 전엔 이렇게 못 박았다\n폭락 때 파는 건 '가난한 사람'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w04.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_btc.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "구글 비트코인 시세(12.7 오전 9시 22분)",
+  "title": "그사이 비트코인은 한 달 '40%' 증발\n'AI가 암호 뚫는다'는 공포까지",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w05.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1206_sell.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "기요사키 X 게시물(12.6 오전 10시 39분, X 한국어 번역)",
+  "title": "그리고 12월 6일 아침\n'코인 100% 다 팔았다'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w06.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1206_qa.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "기요사키 X 게시물(12.6 오후 2시 17분, X 한국어 번역)",
+  "title": "판 지 4시간도 안 돼서\n'다시 살 거냐고? 네!'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w07.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1206_sorry.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "기요사키 X 게시물(12.6 오후 8시 51분, X 한국어 번역)",
+  "title": "그날 밤엔 사과문까지\n'23만 달러' 아니고 '2만 3천 달러'",
+  "box_w": 1000
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-kiyosaki/cand/w08.jpg",
+  "cap": "media/20261207-kiyosaki/cand/ul_1207.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap_max_h": 820,
+  "src": "기요사키 X 게시물(12.7 오전 4시 39분, X 한국어 번역)",
+  "title": "그리고 오늘 새벽 내린 결론\n'난 늙었다, 부동산·금·은·석유'",
+  "box_w": 1000
+ }
+]
