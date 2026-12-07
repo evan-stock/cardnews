@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/02.jpg",
+  "cap": "media/20261208-aicall/cand/s_phone.jpg",
+  "fit": "cover",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면",
+  "title": "앱에 한 줄만 치면\n'AI 비서'가 대신 전화 걸어준다",
+  "box_h": 680
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/03.jpg",
+  "cap": "media/20261208-aicall/cand/s_chat1.jpg",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면",
+  "title": "본인 확인이 필요하다고 해도\n'7분' 동안 질문만 쏟아냈다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/04.jpg",
+  "cap": "media/20261208-aicall/cand/s_chat2.jpg",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면",
+  "title": "원하는 답 안 나오면\n'하…' 한숨부터 쉰다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/05.jpg",
+  "cap": "media/20261208-aicall/cand/s_donut.jpg",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면 · 자료 국민건강보험 고객센터지부",
+  "title": "이런 전화, 상담사 '10명 중 9명'이\n매일 받고 있다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/06.jpg",
+  "cap": "media/20261208-aicall/cand/s_hyunta.jpg",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면",
+  "title": "사과해도 안 통하는 손님\n끊는 데만 '3~5분' 걸린다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-aicall/v2/07.jpg",
+  "cap": "media/20261208-aicall/cand/s_center.jpg",
+  "fit": "cover",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "JTBC 뉴스룸(12.02) 화면",
+  "title": "결국 노동부 고객센터도\nAI 비서 전화 '상담 제한'",
+  "body": "통신3사·네이버도 AI 대리 상담 막았다",
+  "box_h": 680
+ }
+]

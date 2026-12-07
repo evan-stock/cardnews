@@ -3,7 +3,7 @@ import json, os, subprocess, sys
 from pathlib import Path
 from PIL import Image
 R = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(R)); os.chdir(R)
-D = Path("media/20261208-aicall"); OUT = D / "v1"; OUT.mkdir(exist_ok=True)
+D = Path("media/20261208-aicall"); OUT = D / "v2"; OUT.mkdir(exist_ok=True)
 FR = D / "frames"; C = D / "cand"
 def crop(n, box, name):
     Image.open(FR / f"v1_{n:04d}.jpg").crop(box).save(C / f"{name}.jpg", quality=95); return str(C / f"{name}.jpg")
@@ -22,20 +22,18 @@ spec[3]["src"] = "JTBC 뉴스룸(12.02) 화면 · 자료 국민건강보험 고�
 spec[5]["body"] = "통신3사·네이버도 AI 대리 상담 막았다"
 for i in (0, 5):  # 사진 장면은 크게(세로 680, 양옆 잘라 채움)
     spec[i].update({"fit": "cover", "box_h": 680})
-json.dump(spec, open(D / "spec_v1.json", "w"), ensure_ascii=False, indent=1)
-subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec_v1.json")], check=True)
-# 표지·CTA (1번 lay one)
-Image.open(FR / "v1_0131.jpg").crop((0, 110, 1280, 720)).save(C / "cover.jpg", quality=95)
+json.dump(spec, open(D / "spec_v2.json", "w"), ensure_ascii=False, indent=1)
+subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec_v2.json")], check=True)
+# 표지(1번 lay one): 피클 공식 캐릭터를 한숨 쉬는 표정으로 편집(sigh.py → cover.py → cand/cover_pickle.jpg). CTA 없음(사용자 지시 12.08)
 if os.path.exists("/opt/pw-browsers/chromium"):
     from playwright.sync_api._generated import BrowserType
     _o = BrowserType.launch
     BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
-fs = render([{"t": "콜센터 상담사들 '현타' 온 전화\n한숨 쉰 손님, '사람'이 아니었다", "b": "", "lay": "one", "image": str(C / "cover.jpg")},
-             {"t": "내 전화도 AI가\n대신 걸게 될까?", "b": "AI 소식, 팔로우하고 먼저 받아보세요", "image": str(C / "cover.jpg")}], str(D / "_r"))
-Path(fs[0]).replace(OUT / "01.jpg"); Path(fs[1]).replace(OUT / "08.jpg")
+fs = render([{"t": "콜센터 상담사들 '현타' 온 전화\n한숨 쉰 손님, '사람'이 아니었다", "b": "", "lay": "one", "image": str(C / "cover_pickle.jpg")}], str(D / "_r"))
+Path(fs[0]).replace(OUT / "01.jpg")
 import shutil; shutil.rmtree(D / "_r", ignore_errors=True)
-ims = [Image.open(OUT / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 9)]
+ims = [Image.open(OUT / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 8)]
 a = Image.new("RGB", (360 * 4, 450 * 2), "white")
 for i, im in enumerate(ims): a.paste(im, ((i % 4) * 360, (i // 4) * 450))
 a.save(OUT / "all.jpg", quality=88)
