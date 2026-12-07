@@ -45,14 +45,14 @@ cover = {"t": "머스크가 빌 게이츠에게 한 말\n'쓰레기 같은 놈'"
 cta = {"t": "'0명' vs '수십만 명'\n누구 말이 맞을까요?", "b": "돈 많은 두 사람 싸움, 계속 전해드립니다", "image": str(D / "half_fade_raw.jpg")}
 files = render([cover, cta], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg")
-Path(files[1]).replace(D / "08.jpg")
+Path(files[1]).replace(D / "10.jpg")
 (D / "_r").rmdir()
 
 subprocess.run([sys.executable, str(R / "scripts/video_cap_card.py"), str(D / "spec.json")], check=True, cwd=R)
 
-ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 9)]
+ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 11)]
 th = [ImageOps.contain(im, (360, 450)) for im in ims]
-sheet = Image.new("RGB", (360 * 4 + 50, 450 * 2 + 30), (40, 40, 40))
+sheet = Image.new("RGB", (360 * 5 + 60, 450 * 2 + 30), (40, 40, 40))
 for k, t in enumerate(th):
-    sheet.paste(t, (10 + (k % 4) * 370, 10 + (k // 4) * 460))
+    sheet.paste(t, (10 + (k % 5) * 370, 10 + (k // 5) * 460))
 sheet.save(D / "all.jpg", quality=88)

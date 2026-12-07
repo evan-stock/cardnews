@@ -1,7 +1,31 @@
 [
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/02.jpg",
+  "cap": "media/20261207-gatesmusk/cap/mw_usaid_u.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 30,
+  "box_w": 1000,
+  "src": "Moneywise(12.5) 기사 화면",
+  "title": "USAID는 미국의 해외원조 기관\n작년에 프로그램 '80%'가 끊겼다",
+  "out": "media/20261207-gatesmusk/02.jpg"
+ },
+ {
+  "kind": "single",
+  "cap": "media/20261207-gatesmusk/cap/chipper_c.png",
+  "fit": "contain",
+  "box_w": 1000,
+  "src": "일론 머스크 본인 계정(2025.2.3)",
+  "title": "칼을 휘두른 건 정부효율부 머스크\n'주말 내내 파쇄기에 넣었다'",
+  "out": "media/20261207-gatesmusk/03.jpg"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261207-gatesmusk/04.jpg",
   "cap": "media/20261207-gatesmusk/cap/mw_zero_u.png",
   "fit": "contain",
   "box_bg": [
@@ -11,12 +35,12 @@
   ],
   "pad": 30,
   "src": "Moneywise(12.5) 기사 화면",
-  "title": "시작은 지난 7월 머스크의 이 말\nUSAID 끊어서 죽은 사람 '0명'",
+  "title": "그래서 사람이 죽었냐는 질문에\n머스크 답은 '0명, 0.0명'",
   "box_w": 1000
  },
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/03.jpg",
+  "out": "media/20261207-gatesmusk/05.jpg",
   "cap": "media/20261207-gatesmusk/cap/mw_lie_u.png",
   "fit": "contain",
   "box_bg": [
@@ -31,7 +55,7 @@
  },
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/04.jpg",
+  "out": "media/20261207-gatesmusk/06.jpg",
   "cap": "media/20261207-gatesmusk/cap/mw_hundreds_u.png",
   "fit": "contain",
   "box_bg": [
@@ -41,12 +65,12 @@
   ],
   "pad": 30,
   "src": "Moneywise(12.5) 기사 화면",
-  "title": "원조가 끊겨 '수십만 명'이 죽었다\n머스크가 파쇄기에 넣었다며",
+  "title": "약이 끊겨 '수십만 명'이 죽었다\n머스크가 파쇄기에 넣은 탓이라며",
   "box_w": 1000
  },
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/05.jpg",
+  "out": "media/20261207-gatesmusk/07.jpg",
   "cap": "media/20261207-gatesmusk/cap/goodguy_c.png",
   "fit": "contain",
   "src": "일론 머스크 본인 계정(12.5)",
@@ -55,7 +79,7 @@
  },
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/06.jpg",
+  "out": "media/20261207-gatesmusk/08.jpg",
   "cap": "media/20261207-gatesmusk/cap/scumbag_c.png",
   "fit": "contain",
   "src": "일론 머스크 본인 계정(12.6)",
@@ -64,7 +88,7 @@
  },
  {
   "kind": "single",
-  "out": "media/20261207-gatesmusk/07.jpg",
+  "out": "media/20261207-gatesmusk/09.jpg",
   "cap": "media/20261207-gatesmusk/cap/slush_c.png",
   "fit": "contain",
   "src": "일론 머스크 본인 계정(12.6)",
