@@ -37,7 +37,7 @@ def tts(text, voice):
         if r.status_code == 200:
             break
         print(f"  {voice} HTTP {r.status_code}: {r.text[:400]}")
-        if r.status_code in (401, 403, 429) and spare:
+        if r.status_code in (401, 402, 403, 429) and spare:
             print("  예비 키로 바꿈"); key, spare = spare, ""; continue
         time.sleep(5 * (attempt + 1))
     else:
