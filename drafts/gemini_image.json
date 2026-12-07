@@ -1,25 +1,12 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 표지: 한숨 쉬는 피클 캐릭터(사용자 요청)",
- "refs": [
-  "state/gemini_image/refs/pk_hero.jpg",
-  "state/gemini_image/refs/pk_chars_ref.jpg"
- ],
- "style": "Soft glossy 3D character render like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights, no mouth, no arms by default. Keep the exact same character design and green color. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark.",
+ "_for": "오늘의쓸모 20261207-speed199 표지: 방송 장면 화질 개선(사용자 지시, flash)",
+ "style": "Photo restoration and upscaling of a real Korean TV documentary frame. Keep the exact same scene, people, poses, clothing, police uniforms, car, road and background as the reference image. Do not add or remove people or objects. Sharpen and clean compression artifacts so it looks like a crisp high-resolution 4K camera still with natural colors. Keep the civilian man's face fully blurred (privacy mosaic). Remove all burned-in subtitles, TV logos and watermarks (top-left program logo, top-right channel watermark, bottom captions) and fill those areas naturally. No text, no letters, no logos.",
  "prompts": [
-  {
-   "name": "pk_sigh1",
-   "aspect": "4:5",
-   "prompt": "The green clover blob character sits on an office desk holding a black telephone receiver against its side with a tiny stubby hand, eyes half-closed and droopy in an annoyed bored sigh, a small white puff of breath (sigh cloud) floating from it. Background: a slightly blurred Korean call center with cubicles and monitors, cool evening light. Character large in the center-upper part of the frame, lower third of frame darker and simpler for text overlay."
-  },
-  {
-   "name": "pk_sigh2",
-   "aspect": "4:5",
-   "prompt": "Close-up of the green clover blob character wearing a small call-center headset with microphone, eyes half-lidded and rolled slightly upward in an exaggerated exasperated sigh, a little white sigh cloud puff beside it. Dark moody blue background with soft bokeh of office monitors. Character fills the upper two thirds of the frame, lower third darker for text."
-  },
-  {
-   "name": "pk_sigh3",
-   "aspect": "4:5",
-   "prompt": "The green clover blob character lying slumped over a smartphone that shows an incoming call screen, eyes half-closed and droopy, letting out a big sigh shown as a small white puff cloud. Clean light grey studio background with soft shadow. Character large in the center-upper part, lower third empty plain background for text."
-  }
+  {"name": "speed_cov03", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm03.jpg"],
+   "prompt": "Recompose this exact scene as a vertical 4:5 photo: keep the blurred-face man in white T-shirt on the left and the masked police officer in sunglasses and white hat on the right, both large, filling the upper two thirds; extend sky above and highway road below naturally."},
+  {"name": "speed_cov06", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm06.jpg"],
+   "prompt": "Recompose this exact scene as a vertical 4:5 photo: keep the blurred-face man on the left and the two police officers in white uniforms and hats, one pointing, all large in the upper two thirds; extend sky above and highway road below naturally."},
+  {"name": "speed_cov04", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm04.jpg"],
+   "prompt": "Recompose this exact scene as a vertical 4:5 photo: the police officer in white hat, mask and sunglasses gesturing with his hand, the blurred-face man in the left foreground, both large in the upper two thirds; extend sky above and road below naturally."}
  ]
 }
