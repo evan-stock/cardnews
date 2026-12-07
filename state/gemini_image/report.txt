@@ -1,3 +1,3 @@
-kkt_salary2: 성공 (gemini-3-pro-image)
-kkt_m2b: 성공 (gemini-3-pro-image)
-kkt_m3b: 성공 (gemini-3-pro-image)
+kkj_height: 성공 (gemini-3-pro-image)
+kkj_hair: 성공 (gemini-3-pro-image)
+kkj_skin: 성공 (gemini-3-pro-image)
