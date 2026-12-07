@@ -1,0 +1,14 @@
+[
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w02.jpg","cap":"media/20261207-teslaspacex-end/cap/sec_8k_ul.png","fit":"contain","box_bg":[255,255,255],
+  "src":"테슬라 미국 SEC 공시(12.7) 화면","title":"7일 테슬라가 낸 공시 한 장\n깨진 이유는 '몸값'이었다"},
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w03.jpg","cap":"media/20261207-teslaspacex-end/cap/reuters_size_ul.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":760,
+  "src":"로이터(12.7) 기사 화면","title":"성사됐으면 '역사상 최대' 합병\n두 회사 합쳐 3조4000억달러"},
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w04.jpg","cap":"media/20261207-teslaspacex-end/cap/reuters_denholm_ul.png","fit":"contain","box_bg":[255,255,255],
+  "src":"로이터(12.7) 기사 화면","title":"며칠 전 테슬라 이사회 의장도\n'아직 합의 못 했다'고 했다"},
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w05.jpg","cap":"media/20261207-teslaspacex-end/cap/reuters_musk_ul.png","fit":"contain","box_bg":[255,255,255],"cap_max_h":760,
+  "src":"로이터(12.7) 기사 화면","title":"머스크 손에 스페이스X는 80%\n테슬라는 '5분의 1'뿐이었다"},
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w06.jpg","cap":"media/20261207-teslaspacex-end/cap/reuters_2months_ul.png","fit":"contain","box_bg":[255,255,255],
+  "src":"로이터(12.7) 기사 화면","title":"합병 기대로 두 달간 10% 오른 주가\n발표 당일 '그만큼' 빠졌다"},
+ {"kind":"single","theme":"light","out":"media/20261207-teslaspacex-end/cand/w07.jpg","cap":"media/20261207-teslaspacex-end/cap/fn_seohak_ul.png","fit":"contain","box_bg":[255,255,255],
+  "src":"파이낸셜뉴스(12.2) 기사 화면","title":"그런데 이 주식, 한국인이\n'제일 많이' 가진 미국 주식이다"}
+]
