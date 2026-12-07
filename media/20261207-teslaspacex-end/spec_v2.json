@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-teslaspacex-end/cand/v2_02.jpg",
+  "cap": "media/20261207-teslaspacex-end/cap/sec_8k_ul.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "테슬라 미국 SEC 공시(12.7) 화면",
+  "title": "7일 테슬라가 낸 공시 한 장\n깨진 이유는 '몸값'이었다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-teslaspacex-end/cand/v2_03.jpg",
+  "cap": "media/20261207-teslaspacex-end/cap/starship_c.png",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "스페이스X 스타십 발사 · 사진 Steve Jurvetson(CC BY 2.0)",
+  "title": "성사됐으면 '역사상 최대' 합병\n두 회사 합쳐 3조4000억달러"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-teslaspacex-end/cand/v2_04.jpg",
+  "cap": "media/20261207-teslaspacex-end/cap/denholm.png",
+  "fit": "contain",
+  "cap_max_h": 760,
+  "src": "로빈 덴홈 테슬라 이사회 의장 · 사진 CeBIT Australia(CC BY 2.0)",
+  "title": "머스크 지분, 테슬라는 '5분의 1'뿐\n테슬라 이사회가 '거절'할 수 있었다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-teslaspacex-end/cand/v2_05.jpg",
+  "cap": "media/20261207-teslaspacex-end/cap/chart5d_c.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   18,
+   23
+  ],
+  "src": "구글 파이낸스 테슬라 5일 차트(12.7 오전, 미국 동부)",
+  "title": "합병 기대로 두 달간 10% 올랐는데\n발표 당일 '-12%' 절벽"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-teslaspacex-end/cand/v2_06.jpg",
+  "cap": "media/20261207-teslaspacex-end/cap/petition_c.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 760,
+  "src": "국회전자청원 화면",
+  "title": "합병되면 안 팔아도 세금 22%\n서학개미 '5만 명'이 청원까지 했다"
+ }
+]
