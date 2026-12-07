@@ -1,12 +1,12 @@
 {
- "_for": "오늘의쓸모 20261207-speed199 표지: 방송 장면 화질 개선(사용자 지시, flash)",
- "style": "Photo restoration and upscaling of a real Korean TV documentary frame. Keep the exact same scene, people, poses, clothing, police uniforms, car, road and background as the reference image. Do not add or remove people or objects. Sharpen and clean compression artifacts so it looks like a crisp high-resolution 4K camera still with natural colors. Keep the civilian man's face fully blurred (privacy mosaic). Remove all burned-in subtitles, TV logos and watermarks (top-left program logo, top-right channel watermark, bottom captions) and fill those areas naturally. No text, no letters, no logos.",
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 실제 영상 장면 합성본 화질 개선(사용자 방침: 좋은 장면 + 제미나이 flash 화질 개선)",
+ "refs": ["state/gemini_image/refs/jsh3_coverD_raw.jpg"],
+ "style": "",
  "prompts": [
-  {"name": "speed_cov03", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm03.jpg"],
-   "prompt": "Recompose this exact scene as a vertical 4:5 photo: keep the blurred-face man in white T-shirt on the left and the masked police officer in sunglasses and white hat on the right, both large, filling the upper two thirds; extend sky above and highway road below naturally."},
-  {"name": "speed_cov06", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm06.jpg"],
-   "prompt": "Recompose this exact scene as a vertical 4:5 photo: keep the blurred-face man on the left and the two police officers in white uniforms and hats, one pointing, all large in the upper two thirds; extend sky above and highway road below naturally."},
-  {"name": "speed_cov04", "aspect": "4:5", "refs": ["state/gemini_image/refs/speed_fm04.jpg"],
-   "prompt": "Recompose this exact scene as a vertical 4:5 photo: the police officer in white hat, mask and sunglasses gesturing with his hand, the blurred-face man in the left foreground, both large in the upper two thirds; extend sky above and road below naturally."}
+  {
+   "name": "jsh3_coverD_hq",
+   "aspect": "4:5",
+   "prompt": "Upscale and restore this exact photo to sharp, high-resolution, natural photographic quality. Keep EVERYTHING identical: the same two real people, their exact faces, identities, expressions, eye direction, hijab folds and color, hair, clothing, poses, positions, sizes, background, the soft blend between the left and right halves, and the solid black lower part of the frame. Only remove blur, compression artifacts and noise, and add realistic fine detail to skin, eyes, hair and fabric. Do not beautify, do not change age or ethnicity, do not add or remove anything. No text, no logos, no watermark."
+  }
  ]
 }
