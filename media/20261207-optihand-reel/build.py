@@ -77,3 +77,7 @@ if __name__=='__main__':
     subprocess.run(['ffmpeg','-v','error','-y','-ss','12.6','-i',f'{V}/v2.mp4','-frames:v','1','-vf','scale=1080:1920:flags=lanczos',fr],check=True)
     subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','사람 손 같은\n테슬라 로봇 손\n런던에 떴다','',fr,f'{D}/reel_cover.jpg'],check=True)
     print('done',END)
+# v3(사용자 "앞부분 소리가 없네"): 위 결과를 cand/reel_nobgm.mp4로 옮긴 뒤 배경음 섞기
+#  ffmpeg -i cand/reel_nobgm.mp4 -i assets/bgm/mystery_investigations.mp3 -filter_complex
+#  "[1:a]atrim=0:25.8,asetpts=PTS-STARTPTS,aresample=48000,volume='if(lt(t,5.6),0.9,0.3)':eval=frame,afade=t=out:st=24.6:d=1.2[m];
+#   [0:a]volume=1.4[o];[o][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.9[a]" -c:v copy ... reel.mp4
