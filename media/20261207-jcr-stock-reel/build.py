@@ -9,7 +9,7 @@ D='media/20261207-jcr-stock-reel'; R=f'{D}/cand'; SRC='media/20261207-jcr-stock-
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720
 WIDE='1440:960:240:118'; CLOSE='1080:720:420:118'   # 넓게/가깝게 번갈아(같은 장면 길게 두지 않기)
-TAG='정청래 전 민주당 대표 기자회견(12.6)'; L=['정청래가 꺼낸 주식피해지원금','"필요하면 공적자금도"']
+TAG='정청래 전 민주당 대표 기자회견(12.6)'; L=['주식 손실, 나라가 메워준다?','정청래의 주식피해지원금']
 # (원본 시작, 끝, 크롭)
 SEG=[(25.1,29.6,WIDE),    # 당장 급한 소상공인·청년들을 위한 특별 지원금을 제안합니다
      (54.0,65.7,CLOSE),   # 당에 생활비 대책반… 미래대응기금도 좋지만 당장 급한 현재대응기금으로
