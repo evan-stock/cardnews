@@ -1,0 +1,23 @@
+[
+ {"kind":"stack","out":"media/20261207-speed199/02.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s01.jpg","sub":"'198km/h'"},
+            {"img":"media/20261207-speed199/sc/s02.jpg","sub":"'199km/h' 나왔어?"}]},
+ {"kind":"stack","out":"media/20261207-speed199/03.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s03.jpg","sub":"100km/h 도로에서 저희 과속장비에\n'199km/h'가 측정됐어요"},
+            {"img":"media/20261207-speed199/sc/s04.jpg","sub":"지금 '배가 아파서'\n휴게소 그쪽으로 가려고요"}]},
+ {"kind":"stack","out":"media/20261207-speed199/04.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s05.jpg","sub":"지금은 괜찮으세요?\n바로 가셔야 해요?"},
+            {"img":"media/20261207-speed199/sc/s07.jpg","sub":"저희가 '화장실까지'\n따라갈게요"}]},
+ {"kind":"stack","out":"media/20261207-speed199/05.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s08.jpg","sub":"화장실 먼저 다녀오세요\n'신분증' 주시고요"},
+            {"img":"media/20261207-speed199/sc/s10.jpg","sub":"'용서'해줄 수 없나요"}]},
+ {"kind":"stack","out":"media/20261207-speed199/06.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s11.jpg","sub":"회사에서 '잘릴 수 있어서'\n한 번만 용서해주세요"},
+            {"img":"media/20261207-speed199/sc/s12.jpg","sub":"처벌되면 안 돼요"}]},
+ {"kind":"stack","out":"media/20261207-speed199/07.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s13.jpg","sub":"제한 속도에서\n'99km/h'를 초과하신 거예요"},
+            {"img":"media/20261207-speed199/sc/s14.jpg","sub":"처분은 '벌점 80점'\n30만 원 미만 벌금이 부과될 겁니다"}]},
+ {"kind":"stack","out":"media/20261207-speed199/08.jpg","src":"영상: EBS 극한직업(2022.7)",
+  "frames":[{"img":"media/20261207-speed199/sc/s15.jpg","sub":"아니, 아니\n그렇게 하실 필요가 없어요"},
+            {"img":"media/20261207-speed199/sc/s16.jpg","sub":"일어나세요\n저 직장에서 '잘린다고요'"}]}
+]
