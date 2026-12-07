@@ -2,27 +2,27 @@
  {
   "kind": "stack",
   "out": "media/20261207-hemsworth/02.jpg",
-  "src": "영상: KBS News(12.7)",
+  "src": "영상: KBS 뉴스9(12.7)",
   "frames": [
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 2,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 1.5,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    },
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 7,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 5.5,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    }
@@ -31,27 +31,27 @@
  {
   "kind": "stack",
   "out": "media/20261207-hemsworth/03.jpg",
-  "src": "영상: KBS News(12.7)",
+  "src": "영상: KBS 뉴스9(12.7)",
   "frames": [
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 8.6,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 9.5,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    },
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 10.2,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 18,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    }
@@ -60,27 +60,27 @@
  {
   "kind": "stack",
   "out": "media/20261207-hemsworth/04.jpg",
-  "src": "영상: KBS News(12.7)",
+  "src": "영상: KBS 뉴스9(12.7)",
   "frames": [
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 13.2,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 26,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    },
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 17,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 32,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    }
@@ -89,27 +89,27 @@
  {
   "kind": "stack",
   "out": "media/20261207-hemsworth/05.jpg",
-  "src": "영상: KBS News(12.7)",
+  "src": "영상: KBS 뉴스9(12.7)",
   "frames": [
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 19.6,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 39,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    },
    {
-    "video": "media/20261207-hemsworth/video/y1.mp4",
-    "t": 22,
+    "video": "media/20261207-hemsworth-fm/video/y1.mp4",
+    "t": 40.5,
     "crop": [
-     96,
+     64,
      0,
-     1824,
-     1080
+     1216,
+     720
     ],
     "shade": 0
    }

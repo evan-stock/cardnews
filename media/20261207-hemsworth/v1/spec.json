@@ -1,0 +1,118 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261207-hemsworth/02.jpg",
+  "src": "영상: KBS News(12.7)",
+  "frames": [
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 2,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   },
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 7,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-hemsworth/03.jpg",
+  "src": "영상: KBS News(12.7)",
+  "frames": [
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 8.6,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   },
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 10.2,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-hemsworth/04.jpg",
+  "src": "영상: KBS News(12.7)",
+  "frames": [
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 13.2,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   },
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 17,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-hemsworth/05.jpg",
+  "src": "영상: KBS News(12.7)",
+  "frames": [
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 19.6,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   },
+   {
+    "video": "media/20261207-hemsworth/video/y1.mp4",
+    "t": 22,
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "shade": 0
+   }
+  ]
+ }
+]
