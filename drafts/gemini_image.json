@@ -1,8 +1,8 @@
 {
  "_for": "오늘의쓸모 20261208-aicall 표지: 한숨 쉬는 피클 캐릭터(사용자 요청)",
  "refs": [
-  "media/20261208-aicall/cand/pk_hero.jpg",
-  "media/20261208-aicall/cand/pk_chars_ref.jpg"
+  "state/gemini_image/refs/pk_hero.jpg",
+  "state/gemini_image/refs/pk_chars_ref.jpg"
  ],
  "style": "Soft glossy 3D character render like the reference images: the bright green four-lobed clover-shaped plush blob character with two big black oval eyes with small white highlights, no mouth, no arms by default. Keep the exact same character design and green color. Cinematic lighting. No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
