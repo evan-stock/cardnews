@@ -1,0 +1,12 @@
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] Js-XKs2JHl4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=Js-XKs2JHl4
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] e63S9rQ0n2k: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=e63S9rQ0n2k
+total 120212
+drwxr-xr-x 2 runner runner      4096 Dec  7 10:32 .
+drwxr-xr-x 3 runner runner      4096 Dec  7 10:32 ..
+-rw-r--r-- 1 runner runner      1200 Dec  7 10:32 log.txt
+-rw-r--r-- 1 runner runner 123082861 Dec  7 10:32 v1.mp4
+재압축: media/20261207-feed-lassie/video/v1.mp4 253.418667초 → 1456k
