@@ -75,7 +75,31 @@ def B(it, n, total, out):  # 미색 바탕 신문형
     logo(im, 0, H-70, 34, center=True, dark=True)
     im.save(out, quality=93)
 
+
+def C(it, n, total, out):  # 사진 장 전체(거의 안 자름) + 아래 그라데이션 위 작은 정보 묶음
+    im = ImageOps.fit(Image.open(D/'ai'/it['img']).convert('RGB'), (W, H), centering=(0.5, it.get('cy', 0.3)))
+    g = Image.new('L', (1, H))
+    for y in range(H): g.putpixel((0, y), int(250 * min(1, max(0, (y - H*0.42)/(H*0.36))) ** 1.1))
+    im.paste(Image.new('RGB', (W, H), (10, 10, 12)), (0, 0), g.resize((W, H)))
+    g2 = Image.new('L', (1, 180))
+    for y in range(180): g2.putpixel((0, y), int(120*(1-y/180)))
+    im.paste(Image.new('RGB', (W, 180), (0,0,0)), (0,0), g2.resize((W,180)))
+    d = ImageDraw.Draw(im)
+    d.text((64, 56), '2027 달라지는 것', font=F('ExtraBold', 28), fill='white')
+    pg = f'{n:02d} / {total:02d}'; d.text((W-64-d.textlength(pg, font=F('Medium', 28)), 56), pg, font=F('Medium', 28), fill='white')
+    x, y = 70, 880
+    tg = f'{n:02d}'; ft = F('Black', 30); tw = d.textlength(tg, font=ft)
+    d.rounded_rectangle((x, y, x+tw+28, y+46), 8, fill=YE); d.text((x+14, y+5), tg, font=ft, fill=INK)
+    d.text((x+tw+46, y+6), it['when'], font=F('ExtraBold', 30), fill=YE)
+    y += 66; d.text((x, y), it['title'], font=F('Black', 52), fill='white')
+    y += 80; before_after(d, x, y, it, F('Black', 70), F('ExtraBold', 38), col_b=(170,172,178), col_a=YE, hilite=False)
+    y += 100
+    for ln in wrap(d, it['desc'], F('Medium', 29), W-140): d.text((x, y), ln, font=F('Medium', 29), fill=(232,233,236)); y += 42
+    d.text((x, 1222), it['src'], font=F('Medium', 22), fill=(150,152,158))
+    logo(im, 0, H-70, 34, center=True)
+    im.save(out, quality=93)
+
 items = json.load(open(D/'mag.json'))
 which, outd = sys.argv[1], D/sys.argv[2]; outd.mkdir(exist_ok=True)
-fn = A if which == 'A' else B
+fn = {'A': A, 'B': B, 'C': C}[which]
 for i, it in enumerate(items, 1): fn(it, i, len(items), outd/f'{i+1:02d}.jpg')
