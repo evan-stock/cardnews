@@ -2,7 +2,7 @@
  "id": "20261208-perijove",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-08T08:39:54.645676+09:00",
  "publish_at": "2026-12-08T08:39:54.645742+09:00",
  "topic": "코로나 새 변이 PJ.2.1(페리조브) 24개국 확산·국내 1건 확인, 질병청 '기존 백신·치료제 유효', 독감은 유행기준 3.7배",
@@ -61,5 +61,6 @@
   "media/20261208-perijove/05.jpg",
   "media/20261208-perijove/06.jpg"
  ],
- "tg_msg": 3511
+ "tg_msg": 3511,
+ "claimed_at": "2026-12-08T08:40:00.977017+09:00"
 }
