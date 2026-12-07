@@ -1,3 +1,3 @@
-kk_living50_mom: 성공 (gemini-3-pro-image)
-kk_living50_oneroom: 성공 (gemini-3-pro-image)
-kk_living50_home: 성공 (gemini-3-pro-image)
+pk_sigh1: 실패
+pk_sigh2: 실패
+pk_sigh3: 실패
