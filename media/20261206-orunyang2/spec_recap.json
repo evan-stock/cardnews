@@ -2,7 +2,7 @@
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d03.jpg",
+  "out": "media/20261206-orunyang2/cand/e02.jpg",
   "cap": "media/20261206-orunyang2/cand/s1_ul_start.png",
   "fit": "contain",
   "box_bg": [
@@ -13,44 +13,12 @@
   "cap_max_h": 820,
   "box_w": 1010,
   "src": "오르비 원글(2026.01.25)",
-  "title": "작성자는 작년 7월 중순 시작한 노베,\n그땐 '미분·적분'도 몰랐다고"
+  "title": "'4개월 25등급' 글 작성자는 작년 7월\n'미분·적분'도 모르는 노베였다고"
  },
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d04.jpg",
-  "cap": "media/20261206-orunyang2/cand/s1_ul_math.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap_max_h": 820,
-  "box_w": 1010,
-  "src": "오르비 원글(2026.01.25, 공부 기록)",
-  "title": "그런데 4개월 동안 끝낸 책이\n개념서 '6일', 문제집 '1일'"
- },
- {
-  "kind": "single",
-  "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d05.jpg",
-  "cap": "media/20261206-orunyang2/cand/u_snap.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap_max_h": 820,
-  "box_w": 1010,
-  "src": "오르비 원글(2026.01.25)",
-  "title": "공부하며 가장 먼저 고민한 건\n'시험지 넘기는 스냅의 최적 모션'"
- },
- {
-  "kind": "single",
-  "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d06.jpg",
+  "out": "media/20261206-orunyang2/cand/e03.jpg",
   "cap": "media/20261206-orunyang2/cand/s1_ul_julpost.png",
   "fit": "contain",
   "box_bg": [
@@ -66,7 +34,7 @@
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d07.jpg",
+  "out": "media/20261206-orunyang2/cand/e04.jpg",
   "cap": "media/20261206-orunyang2/cand/s2_ul02.png",
   "fit": "contain",
   "box_bg": [
@@ -82,7 +50,7 @@
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d08.jpg",
+  "out": "media/20261206-orunyang2/cand/e05.jpg",
   "cap": "media/20261206-orunyang2/cand/u03.png",
   "fit": "contain",
   "box_bg": [
@@ -98,7 +66,7 @@
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d09.jpg",
+  "out": "media/20261206-orunyang2/cand/e06.jpg",
   "cap": "media/20261206-orunyang2/cand/s2_ul05.png",
   "fit": "contain",
   "box_bg": [
@@ -114,7 +82,7 @@
  {
   "kind": "single",
   "theme": "dark",
-  "out": "media/20261206-orunyang2/cand/d10.jpg",
+  "out": "media/20261206-orunyang2/cand/e07.jpg",
   "cap": "media/20261206-orunyang2/cand/u06.png",
   "fit": "contain",
   "box_bg": [
@@ -126,5 +94,37 @@
   "box_w": 1010,
   "src": "오르비 작성자 해명글(2026.12.06)",
   "title": "해명 증거로 올린 인강 기록,\n진도율은 '2%·4%·11%'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "fit": "contain",
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "cap": "media/20261206-orunyang2/cand/u_gh1.png",
+  "src": "디시인사이드 글(2026.12.06, 커뮤니티 주장)",
+  "title": "그리고 작성자 것으로 지목된 깃허브엔\n'스마트폰을 AI 서버로' 바꾸는 앱",
+  "out": "media/20261206-orunyang2/cand/e08.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "fit": "contain",
+  "cap_max_h": 820,
+  "box_w": 1010,
+  "cap": "media/20261206-orunyang2/cand/u_gh2.png",
+  "src": "디시인사이드 글(2026.12.06, 커뮤니티 분석)",
+  "title": "사진 찍고 AI가 분석하는 기능은 있지만\n'수능 당일 사용 기록은 못 찾았다'",
+  "out": "media/20261206-orunyang2/cand/e09.jpg"
  }
 ]
