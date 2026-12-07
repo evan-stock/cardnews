@@ -1,22 +1,20 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 좌우 반반 표지 왼쪽: 세로 피클 진상(사용자 요청, flash)",
- "style": "Soft glossy 3D character render. Keep exactly the same green character, pose, expression and props as the reference image, but recompose as a tall vertical portrait frame with the whole character centered and fully inside the frame, plenty of headroom. No text, no letters, no numbers, no logos, no watermark.",
+ "_for": "오늘의쓸모 20261208-aicall 표지: 개빡친 피클 전화 진상 꽉 채움(사용자 요청, flash)",
+ "refs": [
+  "state/gemini_image/refs/pk_tallC.png",
+  "state/gemini_image/refs/pk_hero.jpg"
+ ],
+ "style": "Soft glossy plush 3D character render of the same green clover-shaped blob character as the reference (bright green, big black oval eyes with white highlights). Dramatic cinematic lighting, high detail, sharp focus. No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
   {
-   "name": "pk_tallB",
-   "aspect": "9:16",
-   "refs": [
-    "state/gemini_image/refs/pk_call2.png"
-   ],
-   "prompt": "Recompose the reference image (green blob in office chair, headset, waving hand dismissively, sighing puff) into a tall vertical portrait. Character centered, takes the middle 70% of the height, chair visible, dark office bokeh background."
+   "name": "pk_rage1",
+   "aspect": "4:5",
+   "prompt": "Extreme close-up: the green blob character is absolutely furious, yelling into a black telephone receiver it presses hard against its side, eyes narrowed into angry slanted shapes, big red anger vein marks, a huge blast of white steam puffing out like an exasperated sigh, tiny sweat drops flying. The character fills almost the entire frame, face in the upper-middle. Dark red and black dramatic background with harsh rim light. Lower quarter of the frame is the character's body in shadow."
   },
   {
-   "name": "pk_tallC",
-   "aspect": "9:16",
-   "refs": [
-    "state/gemini_image/refs/pk_call3.png"
-   ],
-   "prompt": "Recompose the reference image (angry green blob holding black telephone receiver, sighing white puff, anger vein mark) into a tall vertical portrait. Character centered with its whole body visible, sitting on a desk next to an old black desk phone, dark moody blue background."
+   "name": "pk_rage2",
+   "aspect": "4:5",
+   "prompt": "The green blob character as the worst rude customer on a phone call: slamming one stubby fist on a desk while shouting into a black smartphone, eyes furious and bulging with angry eyebrows-like lids, steam shooting from its head, red anger marks, motion lines from the fist slam. Low dramatic angle, character fills the whole frame, face in the upper half. Dark moody background with red tint."
   }
  ]
 }
