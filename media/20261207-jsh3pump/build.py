@@ -32,6 +32,6 @@ subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json"
 COVER = "한국 면접에서 아프간 여성이 받은 질문\n'히잡 벗을 수 있어요?'"
 CTA = "히잡 쓰고 호텔 프런트\n'여러분 생각은?'"
 CTA_B = "다음엔 외국인 취업 실제 조건을 이어서 올립니다"
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/cover2.jpg")},
-                {"t": CTA, "b": CTA_B, "image": str(D / "cand/cover2.jpg")}], str(D / "_r"))
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/cover3.jpg")},
+                {"t": CTA, "b": CTA_B, "image": str(D / "cand/cover3.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).replace(D / "07.jpg"); (D / "_r").rmdir()
