@@ -15,7 +15,7 @@ SEG=[(25.1,29.6,WIDE),    # 당장 급한 소상공인·청년들을 위한 특�
      (54.0,65.7,CLOSE),   # 당에 생활비 대책반… 미래대응기금도 좋지만 당장 급한 현재대응기금으로
      (67.1,76.9,WIDE),    # 특별히 제안합니다. 주식으로 도탄에 빠진 국민들의 눈물을… 필요하면 공적 자금도
      (77.4,83.4,CLOSE)]   # 치매 국가책임제 정신처럼 주식 피해자들을 국가가 어루만져야
-REACT=3.6  # 마지막 반응 장면(정지 화면) 길이, 장면 2개
+REACT=0  # v3: 끝 사실·반응 정지 장면 2개 뺌(사용자 지시)
 OUT=[]; t=0
 for a,b,_ in SEG: OUT.append(round(t,2)); t+=b-a
 VEND=round(t,2); END=round(VEND+REACT*2,2)
@@ -50,8 +50,6 @@ C=[
  (o(67.1),o(72.0),S,'"특별히 제안합니다','주식으로 도탄에 빠진 국민들"'),
  (o(72.0),o(76.9),S,'"눈물을 닦아줘야 합니다','필요하면 공적 자금도 투입"'),
  (o(77.4),VEND,S,'"치매국가책임제 정신처럼','주식 피해자, 국가가 어루만져야"'),
- (VEND,VEND+REACT,'사실 · 회견에서 밝힌 내용','지원 대상·재원 마련 방법은','구체적으로 밝히지 않았다'),
- (VEND+REACT,END,'반응 · 주간경향·뉴스클레임 칼럼','"주가조작 피해냐 하락장 손실이냐"','"주식 안 하는 국민과 형평 문제"'),
 ]
 if __name__=='__main__':
     import os; os.makedirs(R,exist_ok=True)
@@ -60,12 +58,6 @@ if __name__=='__main__':
     for k,(a,b,cr) in enumerate(SEG):
         pk=f'{R}/seg{k}.mov'; parts.append(pk)
         subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-i',SRC,'-t',f'{b-a:.2f}','-vf',f'crop={cr},scale=1080:{BH},setsar=1,fps=30','-af',f'afade=t=in:d=0.04,afade=t=out:st={b-a-0.06:.2f}:d=0.06,aresample=48000','-c:v','libx264','-preset','fast','-crf','16','-c:a','pcm_s16le','-ar','48000','-ac','2',pk],check=True)
-    # 반응 장면: 마지막 프레임을 어둡게 정지(무음)
-    fr=f'{R}/still.jpg'
-    subprocess.run(['ffmpeg','-v','error','-y','-ss','83.5','-i',SRC,'-frames:v','1','-vf',f'crop={WIDE},scale=1080:{BH}',fr],check=True)
-    ImageEnhance.Brightness(Image.open(fr).filter(ImageFilter.GaussianBlur(6))).enhance(0.45).save(f'{R}/still_dark.jpg',quality=95)
-    pk=f'{R}/seg_react.mov'; parts.append(pk)
-    subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-i',f'{R}/still_dark.jpg','-f','lavfi','-i','anullsrc=r=48000:cl=stereo','-t',f'{REACT*2:.2f}','-vf','fps=30,setsar=1','-c:v','libx264','-preset','fast','-crf','16','-pix_fmt','yuv420p','-c:a','pcm_s16le','-ar','48000','-ac','2',pk],check=True)
     open(f'{R}/list.txt','w').write(''.join(f"file '{p.split('/')[-1]}'\n" for p in parts))
     subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{R}/list.txt','-c:v','libx264','-preset','fast','-crf','16','-pix_fmt','yuv420p','-c:a','pcm_s16le',f'{R}/joined.mov'],check=True)
     inp=['-i',f'{R}/joined.mov','-i',f'{R}/top.png']
