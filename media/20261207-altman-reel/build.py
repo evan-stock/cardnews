@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261207-altman-reel'; R=f'{D}/cand'; SRC='media/20261207-altman-src/video/y1.mp4'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720; CROP='1620:1080:40:0'  # 오른쪽 위 A16Z 로고는 크롭 밖(x≥1680)
-TAG='오픈AI 샘 올트먼 인터뷰'; L=['챗GPT 아버지 "AI 세대는','2026년을 못 믿을 거예요"']
+TAG='오픈AI 샘 올트먼 인터뷰'; L=['오픈AI CEO가 꼽은','AI가 없앨 일상']
 SEG=[(14.60,19.75),# Q: what do you think your children will find hardest to believe that we accepted as normal in 2026?
      (20.28,23.62),# I mean it'll be from little things. like you actually got colds and the flu
      (29.70,32.95),# you would go to a party and then you would just feel horrible for five days
@@ -78,5 +78,5 @@ if __name__=='__main__':
     fr=f'{R}/cover_frame.jpg'
     subprocess.run(['ffmpeg','-v','error','-y','-ss','61.0','-i',SRC,'-frames:v','1','-vf',f'crop={CROP},scale=1080:{BH}',fr],check=True)
     bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','챗GPT 아버지\n"AI 세대는\n이걸 못 믿을 것"','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','오픈AI CEO가 꼽은\nAI가 없앨 일상','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
     print('done',END)
