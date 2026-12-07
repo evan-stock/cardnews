@@ -1,20 +1,16 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 표지: 개빡친 피클 전화 진상 꽉 채움(사용자 요청, flash)",
- "refs": [
-  "state/gemini_image/refs/pk_tallC.png",
-  "state/gemini_image/refs/pk_hero.jpg"
- ],
- "style": "Soft glossy plush 3D character render of the same green clover-shaped blob character as the reference (bright green, big black oval eyes with white highlights). Dramatic cinematic lighting, high detail, sharp focus. No text, no letters, no numbers, no logos, no watermark.",
+ "_for": "오늘의쓸모 20261208-aicall 표지: 우리만의 AI 비서 캐릭터(화난 스마트폰) 진상, 피클 닮지 않게(flash)",
+ "style": "Original soft glossy 3D cartoon character render, Pixar-like quality, dramatic cinematic lighting, sharp focus. The character must NOT look like any existing brand mascot: it is not green, not a blob, not a clover. No text, no letters, no numbers, no logos, no watermark, no brand names on screen.",
  "prompts": [
   {
-   "name": "pk_rage1",
+   "name": "ai_rage1",
    "aspect": "4:5",
-   "prompt": "Extreme close-up: the green blob character is absolutely furious, yelling into a black telephone receiver it presses hard against its side, eyes narrowed into angry slanted shapes, big red anger vein marks, a huge blast of white steam puffing out like an exasperated sigh, tiny sweat drops flying. The character fills almost the entire frame, face in the upper-middle. Dark red and black dramatic background with harsh rim light. Lower quarter of the frame is the character's body in shadow."
+   "prompt": "An original cartoon character: a sleek white-and-silver smartphone with a glowing blue digital face on its screen (simple glowing eyes and mouth made of light), tiny arms and legs. It is absolutely furious like the worst rude customer at a call center: holding an old black telephone receiver to its side and shouting into it, glowing eyes narrowed angrily, red anger marks, a big white sigh puff and steam blasting from its top. It fills almost the whole frame, face in the upper-middle. Dark red and black dramatic background with harsh rim light."
   },
   {
-   "name": "pk_rage2",
+   "name": "ai_rage2",
    "aspect": "4:5",
-   "prompt": "The green blob character as the worst rude customer on a phone call: slamming one stubby fist on a desk while shouting into a black smartphone, eyes furious and bulging with angry eyebrows-like lids, steam shooting from its head, red anger marks, motion lines from the fist slam. Low dramatic angle, character fills the whole frame, face in the upper half. Dark moody background with red tint."
+   "prompt": "An original cartoon character: a small round white AI assistant robot head with a black glass face showing glowing cyan digital eyes, wearing a call-center headset, leaning toward the viewer and slamming a tiny fist on a desk while yelling, eyes furious, steam shooting from its head, red anger marks, motion lines. Low dramatic angle, character fills the whole frame, face in the upper half. Dark moody background with red tint."
   }
  ]
 }
