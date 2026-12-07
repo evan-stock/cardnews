@@ -1,4 +1,2 @@
 file 'seg0.mov'
 file 'seg1.mov'
-file 'seg2.mov'
-file 'seg3.mov'
