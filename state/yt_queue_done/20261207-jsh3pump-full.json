@@ -1,0 +1,14 @@
+{
+ "id": "20261207-jsh3pump-full",
+ "finished_at": "2026-12-08T08:09:25+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=OIMHwHNYOog",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
