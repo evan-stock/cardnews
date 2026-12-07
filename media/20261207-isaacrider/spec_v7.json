@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-isaacrider/v7/02.jpg",
+  "cap": "media/20261207-isaacrider/cand/yt_channel.jpg",
+  "cap_crop": [
+   700,
+   396,
+   1390,
+   862
+  ],
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "src": "유튜브 이순채 채널",
+  "title": "조회수 '1,663만' 넘어간\n전설의 이삭토스트 알바 영상",
+  "title_size": 64,
+  "top": 230
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-isaacrider/v7/03.jpg",
+  "cap": "media/20261207-isaacrider/cand/isaac_notice_card.jpg",
+  "box_w": 1000,
+  "src": "이삭토스트 공식 인스타그램(12.04)",
+  "title": "이삭 본사에서 감사의 의미로\n'500만 원' 현금을 지급했었는데",
+  "title_size": 64,
+  "top": 300
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261207-isaacrider/v7/04.jpg",
+  "cap": "media/20261207-isaacrider/cand/f084c.jpg",
+  "fit": "cover",
+  "box_w": 940,
+  "box_h": 620,
+  "src": "유튜브 이순채 '진짜 몰랐음'",
+  "title": "근데 그걸 본 배달기사님이\n'빡친' 이유가 개웃김 ㅋㅋ",
+  "title_size": 64,
+  "top": 300
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-isaacrider/v7/05.jpg",
+  "frames": [
+   {
+    "img": "media/20261207-isaacrider/cand/s077.jpg",
+    "shade": 0
+   },
+   {
+    "img": "media/20261207-isaacrider/cand/s100.jpg",
+    "shade": 0
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261207-isaacrider/v7/06.jpg",
+  "frames": [
+   {
+    "img": "media/20261207-isaacrider/cand/s112.jpg",
+    "shade": 0
+   },
+   {
+    "img": "media/20261207-isaacrider/cand/s123.jpg",
+    "shade": 0
+   }
+  ]
+ }
+]

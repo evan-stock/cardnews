@@ -40,20 +40,33 @@ PANEL = (24, 25, 28, 235)
 CX = W // 2
 
 
-def background(path):
+def background(path, s=None):
+    """s(장 spec)에 bg_dim(검정 덮는 정도, 기본 0.84)·bg_blur(기본 4)·bg_color(true면 컬러 유지) 를 주면 사진이 더 보인다(2026.12.07)."""
+    s = s or {}
     if not path:
         return Image.new("RGB", (W, H), BG)
     im = ImageOps.fit(Image.open(path).convert("RGB"), (W, H), centering=(0.5, 0.3))
-    im = ImageOps.grayscale(im).convert("RGB").filter(ImageFilter.GaussianBlur(4))
-    return Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), 0.84)
+    if not s.get("bg_color"):
+        im = ImageOps.grayscale(im).convert("RGB")
+    blur = s.get("bg_blur", 4)
+    if blur:
+        im = im.filter(ImageFilter.GaussianBlur(blur))
+    return Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), s.get("bg_dim", 0.84))
 
 
-def tag(d, y, text):
+def tag(d, y, text, s=None):
     f = F("Black", 30)
     w = d.textlength(text, font=f)
     d.rounded_rectangle((CX - w / 2 - 20, y, CX + w / 2 + 20, y + 52), 6, fill=YE)
     d.text((CX - w / 2, y + 7), text, font=f, fill=(12, 12, 14))
-    return y + 52
+    y += 52
+    if s and s.get("topic"):  # 꼬리표 아래 큰 흰 주제 줄(선택, 2026.12.07: 항목별 정리 장에서 '무슨 얘기인지' 먼저 보이게)
+        ft = F("Black", s.get("topic_size", 66))
+        for ln in fix_quotes(wrap(d, s["topic"], ft, 940)):
+            draw_rich_center(d, CX, y + 26, ln, ft)
+            y += round(ft.size * 1.25)
+        y += 26
+    return y
 
 
 def rich_left(d, x, y, text, font, base=WHITE):
@@ -98,7 +111,7 @@ def footer(im, s, y):
 
 def k_number(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 60
+    y = tag(d, s["_y0"], s["sub"], s) + 60
     sz = 190
     while True:
         fb, fu = F("Black", sz), F("Black", round(sz * 0.58))
@@ -122,7 +135,7 @@ def k_number(im, s):
 
 def k_versus(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 40
+    y = tag(d, s["_y0"], s["sub"], s) + 40
     if s.get("face"):
         fc = face_img(s["face"], 150, s.get("face_crop"))
         im.paste(fc, (CX - fc.width // 2, y))
@@ -152,7 +165,7 @@ def k_versus(im, s):
 
 def k_bars(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 70
+    y = tag(d, s["_y0"], s["sub"], s) + 70
     x0, x1 = 110, 970
     for i, b in enumerate(s["bars"]):
         col = YE if i == 0 else (150, 156, 164)
@@ -208,7 +221,7 @@ def bubble(im, x, y, w, text, tail_left=True):
 
 def k_quote(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 60
+    y = tag(d, s["_y0"], s["sub"], s) + 60
     b = [x if isinstance(x, dict) else {"t": x} for x in s["bubbles"]]
     if s.get("face"):
         fc = face_img(s["face"], 200, s.get("face_crop"))
@@ -241,7 +254,7 @@ def k_quote_faces(im, s):
     """말한 사람 사진 + 네모 상자(2026.12.02 사용자 확정, 버핏 별세 5장). rows 각 줄: face, crop, name, role, t, side(left|right).
     지그재그: 첫 줄 사진 왼쪽·상자 오른쪽, 둘째 줄 상자 왼쪽·사진 오른쪽. 말풍선 꼭지 없음."""
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 56 if s.get("sub") else s["_y0"]
+    y = tag(d, s["_y0"], s["sub"], s) + 56 if s.get("sub") else s["_y0"]
     FS = 190
     for r in s["rows"]:
         fc = face_img(r["face"], FS, r.get("crop"))
@@ -272,7 +285,7 @@ def k_quote_faces(im, s):
 
 def k_reports(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 50
+    y = tag(d, s["_y0"], s["sub"], s) + 50
     for r in s["rows"]:
         h = 132
         im = panel(im, (90, y, 990, y + h), r=10)
@@ -288,7 +301,7 @@ def k_reports(im, s):
 
 def k_capture(im, s):
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 40
+    y = tag(d, s["_y0"], s["sub"], s) + 40
     cap = Image.open(s["cap"]).convert("RGB")
     if s.get("cap_crop"):
         cap = cap.crop(tuple(s["cap_crop"]))
@@ -315,7 +328,7 @@ def k_reactions(im, s):
     """누리꾼 반응: 흰 상자(노란 테두리) 속 굵은 검정 댓글을 세로로 쌓는다(2026.11.29 사용자 참고 이미지).
     items: ["댓글\n두 번째 줄", ...] (실제 댓글만, 4~5개)"""
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 40 if s.get("sub") else s["_y0"]
+    y = tag(d, s["_y0"], s["sub"], s) + 40 if s.get("sub") else s["_y0"]
     f = F("Black", 40)
     x0, x1 = 70, W - 70
     for it in s["items"]:
@@ -334,7 +347,7 @@ def k_reactions(im, s):
 def k_boxes(im, s):
     """흰 박스 반응 모음(2026.11.29 사용자 요청: 반응을 캡처 대신 박스에 글로). 테두리는 브랜드 노랑."""
     d = ImageDraw.Draw(im)
-    y = tag(d, s["_y0"], s["sub"]) + 44 if s.get("sub") else s["_y0"]
+    y = tag(d, s["_y0"], s["sub"], s) + 44 if s.get("sub") else s["_y0"]
     f = F("Black", s.get("size", 42))
     lh = round(f.size * 1.36)
     bw, pad = 900, 34
@@ -530,9 +543,9 @@ def main():
     for s in json.load(open(sys.argv[1], encoding="utf-8")):
         s["_y0"] = 200  # 1차로 그려 높이를 잰 뒤 세로 가운데로 다시 그림(V2 유형은 위 왼쪽 제목 고정이라 그대로)
         if s["kind"] not in V2:
-            _, end = KINDS[s["kind"]](background(s.get("bg")), s)
+            _, end = KINDS[s["kind"]](background(s.get("bg"), s), s)
             s["_y0"] = max(90, round((1250 - (end - 200)) / 2))
-        im, _ = KINDS[s["kind"]](background(s.get("bg")), s)
+        im, _ = KINDS[s["kind"]](background(s.get("bg"), s), s)
         logo(im, 0, H - 78, 40, center=True)
         Path(s["out"]).parent.mkdir(parents=True, exist_ok=True)
         im.save(s["out"], quality=93)
