@@ -2,9 +2,9 @@
  "id": "20261207-jsh3pump",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "failed",
- "created_at": "2026-12-08T09:40:49.397188+09:00",
- "publish_at": "2026-12-08T09:40:49.397265+09:00",
+ "status": "approved",
+ "created_at": "2026-12-08T09:50:05.936550+09:00",
+ "publish_at": "2026-12-08T09:50:05.936611+09:00",
  "topic": "아프간 출신 무슬림 여성 조흐라(울산과학대), 2024년 부산 취업박람회 호텔 프런트 상담에서 '히잡 벗을 수 있냐' 질문에 '안 된다'(울산MBC 안테바신2 장면, 최근 재확산)",
  "category": "사회",
  "core": "",
@@ -50,7 +50,7 @@
   "울산MBC 「안테바신2」"
  ],
  "manual": true,
- "decided_at": "2026-12-08T09:40:49.397267+09:00",
+ "decided_at": "2026-12-08T09:50:05.936613+09:00",
  "files": [
   "media/20261207-jsh3pump/01.jpg",
   "media/20261207-jsh3pump/02.jpg",
@@ -60,7 +60,5 @@
   "media/20261207-jsh3pump/06.jpg",
   "media/20261207-jsh3pump/07.jpg"
  ],
- "tg_msg": 3530,
- "claimed_at": "2026-12-08T09:40:56.359901+09:00",
- "error": "인스타 API 오류 500: {'error': {'message': 'An unexpected error has occurred. Please retry your request later.', 'type': 'OAuthException', 'is_transient': True, 'code': 2, 'fbtrace_id': 'Aa2A1TLVSaxWkEg879ies2b'}}"
+ "tg_msg": 3548
 }
