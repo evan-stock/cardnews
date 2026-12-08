@@ -27,7 +27,7 @@ shadow = Image.new("L", (W, H), 0); shadow.paste(a.point(lambda v: int(v * 0.75)
 base.paste(Image.new("RGB", (W, H)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(22)))
 base.paste(person, (0, 0), person)
 base.save(D / "src/cover_v2_bg.jpg", quality=95)
-slides = [{"t": "갑작스런 닛몰캐쉬 복귀 사과문\n모두가 몰랐던\n'반전'의 정체", "b": "", "lay": "one", "image": str(D / "src/cover_v2_bg.jpg")}]
+slides = [{"t": "갑작스런 닛몰캐쉬 복귀 사과문\n모두가 몰랐던 '반전'", "b": "", "lay": "one", "image": str(D / "src/cover_v2_bg.jpg")}]
 f = render(slides, str(D / "_r"))[0]
 Path(f).replace(D / "v2_01.jpg"); (D / "_r").rmdir()
 print("ok")
