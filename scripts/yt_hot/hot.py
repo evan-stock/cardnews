@@ -23,6 +23,29 @@ def get(path, **p):
     return j
 
 
+# 2026.12.08: "ids":[영상ID...] 를 주면 그 영상들의 정보·인기 댓글만 state/yt_hot/ids.json 에 저장하고 끝낸다(소재 검토용, 클라우드에서 유튜브가 막힐 때)
+if cfg.get("ids"):
+    out = []
+    j = get("videos", part="snippet,statistics,contentDetails", id=",".join(cfg["ids"]))
+    for it in j.get("items", []):
+        sn, stt = it["snippet"], it.get("statistics", {})
+        pub = dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))
+        h = max((now - pub).total_seconds() / 3600, 0.1)
+        v = {"id": it["id"], "title": sn["title"], "channel": sn["channelTitle"], "published": sn["publishedAt"],
+             "hours": round(h, 1), "views": int(stt.get("viewCount", 0)), "views_per_hour": int(int(stt.get("viewCount", 0)) / h),
+             "likes": stt.get("likeCount"), "comments": stt.get("commentCount"), "duration": it["contentDetails"]["duration"],
+             "description": sn.get("description", ""), "tags": sn.get("tags", []), "comments_top": []}
+        try:
+            c = get("commentThreads", part="snippet", videoId=it["id"], order="relevance", maxResults=40, textFormat="plainText")
+            v["comments_top"] = [{"like": x["snippet"]["topLevelComment"]["snippet"]["likeCount"], "text": x["snippet"]["topLevelComment"]["snippet"]["textDisplay"]} for x in c.get("items", [])]
+        except Exception as e:
+            v["comments_err"] = str(e)
+        out.append(v)
+    json.dump(out, open("state/yt_hot/ids.json", "w"), ensure_ascii=False, indent=1)
+    print(json.dumps([{k: o[k] for k in ("id", "title", "channel", "published", "views", "views_per_hour")} for o in out], ensure_ascii=False))
+    sys.exit(0)
+
+
 ids, src = [], {}
 tok = None
 for _ in range(4):
