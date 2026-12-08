@@ -1,2 +1,1 @@
-ai_rage1: 성공 (gemini-2.5-flash-image)
-ai_rage2: 성공 (gemini-2.5-flash-image)
+jsh3_split_2k: 성공 (gemini-3.1-flash-image)
