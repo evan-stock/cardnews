@@ -1,0 +1,8 @@
+total 276
+drwxr-xr-x 2 runner runner   4096 Dec  8 13:07 .
+drwxr-xr-x 5 runner runner   4096 Dec  8 13:07 ..
+-rw-r--r-- 1 runner runner  53032 Dec  8 13:07 img1.webp
+-rw-r--r-- 1 runner runner 102928 Dec  8 13:07 img2.webp
+-rw-r--r-- 1 runner runner  50758 Dec  8 13:07 img3.webp
+-rw-r--r-- 1 runner runner      0 Dec  8 13:07 log.txt
+-rw-r--r-- 1 runner runner  60520 Dec  8 13:07 page4.html
