@@ -1,143 +1,238 @@
 [
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/02.jpg",
-  "cap": "media/20261208-baro/cand/pair_02.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "소개는 '뭐든 잘 먹는' 아이돌\n셰프가 피클부터 물어봤는데",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/01a.jpg",
+    "crop": [
+     8,
+     145,
+     2092,
+     751
+    ],
+    "fx": 0.5,
+    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/01b.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     766
+    ],
+    "fx": 0.5,
+    "sub": "셰프: Do you like pickles?"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/03.jpg",
-  "cap": "media/20261208-baro/cand/pair_03.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "대답은 'Umm... No~'\n빵도 즐겨 안 먹는다",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/01c.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     766
+    ],
+    "fx": 0.5,
+    "sub": "'Umm... No~'"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/02b.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     773
+    ],
+    "fx": 0.5,
+    "sub": "빵을 즐겨 먹지 않는 바로"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/04.jpg",
-  "cap": "media/20261208-baro/cand/pair_04.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "요거트도 '별로'\n빵 반죽엔 '이런 거 다 들어갔어요'",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/04a.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     765
+    ],
+    "fx": 0.5,
+    "sub": "요거트도 '별로'\n안 좋아하거든요~"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/05b.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     773
+    ],
+    "fx": 0.75,
+    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/05.jpg",
-  "cap": "media/20261208-baro/cand/pair_05.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "홍석천이 요즘 입맛을 설명하자\n'바뀐 입맛 말고' 원래 걸로",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/08a.jpg",
+    "crop": [
+     8,
+     148,
+     2087,
+     763
+    ],
+    "fx": 0.5,
+    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/08b.jpg",
+    "crop": [
+     8,
+     147,
+     2087,
+     761
+    ],
+    "fx": 0.5,
+    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/06.jpg",
-  "cap": "media/20261208-baro/cand/pair_06.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "닭은 '닭다리만'\n날개는 먹을 게 없다고",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/10a.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     776
+    ],
+    "fx": 0.5,
+    "sub": "'닭다리만' 먹습니다!"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/10b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/07.jpg",
-  "cap": "media/20261208-baro/cand/pair_07.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "어머니가 채워 둔 낫토까지\n'그닥…'",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/15a.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     763
+    ],
+    "fx": 0.55,
+    "sub": "바로 어머니가 냉장고에 채워 놓은 낫토"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/15b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "'그닥…'"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/08.jpg",
-  "cap": "media/20261208-baro/cand/pair_08.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "보다 못한 탁재훈\n'어린 친구가 까다롭네요'",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/18b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     769
+    ],
+    "fx": 0.5,
+    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/19b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     769
+    ],
+    "fx": 0.5,
+    "sub": "'하아…'"
+   }
+  ]
  },
  {
-  "kind": "single",
-  "theme": "light",
+  "kind": "stack",
   "out": "media/20261208-baro/09.jpg",
-  "cap": "media/20261208-baro/cand/pair_09.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "title": "그리고 마지막 시식 평가\n'먹어본 맛인 것 같아요'",
-  "box_w": 820,
-  "cap_max_h": 920,
-  "title_size": 60
+  "frames": [
+   {
+    "img": "media/20261208-baro/cand/fr/19a.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     772
+    ],
+    "fx": 0.5,
+    "sub": "오세득: 낫토하고 닭, 채소를\n같이 섞어 드시면 좋고요…"
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/19c.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'"
+   }
+  ]
  },
  {
   "kind": "single",
-  "theme": "light",
   "out": "media/20261208-baro/10.jpg",
   "cap": "media/20261208-baro/cand/apology.png",
   "cap_crop": [
@@ -154,7 +249,6 @@
   ],
   "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",
   "title": "이런 장면이 쌓이고 쌓여\n결국 팬들에게 '사과문'",
-  "box_w": 1000,
-  "cap_max_h": 820
+  "cap_max_h": 700
  }
 ]
