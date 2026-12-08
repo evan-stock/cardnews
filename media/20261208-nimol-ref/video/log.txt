@@ -1,0 +1,12 @@
+ERROR: [Instagram] Dgr9XjQz9nS: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] Dgr9XkczWlz: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] Dgr9Xlfzevh: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] Dgr9XnwzQnr: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] Dgr9XoPzaYM: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] Dgr9XofTnkd: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+실패: https://www.instagram.com/share/_qxhg3r4B
+total 616
+drwxr-xr-x 2 runner runner   4096 Dec  8 12:45 .
+drwxr-xr-x 3 runner runner   4096 Dec  8 12:45 ..
+-rw-r--r-- 1 runner runner   1430 Dec  8 12:45 log.txt
+-rw-r--r-- 1 runner runner 618280 Dec  8 12:45 page1.html
