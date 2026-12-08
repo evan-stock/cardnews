@@ -1,16 +1,14 @@
 {
- "_for": "오늘의쓸모 20261208-aicall 표지: 우리만의 AI 비서 캐릭터(화난 스마트폰) 진상, 피클 닮지 않게(flash)",
- "style": "Original soft glossy 3D cartoon character render, Pixar-like quality, dramatic cinematic lighting, sharp focus. The character must NOT look like any existing brand mascot: it is not green, not a blob, not a clover. No text, no letters, no numbers, no logos, no watermark, no brand names on screen.",
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 박람회+여성 좌우 페이드 합성본 2K 화질 개선(flash 3.1)",
+ "model": "gemini-3.1-flash-image",
+ "refs": ["state/gemini_image/refs/jsh3_split_raw.jpg"],
+ "style": "",
  "prompts": [
   {
-   "name": "ai_rage1",
+   "name": "jsh3_split_2k",
    "aspect": "4:5",
-   "prompt": "An original cartoon character: a sleek white-and-silver smartphone with a glowing blue digital face on its screen (simple glowing eyes and mouth made of light), tiny arms and legs. It is absolutely furious like the worst rude customer at a call center: holding an old black telephone receiver to its side and shouting into it, glowing eyes narrowed angrily, red anger marks, a big white sigh puff and steam blasting from its top. It fills almost the whole frame, face in the upper-middle. Dark red and black dramatic background with harsh rim light."
-  },
-  {
-   "name": "ai_rage2",
-   "aspect": "4:5",
-   "prompt": "An original cartoon character: a small round white AI assistant robot head with a black glass face showing glowing cyan digital eyes, wearing a call-center headset, leaning toward the viewer and slamming a tiny fist on a desk while yelling, eyes furious, steam shooting from its head, red anger marks, motion lines. Low dramatic angle, character fills the whole frame, face in the upper half. Dark moody background with red tint."
+   "size": "2K",
+   "prompt": "Re-render this exact image as a crisp, high-resolution 2K photograph. Keep EVERYTHING identical: the composition, the left half job-fair crowd scene (people walking, booths, signs) and the right half woman in a beige hijab with her hand at her mouth, the soft gradual blend between the two halves, colors and lighting. The woman's face, identity, expression and eye direction must stay exactly the same. Only sharpen and remove blur, noise and artifacts, adding realistic fine detail. Do not add or remove people or objects. No new text, no logos, no watermark, no borders."
   }
  ]
 }
