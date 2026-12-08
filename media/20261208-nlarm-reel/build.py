@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261208-nlarm-reel'; R=f'{D}/cand'; V='media/20261208-nlarm/video/v1.mp4'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0,BH=660,720
-TAG='12월 8일 뉴럴링크 공개 영상'; L=['뇌에 칩 심은 전신마비 환자','생각만으로 로봇팔','써보니 하는 말']
+TAG='12월 8일 뉴럴링크 공개 영상'; L=['뇌에 칩 심은 전신마비 환자','텔레파시로','로봇팔 조종하는 느낌']
 # 원본 장면 (시작, 끝, 크롭 x)
 SEG=[(0.0,5.05,100),(5.05,7.47,100),(7.47,10.22,300),(10.22,12.93,300),(12.93,15.5,300),
      (24.9,29.36,100),(29.36,34.08,150),(34.08,37.45,200),(37.45,38.66,570),(38.66,40.33,400),
@@ -72,5 +72,5 @@ if __name__=='__main__':
     fr=f'{R}/cover_frame.jpg'
     subprocess.run(['ffmpeg','-v','error','-y','-ss','31.7','-i',V,'-frames:v','1','-vf','crop=1350:900:150:0,scale=1080:720:flags=lanczos',fr],check=True)
     bg=Image.new('RGB',(1080,1920),(0,0,0)); bg.paste(Image.open(fr),(0,330)); bg.save(f'{R}/cover_bg.jpg',quality=95)
-    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','생각만 했는데\n로봇팔이\n컵을 건넸다','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
+    subprocess.run(['python3','scripts/reel_overlay.py',f'{R}/overlay.png','텔레파시로\n로봇팔을\n조종한다','',f'{R}/cover_bg.jpg',f'{D}/reel_cover.jpg'],check=True)
     print('done',END)
