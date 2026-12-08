@@ -2,7 +2,7 @@
  "id": "20261207-jsh3pump",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-08T09:45:34.211121+09:00",
  "publish_at": "2026-12-08T09:45:34.211188+09:00",
  "topic": "아프간 출신 무슬림 여성 조흐라(울산과학대), 2024년 부산 취업박람회 호텔 프런트 상담에서 '히잡 벗을 수 있냐' 질문에 '안 된다'(울산MBC 안테바신2 장면, 최근 재확산)",
@@ -61,5 +61,8 @@
   "media/20261207-jsh3pump/07.jpg"
  ],
  "tg_msg": 3539,
- "claimed_at": "2026-12-08T09:45:38.774851+09:00"
+ "claimed_at": "2026-12-08T09:45:38.774851+09:00",
+ "ig_media_id": "17877737394639949",
+ "permalink": "https://www.instagram.com/p/Dgqv5zIFKwG/",
+ "published_at": "2026-12-08T09:46:46.554466+09:00"
 }
