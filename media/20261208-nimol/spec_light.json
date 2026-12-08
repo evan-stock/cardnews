@@ -1,0 +1,91 @@
+[
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/02.jpg",
+"cap": "media/20261208-nimol/src/cap_nob.png",
+"fit": "contain",
+"box_bg": [
+255,
+255,
+255
+],
+"src": "NOB엔터테인먼트 입장문(9.29)",
+"title": "9월 '데이트 폭력' 논란으로\n모든 활동을 접었던 닛몰캐쉬",
+"box_w": 840,
+"cap_max_h": 780
+},
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/03.jpg",
+"cap": "media/20261208-nimol/src/cap_a.png",
+"fit": "contain",
+"box_bg": [
+255,
+255,
+255
+],
+"src": "틱톡 '닛몰캐쉬' 계정 게시물(현재 삭제)",
+"title": "그런데 두 달여 만에 틱톡에\n본명 '차청일'로 사과문이 떴다"
+},
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/04.jpg",
+"cap": "media/20261208-nimol/src/cap_b.png",
+"fit": "contain",
+"box_bg": [
+255,
+255,
+255
+],
+"src": "틱톡 '닛몰캐쉬' 계정 게시물(현재 삭제)",
+"title": "끝엔 '부계정으로 활동 재개'\n공유 218번, 디시 실베까지 갔다"
+},
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/05.jpg",
+"cap": "media/20261208-nimol/src/cap_c.png",
+"fit": "contain",
+"box_bg": [
+255,
+255,
+255
+],
+"src": "틱톡 '닛몰캐쉬' 계정 프로필(12.08 오후)",
+"title": "계정도 그럴듯했다\n사진도 이름도 '닛몰캐쉬'",
+"box_w": 760,
+"cap_max_h": 820
+},
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/06.jpg",
+"cap": "media/20261208-nimol/src/cap_p.png",
+"fit": "contain",
+"box_bg": [
+0,
+0,
+0
+],
+"src": "틱톡 '닛몰캐쉬' 계정 프로필(12.08 밤)",
+"title": "그런데 하루 만에 프로필이 바뀌었다\n사진엔 '사칭', 소개엔 '짭이에요'",
+"title_size": 58
+},
+{
+"kind": "single",
+"theme": "light",
+"out": "media/20261208-nimol/v1/07.jpg",
+"cap": "media/20261208-nimol/src/cap_s.png",
+"fit": "contain",
+"box_bg": [
+0,
+0,
+0
+],
+"src": "틱톡 '닛몰캐쉬' 계정 게시물(12.08 밤)",
+"title": "이번엔 '사칭 사과문'까지\n\"관심을 받고 싶었다\""
+}
+]
