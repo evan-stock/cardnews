@@ -28,9 +28,9 @@ CARDS = [("02", "01a", "01b"), ("03", "01c", "02b"), ("04", "04a", "05b"), ("05"
 from PIL import ImageFilter
 BL = C / "blur"; BL.mkdir(exist_ok=True)
 def fr(x):
-    """4번 첫 버전(사용자 '처음 만든대로'): 위 13%(냉부 로고 띠)·아래 33%(방송 자막·하단 띠)를 잘라 칸에 꽉 채우고 우리 말자막."""
+    """4번 첫 버전(사용자 '처음 만든대로'): 아래 30%(방송 자막·하단 띠)를 잘라 칸에 꽉 채우고 우리 말자막."""
     im = Image.open(FR / f"{x}.jpg"); w, h = im.size
-    return {"img": str(FR / f"{x}.jpg"), "crop": [8, int(h * 0.13), w - 8, int(h * 0.67)], "fx": FX.get(x, 0.5), "sub": SC[x]}
+    return {"img": str(FR / f"{x}.jpg"), "crop": [8, 8, w - 8, int(h * 0.70)], "fx": FX.get(x, 0.5), "sub": SC[x]}
 spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
 spec.append({"kind": "single", "out": str(D / "09.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
              "fit": "contain", "box_bg": [255, 255, 255], "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",
