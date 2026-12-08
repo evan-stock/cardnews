@@ -29,9 +29,9 @@ spec.append({"kind": "single", "out": str(D / "06.jpg"), "video": V, "t": 75, "c
              "title": "울산과학대 다니는 '아프간 출신' 조흐라 씨\n한국 취업 위해 박람회에 나섰다"})
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-COVER = "한국에서 취업하고 싶은 이슬람 여성이\n'절대 포기 못하는 것'"
+COVER = "한국에서 취업하고 싶은\n이슬람 여성이 '절대 포기 못하는 것'"
 CTA = "히잡 쓰고 호텔 프런트\n'여러분 생각은?'"
 CTA_B = "다음엔 외국인 취업 실제 조건을 이어서 올립니다"
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/coverH.jpg")},
-                {"t": CTA, "b": CTA_B, "image": str(D / "cand/coverH.jpg")}], str(D / "_r"))
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(D / "cand/coverI.jpg")},
+                {"t": CTA, "b": CTA_B, "image": str(D / "cand/coverI.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).replace(D / "07.jpg"); (D / "_r").rmdir()
