@@ -1,4 +1,3 @@
-get 20261208-winterheat https://www.cp24.com/resizer/v2/HD2G45E2TJETXDXJGKGBAOYAMQ.jpg?auth=19655356cbacfb6f086d2d592aa6a3a31154010ef7593b1e5491e6aab3851746&width=1600&height=900 ca_ux2025.jpg
-get 20261208-winterheat https://www.cp24.com/local/toronto/2026/12/03/toronto-sets-records-with-warmest-november-and-still-no-snow/ ca_cp24_2026.html
-get 20261208-winterheat https://globalnews.ca/news/12179311/snow-el-nino-canada-weather/ ca_global.html
-get 20261208-winterheat https://www.cp24.com/news/canada/2026/12/03/ottawa-residents-have-to-pray-for-a-white-christmas-as-snowless-season-continues-environment-canada/ ca_ottawa.html
+get 20261208-winterheat https://www.cp24.com/resizer/v2/JKFRIFDEPJBHDNXKHL2OGZM7WA.jpg?smart=true&auth=f2b537fae9cbb406678f452e9bde007ddc93c6ea43cc9a8a49b7720414d1773e&width=1920&height=1080 ca_ottawa2026.jpg
+get 20261208-winterheat https://bellmediainc-bnn-bloomberg-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Farc-goldfish-bellmediainc-thumbnails.s3.amazonaws.com%2F12-03-2026%2Ft_6c9a2da6b7e84c7ab667c85176c820aa_name_heels.jpeg?auth=d0233e8158cee579cbde9564a66a0f844a21c722806c7dae3102ef981774f182&width=1488&height=836&smart=true&quality=80 ca_heels.jpg
+get 20261208-winterheat https://bellmediainc-bnn-bloomberg-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Farc-goldfish-bellmediainc-thumbnails.s3.amazonaws.com%2F12-04-2026%2Ft_d5400c77d4e54a91872ac6c8c1e2b689_name_weather.jpeg?auth=ab8b8bf359cab1864d4dc47478ec77db5a06052d632b57b4d42933cefd296666&width=1502&height=844&smart=true&quality=80 ca_warm.jpg
