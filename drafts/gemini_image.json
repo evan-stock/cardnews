@@ -1,13 +1,16 @@
 {
  "_for": "오늘의쓸모 20261208-nimol 표지: 닛몰캐쉬 소속사 제공 사진 화질 개선(640px 원본)",
- "refs": ["state/gemini_image/refs/nimol_cover_raw.jpg"],
+ "refs": [
+  "state/gemini_image/refs/nimol_cover_raw.jpg"
+ ],
  "style": "",
  "prompts": [
   {
-   "name": "nimol_cover_2k",
+   "name": "nimol_cover_2k_v2",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Turn this exact photo into a crisp, high-resolution 2K vertical 4:5 photograph. Keep everything EXACTLY as it is: the same young man with long dark hair tied back and thin round gold glasses, the same face, identity, expression and gaze, his right hand reaching toward the camera with the same finger positions, the same sleeveless royal blue suit jacket, the light blue studio backdrop and his shadow on the wall behind him. Same composition, framing, pose, colors and lighting. Only upscale, sharpen and remove blur, noise and compression artifacts, adding realistic fine detail to skin, hair and fabric. Do not beautify, do not change age or face shape, do not add or remove anything. No text, no letters, no logos, no watermark, no borders."
+   "prompt": "Turn this exact photo into a crisp, high-resolution 2K vertical 4:5 photograph. Keep everything EXACTLY as it is: the same young man with long dark hair tied back and thin round gold glasses, the same face, identity, expression and gaze, his right hand reaching toward the camera with the same finger positions, the same sleeveless royal blue suit jacket, the light blue studio backdrop and his shadow on the wall behind him. Same composition, framing, pose, colors and lighting. Only upscale, sharpen and remove blur, noise and compression artifacts, adding realistic fine detail to skin, hair and fabric. Keep natural skin texture, pores, individual hair strands and fabric weave; do not smooth, airbrush or paint over anything. Do not beautify, do not change age or face shape, do not add or remove anything. No text, no letters, no logos, no watermark, no borders."
   }
- ]
+ ],
+ "model": "gemini-3.1-flash-image"
 }
