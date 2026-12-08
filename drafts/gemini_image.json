@@ -1,14 +1,14 @@
 {
- "_for": "오늘의쓸모 20261207-jsh3pump 표지: 박람회+여성 좌우 페이드 합성본 2K 화질 개선(flash 3.1)",
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 박람회+히잡 뒷모습 좌우 합성 2K 화질 개선(flash 3.1)",
  "model": "gemini-3.1-flash-image",
- "refs": ["state/gemini_image/refs/jsh3_split_raw.jpg"],
+ "refs": ["state/gemini_image/refs/jsh3_back_raw.jpg"],
  "style": "",
  "prompts": [
   {
-   "name": "jsh3_split_2k",
+   "name": "jsh3_back_2k",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Re-render this exact image as a crisp, high-resolution 2K photograph. Keep EVERYTHING identical: the composition, the left half job-fair crowd scene (people walking, booths, signs) and the right half woman in a beige hijab with her hand at her mouth, the soft gradual blend between the two halves, colors and lighting. The woman's face, identity, expression and eye direction must stay exactly the same. Only sharpen and remove blur, noise and artifacts, adding realistic fine detail. Do not add or remove people or objects. No new text, no logos, no watermark, no borders."
+   "prompt": "Re-render this exact image as a crisp, high-resolution 2K photograph. Keep EVERYTHING identical: the composition, the left half job-fair crowd scene (people walking, booths, signs) and the right half back view of a woman wearing a beige hijab and black top, the soft gradual blend between the two halves, colors and lighting. Only sharpen and remove blur, noise and artifacts, adding realistic fine detail to the hijab fabric and people. Do not add or remove people or objects, do not show the woman's face. No new text, no logos, no watermark, no borders."
   }
  ]
 }
