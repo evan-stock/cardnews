@@ -10,10 +10,11 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from cardnews.render import render
 from PIL import Image, ImageDraw, ImageFont
 D = Path(__file__).resolve().parent
-C = ["한국어로 시작한 中 홍보 영상\n마지막 한 마디에 '100만 명' 뿔났다",
-     "한국어로 시작한 中 홍보 영상\n마지막 한 마디에 '100만 뷰' 터졌다",
-     "한국어로 시작한 中 홍보 영상\n마지막 한 마디에 한국인들 '뿔났다'"]
-out = D / "cand3"; out.mkdir(exist_ok=True)
+C = ["한복 입고 한국어로 또박또박\n\"여기는 '한국이 아닙니다'\"",
+     "연변에서 한복 입고 찍은 中 영상\n한복이 '중국 옷'이라고?",
+     "김치·짜장면 다음은\n이번엔 '한복'까지 가져갔다",
+     "분홍 한복 입은 中 커플의 주장\n\"김치·짜장면도 '우리 것'\""]
+out = D / "cand4"; out.mkdir(exist_ok=True)
 for i, t in enumerate(C):
     f = render([{"t": t, "b": "", "lay": "one", "image": str(D / "sc" / "cover_bg.png")}], str(D / "_r"))[0]
     Path(f).replace(out / f"cover_{i+1}.jpg")
@@ -23,4 +24,4 @@ s = Image.new("RGB", (432 * len(C), 590), "white"); d = ImageDraw.Draw(s)
 fnt = ImageFont.truetype(str(next(R.glob("**/Pretendard-Black*.otf"), None) or next(R.glob("**/Pretendard*Black*")) ), 36)
 for i, im in enumerate(ims):
     s.paste(im, (432 * i, 50)); d.text((432 * i + 190, 5), str(i + 1), font=fnt, fill="black")
-s.save(D / "cover_compare3.jpg", quality=88)
+s.save(D / "cover_compare4.jpg", quality=88)
