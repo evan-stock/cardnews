@@ -27,18 +27,11 @@ CARDS = [("02", "01a", "01b"), ("03", "01c", "02b"), ("04", "04a", "05b"), ("05"
          ("06", "10a", "10b"), ("07", "15b", "18b"), ("08", "19b", "19c")]
 from PIL import ImageFilter
 BL = C / "blur"; BL.mkdir(exist_ok=True)
-CUT = {"08b": 0.62, "04a": 0.60, "05b": 0.62, "08a": 0.58, "10b": 0.60, "19b": 0.62, "15b": 0.66, "01c": 0.66, "15a": 0.64}
 def fr(x):
-    """확대 없이: 원본 장면에서 방송 자막·하단 띠 줄만 잘라내고(가로는 그대로) 가로 1080에 맞춰 칸 위에 붙이고, 아래 검은 칸에 우리 말자막."""
-    im = Image.open(FR / f"{x}.jpg").convert("RGB"); w, h = im.size
-    im = im.crop((8, 8, w - 8, int(h * CUT.get(x, 0.68))))
-    z = 1.25  # 2026.12.08 사용자: 원자막 자르느라 너무 확대되지 않게 → 1.25배만 키우고 아래 검은 칸에 자막
-    nw = round(1080 * z); im = im.resize((nw, round(im.height * nw / im.width)), Image.LANCZOS)
-    l = (nw - 1080) // 2; im = im.crop((l, 0, l + 1080, min(im.height, 675)))
-    cell = Image.new("RGB", (1080, 675), (12, 12, 14)); cell.paste(im, (0, 0))
-    out = BL / f"{x}.jpg"; cell.save(out, quality=94)
-    return {"img": str(out), "sub": SC[x], "shade": 0}
-spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "label_box": True, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
+    """4번 첫 버전(사용자 '처음 만든대로'): 위 13%(냉부 로고 띠)·아래 33%(방송 자막·하단 띠)를 잘라 칸에 꽉 채우고 우리 말자막."""
+    im = Image.open(FR / f"{x}.jpg"); w, h = im.size
+    return {"img": str(FR / f"{x}.jpg"), "crop": [8, int(h * 0.13), w - 8, int(h * 0.67)], "fx": FX.get(x, 0.5), "sub": SC[x]}
+spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
 spec.append({"kind": "single", "out": str(D / "09.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
              "fit": "contain", "box_bg": [255, 255, 255], "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",
              "title": "이런 장면이 쌓이고 쌓여\n결국 팬들에게 '사과문'", "cap_max_h": 700})

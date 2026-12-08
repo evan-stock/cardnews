@@ -3,17 +3,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/02.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/01a.jpg",
-    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/01a.jpg",
+    "crop": [
+     8,
+     145,
+     2092,
+     751
+    ],
+    "fx": 0.5,
+    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로"
    },
    {
-    "img": "media/20261208-baro/cand/blur/01b.jpg",
-    "sub": "셰프: Do you like pickles?",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/01b.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     766
+    ],
+    "fx": 0.5,
+    "sub": "셰프: Do you like pickles?"
    }
   ]
  },
@@ -21,17 +32,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/03.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/01c.jpg",
-    "sub": "'Umm... No~'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/01c.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     766
+    ],
+    "fx": 0.5,
+    "sub": "'Umm... No~'"
    },
    {
-    "img": "media/20261208-baro/cand/blur/02b.jpg",
-    "sub": "빵을 즐겨 먹지 않는 바로",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/02b.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     773
+    ],
+    "fx": 0.5,
+    "sub": "빵을 즐겨 먹지 않는 바로"
    }
   ]
  },
@@ -39,17 +61,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/04.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/04a.jpg",
-    "sub": "요거트도 '별로'\n안 좋아하거든요~",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/04a.jpg",
+    "crop": [
+     8,
+     148,
+     2092,
+     765
+    ],
+    "fx": 0.5,
+    "sub": "요거트도 '별로'\n안 좋아하거든요~"
    },
    {
-    "img": "media/20261208-baro/cand/blur/05b.jpg",
-    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/05b.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     773
+    ],
+    "fx": 0.75,
+    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'"
    }
   ]
  },
@@ -57,17 +90,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/05.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/08a.jpg",
-    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/08a.jpg",
+    "crop": [
+     8,
+     148,
+     2087,
+     763
+    ],
+    "fx": 0.5,
+    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~"
    },
    {
-    "img": "media/20261208-baro/cand/blur/08b.jpg",
-    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/08b.jpg",
+    "crop": [
+     8,
+     147,
+     2087,
+     761
+    ],
+    "fx": 0.5,
+    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~"
    }
   ]
  },
@@ -75,17 +119,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/06.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/10a.jpg",
-    "sub": "'닭다리만' 먹습니다!",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/10a.jpg",
+    "crop": [
+     8,
+     150,
+     2092,
+     776
+    ],
+    "fx": 0.5,
+    "sub": "'닭다리만' 먹습니다!"
    },
    {
-    "img": "media/20261208-baro/cand/blur/10b.jpg",
-    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/10b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요"
    }
   ]
  },
@@ -93,17 +148,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/07.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/15b.jpg",
-    "sub": "'그닥…'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/15b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "'그닥…'"
    },
    {
-    "img": "media/20261208-baro/cand/blur/18b.jpg",
-    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/18b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     769
+    ],
+    "fx": 0.5,
+    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'"
    }
   ]
  },
@@ -111,17 +177,28 @@
   "kind": "stack",
   "out": "media/20261208-baro/08.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/blur/19b.jpg",
-    "sub": "'하아…'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/19b.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     769
+    ],
+    "fx": 0.5,
+    "sub": "'하아…'"
    },
    {
-    "img": "media/20261208-baro/cand/blur/19c.jpg",
-    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'",
-    "shade": 0
+    "img": "media/20261208-baro/cand/fr/19c.jpg",
+    "crop": [
+     8,
+     149,
+     2092,
+     771
+    ],
+    "fx": 0.5,
+    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'"
    }
   ]
  },
