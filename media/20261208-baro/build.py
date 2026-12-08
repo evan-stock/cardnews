@@ -25,9 +25,20 @@ SC = {  # 장면별 실제 말·방송 자막(원본 자막은 잘라내고 우�
 FX = {"18b": 0.5, "05b": 0.75, "15a": 0.55}
 CARDS = [("02", "01a", "01b"), ("03", "01c", "02b"), ("04", "04a", "05b"), ("05", "08a", "08b"),
          ("06", "10a", "10b"), ("07", "15b", "18b"), ("08", "19b", "19c")]
+from PIL import ImageFilter
+BL = C / "blur"; BL.mkdir(exist_ok=True)
 def fr(x):
-    im = Image.open(FR / f"{x}.jpg"); w, h = im.size
-    return {"img": str(FR / f"{x}.jpg"), "crop": [8, 8, w - 8, h - 8], "fx": FX.get(x, 0.5), "shade": 0}
+    """확대 없이 원본 장면을 쓰고, 원래 방송 자막·하단 띠 자리(아래 42%)만 흐리게+어둡게 덮어 우리 말자막을 얹는다."""
+    im = Image.open(FR / f"{x}.jpg").convert("RGB"); im = im.crop((8, 8, im.width - 8, im.height - 8))
+    w, h = im.size; y0 = int(h * 0.58)
+    bl = im.filter(ImageFilter.GaussianBlur(28)).point(lambda v: int(v * 0.55))
+    mask = Image.new("L", (w, h), 0); px = mask.load()
+    for yy in range(h):
+        a = 0 if yy < y0 - 60 else min(255, int(255 * (yy - (y0 - 60)) / 60))
+        for xx in range(0, w, 1):
+            px[xx, yy] = a
+    im.paste(bl, (0, 0), mask); out = BL / f"{x}.jpg"; im.save(out, quality=94)
+    return {"img": str(out), "fx": FX.get(x, 0.5), "sub": SC[x]}
 spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "label_box": True, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
 spec.append({"kind": "single", "out": str(D / "09.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
              "fit": "contain", "box_bg": [255, 255, 255], "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",

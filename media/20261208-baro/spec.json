@@ -6,26 +6,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/01a.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1113
-    ],
+    "img": "media/20261208-baro/cand/blur/01a.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로"
    },
    {
-    "img": "media/20261208-baro/cand/fr/01b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1136
-    ],
+    "img": "media/20261208-baro/cand/blur/01b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "셰프: Do you like pickles?"
    }
   ]
  },
@@ -36,26 +24,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/01c.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1136
-    ],
+    "img": "media/20261208-baro/cand/blur/01c.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "'Umm... No~'"
    },
    {
-    "img": "media/20261208-baro/cand/fr/02b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1147
-    ],
+    "img": "media/20261208-baro/cand/blur/02b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "빵을 즐겨 먹지 않는 바로"
    }
   ]
  },
@@ -66,26 +42,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/04a.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1135
-    ],
+    "img": "media/20261208-baro/cand/blur/04a.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "요거트도 '별로'\n안 좋아하거든요~"
    },
    {
-    "img": "media/20261208-baro/cand/fr/05b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1146
-    ],
+    "img": "media/20261208-baro/cand/blur/05b.jpg",
     "fx": 0.75,
-    "shade": 0
+    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'"
    }
   ]
  },
@@ -96,26 +60,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/08a.jpg",
-    "crop": [
-     8,
-     8,
-     2087,
-     1131
-    ],
+    "img": "media/20261208-baro/cand/blur/08a.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~"
    },
    {
-    "img": "media/20261208-baro/cand/fr/08b.jpg",
-    "crop": [
-     8,
-     8,
-     2087,
-     1129
-    ],
+    "img": "media/20261208-baro/cand/blur/08b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~"
    }
   ]
  },
@@ -126,26 +78,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/10a.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1151
-    ],
+    "img": "media/20261208-baro/cand/blur/10a.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "'닭다리만' 먹습니다!"
    },
    {
-    "img": "media/20261208-baro/cand/fr/10b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1144
-    ],
+    "img": "media/20261208-baro/cand/blur/10b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요"
    }
   ]
  },
@@ -156,26 +96,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/15b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1143
-    ],
+    "img": "media/20261208-baro/cand/blur/15b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "'그닥…'"
    },
    {
-    "img": "media/20261208-baro/cand/fr/18b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1140
-    ],
+    "img": "media/20261208-baro/cand/blur/18b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'"
    }
   ]
  },
@@ -186,26 +114,14 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/19b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1140
-    ],
+    "img": "media/20261208-baro/cand/blur/19b.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "'하아…'"
    },
    {
-    "img": "media/20261208-baro/cand/fr/19c.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1143
-    ],
+    "img": "media/20261208-baro/cand/blur/19c.jpg",
     "fx": 0.5,
-    "shade": 0
+    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'"
    }
   ]
  },
