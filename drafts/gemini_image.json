@@ -1,14 +1,14 @@
 {
- "_for": "오늘의쓸모 20261207-jsh3pump 표지: 박람회+히잡 뒷모습 좌우 합성 2K 화질 개선(flash 3.1)",
+ "_for": "오늘의쓸모 20261207-jsh3pump 표지: 면접 테이블 세 명 장면 4:5 확장+2K 화질 개선(flash 3.1)",
  "model": "gemini-3.1-flash-image",
- "refs": ["state/gemini_image/refs/jsh3_back_raw.jpg"],
+ "refs": ["state/gemini_image/refs/jsh3_three_raw.jpg"],
  "style": "",
  "prompts": [
   {
-   "name": "jsh3_back_2k",
+   "name": "jsh3_three_2k",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Re-render this exact image as a crisp, high-resolution 2K photograph. Keep EVERYTHING identical: the composition, the left half job-fair crowd scene (people walking, booths, signs) and the right half back view of a woman wearing a beige hijab and black top, the soft gradual blend between the two halves, colors and lighting. Only sharpen and remove blur, noise and artifacts, adding realistic fine detail to the hijab fabric and people. Do not add or remove people or objects, do not show the woman's face. No new text, no logos, no watermark, no borders."
+   "prompt": "Turn this exact video frame into a crisp, high-resolution 2K vertical 4:5 photograph. Keep the three real people EXACTLY as they are: the woman in a beige hijab seen from behind on the left, the man in a navy suit in the middle, and the woman with short hair in a plaid jacket gesturing on the right; same faces, identities, expressions, hands, poses, clothing, positions, the white partition wall and the interview table. Place the scene in the upper two thirds of the frame and naturally extend (outpaint) the bottom so the whole frame is filled edge to edge with the continuation of the same scene: the dark tablecloth of the interview table with papers and a water bottle, and the back of the hijab woman's black top. Only sharpen and remove blur, noise and compression artifacts, adding realistic fine detail. Do not beautify, do not change age or ethnicity, do not add or remove people. No text, no letters, no logos, no watermark, no borders, no black bars."
   }
  ]
 }
