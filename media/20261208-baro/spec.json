@@ -156,23 +156,23 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/15a.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1132
-    ],
-    "fx": 0.55,
-    "shade": 0
-   },
-   {
     "img": "media/20261208-baro/cand/fr/15b.jpg",
     "crop": [
      8,
      8,
      2092,
      1143
+    ],
+    "fx": 0.5,
+    "shade": 0
+   },
+   {
+    "img": "media/20261208-baro/cand/fr/18b.jpg",
+    "crop": [
+     8,
+     8,
+     2092,
+     1140
     ],
     "fx": 0.5,
     "shade": 0
@@ -186,42 +186,12 @@
   "label_box": true,
   "frames": [
    {
-    "img": "media/20261208-baro/cand/fr/18b.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1140
-    ],
-    "fx": 0.5,
-    "shade": 0
-   },
-   {
     "img": "media/20261208-baro/cand/fr/19b.jpg",
     "crop": [
      8,
      8,
      2092,
      1140
-    ],
-    "fx": 0.5,
-    "shade": 0
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "media/20261208-baro/09.jpg",
-  "src": "JTBC 「냉장고를 부탁해」 방송 화면",
-  "label_box": true,
-  "frames": [
-   {
-    "img": "media/20261208-baro/cand/fr/19a.jpg",
-    "crop": [
-     8,
-     8,
-     2092,
-     1145
     ],
     "fx": 0.5,
     "shade": 0
@@ -241,7 +211,7 @@
  },
  {
   "kind": "single",
-  "out": "media/20261208-baro/10.jpg",
+  "out": "media/20261208-baro/09.jpg",
   "cap": "media/20261208-baro/cand/apology.png",
   "cap_crop": [
    0,

@@ -24,17 +24,17 @@ SC = {  # 장면별 실제 말·방송 자막(원본 자막은 잘라내고 우�
 }
 FX = {"18b": 0.5, "05b": 0.75, "15a": 0.55}
 CARDS = [("02", "01a", "01b"), ("03", "01c", "02b"), ("04", "04a", "05b"), ("05", "08a", "08b"),
-         ("06", "10a", "10b"), ("07", "15a", "15b"), ("08", "18b", "19b"), ("09", "19a", "19c")]
+         ("06", "10a", "10b"), ("07", "15b", "18b"), ("08", "19b", "19c")]
 def fr(x):
     im = Image.open(FR / f"{x}.jpg"); w, h = im.size
     return {"img": str(FR / f"{x}.jpg"), "crop": [8, 8, w - 8, h - 8], "fx": FX.get(x, 0.5), "shade": 0}
 spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "label_box": True, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
-spec.append({"kind": "single", "out": str(D / "10.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
+spec.append({"kind": "single", "out": str(D / "09.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
              "fit": "contain", "box_bg": [255, 255, 255], "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",
              "title": "이런 장면이 쌓이고 쌓여\n결국 팬들에게 '사과문'", "cap_max_h": 700})
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-react = [{"kind": "reactions", "out": str(D / "11.jpg"), "bg": str(C / "cover_bg.jpg"), "sub": "누리꾼 반응", "items": [
+react = [{"kind": "reactions", "out": str(D / "10.jpg"), "bg": str(C / "cover_bg.jpg"), "sub": "누리꾼 반응", "items": [
     "유후만 봤었는데, 그 앞에 스택을 무쟈게 쌓았구나",
     "난 응사때도 얘 캐릭터가 젤 답답해서 별로였음 ㅋㅋ",
     "솔직히 이거 AI로 탁재훈이 테이블 넘어가서\n줘패는ㄱ ㅓ함 보고싶음 ㅋㅋㅋ",
@@ -50,7 +50,7 @@ files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.j
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
 subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "react.json")], check=True)
-N = 11
+N = 10
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
 sheet = Image.new("RGB", (4 * 540, 3 * 675), "white")
 for k, im in enumerate(ims):
