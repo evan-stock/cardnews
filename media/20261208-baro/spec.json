@@ -3,28 +3,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/02.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/01a.jpg",
     "crop": [
      8,
-     145,
+     8,
      2092,
-     751
+     1113
     ],
     "fx": 0.5,
-    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/01b.jpg",
     "crop": [
      8,
-     148,
+     8,
      2092,
-     766
+     1136
     ],
     "fx": 0.5,
-    "sub": "셰프: Do you like pickles?"
+    "shade": 0
    }
   ]
  },
@@ -32,28 +33,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/03.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/01c.jpg",
     "crop": [
      8,
-     148,
+     8,
      2092,
-     766
+     1136
     ],
     "fx": 0.5,
-    "sub": "'Umm... No~'"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/02b.jpg",
     "crop": [
      8,
-     150,
+     8,
      2092,
-     773
+     1147
     ],
     "fx": 0.5,
-    "sub": "빵을 즐겨 먹지 않는 바로"
+    "shade": 0
    }
   ]
  },
@@ -61,28 +63,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/04.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/04a.jpg",
     "crop": [
      8,
-     148,
+     8,
      2092,
-     765
+     1135
     ],
     "fx": 0.5,
-    "sub": "요거트도 '별로'\n안 좋아하거든요~"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/05b.jpg",
     "crop": [
      8,
-     150,
+     8,
      2092,
-     773
+     1146
     ],
     "fx": 0.75,
-    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'"
+    "shade": 0
    }
   ]
  },
@@ -90,28 +93,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/05.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/08a.jpg",
     "crop": [
      8,
-     148,
+     8,
      2087,
-     763
+     1131
     ],
     "fx": 0.5,
-    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/08b.jpg",
     "crop": [
      8,
-     147,
+     8,
      2087,
-     761
+     1129
     ],
     "fx": 0.5,
-    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~"
+    "shade": 0
    }
   ]
  },
@@ -119,28 +123,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/06.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/10a.jpg",
     "crop": [
      8,
-     150,
+     8,
      2092,
-     776
+     1151
     ],
     "fx": 0.5,
-    "sub": "'닭다리만' 먹습니다!"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/10b.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     771
+     1144
     ],
     "fx": 0.5,
-    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요"
+    "shade": 0
    }
   ]
  },
@@ -148,28 +153,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/07.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/15a.jpg",
     "crop": [
      8,
-     148,
+     8,
      2092,
-     763
+     1132
     ],
     "fx": 0.55,
-    "sub": "바로 어머니가 냉장고에 채워 놓은 낫토"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/15b.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     771
+     1143
     ],
     "fx": 0.5,
-    "sub": "'그닥…'"
+    "shade": 0
    }
   ]
  },
@@ -177,28 +183,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/08.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/18b.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     769
+     1140
     ],
     "fx": 0.5,
-    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/19b.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     769
+     1140
     ],
     "fx": 0.5,
-    "sub": "'하아…'"
+    "shade": 0
    }
   ]
  },
@@ -206,28 +213,29 @@
   "kind": "stack",
   "out": "media/20261208-baro/09.jpg",
   "src": "JTBC 「냉장고를 부탁해」 방송 화면",
+  "label_box": true,
   "frames": [
    {
     "img": "media/20261208-baro/cand/fr/19a.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     772
+     1145
     ],
     "fx": 0.5,
-    "sub": "오세득: 낫토하고 닭, 채소를\n같이 섞어 드시면 좋고요…"
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/fr/19c.jpg",
     "crop": [
      8,
-     149,
+     8,
      2092,
-     771
+     1143
     ],
     "fx": 0.5,
-    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'"
+    "shade": 0
    }
   ]
  },

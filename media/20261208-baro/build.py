@@ -27,8 +27,8 @@ CARDS = [("02", "01a", "01b"), ("03", "01c", "02b"), ("04", "04a", "05b"), ("05"
          ("06", "10a", "10b"), ("07", "15a", "15b"), ("08", "18b", "19b"), ("09", "19a", "19c")]
 def fr(x):
     im = Image.open(FR / f"{x}.jpg"); w, h = im.size
-    return {"img": str(FR / f"{x}.jpg"), "crop": [8, int(h * 0.13), w - 8, int(h * 0.67)], "fx": FX.get(x, 0.5), "sub": SC[x]}
-spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
+    return {"img": str(FR / f"{x}.jpg"), "crop": [8, 8, w - 8, h - 8], "fx": FX.get(x, 0.5), "shade": 0}
+spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC, "label_box": True, "frames": [fr(a), fr(b)]} for n, a, b in CARDS]
 spec.append({"kind": "single", "out": str(D / "10.jpg"), "cap": str(C / "apology.png"), "cap_crop": [0, 0, 1080, 590],
              "fit": "contain", "box_bg": [255, 255, 255], "src": "당시 기사 문단(스포츠경향·SBS연예뉴스 등 보도)",
              "title": "이런 장면이 쌓이고 쌓여\n결국 팬들에게 '사과문'", "cap_max_h": 700})

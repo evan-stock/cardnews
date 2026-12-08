@@ -189,8 +189,14 @@ def stack(s):
         fs = F("SemiBold", 22)
         tw = d.textlength(s["src"], font=fs)
         ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        if s.get("label_box"):  # 2026.12.08: 원본 방송 자막·로고를 살린 장면이면 출처 뒤에 반투명 검은 띠
+            ImageDraw.Draw(ov).rounded_rectangle((W - 44 - tw, 655 - fs.getbbox("가")[3] - 10, W - 16, 663), 10, fill=(0, 0, 0, 170))
         ImageDraw.Draw(ov).text((W - 30 - tw, 655 - fs.getbbox("가")[3]), s["src"], font=fs,
                                 fill=(255, 255, 255, 180), stroke_width=1, stroke_fill=(0, 0, 0, 120))
+        im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
+    if s.get("label_box"):  # 2026.12.08: 원본 방송 로고 위에 우리 로고가 겹치지 않게 반투명 검은 띠를 깐다
+        ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(ov).rounded_rectangle((0, 0, 290, 100), 14, fill=(0, 0, 0, 200))
         im = Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")
     logo(im, 44, 40, 34, dark=bool(s.get("logo_dark")))  # 2026.12.02: 흰 배경 영상(스튜디오 흰 벽)은 "logo_dark":true로 검정 로고
     return im
