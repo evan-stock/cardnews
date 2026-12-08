@@ -66,6 +66,22 @@
  {
   "kind": "single",
   "theme": "light",
+  "out": "media/20261208-winterheat/cand/w06ca.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_ca.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: CP24(2025.11.28 온타리오 억스브리지) · CTV뉴스(2026.11.29 온타리오 패컨엄)",
+  "title": "캐나다는 작년 이맘때 폭설\n올해는 '역대 가장 따뜻한' 11월",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261208-winterheat/cand/w06.jpg",
   "cap": "media/20261208-winterheat/cand/ph_sea.jpg",
   "fit": "contain",
