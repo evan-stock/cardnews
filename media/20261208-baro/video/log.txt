@@ -1,0 +1,55 @@
+ERROR: [twitter] 2130168356762529965: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+사진 받음 p1_3.jpg
+사진 받음 p1_4.jpg
+사진 받음 p1_5.jpg
+사진 받음 p1_6.jpg
+사진 받음 p1_7.jpg
+사진 받음 p1_8.jpg
+사진 받음 p1_9.jpg
+사진 받음 p1_10.jpg
+사진 받음 p1_11.jpg
+사진 받음 p1_12.jpg
+사진 받음 p1_13.jpg
+사진 받음 p1_14.jpg
+사진 받음 p1_15.jpg
+사진 받음 p1_16.jpg
+사진 받음 p1_17.jpg
+사진 받음 p1_18.jpg
+사진 받음 p1_19.jpg
+사진 받음 p1_20.jpg
+영상 없는 글(사진만): https://x.com/nowyeosi/status/2130168356762529965
+total 9428
+drwxr-xr-x 2 runner runner   4096 Dec  8 09:45 .
+drwxr-xr-x 3 runner runner   4096 Dec  8 09:45 ..
+-rw-r--r-- 1 runner runner    170 Dec  8 09:45 img2.jpg
+-rw-r--r-- 1 runner runner    170 Dec  8 09:45 img3.jpg
+-rw-r--r-- 1 runner runner    170 Dec  8 09:45 img4.jpg
+-rw-r--r-- 1 runner runner    170 Dec  8 09:45 img5.jpg
+-rw-r--r-- 1 runner runner    170 Dec  8 09:45 img6.jpg
+-rw-r--r-- 1 runner runner 395131 Dec  8 09:45 img8.jpg
+-rw-r--r-- 1 runner runner  78361 Dec  8 09:45 img9.jpg
+-rw-r--r-- 1 runner runner    627 Dec  8 09:45 log.txt
+-rw-r--r-- 1 runner runner 612891 Dec  8 09:45 p1_1.jpg
+-rw-r--r-- 1 runner runner 401031 Dec  8 09:45 p1_10.jpg
+-rw-r--r-- 1 runner runner 413760 Dec  8 09:45 p1_11.jpg
+-rw-r--r-- 1 runner runner 407647 Dec  8 09:45 p1_12.jpg
+-rw-r--r-- 1 runner runner 409299 Dec  8 09:45 p1_13.jpg
+-rw-r--r-- 1 runner runner 451211 Dec  8 09:45 p1_14.jpg
+-rw-r--r-- 1 runner runner 418991 Dec  8 09:45 p1_15.jpg
+-rw-r--r-- 1 runner runner 431226 Dec  8 09:45 p1_16.jpg
+-rw-r--r-- 1 runner runner 436189 Dec  8 09:45 p1_17.jpg
+-rw-r--r-- 1 runner runner 506553 Dec  8 09:45 p1_18.jpg
+-rw-r--r-- 1 runner runner 583889 Dec  8 09:45 p1_19.jpg
+-rw-r--r-- 1 runner runner 420121 Dec  8 09:45 p1_2.jpg
+-rw-r--r-- 1 runner runner 416005 Dec  8 09:45 p1_20.jpg
+-rw-r--r-- 1 runner runner 502627 Dec  8 09:45 p1_3.jpg
+-rw-r--r-- 1 runner runner 407439 Dec  8 09:45 p1_4.jpg
+-rw-r--r-- 1 runner runner 484943 Dec  8 09:45 p1_5.jpg
+-rw-r--r-- 1 runner runner 408963 Dec  8 09:45 p1_6.jpg
+-rw-r--r-- 1 runner runner 459640 Dec  8 09:45 p1_7.jpg
+-rw-r--r-- 1 runner runner 422171 Dec  8 09:45 p1_8.jpg
+-rw-r--r-- 1 runner runner 492281 Dec  8 09:45 p1_9.jpg
+-rw-r--r-- 1 runner runner   7297 Dec  8 09:45 page7.html
+-rw-r--r-- 1 runner runner    492 Dec  8 09:45 x1.json
