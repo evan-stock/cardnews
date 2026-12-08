@@ -2,7 +2,7 @@
  "id": "20261208-djrobbery",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-08T11:27:05.633247+09:00",
  "publish_at": "2026-12-08T11:27:05.633317+09:00",
  "topic": "대전 서구 도안동 강도살인(12.01) 피의자 지성오(32) 신상공개(대전경찰청 12.08~2027.01.07)",
@@ -75,5 +75,8 @@
   "media/20261208-djrobbery/07.jpg"
  ],
  "tg_msg": 3556,
- "claimed_at": "2026-12-08T11:27:11.596135+09:00"
+ "claimed_at": "2026-12-08T11:27:11.596135+09:00",
+ "ig_media_id": "18112027106297808",
+ "permalink": "https://www.instagram.com/p/Dgq7ii6DTIV/",
+ "published_at": "2026-12-08T11:27:58.505643+09:00"
 }
