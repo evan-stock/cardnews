@@ -1,0 +1,82 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-winterheat/cand/w02.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_seoul.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴시스(12.05 서울) · 서울경제 보도",
+  "title": "12월인데 '장마'\n서울엔 한 달 치 비가 하루에",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-winterheat/cand/w03.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_hail_c.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 제주도민일보(12.06 서귀포)",
+  "title": "대구는 69년 만에 최고 기록\n제주엔 '골프공만 한' 우박",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-winterheat/cand/w04.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_naha.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 류큐신보(12.06 나하 마라톤)",
+  "title": "그런데 한국만이 아니었다\n일본은 마라톤이 '더위'로 중단",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-winterheat/cand/w05.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_sh.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 대만 연합보(12.06 상하이)",
+  "title": "중국 상하이는 12월에\n'31.2도', 105년 만의 기록",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261208-winterheat/cand/w06.jpg",
+  "cap": "media/20261208-winterheat/cand/ph_sea.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "자료사진: 남아메리카바다사자(Getty·한겨레 12.07 게재)",
+  "title": "원인은 70년 만의 '최강 엘니뇨'\n페루 바다에선 '1만8천 마리' 폐사",
+  "box_w": 1000,
+  "cap_max_h": 820
+ }
+]
