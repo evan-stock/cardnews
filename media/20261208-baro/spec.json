@@ -7,13 +7,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/01a.jpg",
-    "fx": 0.5,
-    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로"
+    "sub": "육해공 구분 없이\n'뭐든 잘 먹는' 바로",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/01b.jpg",
-    "fx": 0.5,
-    "sub": "셰프: Do you like pickles?"
+    "sub": "셰프: Do you like pickles?",
+    "shade": 0
    }
   ]
  },
@@ -25,13 +25,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/01c.jpg",
-    "fx": 0.5,
-    "sub": "'Umm... No~'"
+    "sub": "'Umm... No~'",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/02b.jpg",
-    "fx": 0.5,
-    "sub": "빵을 즐겨 먹지 않는 바로"
+    "sub": "빵을 즐겨 먹지 않는 바로",
+    "shade": 0
    }
   ]
  },
@@ -43,13 +43,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/04a.jpg",
-    "fx": 0.5,
-    "sub": "요거트도 '별로'\n안 좋아하거든요~"
+    "sub": "요거트도 '별로'\n안 좋아하거든요~",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/05b.jpg",
-    "fx": 0.75,
-    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'"
+    "sub": "빵, 요거트~\n'이런 거 다 들어갔어요'",
+    "shade": 0
    }
   ]
  },
@@ -61,13 +61,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/08a.jpg",
-    "fx": 0.5,
-    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~"
+    "sub": "홍석천: 흑인들 입맛이 바뀌었어요\n아시아 푸드~",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/08b.jpg",
-    "fx": 0.5,
-    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~"
+    "sub": "저는 이제 '바뀐 입맛 말고!!'\n원래 그 사람들의~",
+    "shade": 0
    }
   ]
  },
@@ -79,13 +79,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/10a.jpg",
-    "fx": 0.5,
-    "sub": "'닭다리만' 먹습니다!"
+    "sub": "'닭다리만' 먹습니다!",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/10b.jpg",
-    "fx": 0.5,
-    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요"
+    "sub": "닭날개는…\n'먹을 게 없는 것' 같아요",
+    "shade": 0
    }
   ]
  },
@@ -97,13 +97,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/15b.jpg",
-    "fx": 0.5,
-    "sub": "'그닥…'"
+    "sub": "'그닥…'",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/18b.jpg",
-    "fx": 0.5,
-    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'"
+    "sub": "탁재훈: 어린 친구(?)가 '까다롭네요!'",
+    "shade": 0
    }
   ]
  },
@@ -115,13 +115,13 @@
   "frames": [
    {
     "img": "media/20261208-baro/cand/blur/19b.jpg",
-    "fx": 0.5,
-    "sub": "'하아…'"
+    "sub": "'하아…'",
+    "shade": 0
    },
    {
     "img": "media/20261208-baro/cand/blur/19c.jpg",
-    "fx": 0.5,
-    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'"
+    "sub": "다 좋은데\n'먹어본 맛인 것 같아요!'",
+    "shade": 0
    }
   ]
  },
