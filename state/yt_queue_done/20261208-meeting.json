@@ -1,17 +1,16 @@
 {
  "id": "20261208-meeting",
- "finished_at": "2026-12-08T22:18:22+0900",
+ "finished_at": "2026-12-08T22:21:00+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=2sqpZ1I_Hv4",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20261208-meeting/video/y1.mp4",
-   "mb": 56.7,
-   "error": "재시도 실패",
-   "view_count": 449929,
+   "mb": 33.7,
+   "view_count": 450211,
    "title": "친오빠가 예비 새내기 여동생에게 알려주는 대학교 미팅특강"
   }
  ]
