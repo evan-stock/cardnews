@@ -12,7 +12,7 @@ def ref_part(path):
     return {"inline_data": {"mime_type": mime, "data": base64.b64encode(open(path, "rb").read()).decode()}}
 if not key: print("GEMINI_API_KEY 없음"); sys.exit(1)
 H = {"x-goog-api-key": key}
-# 2026-12-01: 인증·한도 오류(401/403/429)면 예비 키(GEMINI_API_KEY_FALLBACK)로 한 번 바꿈
+# 2026-12-01: 인증·한도 오류(401/402 크레딧 소진/403/429)면 예비 키(GEMINI_API_KEY_FALLBACK)로 한 번 바꿈
 spare = os.environ.get("GEMINI_API_KEY_FALLBACK", "").strip()
 if spare == key: spare = ""
 def use_spare():
@@ -55,7 +55,7 @@ for it in cfg["prompts"]:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", json=b, headers=H, timeout=300)
             if r.status_code == 200: break
             print(it["name"], model, "HTTP", r.status_code, r.text[:160].replace("\n", " "))
-            if r.status_code in (401, 403, 429) and use_spare(): continue
+            if r.status_code in (401, 402, 403, 429) and use_spare(): continue
             if r.status_code in (429, 403, 404) and ("limit: 0" in r.text or r.status_code != 429): break
             time.sleep(10)
         if r.status_code != 200:
