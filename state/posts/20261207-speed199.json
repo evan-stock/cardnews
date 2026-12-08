@@ -2,7 +2,7 @@
  "id": "20261207-speed199",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-08T09:06:37.396163+09:00",
  "publish_at": "2026-12-08T09:06:37.396218+09:00",
  "topic": "제한 100km 인천공항고속도로 199km 과속 운전자, '배 아파서' 변명 뒤 무릎 꿇고 선처 호소(EBS 극한직업 2022.7 방송 장면)",
@@ -65,5 +65,6 @@
   "media/20261207-speed199/07.jpg",
   "media/20261207-speed199/08.jpg"
  ],
- "tg_msg": 3521
+ "tg_msg": 3521,
+ "claimed_at": "2026-12-08T09:06:42.749629+09:00"
 }
