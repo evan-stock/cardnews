@@ -35,101 +35,6 @@
   ]
  },
  {
-  "id": "20261130-emma-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-emma-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261130-geminineon",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-geminineon/01.jpg",
-   "media/20261130-geminineon/02.jpg",
-   "media/20261130-geminineon/03.jpg",
-   "media/20261130-geminineon/04.jpg",
-   "media/20261130-geminineon/05.jpg",
-   "media/20261130-geminineon/all.jpg"
-  ]
- },
- {
-  "id": "20261130-meomuru",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-meomuru/01.jpg",
-   "media/20261130-meomuru/02.jpg",
-   "media/20261130-meomuru/03.jpg",
-   "media/20261130-meomuru/04.jpg",
-   "media/20261130-meomuru/05.jpg",
-   "media/20261130-meomuru/06.jpg",
-   "media/20261130-meomuru/07.jpg",
-   "media/20261130-meomuru/08.jpg",
-   "media/20261130-meomuru/09.jpg",
-   "media/20261130-meomuru/all.jpg"
-  ]
- },
- {
-  "id": "20261130-sejong",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-sejong/01.jpg",
-   "media/20261130-sejong/02.jpg",
-   "media/20261130-sejong/03.jpg",
-   "media/20261130-sejong/04.jpg",
-   "media/20261130-sejong/05.jpg",
-   "media/20261130-sejong/all.jpg"
-  ]
- },
- {
-  "id": "20261130-sejong2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-sejong2/01.jpg",
-   "media/20261130-sejong2/02.jpg",
-   "media/20261130-sejong2/03.jpg",
-   "media/20261130-sejong2/04.jpg",
-   "media/20261130-sejong2/05.jpg"
-  ]
- },
- {
-  "id": "20261130-shoe",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-shoe/01.jpg",
-   "media/20261130-shoe/02.mp4",
-   "media/20261130-shoe/03.jpg",
-   "media/20261130-shoe/04.jpg",
-   "media/20261130-shoe/05.jpg",
-   "media/20261130-shoe/06.jpg",
-   "media/20261130-shoe/07.jpg",
-   "media/20261130-shoe/08.jpg",
-   "media/20261130-shoe/09.jpg"
-  ]
- },
- {
-  "id": "20261130-skkucheat",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-skkucheat/01.jpg",
-   "media/20261130-skkucheat/02.jpg",
-   "media/20261130-skkucheat/03.jpg",
-   "media/20261130-skkucheat/04.jpg",
-   "media/20261130-skkucheat/05.jpg",
-   "media/20261130-skkucheat/06.jpg",
-   "media/20261130-skkucheat/07.jpg",
-   "media/20261130-skkucheat/08.jpg",
-   "media/20261130-skkucheat/09.jpg"
-  ]
- },
- {
-  "id": "20261130-sniff-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261130-sniff-reel/reel.mp4"
-  ]
- },
- {
   "id": "20261201-bakurocho",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -154,17 +59,6 @@
    "media/20261201-bakurocho2/07.jpg",
    "media/20261201-bakurocho2/08.jpg",
    "media/20261201-bakurocho2/all.jpg"
-  ]
- },
- {
-  "id": "20261201-geminivs",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261201-geminivs/01.jpg",
-   "media/20261201-geminivs/02.jpg",
-   "media/20261201-geminivs/03.jpg",
-   "media/20261201-geminivs/04.jpg",
-   "media/20261201-geminivs/05.jpg"
   ]
  },
  {
@@ -705,6 +599,56 @@
   ]
  },
  {
+  "id": "20261207-2027change",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-2027change/01.jpg",
+   "media/20261207-2027change/02.jpg",
+   "media/20261207-2027change/03.jpg",
+   "media/20261207-2027change/04.jpg",
+   "media/20261207-2027change/05.jpg",
+   "media/20261207-2027change/06.jpg",
+   "media/20261207-2027change/07.jpg",
+   "media/20261207-2027change/08.jpg",
+   "media/20261207-2027change/09.jpg"
+  ]
+ },
+ {
+  "id": "20261207-altman-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-altman-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261207-gatesmusk",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-gatesmusk/01.jpg",
+   "media/20261207-gatesmusk/02.jpg",
+   "media/20261207-gatesmusk/03.jpg",
+   "media/20261207-gatesmusk/04.jpg",
+   "media/20261207-gatesmusk/05.jpg",
+   "media/20261207-gatesmusk/06.jpg",
+   "media/20261207-gatesmusk/07.jpg",
+   "media/20261207-gatesmusk/08.jpg",
+   "media/20261207-gatesmusk/09.jpg",
+   "media/20261207-gatesmusk/10.jpg"
+  ]
+ },
+ {
+  "id": "20261207-hemsworth",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-hemsworth/01.jpg",
+   "media/20261207-hemsworth/02.jpg",
+   "media/20261207-hemsworth/03.jpg",
+   "media/20261207-hemsworth/04.jpg",
+   "media/20261207-hemsworth/05.jpg",
+   "media/20261207-hemsworth/all.jpg"
+  ]
+ },
+ {
   "id": "20261207-jeoningu",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -718,6 +662,89 @@
    "media/20261207-jeoningu/08.jpg",
    "media/20261207-jeoningu/09.jpg",
    "media/20261207-jeoningu/all.jpg"
+  ]
+ },
+ {
+  "id": "20261207-jsh3pump",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-jsh3pump/01.jpg",
+   "media/20261207-jsh3pump/02.jpg",
+   "media/20261207-jsh3pump/03.jpg",
+   "media/20261207-jsh3pump/04.jpg",
+   "media/20261207-jsh3pump/05.jpg",
+   "media/20261207-jsh3pump/06.jpg",
+   "media/20261207-jsh3pump/07.jpg",
+   "media/20261207-jsh3pump/all.jpg"
+  ]
+ },
+ {
+  "id": "20261207-osakasky-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-osakasky-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261207-speed199",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261207-speed199/01.jpg",
+   "media/20261207-speed199/02.jpg",
+   "media/20261207-speed199/03.jpg",
+   "media/20261207-speed199/04.jpg",
+   "media/20261207-speed199/05.jpg",
+   "media/20261207-speed199/06.jpg",
+   "media/20261207-speed199/07.jpg",
+   "media/20261207-speed199/08.jpg",
+   "media/20261207-speed199/all.jpg"
+  ]
+ },
+ {
+  "id": "20261208-aicall",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-aicall/01.jpg",
+   "media/20261208-aicall/02.jpg",
+   "media/20261208-aicall/03.jpg",
+   "media/20261208-aicall/04.jpg",
+   "media/20261208-aicall/05.jpg",
+   "media/20261208-aicall/06.jpg",
+   "media/20261208-aicall/07.jpg"
+  ]
+ },
+ {
+  "id": "20261208-djrobbery",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-djrobbery/01.jpg",
+   "media/20261208-djrobbery/02.jpg",
+   "media/20261208-djrobbery/03.jpg",
+   "media/20261208-djrobbery/04.jpg",
+   "media/20261208-djrobbery/05.jpg",
+   "media/20261208-djrobbery/06.jpg",
+   "media/20261208-djrobbery/07.jpg",
+   "media/20261208-djrobbery/all.jpg"
+  ]
+ },
+ {
+  "id": "20261208-nlarm-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-nlarm-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261208-perijove",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-perijove/01.jpg",
+   "media/20261208-perijove/02.jpg",
+   "media/20261208-perijove/03.jpg",
+   "media/20261208-perijove/04.jpg",
+   "media/20261208-perijove/05.jpg",
+   "media/20261208-perijove/06.jpg",
+   "media/20261208-perijove/all.jpg"
   ]
  }
 ]
