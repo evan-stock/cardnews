@@ -1,6 +1,12 @@
-get 20261209-neuralese https://www.reuters.com/resizer/v2/XAADIUIL4NJZ5DTSC32U4DQW5U.jpg?auth=c3f08a894a3807d63891bd3bad6144f1257c9614bd8cfb7b93a0f0934b40ba10&width=1920&quality=90 reuters_smith.jpg
-get 20261209-neuralese https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg ms_event.jpg
-shot 20261209-neuralese https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ msblog desk clean
-shot 20261209-neuralese https://www.independent.co.uk/life-style/facebook-artificial-intelligence-ai-chatbot-new-language-research-openai-google-a7869706.html indep desk clean
-shot 20261209-neuralese https://www.fastcompany.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it fastco desk clean
-shot 20261209-neuralese https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/ reuters desk clean
+get 20261209-signal2 https://cdn.naewoeilbo.com/news/photo/202612/2472822_1494196_1922.png naewoe.png
+get 20261209-signal2 https://cdn.ize.co.kr/news/photo/202612/83403_129890_4758.jpg ize1.jpg
+get 20261209-signal2 https://cdn.ize.co.kr/news/photo/202612/83403_129891_4816.jpg ize2.jpg
+get 20261209-signal2 https://i3n.news1.kr/system/photos/2026/12/8/8251873/high.jpg news1a.jpg
+get 20261209-signal2 https://image.news1.kr/system/photos/2026/12/8/8251874/high.jpg news1b.jpg
+get 20261209-signal2 https://thumb.mt.co.kr/21/2026/12/2026120806035732391_1.jpg mt_jo.jpg
+get 20261209-signal2 https://thumb.mt.co.kr/21/2026/12/2026120806035732391_2.jpg mt_scene.jpg
+get 20261209-signal2 https://img.segye.com/content/image/2026/12/08/20261208500301.jpg segye.jpg
+get 20261209-signal2 https://img.seoul.co.kr//img/upload/2026/12/08/SSC_20261208094436.png seoul.png
+get 20261209-signal2 https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/12/06/acdbb82e-5fe7-4b4f-a7e7-7d3a85308c9e.jpg imbc_jo.jpg
+get 20261209-signal2 https://img.khan.co.kr/weekly/2026/12/03/news-p.v1.20261203.8c8283f6094146a1a7b7ad0a00a417c6_P1.png khan_poster.png
+shot 20261209-signal2 https://www.twig24.com/news/entertainments/2026/12/08/20261208500054 seoulshot desk
