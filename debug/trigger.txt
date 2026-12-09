@@ -1,12 +1,2 @@
-get 20261209-signal2 https://cdn.naewoeilbo.com/news/photo/202612/2472822_1494196_1922.png naewoe.png
-get 20261209-signal2 https://cdn.ize.co.kr/news/photo/202612/83403_129890_4758.jpg ize1.jpg
-get 20261209-signal2 https://cdn.ize.co.kr/news/photo/202612/83403_129891_4816.jpg ize2.jpg
-get 20261209-signal2 https://i3n.news1.kr/system/photos/2026/12/8/8251873/high.jpg news1a.jpg
-get 20261209-signal2 https://image.news1.kr/system/photos/2026/12/8/8251874/high.jpg news1b.jpg
-get 20261209-signal2 https://thumb.mt.co.kr/21/2026/12/2026120806035732391_1.jpg mt_jo.jpg
-get 20261209-signal2 https://thumb.mt.co.kr/21/2026/12/2026120806035732391_2.jpg mt_scene.jpg
-get 20261209-signal2 https://img.segye.com/content/image/2026/12/08/20261208500301.jpg segye.jpg
-get 20261209-signal2 https://img.seoul.co.kr//img/upload/2026/12/08/SSC_20261208094436.png seoul.png
-get 20261209-signal2 https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/12/06/acdbb82e-5fe7-4b4f-a7e7-7d3a85308c9e.jpg imbc_jo.jpg
-get 20261209-signal2 https://img.khan.co.kr/weekly/2026/12/03/news-p.v1.20261203.8c8283f6094146a1a7b7ad0a00a417c6_P1.png khan_poster.png
-shot 20261209-signal2 https://www.twig24.com/news/entertainments/2026/12/08/20261208500054 seoulshot desk
+get 20261209-signal2 https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208095540_95a0d4df.jpg wiki1.jpg
+get 20261209-signal2 https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208095541_584a1df6.jpg wiki2.jpg
