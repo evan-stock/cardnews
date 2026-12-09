@@ -1,1 +1,6 @@
-get 20261209-yuhaai https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2025/10/20/445552f4-9f54-4e28-b51f-a8ed67991869.jpg yuha_imbc.jpg
+get 20261210-jiseongo https://img0.yna.co.kr/photo/cms/2026/12/08/03/PCM20261208000003990_P4.jpg yna_mug.jpg
+get 20261210-jiseongo https://img.hankyung.com/photo/202612/01.46688195.1.jpg hk_mug_yt.jpg
+get 20261210-jiseongo https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.89ae0817de53471d8b7338d15e2e70b4_P1.png khan1.png
+get 20261210-jiseongo https://images.khan.co.kr/article/2026/12/09/news-p.v1.20261209.bbfd5a9a09454b24a6b29428bcdf5b4e_P1.png khan2.png
+shot 20261210-jiseongo https://news.sbs.co.kr/news/endPage.do?news_id=N1008885584 sbs_art desk clean noimg
+shot 20261210-jiseongo https://www.fnnews.com/news/202612091032149615 fn_art desk clean noimg
