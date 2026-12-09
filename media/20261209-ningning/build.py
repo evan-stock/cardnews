@@ -51,7 +51,7 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 
 # 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 원본 그대로
 src = Image.open(C / "ig_1206.jpg").convert("RGB")
-ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 40))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
+ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 220))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
 ox = (src.width - W) // 2; base = src.crop((ox, OY, ox + W, OY + H))
 if not (C / "person3.png").exists():
@@ -59,7 +59,7 @@ if not (C / "person3.png").exists():
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(C / "person3.png")
 pm = Image.open(C / "person3.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
-CX, CY, DIA, bd = int(os.environ.get("CX", 800)), int(os.environ.get("CY", 330)), int(os.environ.get("DIA", 400)), 9
+CX, CY, DIA, bd = int(os.environ.get("CX", 880)), int(os.environ.get("CY", 215)), int(os.environ.get("DIA", 400)), 9
 st = Image.open(C / "ig_stop.jpg").convert("RGB"); S = 1620
 sq = Image.new("RGB", (S, S)); sq.paste(st, (S // 2 - 608, S // 2 - 800))
 fr = sq.resize((DIA, DIA), Image.LANCZOS)
@@ -74,7 +74,15 @@ dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
+_c = Image.open(files[0]).convert("RGB"); os.remove(files[0]); _d = ImageDraw.Draw(_c, "RGBA")
+QUOTE = os.environ.get("QUOTE", '"개소리 하시고 계세요"')  # 사용자 12.09: 199km 표지처럼 실제 한마디를 인용 상자로
+if QUOTE:
+    from PIL import ImageFont
+    _ft = ImageFont.truetype("assets/fonts/Pretendard-ExtraBold.otf", 62)
+    _tw = _d.textlength(QUOTE, font=_ft); _x = (W - _tw) / 2; _y = int(os.environ.get("QY", 835))
+    _d.rounded_rectangle((_x - 34, _y - 16, _x + _tw + 34, _y + 86), radius=14, fill=(16, 16, 20, 215))
+    _d.text((_x, _y), QUOTE, font=_ft, fill=(255, 255, 255))
+_c.save(D / "01.jpg", quality=94); Path(files[1]).unlink(); (D / "_r").rmdir()
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 6)]
 sheet = Image.new("RGB", (5 * 540, 675), "white")
 for k, im in enumerate(ims):
