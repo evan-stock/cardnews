@@ -60,15 +60,15 @@ if not (C / "person3.png").exists():
 pm = Image.open(C / "person3.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
 # 사용자 12.09: 원 대신 실제 댓글·답글 캡처 카드(그림자), 얼굴 위쪽에 띄움
-cw = int(os.environ.get("CW", 640)); _r = Image.open(C / "cap_reply.jpg").convert("RGB").crop((125, 298, 925, 440))  # 사용자 12.09: 닝닝 답글만
+cw = int(os.environ.get("CW", 580)); _r = Image.open(C / "cap_reply.jpg").convert("RGB").crop((125, 298, 925, 440))  # 사용자 12.09: 닝닝 답글만
 capc = Image.new("RGB", (_r.width + 56, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
 capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
-cx0, cy0 = int(os.environ.get("CX0", W - cw - 40)), int(os.environ.get("CTOP", 90))  # 사용자 12.09: 작게, 인물 뒤로
+cx0, cy0 = int(os.environ.get("CX0", W - cw - 24)), int(os.environ.get("CTOP", 860))  # 사용자 12.09: 작게, 인물 뒤로
 cm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=26, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=26, fill=170)
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
 dim.paste(capc, (cx0, cy0), cm)
-dim.paste(base, (0, 0), pm)  # 인물이 카드 앞
+if os.environ.get("BEHIND"): dim.paste(base, (0, 0), pm)  # 사용자 12.09 bythepulse식: 카드는 인물 앞, 오른쪽 가운데 아래
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "국적 갈라치기 댓글에 한국어로\n닝닝 \"'개소리' 하시고 계세요\"")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
