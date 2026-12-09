@@ -11,7 +11,7 @@
    255
   ],
   "src": "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
-  "title": "\"잘못된 건 맞는데 중국인이라..\"\n닝닝 답은 \"'개소리' 하시고 계세요\"",
+  "title": "돌려 말하는 거 없이 바로\n\"'개소리' 하시고 계세요\"",
   "box_w": 1000,
   "cap_max_h": 820
  },
@@ -19,6 +19,22 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261209-ningning/03.jpg",
+  "cap": "media/20261209-ningning/cand/cap_again.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
+  "title": "저격당한 작성자, 또 댓글\n\"'HUMAN 이슈' 아니라고 했나요?\"",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-ningning/04.jpg",
   "cap": "media/20261209-ningning/cand/cap_stop.jpg",
   "fit": "contain",
   "box_bg": [
@@ -27,7 +43,7 @@
    255
   ],
   "src": "닝닝 인스타그램(12.09, 좋아요 109만)",
-  "title": "뉴욕 지하철 폭행 사망자 추모하며\n'STOP ASIAN HATE'",
+  "title": "뉴욕 지하철 폭행 사망자 추모\n'STOP ASIAN HATE'",
   "box_w": 760,
   "cap_max_h": 820
  }

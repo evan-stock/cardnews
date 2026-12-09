@@ -26,9 +26,11 @@ Image.open(C / "xcap2.jpg").convert("RGB").save(C / "cap_stop.jpg", quality=95)
 
 CARDS = [
     ("02", "cap_reply", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
-     "\"잘못된 건 맞는데 중국인이라..\"\n닝닝 답은 \"'개소리' 하시고 계세요\"", 1000),
-    ("03", "cap_stop", "닝닝 인스타그램(12.09, 좋아요 109만)",
-     "뉴욕 지하철 폭행 사망자 추모하며\n'STOP ASIAN HATE'", 760),
+     "돌려 말하는 거 없이 바로\n\"'개소리' 하시고 계세요\"", 1000),
+    ("03", "cap_again", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
+     "저격당한 작성자, 또 댓글\n\"'HUMAN 이슈' 아니라고 했나요?\"", 1000),
+    ("04", "cap_stop", "닝닝 인스타그램(12.09, 좋아요 109만)",
+     "뉴욕 지하철 폭행 사망자 추모\n'STOP ASIAN HATE'", 760),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": 820}
@@ -36,37 +38,37 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "04.jpg"), "sub": "누리꾼 반응",
-          "items": ["THAT'S MY GIRL",
-                    "이거지예",
-                    "Goddess, queen, woman, that's my girl!!!",
-                    "GOOD JOB NINGNING",
-                    "Stuff like that shouldn't have a place in this world."],
-          "title": "국적이 아니라 '사람' 문제",
-          "note": "출처: 닝닝 인스타그램 게시물 댓글(12.09)"}]
+react = [{"out": str(D / "05.jpg"), "sub": "누리꾼 반응",
+          "items": ["개소맄ㅋㅋㅋㅋㅋㅋ 속시원하다",
+                    "노빠꾸 상여자",
+                    "한국어로 꾸짖을갈 하는거 개멋짐ㅋㅋㅋㅋㅋ",
+                    "가해자가 중국여권 확인하고 저랬겠냐\n걍 약해보이는 아무 동양인이니까 가해한거지",
+                    "해외 나가면 국적이고뭐고 그냥 asian덩어리로 퉁쳐지는데\n뭘 자꾸 중국인타령이야"],
+          "title": "닝닝 '상여자' 인정",
+          "note": "출처: 더쿠 게시글 댓글(12.09)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-# 표지: 뉴스엔 사진(워터마크 아래 자름) 꽉 + 누끼 그림자
-src = Image.open(C / "newsen.jpg").convert("RGB").crop((192, 1500, 1488, 3250))
-s = max(W / src.width, H / src.height); src = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
-l = (src.width - W) // 2; base = src.crop((l, 0, l + W, H))
-if not (C / "person.png").exists():
+# 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 누끼 그림자
+src = Image.open(C / "ig_1206.jpg").convert("RGB")
+s_ = W / src.width; src = src.resize((W, round(src.height * s_)), Image.LANCZOS)
+base = src.crop((0, 0, W, H))
+if not (C / "person2.png").exists():
     from rembg import remove, new_session
-    remove(base, session=new_session("u2net_human_seg")).save(C / "person.png")
-person = Image.open(C / "person.png").convert("RGBA")
-dim = base.point(lambda v: int(v * 0.55)).filter(ImageFilter.GaussianBlur(6))
+    remove(base, session=new_session("u2net_human_seg")).save(C / "person2.png")
+person = Image.open(C / "person2.png").convert("RGBA")
+dim = base.point(lambda v: int(v * 0.8))
 a = person.split()[3]
 shadow = Image.new("L", (W, H), 0); shadow.paste(a.point(lambda v: int(v * 0.75)), (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(22)))
 dim.paste(person, (0, 0), person)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "아시아인 혐오 멈추자는 글에 '중국인이라..'\n닝닝이 단 '답글'")
+COVER = os.environ.get("COVER", "아시아인 혐오 반대 글에 '중국인이라..'\n닝닝 '상여자' 답글")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
-ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 5)]
-sheet = Image.new("RGB", (4 * 540, 675), "white")
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 6)]
+sheet = Image.new("RGB", (5 * 540, 675), "white")
 for k, im in enumerate(ims):
     sheet.paste(im.resize((540, 675)), (k * 540, 0))
 sheet.save(D / "all.jpg", quality=85)
