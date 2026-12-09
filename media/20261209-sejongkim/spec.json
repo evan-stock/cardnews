@@ -3,7 +3,7 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261209-sejongkim/02.jpg",
-  "cap": "media/20261209-sejongkim/cand/ph_court.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_hood.jpg",
   "fit": "contain",
   "box_bg": [
    255,
@@ -67,15 +67,15 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261209-sejongkim/06.jpg",
-  "cap": "media/20261209-sejongkim/cand/ph_hood.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_wheel.jpg",
   "fit": "contain",
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "사진: 뉴스1(12.09 대전지법 출석)",
-  "title": "그 스토킹 피해자를 두고는 오늘\n\"피해자인지도 '정확히 모르겠다'\"",
+  "src": "사진: 뉴스1(12.02 영장실질심사)",
+  "title": "그 스토킹 피해자를 두고는\n\"피해자인지도 '정확히 모르겠다'\"",
   "box_w": 1000,
   "cap_max_h": 820
  },

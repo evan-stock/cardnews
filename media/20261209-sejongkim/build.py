@@ -14,7 +14,7 @@ D = Path("media/20261209-sejongkim"); C = D / "cand"
 W, H = 1080, 1350
 
 CARDS = [
-    ("02", "ph_court", "사진: 뉴스1(12.09 대전지법 구속적부심 출석)",
+    ("02", "ph_hood", "사진: 뉴스1(12.09 대전지법 구속적부심 출석)",
      "남자에게 가혹한 법 완화하라며\n\"계속 '칼부림' 사건이 터질 것\""),
     ("03", "ph_mourn", "사진: 뉴스1(12.01 사건 학교 앞 추모)",
      "그가 숨지게 한 행정실 직원(43)은\n어린 '두 아이 엄마'였다"),
@@ -22,8 +22,8 @@ CARDS = [
      "11월 30일 새벽, '택배기사' 옷 입고\n담 넘어 3시간 넘게 숨어 있었다"),
     ("05", "ph_letters", "사진: 뉴스1(사건 학교 앞 추모 손편지)",
      "원래 노린 건 스토킹 피해자\n그날 '휴가'라 학교에 없었다"),
-    ("06", "ph_hood", "사진: 뉴스1(12.09 대전지법 출석)",
-     "그 스토킹 피해자를 두고는 오늘\n\"피해자인지도 '정확히 모르겠다'\""),
+    ("06", "ph_wheel", "사진: 뉴스1(12.02 영장실질심사)",
+     "그 스토킹 피해자를 두고는\n\"피해자인지도 '정확히 모르겠다'\""),
     ("07", "ph_notice", "자료: 세종경찰청 신상정보 공개(12.04)",
      "법원은 구속적부심 '기각'\n오늘 보복살인 혐의로 송치"),
 ]
@@ -68,7 +68,9 @@ base.save(C / "cover_bg.jpg", quality=95)
 COVER = "세종 중학교 교직원 살해한 35세 김건학\n법원 가며 꺼낸 '한마디'"
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
+Path(files[0]).replace(D / "01_v1.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
+subprocess.run([sys.executable, str(D / "build_cover_v2.py")], check=True)
+import shutil; shutil.copy(D / "01_v2.jpg", D / "01.jpg")  # 사용자 12.09: 오늘자 기자회견 사진 표지
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 9)]
 sheet = Image.new("RGB", (4 * 540, 2 * 675), "white")
 for k, im in enumerate(ims):
