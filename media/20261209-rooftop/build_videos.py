@@ -23,7 +23,14 @@ def sub_png(text, path):
     for i, ln in enumerate(lines): draw_rich_center(d, W / 2, y0 + i * pitch, ln, f)
     im.save(path)
 
-def build(name, src_video, parts, subs, src, crop_y):
+def banner_png(text, path):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = F("SemiBold", 38); w = d.textlength(plain(text), font=f)
+    d.rounded_rectangle((W / 2 - w / 2 - 28, VY + 24, W / 2 + w / 2 + 28, VY + 24 + 66), 14, fill=(10, 10, 12, 205))
+    draw_rich_center(d, W / 2, VY + 36, text, f)
+    im.save(path)
+
+def build(name, src_video, parts, subs, src, crop_y, banner=None):
     b = T / f"{name}_base.png"; base_png(src).save(b)
     segs = []
     for i, (a, z) in enumerate(parts):
@@ -40,6 +47,9 @@ def build(name, src_video, parts, subs, src, crop_y):
     for k, (a, z, t) in enumerate(subs):
         p = T / f"{name}_s{k}.png"; sub_png(t, p); inputs += ["-loop", "1", "-i", str(p)]
         fc += f";[{last}][{k + 2}:v]overlay=0:0:shortest=1:enable='between(t,{a},{z})'[s{k}]"; last = f"s{k}"
+    if banner:
+        a, z, t = banner; p = T / f"{name}_bn.png"; banner_png(t, p); inputs += ["-loop", "1", "-i", str(p)]
+        fc += f";[{last}][{len(subs) + 2}:v]overlay=0:0:shortest=1:enable='between(t,{a},{z})'[bn]"; last = "bn"
     out = D / f"{name}.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex", fc, "-map", f"[{last}]", "-map", "0:a",
         "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", "-movflags", "+faststart", str(out)], check=True)
@@ -48,9 +58,9 @@ def build(name, src_video, parts, subs, src, crop_y):
 SRC = "영상: 온라인 확산 영상(원 게시자 미상)"
 build("02", D / "video/v4.mp4", [(0, 30.5)],
       [(0, 2.6, "\"나가, 당장 나가!\""), (2.6, 5.0, "\"너 몰라? '진짜 몰라?'\""), (5.0, 7.6, "\"너 진짜 몰라? (욕설)\""),
-       (7.8, 14.0, "온라인에선 '상인들 사이에서\n유명한 좀도둑'이라는 말까지"),
        (14.3, 16.6, "\"왜 그래? 뭐가 문제야?\""), (16.6, 19.4, "\"이건 내 거야\" \"뭐가 문제냐고?\""),
-       (21.8, 25.3, "\"이리 와, 어서\""), (25.8, 30.5, "\"아니, 이리 와\"")], SRC, 330)
+       (21.8, 25.3, "\"이리 와, 어서\""), (25.8, 30.5, "\"아니, 이리 와\"")], SRC, 330,
+      banner=(0, 14.0, "쫓겨난 손님, 동네 상인들 사이 '좀도둑'으로 소문"))
 # v2: 14.2~18.5(1992·1978) + 21.9~29.5(루프탑 코리안·인스타). 18.5~21.9 편집자 삽입 화면은 뺌. 위 배너·아래 원래 자막은 crop으로 잘라냄
 build("05", D / "video/v2.mp4", [(14.2, 18.5), (21.9, 29.5)],
       [(0, 1.2, "\"이 할아버지, '1992년'!\""), (1.2, 2.3, "\"그때 거기 계셨죠?\""), (2.3, 4.3, "\"난 '1978년'에 여기 왔어\""),
