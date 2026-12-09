@@ -1,17 +1,16 @@
 {
  "id": "20261209-sejongkim",
- "finished_at": "2026-12-09T18:43:26+0900",
+ "finished_at": "2026-12-09T18:51:25+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=IesyBoSfbp0",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20261209-sejongkim/video/y1.mp4",
-   "mb": 76.2,
-   "error": "400 \r\n<html>\r\n  <head>\r\n    <meta content=\"origin\" name=\"referrer\">\r\n    <title>Bad request &middot; GitHub</title>\r\n    <meta name=\"viewport\" content=\"width=device-width\">\r\n    <style type=\"text/css\"",
-   "view_count": 131914,
+   "mb": 16.4,
+   "view_count": 137239,
    "title": "[현장영상] \"남자들에게 가혹한 법\" 김건학 멈추더니…다음 말이 '충격적' / JTBC News"
   }
  ]
