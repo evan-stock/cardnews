@@ -1,7 +1,9 @@
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9h87aYAAzqS1.jpg?name=orig xfm1.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9iPYbcAAXVLD.jpg?name=orig xfm2.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9igLa4AATnv2.jpg?name=orig xfm3.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9ixeaEAAcVC9.jpg?name=orig xfm4.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jDuboAAATkh.jpg?name=orig xfm5.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jYbagAAaA9t.jpg?name=orig xfm6.jpg
-get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jr0bsAAcp-y.jpg?name=orig xfm7.jpg
+get 20261209-ningning https://pbs.twimg.com/media/HZFPjQXbUAAXCJs?format=jpg&name=orig xcap1.jpg
+get 20261209-ningning https://pbs.twimg.com/media/HZFPjQZbYAAC06S?format=jpg&name=orig xcap2.jpg
+get 20261209-ningning https://api.fxtwitter.com/itwillbe_sage/status/2130571570699755718 x_fx.json
+shot 20261209-ningning https://www.newsen.com/news_view.php?uid=202612091657430410 newsen desk
+shot 20261209-ningning https://seoul.co.kr/news/life/2026/12/09/20261209500247 seoul desk
+shot 20261209-ningning https://www.mydaily.co.kr/page/view/2026120914372068850 mydaily desk
+shot 20261209-ningning https://www.wikitree.co.kr/articles/1181832 wikitree desk
+shot 20261209-ningning https://theqoo.net/hot?filter_mode=normal&search_target=title&search_keyword=%EB%8B%9D%EB%8B%9D theqoo
+shot 20261209-ningning https://www.instagram.com/p/Dgt1RUTSPaB/ insta
