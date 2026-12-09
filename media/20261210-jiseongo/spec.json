@@ -1,0 +1,138 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/02.jpg",
+  "cap": "media/20261210-jiseongo/cand/wk_61.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "위키트리(12.02) 기사 화면",
+  "title": "12월 1일 대전 도안동 골목\n처음 본 여성에게서 '61만 원' 뺏고 살해",
+  "box_w": 900,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/03.jpg",
+  "cap": "media/20261210-jiseongo/cand/yt_pushup.jpg",
+  "fit": "cover",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 유튜브 캡처(한국경제 12.09 보도)",
+  "title": "그런데 범인의 과거가 드러났다\n구독자 '10만' 복싱 유튜버",
+  "box_w": 860,
+  "cap_max_h": 780,
+  "box_h": 640
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/04.jpg",
+  "cap": "media/20261210-jiseongo/cand/sbs_a.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "SBS(12.09) 기사 화면",
+  "title": "생활체육 복싱대회 '우승'\n'지노 복서'로 한때 잘나갔다",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/05.jpg",
+  "cap": "media/20261210-jiseongo/cand/fn_money.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "파이낸셜뉴스(12.09) 기사 화면, 지인 증언",
+  "title": "본인 말로는 '월 2천만 원'\n채널이 닫히자 무너졌다",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/06.jpg",
+  "cap": "media/20261210-jiseongo/cand/yt_intro.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "유튜브 '지노 HIGHLIGHT TV' 화면(12.10)",
+  "title": "2024년 다시 연 새 채널\n구독자는 '58명'",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/07.jpg",
+  "cap": "media/20261210-jiseongo/cand/fn_gf.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "파이낸셜뉴스(12.09) 기사 화면, 지인 증언",
+  "title": "지난해엔 여자친구를 흉기로 위협\n\"그때 '눈이 돌았었다'\"",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/08.jpg",
+  "cap": "media/20261210-jiseongo/cand/sbs_b.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "SBS(12.09) 기사 화면",
+  "title": "그런데 받은 판결은\n'집행유예'",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/09.jpg",
+  "cap": "media/20261210-jiseongo/cand/fn_jail.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "파이낸셜뉴스(12.09) 기사 화면, 구치소 동기 증언",
+  "title": "같은 방 동기 \"살인범을\n'우러러보는 느낌'이었다\"",
+  "box_w": 960,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-jiseongo/10.jpg",
+  "cap": "media/20261210-jiseongo/cand/fn_plan.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "파이낸셜뉴스(12.09) 기사 화면, 경찰 조사",
+  "title": "구치소를 나온 지 1년도 안 돼\n'납치 살해' 검색 뒤 범행",
+  "box_w": 960,
+  "cap_max_h": 780
+ }
+]
