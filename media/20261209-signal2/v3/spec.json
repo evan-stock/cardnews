@@ -1,0 +1,18 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/v3/02.jpg",
+  "cap": "media/20261209-signal2/cand/ph_combo.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN '두번째 시그널' 1화 방송 화면 / 나무위키 '조진웅 범죄 논란' 문서",
+  "title": "",
+  "box_w": 780,
+  "cap_max_h": 1100
+ }
+]
