@@ -24,13 +24,13 @@ cap.crop((255, 235, 770, 440)).save(C / "cap_story.jpg", quality=95)
 # 3장: STOP ASIAN HATE 게시물
 Image.open(C / "xcap2.jpg").convert("RGB").save(C / "cap_stop.jpg", quality=95)
 
-CARDS = [
-    ("02", "cap_reply", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
-     "돌려 말하는 거 없이 바로\n\"'개소리' 하시고 계세요\"", 1000),
-    ("03", "cap_again", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
+CARDS = [  # 사용자 12.09: 시간 순서대로(추모 게시물 → 스토리 댓글·답글 → 또 댓글)
+    ("02", "cap_stop", "닝닝 인스타그램(12.09, 좋아요 109만)",
+     "뉴욕 지하철 폭행 사망자 추모하며\n닝닝이 올린 'STOP ASIAN HATE'", 760),
+    ("03", "cap_reply", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
+     "추모 스토리에 달린 '중국인이라..'\n닝닝 \"'개소리' 하시고 계세요\"", 1000),
+    ("04", "cap_again", "닝닝 인스타그램 스토리 댓글(12.09, 아이디 가림)",
      "저격당한 작성자, 또 댓글\n\"'HUMAN 이슈' 아니라고 했나요?\"", 1000),
-    ("04", "cap_stop", "닝닝 인스타그램(12.09, 좋아요 109만)",
-     "뉴욕 지하철 폭행 사망자 추모\n'STOP ASIAN HATE'", 760),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": 820}
