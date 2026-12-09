@@ -25,16 +25,7 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
         for n, img, src, t in CARDS]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-reacts = [
-    {"out": str(D / "07.jpg"), "sub": "누리꾼 반응",
-     "items": ["사람 죽인 놈이 뭔말이 저래 많아?",
-               "동문서답 하지말고 그러니까 아무 상관없는 사람은 왜 죽였냐고",
-               "와 말하는거 보니까 전혀 반성의기미가없네\n변명과 불만이 가득한것같네",
-               "와 신상공개했는데도 가려주는건 뭐야",
-               "범죄자 모자,마스크 착용금지 법안좀 상정해라"],
-     "title": "두 아이 엄마를 죽이고도 '남 탓'",
-     "note": "출처: JTBC News 유튜브 [현장영상] 댓글(12.09)"},
-]
+reacts = __import__("json").load(open(D / "react0.json"))  # 사용자 12.09 19:17: 펨코 반응으로 교체
 for k, r in enumerate(reacts):
     p = D / f"react{k}.json"; p.write_text(json.dumps([r], ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, "scripts/react_light.py", str(p)], check=True)
