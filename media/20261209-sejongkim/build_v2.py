@@ -11,8 +11,6 @@ from PIL import Image
 from cardnews.render import render
 D = Path("media/20261209-sejongkim"); C = D / "cand"
 CARDS = [
-    ("02", "ph_hood", "사진: 뉴스1(12.09 대전지법 구속적부심 출석)",
-     "남자에게 가혹한 법 완화하라며\n\"계속 '칼부림' 사건이 터질 것\""),
     ("03", "ph_wheel", "사진: 뉴스1(12.02 영장실질심사)",
      "스토킹 피해자를 두고는\n\"피해자인지도 '정확히 모르겠다'\""),
     ("04", "cap_fm_100", "에펨코리아 댓글 화면(12.09, 닉네임 가림)",
@@ -47,6 +45,7 @@ f = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_v2_bg.jp
             {"t": "x", "b": "", "image": str(C / "cover_v2_bg.jpg")}], str(D / "_r"))
 Path(f[0]).replace(D / "01.jpg"); Path(f[1]).unlink(); (D / "_r").rmdir()
 (D / "09.jpg").unlink(missing_ok=True)
+# 2장 = 인터뷰 영상 장(build_video.py, 사용자 12.09 "인터뷰영상도 영상장으로"). 02.jpg는 영상 한 장면
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 9)]
 sheet = Image.new("RGB", (4 * 540, 2 * 675), "white")
 for k, im in enumerate(ims):
