@@ -24,7 +24,7 @@ CARDS = [
      "원래 노린 건 스토킹 피해자\n그날 '휴가'라 학교에 없었다"),
     ("06", "ph_wheel", "사진: 뉴스1(12.02 영장실질심사)",
      "그 스토킹 피해자를 두고는\n\"피해자인지도 '정확히 모르겠다'\""),
-    ("07", "ph_notice", "자료: 세종경찰청 신상정보 공개(12.04)",
+    ("08", "ph_notice", "자료: 세종경찰청 신상정보 공개(12.04)",
      "법원은 구속적부심 '기각'\n오늘 보복살인 혐의로 송치"),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
@@ -33,7 +33,7 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
+react = [{"out": str(D / "09.jpg"), "sub": "누리꾼 반응",
           "items": ["사람 죽인 놈이 뭔말이 저래 많아?",
                     "동문서답 하지말고 그러니까 아무 상관없는 사람은 왜 죽였냐고",
                     "와 말하는거 보니까 전혀 반성의기미가없네\n변명과 불만이 가득한것같네",
@@ -42,6 +42,17 @@ react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
           "title": "두 아이 엄마를 죽이고도 '남 탓'",
           "note": "출처: JTBC News 유튜브 [현장영상] 댓글(12.09)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
+# 사용자 12.09: 펨코 반응 엮기(원출처 에펨코리아 글·댓글, 엑스 공유글은 출처로 안 씀)
+fm = [{"out": str(D / "07.jpg"), "sub": "에펨코리아 반응",
+       "items": ["세종 흉기살인범 김건학 쟤 백퍼 펨코할듯",
+                 "펨코에서 개추 받던 발언이잖아 ㄷㄷ",
+                 "펨코 주류 논리인데 손절가나요",
+                 "현실 커뮤 구분을 진짜 못하나봐",
+                 "펨코대변인"],
+       "title": "그의 말에 먼저 놀란 건 '펨코'",
+       "note": "출처: 에펨코리아 게시글·댓글(12.09)"}]
+(D / "react_fm.json").write_text(json.dumps(fm, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react_fm.json")], check=True)
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
 # 표지: 법원 출석 장면을 흐리고 어둡게 깐 배경 + 오른쪽 위 원형(오늘 출석 얼굴) + 신상공개 사진 누끼 + 그림자
@@ -71,9 +82,9 @@ files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.j
 Path(files[0]).replace(D / "01_v1.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
 subprocess.run([sys.executable, str(D / "build_cover_v2.py")], check=True)
 import shutil; shutil.copy(D / "01_v2.jpg", D / "01.jpg")  # 사용자 12.09: 오늘자 기자회견 사진 표지
-ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 9)]
-sheet = Image.new("RGB", (4 * 540, 2 * 675), "white")
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 10)]
+sheet = Image.new("RGB", (3 * 540, 3 * 675), "white")
 for k, im in enumerate(ims):
-    sheet.paste(im.resize((540, 675)), ((k % 4) * 540, (k // 4) * 675))
+    sheet.paste(im.resize((540, 675)), ((k % 3) * 540, (k // 3) * 675))
 sheet.save(D / "all.jpg", quality=85)
 print("ok")
