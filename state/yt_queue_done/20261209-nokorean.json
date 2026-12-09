@@ -1,0 +1,40 @@
+{
+ "id": "20261209-nokorean",
+ "finished_at": "2026-12-09T16:34:36+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=AVzNs0JVLs8",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261209-nokorean/video/y1.mp4",
+   "mb": 35.7,
+   "view_count": 46481,
+   "title": "한국에서 “한국인 출입 금지”…무슨 사연? / 채널A / 뉴스A"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=6Ho3LhJLMg0",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261209-nokorean/video/y2.mp4",
+   "mb": 40.3,
+   "error": "재시도 실패",
+   "view_count": 1012147,
+   "title": "'한국인 출입' 막은 마트…그 이유를 들어봤더니 / 연합뉴스 (Yonhapnews)"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=hg_VBKYPH0E",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261209-nokorean/video/y3.mp4",
+   "mb": 10.5,
+   "view_count": 835793,
+   "title": "\"한국인 출입 금지\"..'노 코리아존' 등장 '황당' / 모닝 핫토픽 / SBS 모닝와이드"
+  }
+ ]
+}
