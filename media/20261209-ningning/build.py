@@ -72,7 +72,7 @@ dim.paste(fr, (CX - DIA // 2, CY - DIA // 2), m)
 dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 6)]
