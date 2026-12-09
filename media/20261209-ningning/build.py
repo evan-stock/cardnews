@@ -59,23 +59,20 @@ if not (C / "person3.png").exists():
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(C / "person3.png")
 pm = Image.open(C / "person3.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
-CX, CY, DIA, bd = int(os.environ.get("CX", 880)), int(os.environ.get("CY", 215)), int(os.environ.get("DIA", 400)), 9
-st = Image.open(C / "ig_stop.jpg").convert("RGB"); S = 1620
-sq = Image.new("RGB", (S, S)); sq.paste(st, (S // 2 - 608, S // 2 - 800))
-fr = sq.resize((DIA, DIA), Image.LANCZOS)
-m = Image.new("L", (DIA, DIA), 0); ImageDraw.Draw(m).ellipse((0, 0, DIA - 1, DIA - 1), fill=255)
-sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd + 10, CX + DIA // 2 + bd, CY + DIA // 2 + bd + 10), fill=150)
-dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(14)))
-ImageDraw.Draw(dim).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd, CX + DIA // 2 + bd, CY + DIA // 2 + bd), fill=(255, 255, 255))
-dim.paste(fr, (CX - DIA // 2, CY - DIA // 2), m)
-# 인물이 원 앞: 원래 사진의 인물 부분만 다시 덮는다(배경과 분리하지 않아 누끼 티가 안 남)
-dim.paste(base, (0, 0), pm)
+# 사용자 12.09: 원 대신 실제 댓글·답글 캡처 카드(그림자), 얼굴 위쪽에 띄움
+cw = int(os.environ.get("CW", 820)); capc = Image.open(C / "cap_reply.jpg").convert("RGB")
+capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
+cx0, cy0 = (W - cw) // 2, int(os.environ.get("CTOP", 48))
+cm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=26, fill=255)
+sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=26, fill=170)
+dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+dim.paste(capc, (cx0, cy0), cm)
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 _c = Image.open(files[0]).convert("RGB"); os.remove(files[0]); _d = ImageDraw.Draw(_c, "RGBA")
-QUOTE = os.environ.get("QUOTE", '"개소리 하시고 계세요"')  # 사용자 12.09: 199km 표지처럼 실제 한마디를 인용 상자로
+QUOTE = os.environ.get("QUOTE", "")  # 사용자 12.09: 199km 표지처럼 실제 한마디를 인용 상자로
 if QUOTE:
     from PIL import ImageFont
     _ft = ImageFont.truetype("assets/fonts/Pretendard-ExtraBold.otf", 62)
