@@ -3,22 +3,6 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261209-sejongkim/03.jpg",
-  "cap": "media/20261209-sejongkim/cand/ph_wheel.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "사진: 뉴스1(12.02 영장실질심사)",
-  "title": "스토킹 피해자를 두고는\n\"피해자인지도 '정확히 모르겠다'\"",
-  "box_w": 1000,
-  "cap_max_h": 820
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261209-sejongkim/04.jpg",
   "cap": "media/20261209-sejongkim/cand/cap_fm_100.jpg",
   "fit": "contain",
   "box_bg": [
@@ -34,7 +18,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261209-sejongkim/05.jpg",
+  "out": "media/20261209-sejongkim/04.jpg",
   "cap": "media/20261209-sejongkim/cand/cap_fm_best.jpg",
   "fit": "contain",
   "box_bg": [
@@ -50,7 +34,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261209-sejongkim/06.jpg",
+  "out": "media/20261209-sejongkim/05.jpg",
   "cap": "media/20261209-sejongkim/cand/ph_mourn.jpg",
   "fit": "contain",
   "box_bg": [
@@ -66,7 +50,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261209-sejongkim/07.jpg",
+  "out": "media/20261209-sejongkim/06.jpg",
   "cap": "media/20261209-sejongkim/cand/ph_notice.jpg",
   "fit": "contain",
   "box_bg": [
