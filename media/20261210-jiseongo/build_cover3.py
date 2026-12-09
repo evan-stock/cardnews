@@ -14,16 +14,10 @@ W, H = 1080, 1350
 src = Image.open(C / "mug_hq.jpg").convert("RGB")  # 1856x2304
 CW_ = int(os.environ.get("CROPW", 1420)); X0 = (src.width - CW_) // 2; Y0 = int(os.environ.get("Y0", 330))
 base = src.crop((X0, Y0, X0 + CW_, Y0 + round(CW_ * 1.25))).resize((W, H), Image.LANCZOS)
-mp = C / "hq_mask.png"
-if not mp.exists():
-    from rembg import remove, new_session
-    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mp)
-mk = Image.open(mp).convert("L").point(lambda v: 255 if v > 190 else (0 if v < 120 else v)).filter(ImageFilter.GaussianBlur(1.0))
-# 배경은 원래 벽 톤, 살짝 어둡게 → 인물 뒤 은은한 그림자 → 인물
-bg = ImageEnhance.Brightness(base).enhance(0.88)
-sh = Image.new("L", (W, H), 0); sh.paste(mk, (16, 22))
-bg.paste(Image.new("RGB", (W, H), (20, 20, 22)), (0, 0), sh.filter(ImageFilter.GaussianBlur(30)).point(lambda v: int(v * 0.55)))
-bg.paste(base, (0, 0), mk)
+# 사용자 12.10: 누끼 테두리 어색 → 누끼 없이 AI 화질 높인 원본 그대로(벽 배경이 원래 깔끔), 가장자리만 살짝 어둡게
+bg = base.copy()
+vg = Image.new("L", (W, H), 0); ImageDraw.Draw(vg).ellipse((-300, -200, W + 300, H + 250), fill=255)
+bg = Image.composite(bg, ImageEnhance.Brightness(bg).enhance(0.8), vg.filter(ImageFilter.GaussianBlur(160)))
 # 자료화면 카드: 인물 앞, 왼쪽 아래 가슴 높이
 card = Image.open(C / "f" / "f27.png").convert("RGB").crop((230, 60, 950, 560))
 cw = int(os.environ.get("CW", 430)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS)
