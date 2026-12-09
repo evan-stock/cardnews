@@ -14,8 +14,7 @@ PAGES = [  # 보낸 링크 장 순서 그대로, 한 장에 장면 하나
     (67, "구치소 동기 \"매일 밤 '정신과 약'\n멀쩡하다가도 눈빛이 변했다\""),
     (82, "같은 방 '청주 전 연인 살인범'을\n'우러러보는' 듯했다"),
     (103, "빚 2천만 원, 범행 사흘 전부터\n'납치 살해' '칼 구입' 검색"),
-    (115, "렌터카에 감금해 '61만 원' 빼앗고\n달아나는 피해자를 쫓아가 살해"),
-    (121, "그리고 '차로 치기까지' 했다\n경찰, 특수감금 혐의 추가 검토"),
+    (115, "렌터카에 감금해 '61만 원' 빼앗고\n쫓아가 살해한 뒤 '차로 치기까지'"),
 ]
 TOPCUT = {27: 34, 32: 34}
 spec = []
@@ -28,8 +27,8 @@ for i, (t, title) in enumerate(PAGES):
 (O / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(O / "spec.json")], check=True)
 Image.open(D / "v2" / "01.jpg").save(O / "01.jpg", quality=95)
-ims = [Image.open(O / f"{k:02d}.jpg") for k in range(1, 12)]
-sheet = Image.new("RGB", (6 * 360, 2 * 450), "white")
-for k, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((k % 6) * 360, (k // 6) * 450))
+ims = [Image.open(O / f"{k:02d}.jpg") for k in range(1, 11)]
+sheet = Image.new("RGB", (5 * 360, 2 * 450), "white")
+for k, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((k % 5) * 360, (k // 5) * 450))
 sheet.save(O / "all.jpg", quality=85)
 print("ok")
