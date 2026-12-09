@@ -49,19 +49,11 @@ react = [{"out": str(D / "05.jpg"), "sub": "누리꾼 반응",
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-# 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 누끼 그림자
+# 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 원본 그대로
 src = Image.open(C / "ig_1206.jpg").convert("RGB")
 s_ = W / src.width; src = src.resize((W, round(src.height * s_)), Image.LANCZOS)
 base = src.crop((0, 0, W, H))
-if not (C / "person2.png").exists():
-    from rembg import remove, new_session
-    remove(base, session=new_session("u2net_human_seg")).save(C / "person2.png")
-person = Image.open(C / "person2.png").convert("RGBA")
-dim = base.point(lambda v: int(v * 0.8))
-a = person.split()[3]
-shadow = Image.new("L", (W, H), 0); shadow.paste(a.point(lambda v: int(v * 0.75)), (18, 14))
-dim.paste(Image.new("RGB", (W, H)), (0, 0), shadow.filter(ImageFilter.GaussianBlur(22)))
-dim.paste(person, (0, 0), person)
+dim = base  # 사용자 12.09: 누끼 없이 깔끔한 화보 그대로
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "아시아인 혐오 반대 글에 '중국인이라..'\n닝닝 '상여자' 답글")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
