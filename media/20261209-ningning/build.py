@@ -65,7 +65,7 @@ dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(1
 ImageDraw.Draw(dim).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd, CX + DIA // 2 + bd, CY + DIA // 2 + bd), fill=(255, 255, 255))
 dim.paste(fr, (CX - DIA // 2, CY - DIA // 2), m)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "아시아인 혐오 반대 글에 '중국인이라..'\n닝닝 '상여자' 답글")
+COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).unlink(); (D / "_r").rmdir()
