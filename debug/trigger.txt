@@ -1,3 +1,7 @@
-get 20261209-sejongkim https://api.fxtwitter.com/nowyeosi/status/2130551787908378829 x_fx.json
-shot 20261209-sejongkim https://www.fmkorea.com/10640405038 fm_post desk
-shot 20261209-sejongkim https://www.fmkorea.com/search.php?act=IS&is_keyword=%EA%B9%80%EA%B1%B4%ED%95%99&mid=home&where=document fm_search desk
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9h87aYAAzqS1.jpg?name=orig xfm1.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9iPYbcAAXVLD.jpg?name=orig xfm2.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9igLa4AATnv2.jpg?name=orig xfm3.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9ixeaEAAcVC9.jpg?name=orig xfm4.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jDuboAAATkh.jpg?name=orig xfm5.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jYbagAAaA9t.jpg?name=orig xfm6.jpg
+get 20261209-sejongkim https://pbs.twimg.com/media/HZE9jr0bsAAcp-y.jpg?name=orig xfm7.jpg
