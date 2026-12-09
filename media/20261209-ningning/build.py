@@ -53,7 +53,17 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 src = Image.open(C / "ig_1206.jpg").convert("RGB")
 s_ = W / src.width; src = src.resize((W, round(src.height * s_)), Image.LANCZOS)
 base = src.crop((0, 0, W, H))
-dim = base  # 사용자 12.09: 누끼 없이 깔끔한 화보 그대로
+dim = base.copy()  # 사용자 12.09: 누끼 없이 깔끔한 화보 그대로
+# 사용자 12.09: 오른쪽 위 원형 자료화면 = 닝닝 'STOP ASIAN HATE' 게시물(얼굴 안 가리게)
+CX, CY, DIA, bd = int(os.environ.get("CX", 868)), int(os.environ.get("CY", 268)), int(os.environ.get("DIA", 370)), 9
+st = Image.open(C / "ig_stop.jpg").convert("RGB"); S = 1620
+sq = Image.new("RGB", (S, S)); sq.paste(st, (S // 2 - 608, S // 2 - 800))
+fr = sq.resize((DIA, DIA), Image.LANCZOS)
+m = Image.new("L", (DIA, DIA), 0); ImageDraw.Draw(m).ellipse((0, 0, DIA - 1, DIA - 1), fill=255)
+sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd + 10, CX + DIA // 2 + bd, CY + DIA // 2 + bd + 10), fill=150)
+dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(14)))
+ImageDraw.Draw(dim).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd, CX + DIA // 2 + bd, CY + DIA // 2 + bd), fill=(255, 255, 255))
+dim.paste(fr, (CX - DIA // 2, CY - DIA // 2), m)
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "아시아인 혐오 반대 글에 '중국인이라..'\n닝닝 '상여자' 답글")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
