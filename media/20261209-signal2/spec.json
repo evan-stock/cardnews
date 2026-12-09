@@ -1,0 +1,114 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/02.jpg",
+  "cap": "media/20261209-signal2/cand/ph_wreck.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN '두번째 시그널' 1회 방송 화면",
+  "title": "7일 밤 '시그널2' 첫 장면\n무전기 너머 들린 '그 목소리'",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/03.jpg",
+  "cap": "media/20261209-signal2/cand/ph_jae.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN '두번째 시그널' 방송 화면(내외일보 보도)",
+  "title": "형사 이재한, 배우 '조진웅'\n통편집 없이 그대로 나왔다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/04.jpg",
+  "cap": "media/20261209-signal2/cand/ph_three.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN '두번째 시그널' 방송 화면(뉴스1 보도)",
+  "title": "그리고 이재한이 박해영에게\n\"죄지은 사람들 꼭 '죗값' 받는…\"",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/05.jpg",
+  "cap": "media/20261209-signal2/cand/ph_jo.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: iMBC연예 DB",
+  "title": "그런데 이 배우는 1년 전\n'소년범' 전력으로 은퇴했다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/06.jpg",
+  "cap": "media/20261209-signal2/cand/ph_jo2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴시스(사람엔터테인먼트 제공) / 조진웅 입장(2025.12.06)",
+  "title": "본인도 인정하고 사과했다\n\"배우의 길에 '마침표'를 찍겠다\"",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/07.jpg",
+  "cap": "media/20261209-signal2/cand/ph_poster.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN 제공 '두번째 시그널' 캐릭터 포스터(12.03)",
+  "title": "tvN도 포스터에선 '뺐다'\n그런데 본편은 그대로였다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/08.jpg",
+  "cap": "media/20261209-signal2/cand/ph_cry.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: tvN '두번째 시그널' 방송 화면(아이즈 보도) / tvN 입장(11.06)",
+  "title": "AI로 얼굴 바꾸기까지 시도\n'부자연스러워' 결국 포기했다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ }
+]
