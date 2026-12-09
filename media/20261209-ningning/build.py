@@ -51,7 +51,7 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 
 # 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 원본 그대로
 src = Image.open(C / "ig_1206.jpg").convert("RGB")
-ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 220))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
+ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 90))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
 ox = (src.width - W) // 2; base = src.crop((ox, OY, ox + W, OY + H))
 if not (C / "person3.png").exists():
@@ -60,13 +60,14 @@ if not (C / "person3.png").exists():
 pm = Image.open(C / "person3.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
 # 사용자 12.09: 원 대신 실제 댓글·답글 캡처 카드(그림자), 얼굴 위쪽에 띄움
-cw = int(os.environ.get("CW", 820)); capc = Image.open(C / "cap_reply.jpg").convert("RGB")
+cw = int(os.environ.get("CW", 600)); capc = Image.open(C / "cap_reply.jpg").convert("RGB")
 capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
-cx0, cy0 = (W - cw) // 2, int(os.environ.get("CTOP", 48))
+cx0, cy0 = int(os.environ.get("CX0", W - cw - 40)), int(os.environ.get("CTOP", 38))  # 사용자 12.09: 작게, 인물 뒤로
 cm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=26, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=26, fill=170)
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
 dim.paste(capc, (cx0, cy0), cm)
+dim.paste(base, (0, 0), pm)  # 인물이 카드 앞
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "국적 갈라치기 댓글에 한국어로\n닝닝 \"'개소리' 하시고 계세요\"")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
