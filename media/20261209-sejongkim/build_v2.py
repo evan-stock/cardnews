@@ -38,7 +38,7 @@ reacts = [
 for k, r in enumerate(reacts):
     p = D / f"react{k}.json"; p.write_text(json.dumps([r], ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, "scripts/react_light.py", str(p)], check=True)
-COVER = os.environ.get("COVER", "\"남자들에게 가혹한 법\" 꺼낸 세종 살해범\n누가 들어도 '펨코' 말투")
+COVER = os.environ.get("COVER", "\"남자들에게 가혹한 법\" 꺼낸 세종 살해범\n펨코 유저들이 '놀란' 이유")
 f = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_v2_bg.jpg")},
             {"t": "x", "b": "", "image": str(C / "cover_v2_bg.jpg")}], str(D / "_r"))
 Path(f[0]).replace(D / "01.jpg"); Path(f[1]).unlink(); (D / "_r").rmdir()
