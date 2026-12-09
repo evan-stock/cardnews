@@ -88,3 +88,27 @@ def confused():
     im.save(D / "confused.png")
 
 sm_notice(); equation(); confused(); print("ok2")
+
+def annotated():
+    """2장: 빈 네컷 틀 + 당시 지적된 AI 의혹 포인트(아티브 12.07 보도 기준: QR코드 뭉개짐, 손 모양 어색, 얼굴 하트 가림)."""
+    W, H = 1000, 640; im = Image.new("RGB", (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)
+    fc = Image.open(D / "fourcut.png"); s = fc.resize((round(fc.width * 620 / fc.height), 620)); fx = (W - s.width) // 2; im.paste(s, (fx, 10))
+    # 틀 위쪽에 뭉개진 QR 자리 표시
+    qx, qy = fx + s.width - 70, 18; d.rectangle((qx, qy, qx + 50, qy + 50), fill=(200, 200, 200))
+    for i in range(0, 50, 7):
+        for j in range(0, 50, 7):
+            if (i * 3 + j * 5) % 11 < 5: d.rectangle((qx + i, qy + j, qx + i + 6, qy + j + 6), fill=(90, 90, 90))
+    YE = (255, 216, 77); f = F("ExtraBold", 30); fs = F("Medium", 24)
+    notes = [((fx - 20, 70), "left", "QR코드가 뭉개져", "인식이 안 됨", (qx, qy + 25)),
+             ((fx - 20, 330), "left", "얼굴은 하트로 가림", "모자 쓴 남자 + 긴 머리 여자", (fx + s.width * 0.36, 150)),
+             ((fx + s.width + 20, 240), "right", "손 모양이 어색", "AI 합성 의혹 처음 나온 곳", (fx + s.width * 0.6, 420))]
+    for (x, y), side, t1, t2, (tx, ty) in notes:
+        tw = max(d.textlength(t1, font=f), d.textlength(t2, font=fs))
+        bx = x - tw - 24 if side == "left" else x
+        d.rounded_rectangle((bx, y, bx + tw + 24, y + 86), 14, fill=(24, 24, 28), outline=YE, width=2)
+        d.text((bx + 12, y + 10), t1, font=f, fill=YE); d.text((bx + 12, y + 50), t2, font=fs, fill=(200, 204, 210))
+        ax = bx + tw + 24 if side == "left" else bx
+        d.line((ax, y + 43, tx, ty), fill=YE, width=3); d.ellipse((tx - 7, ty - 7, tx + 7, ty + 7), fill=YE)
+    im.save(D / "annotated.png")
+
+annotated(); print("ok3")
