@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/02.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_court.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(12.09 대전지법 구속적부심 출석)",
+  "title": "남자에게 가혹한 법 완화하라며\n\"계속 '칼부림' 사건이 터질 것\"",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/03.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_mourn.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(12.01 사건 학교 앞 추모)",
+  "title": "그가 숨지게 한 행정실 직원(43)은\n어린 '두 아이 엄마'였다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/04.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_police.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 연합뉴스(세종남부경찰서 수사 브리핑)",
+  "title": "11월 30일 새벽, '택배기사' 옷 입고\n담 넘어 3시간 넘게 숨어 있었다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/05.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_letters.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(사건 학교 앞 추모 손편지)",
+  "title": "원래 노린 건 스토킹 피해자\n그날 '휴가'라 학교에 없었다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/06.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_hood.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(12.09 대전지법 출석)",
+  "title": "그 스토킹 피해자를 두고는 오늘\n\"피해자인지도 '정확히 모르겠다'\"",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-sejongkim/07.jpg",
+  "cap": "media/20261209-sejongkim/cand/ph_notice.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "자료: 세종경찰청 신상정보 공개(12.04)",
+  "title": "법원은 구속적부심 '기각'\n오늘 보복살인 혐의로 송치",
+  "box_w": 1000,
+  "cap_max_h": 820
+ }
+]
