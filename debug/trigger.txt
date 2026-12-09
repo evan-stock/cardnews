@@ -1,2 +1,2 @@
-get 20261209-signal2 https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208095540_95a0d4df.jpg wiki1.jpg
-get 20261209-signal2 https://cdnweb01.wikitree.co.kr/webdata/editor/202612/08/img_20261208095541_584a1df6.jpg wiki2.jpg
+shot 20261209-signal2 https://namu.wiki/w/%EC%A1%B0%EC%A7%84%EC%9B%85/%EB%85%BC%EB%9E%80 namu_ctrv desk
+shot 20261209-signal2 https://namu.wiki/w/%EC%A1%B0%EC%A7%84%EC%9B%85 namu_main desk
