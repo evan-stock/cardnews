@@ -1,2 +1,3 @@
-get 20261209-rooftop https://pbs.twimg.com/media/HY-lSCpbsAAdZO-?format=jpg&name=4096x4096 young.jpg
-get 20261209-rooftop https://pbs.twimg.com/media/HY-lRp3a8AAplQD?format=jpg&name=4096x4096 old.jpg
+get 20261209-signal2 https://i1.ruliweb.com/img/26/12/09/1a258c8bf574aed54.webp ruli1.webp
+get 20261209-signal2 https://i2.ruliweb.com/img/26/12/09/1a258c8c0f84aed54.webp ruli2.webp
+get 20261209-signal2 https://i3.ruliweb.com/img/26/12/09/1a258c8c3064aed54.webp ruli3.webp
