@@ -68,7 +68,7 @@ sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 +
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
 dim.paste(capc, (cx0, cy0), cm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
+COVER = os.environ.get("COVER", "국적 갈라치기 댓글에 한국어로\n닝닝 \"'개소리' 하시고 계세요\"")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.55},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 _c = Image.open(files[0]).convert("RGB"); os.remove(files[0]); _d = ImageDraw.Draw(_c, "RGBA")
