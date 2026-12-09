@@ -1,4 +1,6 @@
-shot 20261208-tosun7 https://x.com/to_sun7/status/2130045051418083403 xpost
-shot 20261208-tosun7 https://www.dogdrip.net/738624837 dd1
-shot 20261208-tosun7 https://www.dogdrip.net/709977425 dd2
-shot 20261208-tosun7 https://www.threads.com/@poto180/post/DZ7bssWkndY xthreads
+get 20261209-neuralese https://www.reuters.com/resizer/v2/XAADIUIL4NJZ5DTSC32U4DQW5U.jpg?auth=c3f08a894a3807d63891bd3bad6144f1257c9614bd8cfb7b93a0f0934b40ba10&width=1920&quality=90 reuters_smith.jpg
+get 20261209-neuralese https://blogs.microsoft.com/wp-content/uploads/2026/12/JHE00302-1796738030762-002-scaled.jpg ms_event.jpg
+shot 20261209-neuralese https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ msblog desk clean
+shot 20261209-neuralese https://www.independent.co.uk/life-style/facebook-artificial-intelligence-ai-chatbot-new-language-research-openai-google-a7869706.html indep desk clean
+shot 20261209-neuralese https://www.fastcompany.com/90132632/ai-is-inventing-its-own-perfect-languages-should-we-let-it fastco desk clean
+shot 20261209-neuralese https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/ reuters desk clean
