@@ -1,3 +1,7 @@
-get 20261209-signal2 https://i1.ruliweb.com/img/26/12/09/1a258c8bf574aed54.webp ruli1.webp
-get 20261209-signal2 https://i2.ruliweb.com/img/26/12/09/1a258c8c0f84aed54.webp ruli2.webp
-get 20261209-signal2 https://i3.ruliweb.com/img/26/12/09/1a258c8c3064aed54.webp ruli3.webp
+get 20261209-signal2 https://www.cinemacafe.net/imgs/thumb_l1/851899.png jp_kv.png
+get 20261209-signal2 https://www.cinemacafe.net/imgs/zoom/851900.jpg jp_1.jpg
+get 20261209-signal2 https://www.cinemacafe.net/imgs/zoom/851901.jpg jp_2.jpg
+get 20261209-signal2 https://navicon.jp/nimage2/099/451/disp-signal3-1.jpg nv1.jpg
+get 20261209-signal2 https://navicon.jp/imgmgr/092/102/signal3-2.jpg nv2.jpg
+shot 20261209-signal2 https://www.oricon.co.jp/news/2497111/full/ oricon desk
+shot 20261209-signal2 https://lp.p.pia.jp/article/news/528885/index.html pia desk
