@@ -1,14 +1,3 @@
-shot 20261209-sejongkim https://www.segye.com/newsView/20261209508117 p_segye9 desk
-shot 20261209-sejongkim https://www.hankyung.com/article/2026120992287 p_hk desk
-shot 20261209-sejongkim https://m.joongdo.co.kr/view.php?key=20261209010003240 p_joongdo desk
-shot 20261209-sejongkim https://www.sjsori.com/news/articleView.html?idxno=90101 p_sjsori desk
-shot 20261209-sejongkim https://biz.heraldcorp.com/article/10959741 p_herald desk
-shot 20261209-sejongkim https://www.segye.com/newsView/20261204512189 p_segye4 desk
-shot 20261209-sejongkim https://www.wikitree.co.kr/articles/1180085 p_wt_box desk
-shot 20261209-sejongkim https://www.segye.com/newsView/20261206506104 p_segye6 desk
-shot 20261209-sejongkim https://www.wikitree.co.kr/articles/1179737 p_wt_mom desk
-shot 20261209-sejongkim https://supple.kr/news/cmx4hxgja37wjqv7i4i3mzjfp p_supple_memo desk
-shot 20261209-sejongkim https://news.tf.co.kr/read/ogmeta/2396460.htm p_tf desk
-shot 20261209-sejongkim https://inews24.com/view/2033451 p_inews desk
-shot 20261209-sejongkim https://www.segye.com/newsView/20261209510724 p_segye_kigak desk
-shot 20261209-sejongkim https://m.news.nate.com/view/20261204n28155 p_nate
+get 20261209-sejongkim https://api.fxtwitter.com/nowyeosi/status/2130551787908378829 x_fx.json
+shot 20261209-sejongkim https://www.fmkorea.com/10640405038 fm_post desk
+shot 20261209-sejongkim https://www.fmkorea.com/search.php?act=IS&is_keyword=%EA%B9%80%EA%B1%B4%ED%95%99&mid=home&where=document fm_search desk
