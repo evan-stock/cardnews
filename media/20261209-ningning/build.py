@@ -51,23 +51,23 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 
 # 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 원본 그대로
 src = Image.open(C / os.environ.get("SRC", "ig_1206.jpg")).convert("RGB")
-ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 90))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
+ZM, OY = float(os.environ.get("ZM", 1.6)), int(os.environ.get("OY", 560))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
-ox = (src.width - W) // 2 + int(os.environ.get("SHIFT", 230))  # 사용자 12.09: 인물을 가운데서 왼쪽으로
+ox = (src.width - W) // 2 + int(os.environ.get("SHIFT", -120))  # 사용자 12.09: 인물을 가운데서 왼쪽으로
 if ox + W > src.width:  # 오른쪽 모자란 만큼 민무늬 배경을 가장자리 색으로 늘림
     pad = ox + W - src.width; ext = Image.new("RGB", (src.width + pad, src.height)); ext.paste(src, (0, 0))
     ext.paste(src.crop((src.width - 2, 0, src.width, src.height)).resize((pad, src.height)), (src.width, 0)); src = ext
 base = src.crop((ox, OY, ox + W, OY + H))
-if not (C / ("person3.png" if os.environ.get("SHIFT","230")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "230") + ".png"))).exists():
+if not (C / ("person3.png" if os.environ.get("SHIFT","-120")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "-120") + ".png"))).exists():
     from rembg import remove, new_session
-    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(C / ("person3.png" if os.environ.get("SHIFT","230")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "230") + ".png")))
-pm = Image.open(C / ("person3.png" if os.environ.get("SHIFT","230")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "230") + ".png"))).convert("L").filter(ImageFilter.GaussianBlur(1.2))
+    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(C / ("person3.png" if os.environ.get("SHIFT","-120")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "-120") + ".png")))
+pm = Image.open(C / ("person3.png" if os.environ.get("SHIFT","-120")=="0" else ("person_" + os.environ.get("SRC", "x")[:7] + os.environ.get("SHIFT", "-120") + ".png"))).convert("L").filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
 # 사용자 12.09: 원 대신 실제 댓글·답글 캡처 카드(그림자), 얼굴 위쪽에 띄움
-cw = int(os.environ.get("CW", 580)); _r = Image.open(C / "cap_reply.jpg").convert("RGB").crop((125, 298, 925, 440))  # 사용자 12.09: 닝닝 답글만
+cw = int(os.environ.get("CW", 500)); _r = Image.open(C / "cap_reply.jpg").convert("RGB").crop((125, 298, 925, 440))  # 사용자 12.09: 닝닝 답글만
 capc = Image.new("RGB", (_r.width + 56, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
 capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
-cx0, cy0 = int(os.environ.get("CX0", W - cw - 24)), int(os.environ.get("CTOP", 780))  # 사용자 12.09: 작게, 인물 뒤로
+cx0, cy0 = int(os.environ.get("CX0", 28)), int(os.environ.get("CTOP", 560))  # 사용자 12.09: 작게, 인물 뒤로
 cm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=26, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=26, fill=170)
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
