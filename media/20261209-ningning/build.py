@@ -51,11 +51,15 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 
 # 표지(사용자 12.09: 닝닝 흑백 화보, 인스타 12.06 게시물) 꽉 + 원본 그대로
 src = Image.open(C / "ig_1206.jpg").convert("RGB")
-s_ = W / src.width; src = src.resize((W, round(src.height * s_)), Image.LANCZOS)
-base = src.crop((0, 0, W, H))
-dim = base.copy()  # 사용자 12.09: 누끼 없이 깔끔한 화보 그대로
-# 사용자 12.09: 오른쪽 위 원형 자료화면 = 닝닝 'STOP ASIAN HATE' 게시물(얼굴 안 가리게)
-CX, CY, DIA, bd = int(os.environ.get("CX", 868)), int(os.environ.get("CY", 268)), int(os.environ.get("DIA", 370)), 9
+ZM, OY = float(os.environ.get("ZM", 1.28)), int(os.environ.get("OY", 40))  # 사용자 12.09: 화보 키워서 원을 살짝 덮게
+s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
+ox = (src.width - W) // 2; base = src.crop((ox, OY, ox + W, OY + H))
+if not (C / "person3.png").exists():
+    from rembg import remove, new_session
+    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(C / "person3.png")
+pm = Image.open(C / "person3.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
+dim = base.copy()
+CX, CY, DIA, bd = int(os.environ.get("CX", 800)), int(os.environ.get("CY", 330)), int(os.environ.get("DIA", 400)), 9
 st = Image.open(C / "ig_stop.jpg").convert("RGB"); S = 1620
 sq = Image.new("RGB", (S, S)); sq.paste(st, (S // 2 - 608, S // 2 - 800))
 fr = sq.resize((DIA, DIA), Image.LANCZOS)
@@ -64,6 +68,8 @@ sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((CX - DIA // 2 - bd, 
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(14)))
 ImageDraw.Draw(dim).ellipse((CX - DIA // 2 - bd, CY - DIA // 2 - bd, CX + DIA // 2 + bd, CY + DIA // 2 + bd), fill=(255, 255, 255))
 dim.paste(fr, (CX - DIA // 2, CY - DIA // 2), m)
+# 인물이 원 앞: 원래 사진의 인물 부분만 다시 덮는다(배경과 분리하지 않아 누끼 티가 안 남)
+dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
 COVER = os.environ.get("COVER", "'중국인이라..' 댓글에 한국어로\n닝닝 '사이다' 발언")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
