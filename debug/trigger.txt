@@ -1,5 +1,2 @@
-shot 20261209-signal2 https://tvreport.co.kr/entertainment/article/1097122/ tvr1 desk
-shot 20261209-signal2 https://tvreport.co.kr/broadcast/article/1096909/ tvr2 desk
-shot 20261209-signal2 https://m.news.nate.com/view/20261208n16072 nate_ss
-shot 20261209-signal2 https://m.news.nate.com/view/20261208n03872 nate_cold
-shot 20261209-signal2 https://m.news.nate.com/view/20261208n02641 nate_paradox
+get 20261209-rooftop https://pbs.twimg.com/media/HY-lSCpbsAAdZO-?format=jpg&name=4096x4096 young.jpg
+get 20261209-rooftop https://pbs.twimg.com/media/HY-lRp3a8AAplQD?format=jpg&name=4096x4096 old.jpg
