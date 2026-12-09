@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261209-nokorean/02.jpg",
+  "video": "media/20261209-nokorean/video/y1.mp4",
+  "t": 103.5,
+  "crop": [
+   460,
+   60,
+   1560,
+   748
+  ],
+  "src": "채널A 뉴스A(12.02)",
+  "sub": "경기 이천 외국 식료품점",
+  "title": "이천시 답은 \"개인의 영업 행위,\n'제재할 수 없다'\""
+ },
+ {
+  "kind": "single",
+  "out": "media/20261209-nokorean/03.jpg",
+  "video": "media/20261209-nokorean/video/y1.mp4",
+  "t": 58,
+  "crop": [
+   220,
+   110,
+   1400,
+   798
+  ],
+  "cap_sub": "\"사진 촬영까지 해서…\n저희 '매출이 많이 줄고'\"",
+  "src": "채널A 뉴스A(12.02)",
+  "title": "안내문을 붙인 건 '한국인 사장'\n옆 가게들이 물건을 베껴 간다는 것"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261209-nokorean/04.jpg",
+  "video": "media/20261209-nokorean/video/y1.mp4",
+  "t": 77,
+  "crop": [
+   0,
+   120,
+   1150,
+   800
+  ],
+  "cap_sub": "\"저는 안 내려요. 저는 '떳떳하고'\"",
+  "src": "채널A 뉴스A(12.02)",
+  "title": "노펫존, 이태원 내국인 금지도 있다며\n사장은 '안 내리겠다'"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261209-nokorean/05.jpg",
+  "video": "media/20261209-nokorean/video/y1.mp4",
+  "t": 96,
+  "crop": [
+   300,
+   100,
+   1520,
+   862
+  ],
+  "cap_sub": "\"(한국인 손님들이) '하대'를 하고,\n오시는 외국인 손님들한테\"",
+  "src": "채널A 뉴스A(12.02)",
+  "title": "근처 다른 외국 식료품점 주인도\n'한국인 손님'이 불편하다고"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261209-nokorean/06.jpg",
+  "video": "media/20261209-nokorean/video/y1.mp4",
+  "t": 69,
+  "crop": [
+   450,
+   0,
+   1490,
+   800
+  ],
+  "src": "채널A 뉴스A(12.02) · MBN 팩트체크(12.07)",
+  "title": "\"한국인 차별\" 민원은 인권위로\n하지만 결론 나도 '권고'뿐",
+  "box_h": 662
+ }
+]
