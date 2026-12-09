@@ -35,49 +35,6 @@
   ]
  },
  {
-  "id": "20261201-bakurocho",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261201-bakurocho/01.jpg",
-   "media/20261201-bakurocho/02.jpg",
-   "media/20261201-bakurocho/03.jpg",
-   "media/20261201-bakurocho/04.jpg",
-   "media/20261201-bakurocho/05.jpg",
-   "media/20261201-bakurocho/all.jpg"
-  ]
- },
- {
-  "id": "20261201-bakurocho2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261201-bakurocho2/01.jpg",
-   "media/20261201-bakurocho2/02.jpg",
-   "media/20261201-bakurocho2/03.jpg",
-   "media/20261201-bakurocho2/04.jpg",
-   "media/20261201-bakurocho2/05.jpg",
-   "media/20261201-bakurocho2/06.jpg",
-   "media/20261201-bakurocho2/07.jpg",
-   "media/20261201-bakurocho2/08.jpg",
-   "media/20261201-bakurocho2/all.jpg"
-  ]
- },
- {
-  "id": "20261201-isaacpost",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261201-isaacpost/01.jpg",
-   "media/20261201-isaacpost/02.mp4",
-   "media/20261201-isaacpost/03.mp4",
-   "media/20261201-isaacpost/04.mp4",
-   "media/20261201-isaacpost/05.mp4",
-   "media/20261201-isaacpost/06.mp4",
-   "media/20261201-isaacpost/07.mp4",
-   "media/20261201-isaacpost/08.mp4",
-   "media/20261201-isaacpost/09.mp4",
-   "media/20261201-isaacpost/10.mp4"
-  ]
- },
- {
   "id": "20261202-buffett",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -728,6 +685,50 @@
   ]
  },
  {
+  "id": "20261208-dongbuk",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-dongbuk/01.jpg",
+   "media/20261208-dongbuk/02.jpg",
+   "media/20261208-dongbuk/03.jpg",
+   "media/20261208-dongbuk/04.jpg",
+   "media/20261208-dongbuk/05.jpg",
+   "media/20261208-dongbuk/06.jpg",
+   "media/20261208-dongbuk/07.jpg",
+   "media/20261208-dongbuk/08.jpg",
+   "media/20261208-dongbuk/all.jpg"
+  ]
+ },
+ {
+  "id": "20261208-lunasoular",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-lunasoular/01.jpg",
+   "media/20261208-lunasoular/02.jpg",
+   "media/20261208-lunasoular/02.mp4",
+   "media/20261208-lunasoular/03.jpg",
+   "media/20261208-lunasoular/03.mp4",
+   "media/20261208-lunasoular/04.jpg",
+   "media/20261208-lunasoular/05.jpg",
+   "media/20261208-lunasoular/all.jpg"
+  ]
+ },
+ {
+  "id": "20261208-nimol",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-nimol/01.jpg",
+   "media/20261208-nimol/02.jpg",
+   "media/20261208-nimol/03.jpg",
+   "media/20261208-nimol/04.jpg",
+   "media/20261208-nimol/05.jpg",
+   "media/20261208-nimol/06.jpg",
+   "media/20261208-nimol/07.jpg",
+   "media/20261208-nimol/08.jpg",
+   "media/20261208-nimol/all.jpg"
+  ]
+ },
+ {
   "id": "20261208-nlarm-reel",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -745,6 +746,24 @@
    "media/20261208-perijove/05.jpg",
    "media/20261208-perijove/06.jpg",
    "media/20261208-perijove/all.jpg"
+  ]
+ },
+ {
+  "id": "20261208-tosun7",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261208-tosun7/01.jpg",
+   "media/20261208-tosun7/02.jpg",
+   "media/20261208-tosun7/02.mp4",
+   "media/20261208-tosun7/03.jpg",
+   "media/20261208-tosun7/03.mp4",
+   "media/20261208-tosun7/04.jpg",
+   "media/20261208-tosun7/04.mp4",
+   "media/20261208-tosun7/05.jpg",
+   "media/20261208-tosun7/05.mp4",
+   "media/20261208-tosun7/06.jpg",
+   "media/20261208-tosun7/07.jpg",
+   "media/20261208-tosun7/all.jpg"
   ]
  }
 ]
