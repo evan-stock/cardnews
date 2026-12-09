@@ -1,0 +1,24 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261209-signal2/v2/03.jpg",
+  "cap": "media/20261209-signal2/cand/ruli3.webp",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "나무위키 '조진웅 범죄 논란' 문서 화면",
+  "title": "그런데 이 대사를 한 배우의 과거\n나무위키 '범죄 일람'",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "cap_crop": [
+   0,
+   270,
+   900,
+   1069
+  ]
+ }
+]
