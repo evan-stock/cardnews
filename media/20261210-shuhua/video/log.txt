@@ -17,3 +17,19 @@ drwxr-xr-x 3 runner runner    4096 Dec 10 14:56 ..
 -rw-r--r-- 1 runner runner  203045 Dec 10 14:56 p1_1.jpg
 -rw-r--r-- 1 runner runner   74491 Dec 10 14:56 p1_2.jpg
 -rw-r--r-- 1 runner runner     499 Dec 10 14:56 x1.json
+total 35480
+drwxr-xr-x 2 runner runner    4096 Dec 10 15:12 .
+drwxr-xr-x 4 runner runner    4096 Dec 10 15:12 ..
+-rw-r--r-- 1 runner runner 4315152 Dec 10 15:12 img1.jpg
+-rw-r--r-- 1 runner runner 2465846 Dec 10 15:13 img2.jpg
+-rw-r--r-- 1 runner runner 1712782 Dec 10 15:13 img3.jpg
+-rw-r--r-- 1 runner runner 4384277 Dec 10 15:13 img4.jpg
+-rw-r--r-- 1 runner runner 1199776 Dec 10 15:13 img5.jpg
+-rw-r--r-- 1 runner runner 6196064 Dec 10 15:13 img6.jpg
+-rw-r--r-- 1 runner runner 7433822 Dec 10 15:13 img7.jpg
+-rw-r--r-- 1 runner runner 4351402 Dec 10 15:13 img8.jpg
+-rw-r--r-- 1 runner runner 3953108 Dec 10 15:12 img9.jpg
+-rw-r--r-- 1 runner runner    1000 Dec 10 15:12 log.txt
+-rw-r--r-- 1 runner runner  203045 Dec 10 15:12 p1_1.jpg
+-rw-r--r-- 1 runner runner   74491 Dec 10 15:12 p1_2.jpg
+-rw-r--r-- 1 runner runner     499 Dec 10 15:12 x1.json
