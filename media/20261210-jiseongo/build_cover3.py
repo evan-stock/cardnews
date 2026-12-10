@@ -27,7 +27,7 @@ bg.paste(Image.new("RGB", (W, H)), (0, 0), csh.filter(ImageFilter.GaussianBlur(1
 bg.paste(card, (cx, cy))
 bg.save(C / "cover_bg3.jpg", quality=95)
 COVER = os.environ.get("COVER", "구독자 10만 복싱 유튜버가\n'61만 원'에 살인마 된 이유")
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg3.jpg"), "shade": float(os.environ.get("SHADE", 0.75)), "shade_top": 0.2},
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg3.jpg"), "shade": float(os.environ.get("SHADE", 0.75)), "shade_top": float(os.environ.get("SHADE_TOP", 0.2))},
                 {"t": "x", "b": "", "image": str(C / "cover_bg3.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(O / "01.jpg", quality=94)
 for f in files: os.remove(f)
