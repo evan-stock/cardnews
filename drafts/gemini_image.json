@@ -1,16 +1,16 @@
 {
- "_for": "오늘의쓸모 20261210-shuhua 표지 사진 화질 개선(사용자 제공 사진)",
+ "_for": "오늘의쓸모 20261210-shuhua 표지 사진2 화질 개선(사용자 제공)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "shuhua_up",
+   "name": "shuhua_up2",
    "aspect": "2:3",
    "size": "2K",
    "refs": [
-    "state/gemini_image/shuhua_ref.png"
+    "state/gemini_image/shuhua_ref2.png"
    ],
-   "prompt": "Upscale and restore this exact photo to high resolution. Keep the same person, same face, same facial features, expression, makeup, hair, pose, hand position, necklace, ring, gold dress, framing and dark background with the blurred people exactly as they are. Only increase resolution and sharpness, remove compression artifacts. Keep natural skin texture and pores, do not smooth, do not beautify, do not change the face shape. No text, no watermark."
+   "prompt": "Upscale and restore this exact photo to high resolution. Keep the same person, same face, same facial features, expression, gaze, makeup, mole, hair strands, pose, hand, black strap outfit, framing, lighting and plain beige background exactly as they are. Only increase resolution and sharpness and remove compression artifacts. Keep natural skin texture, do not smooth, do not beautify, do not change the face shape. No text, no watermark."
   }
  ]
 }
