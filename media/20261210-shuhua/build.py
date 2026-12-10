@@ -88,13 +88,14 @@ dim.save(C / "cover_bg.jpg", quality=95)
 COVERS = {"A": "겨드랑이 털 합성한 계정에\n슈화 \"네 '거지 같은 인생'\"",
           "B": "'털 합성' 사진 올린 계정에\n슈화가 직접 단 댓글",
           "C": "日 누리꾼 지적이라며 '털 합성'\n슈화 \"좀 더 재밌어졌냐\""}
+if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
                     {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
     Image.open(files[0]).convert("RGB").save(C / f"cover_{k}.jpg", quality=94)
     for f in files: Path(f).unlink()
 (D / "_r").rmdir()
-import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', 'A')}.jpg", D / "01.jpg")
+import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', list(COVERS)[0])}.jpg", D / "01.jpg")
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 5)]
 sheet = Image.new("RGB", (4 * 540, 675), "white")
 for k, im in enumerate(ims): sheet.paste(im.resize((540, 675)), (k * 540, 0))
