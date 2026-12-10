@@ -53,7 +53,7 @@ react = [{"out": str(D / "04.jpg"), "sub": "누리꾼 반응",
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
 # 표지: 뉴스1 미니 9집 쇼케이스 사진(07.06, 사용자 12.10 "카리스마 있는 걸로") 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
-_sp = os.environ.get("SRC", "user_shift.jpg")  # 사용자 12.10 화보 사진(화질 개선) 인물 오른쪽 규칙판(shift_bg.py 700). 확정값: ZM=1.15 OX=40 OY=90 CTOP=520 CW=440 CX0=14 CPADR=110 CFRONT=0 MGAIN=1.2
+_sp = os.environ.get("SRC", "user_shift.jpg")  # 사용자 12.10 화보 사진(화질 개선) 인물 오른쪽 규칙판(shift_bg.py 700). 확정값: ZM=1.25 OX=60 OY=70 CTOP=520 CW=450 CX0=12 CPADR=160 CFRONT=0 MGAIN=1.2
 src = Image.open((C if (C / _sp).exists() else V) / _sp).convert("RGB")
 ZM, OY, OX = float(os.environ.get("ZM", 1.5)), int(os.environ.get("OY", 40)), int(os.environ.get("OX", 80))
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
@@ -83,7 +83,7 @@ NOCUT = os.environ.get("NOCUT") == "1"  # 사용자 12.10 화보 사진: 민무�
 if NOCUT: dim = base.copy()
 # 인물 그림자 + 인물을 카드 앞에
 psh = pm.filter(ImageFilter.GaussianBlur(18)).point(lambda v: v * 0.55)
-lay = Image.new("L", (W, H), 0); lay.paste(psh, (-14, 10))
+lay = Image.new("L", (W, H), 0); lay.paste(psh, (-14, 10)); lay.paste(psh.crop((0, 0, W, 12)), (-14, 0))  # 위쪽 10줄 빈틈 메움
 if not NOCUT: dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 if os.environ.get("CFRONT", "1") == "1" and not os.environ.get("CARD_POST"):  # 사용자 12.10 쇼케이스 사진: 뻗은 팔이 카드를 가려 카드를 인물 앞으로
     dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20))); dim.paste(capc, (cx0, cy0), cmk)
