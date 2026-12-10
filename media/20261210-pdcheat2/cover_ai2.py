@@ -12,7 +12,7 @@ base = Image.open(C / os.environ.get("BG","pdcheat2_bg2.jpg")).convert("RGB").re
 pm = Image.open(C / os.environ.get("MASK","bg2_mask.png")).convert("L").filter(ImageFilter.GaussianBlur(1.2))
 cap = Image.open(D / "video/v5.jpg").convert("RGB").crop((430, 170, 685, 360))
 cw = int(os.environ.get("CW", 470)); cx0, cy0 = int(os.environ.get("CX0", 28)), int(os.environ.get("CTOP", 520))
-capc = Image.new("RGB", (cap.width + 24, cap.height + 24), (255, 255, 255)); capc.paste(cap, (12, 12))
+capc = Image.new("RGB", (cap.width + int(os.environ.get("PAD",3))*2, cap.height + int(os.environ.get("PAD",3))*2), (255, 255, 255)); capc.paste(cap, (int(os.environ.get("PAD",3)),)*2)
 capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
 dim = base.copy()
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=22, fill=170)
