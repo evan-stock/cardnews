@@ -4,3 +4,30 @@ drwxr-xr-x 3 runner runner    4096 Dec 10 09:04 ..
 -rw-r--r-- 1 runner runner       0 Dec 10 09:04 log.txt
 -rw-r--r-- 1 runner runner 6118940 Dec 10 09:04 v1.mp4
 -rw-r--r-- 1 runner runner     955 Dec 10 09:04 x1.json
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+total 6968
+drwxr-xr-x 2 runner runner    4096 Dec 10 09:06 .
+drwxr-xr-x 3 runner runner    4096 Dec 10 09:06 ..
+-rw-r--r-- 1 runner runner    1259 Dec 10 09:06 log.txt
+-rw-r--r-- 1 runner runner  167705 Dec 10 09:06 v1.jpg
+-rw-r--r-- 1 runner runner 6118940 Dec 10 09:06 v1.mp4
+-rw-r--r-- 1 runner runner  155133 Dec 10 09:06 v2.jpg
+-rw-r--r-- 1 runner runner  169173 Dec 10 09:06 v3.jpg
+-rw-r--r-- 1 runner runner  138110 Dec 10 09:06 v4.jpg
+-rw-r--r-- 1 runner runner  133704 Dec 10 09:06 v5.jpg
+-rw-r--r-- 1 runner runner  135643 Dec 10 09:06 v6.jpg
+-rw-r--r-- 1 runner runner   87648 Dec 10 09:06 v7.jpg
+-rw-r--r-- 1 runner runner     955 Dec 10 09:06 x1.json
