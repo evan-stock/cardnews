@@ -1,0 +1,53 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-iuinsta/02.jpg",
+  "cap": "media/20261211-iuinsta/cand/cap_profile.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "아이유 인스타그램(12.11 오전)",
+  "title": "게시물 숫자는 49개인데\n화면엔 '게시물 없음'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-iuinsta/03.jpg",
+  "cap": "media/20261211-iuinsta/cand/ph_close.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(10.22)",
+  "title": "7월엔 귀 질환 '이관개방증' 악화로\n고양 주경기장 콘서트까지 취소",
+  "box_w": 1000,
+  "cap_max_h": 660,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-iuinsta/04.jpg",
+  "cap": "media/20261211-iuinsta/cand/ph_kiss.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(10.22)",
+  "title": "그리고 어제(10일) 직접\n'2027년 정규 앨범' 컴백 예고",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 60
+ }
+]
