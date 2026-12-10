@@ -52,19 +52,20 @@ react = [{"out": str(D / "04.jpg"), "sub": "누리꾼 반응",
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-# 표지: 뉴스1 부산국제영화제 사진(10.07) 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
-src = Image.open(V / os.environ.get("SRC", "img4.jpg")).convert("RGB")
+# 표지: 뉴스1 미니 9집 쇼케이스 사진(07.06, 사용자 12.10 "카리스마 있는 걸로") 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
+src = Image.open(V / os.environ.get("SRC", "img3.jpg")).convert("RGB")
 ZM, OY, OX = float(os.environ.get("ZM", 1.5)), int(os.environ.get("OY", 40)), int(os.environ.get("OX", 80))
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
 if OX < 0:  # 인물을 오른쪽으로: 왼쪽 모자란 만큼 민무늬 벽을 가장자리 색으로 늘림
     pad = -OX; ext = Image.new("RGB", (src.width + pad, src.height)); ext.paste(src, (pad, 0))
     ext.paste(src.crop((0, 0, 2, src.height)).resize((pad, src.height)), (0, 0)); src = ext; OX = 0
 base = src.crop((OX, OY, OX + W, OY + H))
-mk = C / f"person_{ZM}_{os.environ.get('OX', 80)}_{OY}.png"
+mk = C / f"person_{os.environ.get('SRC','img3')[:4]}_{ZM}_{os.environ.get('OX', 80)}_{OY}.png"
 if not mk.exists():
     from rembg import remove, new_session
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mk)
-pm = Image.open(mk).convert("L").filter(ImageFilter.GaussianBlur(1.2))
+_g = float(os.environ.get("MGAIN", 3))  # 사용자 12.10 쇼케이스 사진: 팔이 반투명하게 잡혀 마스크를 진하게
+pm = Image.open(mk).convert("L").point(lambda v: min(255, int(v * _g))).filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
 _r = Image.open(V / "p1_2.jpg").convert("RGB").crop((30, 735, 930, 905))  # 슈화 댓글 한 줄만
 capc = Image.new("RGB", (_r.width + 56, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
@@ -78,6 +79,8 @@ dim.paste(capc, (cx0, cy0), cmk)
 psh = pm.filter(ImageFilter.GaussianBlur(18)).point(lambda v: v * 0.55)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (-14, 10)); dim.paste(Image.new("RGB", (W, H)), (0, 0), lay)
 dim.paste(base, (0, 0), pm)
+if os.environ.get("CFRONT", "1") == "1":  # 사용자 12.10 쇼케이스 사진: 뻗은 팔이 카드를 가려 카드를 인물 앞으로
+    dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20))); dim.paste(capc, (cx0, cy0), cmk)
 dim.save(C / "cover_bg.jpg", quality=95)
 COVERS = {"A": "겨드랑이 털 합성한 계정에\n슈화 \"네 '거지 같은 인생'\"",
           "B": "'털 합성' 사진 올린 계정에\n슈화가 직접 단 댓글",
