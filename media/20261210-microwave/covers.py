@@ -8,10 +8,10 @@ if os.path.exists("/opt/pw-browsers/chromium"):
     BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
 D = Path(__file__).resolve().parent
-T = {"E": "요즘 술집이\n'전자레인지'로 불리는 이유",
-     "F": "\"요즘 술집은 거대한 전자레인지\"\n9천원 닭곰탕이 '증명'했다",
-     "G": "\"요즘 술집은 거대한 전자레인지\"\n주방에 줄 선 '이것'",
-     "H": "\"요즘 술집은 거대한 전자레인지\"\n청첩장 모임서 '들킨' 안주"}
+T = {"I": "\"요즘 술집은 거대한 전자레인지\"\n이런 말 나오는 '진짜 이유'",
+ "J": "\"요즘 술집은 거대한 전자레인지\"\n주방 보고 다 '이해'됐다",
+ "K": "\"요즘 술집은 거대한 전자레인지\"\n손님들이 '분노'한 이유",
+ "L": "\"요즘 술집은 거대한 전자레인지\"\n9천원 내고 받은 '이것'"}
 fs = []
 for i, t in enumerate(T.values()):
     f = render([{"t": t, "b": "", "lay": "one", "image": str(D/"cand/cover_bg.jpg")}], str(D/"_c"))[0]
@@ -22,4 +22,4 @@ for k, f in zip(T, fs):
 (D/"_c").rmdir()
 c = Image.new("RGB", (540*4+60, 675), (255, 255, 255))
 for i, im in enumerate(ims): c.paste(im, (i*560, 0))
-c.save(D/"cand/cover_compare2.jpg", quality=90); print("ok")
+c.save(D/"cand/cover_compare3.jpg", quality=90); print("ok")
