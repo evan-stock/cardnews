@@ -110,30 +110,15 @@
  {
   "kind": "single",
   "out": "media/20261210-sbsclosing/06.jpg",
-  "cap": "media/20261210-sbsclosing/src/rep_johuidae.png",
-  "cap_crop": [
-   150,
-   60,
-   1010,
-   598
-  ],
-  "fit": "cover",
-  "src": "SBS 8뉴스(12.10)가 소개한 여론조사 2건",
-  "title": "탄핵 찬반 34 대 44\n두 조사 모두 '반대'가 많았다"
- },
- {
-  "kind": "single",
-  "out": "media/20261210-sbsclosing/07.jpg",
-  "cap": "media/20261210-sbsclosing/src/fm_cap.png",
+  "cap": "media/20261210-sbsclosing/src/fm_comments.png",
   "fit": "contain",
   "box_w": 1000,
   "box_bg": [
-   255,
-   255,
-   255
+   240,
+   244,
+   252
   ],
-  "src": "출처: 에펨코리아 유머 게시판(12.10 20:53)",
-  "title": "클로징 영상 올라오자마자\n'조회수 50만' 넘었다",
-  "pad": 14
+  "src": "출처: 에펨코리아 유머 게시판 베스트 댓글(12.10)",
+  "title": "조회 50만 넘긴 커뮤니티 반응\n\"'다른 방송국'이랑 다르네\""
  }
 ]
