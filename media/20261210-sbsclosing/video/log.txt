@@ -1,0 +1,10 @@
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://news.sbs.co.kr/news/endPage.do?news_id=N1008887588
+실패: https://news.sbs.co.kr/news/endPage.do?news_id=N1008887588
+total 348
+drwxr-xr-x 2 runner runner   4096 Dec 10 15:14 .
+drwxr-xr-x 4 runner runner   4096 Dec 10 15:14 ..
+-rw-r--r-- 1 runner runner 192398 Dec 10 15:14 img3.jpg
+-rw-r--r-- 1 runner runner 145582 Dec 10 15:14 img4.jpg
+-rw-r--r-- 1 runner runner    215 Dec 10 15:14 log.txt
+-rw-r--r-- 1 runner runner    592 Dec 10 15:14 x2.json
