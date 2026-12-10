@@ -1,16 +1,16 @@
 {
- "_for": "오늘의쓸모 20261210-shuhua 표지 사진2 화질 개선(사용자 제공)",
+ "_for": "오늘의쓸모 20261210-shuhua 표지: 화보 사진 왼쪽으로 배경 확장(인물 오른쪽)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "shuhua_up2",
-   "aspect": "2:3",
+   "name": "shuhua_out",
+   "aspect": "4:5",
    "size": "2K",
    "refs": [
-    "state/gemini_image/shuhua_ref2.png"
+    "state/gemini_image/shuhua_up2.jpg"
    ],
-   "prompt": "Upscale and restore this exact photo to high resolution. Keep the same person, same face, same facial features, expression, gaze, makeup, mole, hair strands, pose, hand, black strap outfit, framing, lighting and plain beige background exactly as they are. Only increase resolution and sharpness and remove compression artifacts. Keep natural skin texture, do not smooth, do not beautify, do not change the face shape. No text, no watermark."
+   "prompt": "Outpaint this exact photo. Make a wider vertical 4:5 image where the same woman is placed on the RIGHT side of the frame (her face center at about 68% of the width), shown large from the top of the head to the chest, top of the head slightly cropped. Extend the plain warm beige studio wall on the LEFT side so the left 40% of the frame is mostly empty wall with the same soft lighting and subtle shadow. Keep the person exactly identical: same face, features, mole, gaze, makeup, hair strands, hand, black strap outfit, lighting. Do not change or beautify the face. Keep natural skin texture. No text, no watermark."
   }
  ]
 }
