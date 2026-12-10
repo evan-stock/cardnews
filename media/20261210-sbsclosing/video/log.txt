@@ -8,3 +8,16 @@ drwxr-xr-x 4 runner runner   4096 Dec 10 15:14 ..
 -rw-r--r-- 1 runner runner 145582 Dec 10 15:14 img4.jpg
 -rw-r--r-- 1 runner runner    215 Dec 10 15:14 log.txt
 -rw-r--r-- 1 runner runner    592 Dec 10 15:14 x2.json
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] sbx9mZZrrr0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=sbx9mZZrrr0#sec=3320-3394
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] _r-VZAqR9-0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=_r-VZAqR9-0
+total 348
+drwxr-xr-x 2 runner runner   4096 Dec 10 15:18 .
+drwxr-xr-x 4 runner runner   4096 Dec 10 15:18 ..
+-rw-r--r-- 1 runner runner 192398 Dec 10 15:18 img3.jpg
+-rw-r--r-- 1 runner runner 145582 Dec 10 15:18 img4.jpg
+-rw-r--r-- 1 runner runner   1760 Dec 10 15:18 log.txt
+-rw-r--r-- 1 runner runner    592 Dec 10 15:18 x2.json
