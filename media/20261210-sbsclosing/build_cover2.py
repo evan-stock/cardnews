@@ -10,8 +10,9 @@ from cardnews.render import render
 D = Path(__file__).resolve().parent
 img = str(D / "src/cover_anchor.jpg")
 covers = {
- "D": "대법원장 탄핵 날 SBS 8뉴스 클로징\n\"탄핵을 거듭하는 동안\n우리는 '무엇을 얻었나'\"",
  "E": "대법원장 탄핵 날 SBS 앵커\n\"탄핵 거듭하는 동안 '무엇을 얻었나'\"",
+ "F": "대법원장 탄핵 날 SBS 8뉴스 클로징\n\"탄핵 거듭하며 '무엇을 얻었나'\"",
+ "H": "대법원장 탄핵 날 SBS 클로징\n\"탄핵으로 '무엇을 얻었나'\"",
 }
 for k, t in covers.items():
     fs = render([{"t": t, "b": "", "lay": "one", "image": img}], str(D / "_r"))
