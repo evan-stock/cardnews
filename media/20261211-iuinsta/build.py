@@ -80,7 +80,8 @@ psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "팔로워 3336만 아이유 인스타\n'게시물 없음' 된 이유",
+COVERS = {"P": "팔로워 3336만 아이유 인스타\n하룻밤 새 '폭파'된 이유",  # 사용자 12.11 확정
+          "A": "팔로워 3336만 아이유 인스타\n'게시물 없음' 된 이유",
           "B": "게시물·프사 다 지운 아이유\n소개글엔 '\"Unknown Person\"'",
           "C": "아이유 인스타 하룻밤 새 '초기화'\n팔로우까지 0 된 이유"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
