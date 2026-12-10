@@ -1,0 +1,19 @@
+WARNING: [youtube] vysi_0PRp_8: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] vysi_0PRp_8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=vysi_0PRp_8
+WARNING: [youtube] iYsNDdnu7E0: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] iYsNDdnu7E0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=iYsNDdnu7E0
+total 3112
+drwxr-xr-x 2 runner runner    4096 Dec 10 05:16 .
+drwxr-xr-x 3 runner runner    4096 Dec 10 05:16 ..
+-rw-r--r-- 1 runner runner  252551 Dec 10 05:16 img4.jpg
+-rw-r--r-- 1 runner runner  161123 Dec 10 05:16 img5.jpg
+-rw-r--r-- 1 runner runner   41100 Dec 10 05:16 img6.jpg
+-rw-r--r-- 1 runner runner 1226180 Dec 10 05:16 img7.jpg
+-rw-r--r-- 1 runner runner  174022 Dec 10 05:16 img8.jpg
+-rw-r--r-- 1 runner runner    1414 Dec 10 05:16 log.txt
+-rw-r--r-- 1 runner runner 1299857 Dec 10 05:16 v3.mp4
+-rw-r--r-- 1 runner runner     931 Dec 10 05:16 x3.json
