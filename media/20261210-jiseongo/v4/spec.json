@@ -17,31 +17,25 @@
  {
   "kind": "stack",
   "out": "media/20261210-jiseongo/v4/03.jpg",
-  "src": "영상: SBS 뉴스(12.09)",
+  "src": "영상: 유튜브 '지노 복서'",
   "frames": [
    {
-    "img": "media/20261210-jiseongo/cand/f/y44c.png",
+    "img": "media/20261210-jiseongo/cand/f/j245c.png",
     "sub": "약 10년 전부터 '지노 복서'로\n구독자 '10만 명'을 모은 유튜버로"
    },
    {
-    "img": "media/20261210-jiseongo/cand/f/f32.png",
-    "sub": "한때 '월 2천만 원' 넘는\n수익을 올리기도 했습니다",
-    "crop": [
-     0,
-     34,
-     972,
-     608
-    ]
+    "img": "media/20261210-jiseongo/cand/f/j264c.png",
+    "sub": "한때 '월 2천만 원' 넘는\n수익을 올리기도 했습니다"
    }
   ]
  },
  {
   "kind": "stack",
   "out": "media/20261210-jiseongo/v4/04.jpg",
-  "src": "영상: SBS 뉴스(12.09)",
+  "src": "영상: 유튜브 '지노 복서'",
   "frames": [
    {
-    "img": "media/20261210-jiseongo/cand/f/y51c.png",
+    "img": "media/20261210-jiseongo/cand/f/j575c.png",
     "sub": "하지만 '초등학생 폭행' 논란이\n불거진 뒤 채널을 닫았고"
    },
    {
