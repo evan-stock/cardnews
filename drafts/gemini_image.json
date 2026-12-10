@@ -1,14 +1,25 @@
 {
- "_for": "오늘의쓸모 20261210-chiikawa 표지 A안(반반 페이드) 화질만 높이기",
- "refs": ["state/gemini_image/refs/chiikawa_coverA_ref.jpg"],
+ "_for": "오늘의쓸모 20261210-pdcheat 표지 후보 화질 개선(PD수첩 장면)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "chiikawa_coverA_hq",
+   "name": "pdcheat_cam_hq",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Upscale and restore this exact image to high resolution. Change NOTHING about the composition, layout, colors, objects, crop or framing: left side is a crowded McDonald's store interior with menu boards and Christmas decorations, right side is a pile of red McDonald's Happy Meal boxes with Chiikawa characters, blended by a soft vertical fade in the middle, and the bottom part fades to pure black. Only remove blur, noise and compression artifacts and sharpen details and edges naturally. Keep the people in the crowd unidentifiable: do NOT add or sharpen any faces, keep the people as soft, anonymous silhouettes as in the original. Keep all printed artwork on the boxes the same. Do not add any new text, logos or watermark. Keep the bottom black area pure black and empty."
+   "prompt": "Upscale and restore this exact video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, colors and every object exactly the same; only remove blur, noise and compression artifacts and sharpen details naturally. Do not add any text, logos or watermark. Do not change or invent any numbers or letters. The image shows fingers holding a tiny pinhole camera module with a glowing white LED, dark red blurred background.",
+   "refs": [
+    "state/gemini_image/refs/pdcheat_cam_ref.jpg"
+   ]
+  },
+  {
+   "name": "pdcheat_score_hq",
+   "aspect": "4:5",
+   "size": "2K",
+   "prompt": "Upscale and restore this exact video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, colors and every object exactly the same; only remove blur, noise and compression artifacts and sharpen details naturally. Do not add any text, logos or watermark. Do not change or invent any numbers or letters. It is a monitor showing a dark result box with Korean text.",
+   "refs": [
+    "state/gemini_image/refs/pdcheat_score_ref.jpg"
+   ]
   }
  ]
 }
