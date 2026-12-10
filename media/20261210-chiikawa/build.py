@@ -19,7 +19,7 @@ for y in range(H):
     fd.line([(0, y), (W, y)], fill=v)
 base.paste(Image.new("RGB", (W, H)), (0, 0), fade)
 base.save(C/"cover_bg.jpg", quality=95)
-slides = [{"t": "현재 난리 난 맥도날드\n'치이카와' 오픈런 상황", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")}]
+slides = [{"t": "치이카와 오픈런 현상황\n'되팔렘' 망한 이유", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")}]
 f = render(slides, str(D/"_r"))
 Path(f[0]).replace(D/"01.jpg"); (D/"_r").rmdir()
 
