@@ -1,0 +1,83 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261211-gurobridge/02.jpg",
+  "src": "영상: KBS 뉴스(12.10)",
+  "frames": [
+   {
+    "img": "media/20261211-gurobridge/src/kbs_stop.png",
+    "crop": [
+     240,
+     0,
+     1040,
+     500
+    ],
+    "sub": "지난 8일 밤 11시 40분쯤\n서울 구로구의 '한 다리 위'"
+   },
+   {
+    "img": "media/20261211-gurobridge/src/kbs_lift.png",
+    "crop": [
+     240,
+     20,
+     1040,
+     520
+    ],
+    "sub": "함께 걷던 남성이 여성을\n'번쩍' 들어 난간 밖으로"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-gurobridge/04.jpg",
+  "src": "영상: KBS·SBS 8뉴스(12.10)",
+  "frames": [
+   {
+    "img": "media/20261211-gurobridge/src/kbs_5m.png",
+    "crop": [
+     120,
+     0,
+     1000,
+     550
+    ],
+    "sub": "떨어진 높이는\nKBS '5m', SBS '약 10m'"
+   },
+   {
+    "img": "media/20261211-gurobridge/src/sbs_under.png",
+    "crop": [
+     60,
+     375,
+     720,
+     787
+    ],
+    "sub": "여성은 아직 의식을 찾지 못한 채\n'중환자실'에 있습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-gurobridge/05.jpg",
+  "src": "영상: SBS 8뉴스(12.10)",
+  "frames": [
+   {
+    "img": "media/20261211-gurobridge/src/sbs_arrest.png",
+    "crop": [
+     60,
+     375,
+     720,
+     787
+    ],
+    "sub": "20대 남성 A씨는 경찰에\n\"술을 마셔 기억이 잘 안 나지만\""
+   },
+   {
+    "img": "media/20261211-gurobridge/src/sbs_bridge_day.png",
+    "crop": [
+     60,
+     375,
+     720,
+     787
+    ],
+    "sub": "\"'장난'이었다\"\n고 말한 것으로 전해졌습니다"
+   }
+  ]
+ }
+]
