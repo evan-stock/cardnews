@@ -1,19 +1,13 @@
 {
- "_for": "오늘의쓸모 20261210-pdcheat2 표지 배경(AI, 실존 인물 아님)",
+ "_for": "오늘의쓸모 20261210-pdcheat2 표지 배경 v3(AI 가상 인물, 실존 인물 아님)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "pdcheat2_bg1",
+   "name": "pdcheat2_bg3",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Cinematic dark photo of an empty American standardized-test exam hall at night: rows of wooden desks with answer sheets (OMR bubble sheets) and pencils, one desk in the foreground with a smartphone glowing face-up on top of an answer sheet, a thick stack of US hundred-dollar bills beside it. Moody low-key lighting, cold blue window light and warm desk lamp, shallow depth of field, photorealistic, 35mm. The lower 40% of the frame is darker and calmer (desk surface and shadows) so text can sit there. No people, no faces, no text, no logos, no watermark."
-  },
-  {
-   "name": "pdcheat2_bg2",
-   "aspect": "4:5",
-   "size": "2K",
-   "prompt": "Cinematic photo, back view of an anonymous young man in a black sweatshirt with a lanyard, seen from behind at a desk in a dim exam hall, talking on a phone, face not visible at all. Rows of desks with answer sheets, a stack of US hundred-dollar bills on the desk. Moody low-key lighting, cold blue tones with warm lamp, shallow depth of field, photorealistic. Lower 40% darker for text. No face, no text, no logos, no watermark."
+   "prompt": "Cinematic editorial photo, vertical 4:5. A wealthy-looking young East Asian man in his early 20s stands on the LEFT third of the frame, side profile facing right, in a luxury camel wool coat over a black turtleneck, expensive gold wristwatch, holding a smartphone and looking down at it with an arrogant smirk; the upper half of his face is in shadow so he is not identifiable. In his other hand a thick white envelope with US hundred-dollar bills sticking out. Background: a blurred hallway of an American standardized test center with a sign 'TEST CENTER' out of focus and rows of exam desks seen through a glass door. Cold blue ambient light with warm rim light on him, shallow depth of field, high detail, natural skin texture. The right side of the frame at his face height is clean blurred background (empty space). The bottom 35% of the frame is darker and calm. No other text, no logos, no watermark."
   }
  ]
 }
