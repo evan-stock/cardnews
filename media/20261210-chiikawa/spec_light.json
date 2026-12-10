@@ -97,6 +97,39 @@
   "kind": "single",
   "theme": "light",
   "out": "/home/claude/cardnews/media/20261210-chiikawa/09.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/taobao_ul.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "타오바오 검색 화면(루리웹 공유, 12.10)",
+  "title": "그런데 타오바오엔\n하나에 '2천~4천원'대",
+  "box_w": 680,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/10.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/arca_order.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "아카라이브 핫딜 후기 채널(12.10)",
+  "title": "실제로 8종 세트를 산 사람\n결제는 '2만7,464원'",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/11.jpg",
   "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/zdnet_ul.png",
   "fit": "contain",
   "box_bg": [
