@@ -1,2 +1,0 @@
-file 'seg0.mov'
-file 'seg1.mov'
