@@ -8,8 +8,8 @@ _o = BrowserType.launch
 BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
 D = Path("media/20261210-pdcheat2"); C = D / "cand"; W, H = 1080, 1350
-base = Image.open(C / "pdcheat2_bg2.jpg").convert("RGB").resize((W, H), Image.LANCZOS)
-pm = Image.open(C / "bg2_mask.png").convert("L").filter(ImageFilter.GaussianBlur(1.2))
+base = Image.open(C / os.environ.get("BG","pdcheat2_bg2.jpg")).convert("RGB").resize((W, H), Image.LANCZOS)
+pm = Image.open(C / os.environ.get("MASK","bg2_mask.png")).convert("L").filter(ImageFilter.GaussianBlur(1.2))
 cap = Image.open(D / "video/v5.jpg").convert("RGB").crop((430, 170, 685, 360))
 cw = int(os.environ.get("CW", 470)); cx0, cy0 = int(os.environ.get("CX0", 28)), int(os.environ.get("CTOP", 520))
 capc = Image.new("RGB", (cap.width + 24, cap.height + 24), (255, 255, 255)); capc.paste(cap, (12, 12))
@@ -22,7 +22,7 @@ dim.paste(capc, (cx0, cy0), cm)
 ps = Image.new("L", (W, H), 0); ps.paste(pm.point(lambda v: int(v * 0.75)), (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), ps.filter(ImageFilter.GaussianBlur(22)))
 dim.paste(base, (0, 0), pm)
-dim.save(C / "aibg2_card.jpg", quality=95)
-T = "ACT 부정행위 걸린 고위공직자 자녀\nPD에게 보낸 '막말 카톡'"
-f = render([{"t": T, "b": "", "lay": "one", "image": str(C / "aibg2_card.jpg"), "shade": 0.6, "shade_top": 0.55}], str(D / "_r"))[0]
-Path(f).replace(C / "coverAI2b.jpg"); (D / "_r").rmdir()
+dim.save(C / ("card_" + os.environ.get("OUT","coverAI2b.jpg")), quality=95)
+T = "부정행위 걸린 고위공직자 자녀\nPD에게 \"'대학 어디 나왔어?'\""
+f = render([{"t": T, "b": "", "lay": "one", "image": str(C / ("card_" + os.environ.get("OUT","coverAI2b.jpg"))), "shade": 0.6, "shade_top": 0.55}], str(D / "_r"))[0]
+Path(f).replace(C / os.environ.get("OUT","coverAI2b.jpg")); (D / "_r").rmdir()
