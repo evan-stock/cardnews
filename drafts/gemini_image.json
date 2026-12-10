@@ -1,19 +1,16 @@
 {
- "_for": "오늘의쓸모 20261210-qbtc21 표지 배경(AI 생성, 구글 양자 논문 비트코인 21초)",
+ "_for": "오늘의쓸모 20261210-shuhua 표지 사진 화질 개선(사용자 제공 사진)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "qbtc21_bg1",
-   "aspect": "4:5",
+   "name": "shuhua_up",
+   "aspect": "2:3",
    "size": "2K",
-   "prompt": "Hyper-realistic editorial photo, vertical 4:5, movie-poster tension. A huge golden quantum computer (dilution refrigerator chandelier: stacked gold discs connected by many thin copper and silver coaxial cables) hangs in a dark lab in the upper half of the frame. Right in front of it, at the exact center, a single large physical gold Bitcoin coin is frozen in mid-air at the instant it splits apart: a bright jagged crack runs through the B symbol, tiny gold fragments and sparks fly outward, captured with a fast shutter. Thin electric-blue light beams from the quantum computer hit the coin. Strong contrast between warm gold and cold electric blue, faint haze with light rays, shallow depth of field focused on the cracking coin. Mood: unsettling, 'is my coin safe?'. The bottom 40% of the frame is dark, simple and nearly black for text. No people, no text, no logos, no watermark."
-  },
-  {
-   "name": "qbtc21_bg2",
-   "aspect": "4:5",
-   "size": "2K",
-   "prompt": "Hyper-realistic cinematic photo, vertical 4:5. A pile of physical gold Bitcoin coins sits on a dark circuit board in the center, protected by a heavy brass padlock; the padlock shackle is snapping open and glowing electric blue as if hacked. Behind, out of focus, the golden chandelier of a quantum computer with copper cables glows. A thin digital countdown glow '00:21' floats faintly above the coins in blue light. Red-orange warm light on the coins vs cold blue light from the lock, smoky haze, fast-shutter feeling, shallow depth of field. Mood: tension and anxiety. The bottom 40% of the frame is dark, simple and nearly black for text. No people, no other text, no logos, no watermark."
+   "refs": [
+    "state/gemini_image/shuhua_ref.png"
+   ],
+   "prompt": "Upscale and restore this exact photo to high resolution. Keep the same person, same face, same facial features, expression, makeup, hair, pose, hand position, necklace, ring, gold dress, framing and dark background with the blurred people exactly as they are. Only increase resolution and sharpness, remove compression artifacts. Keep natural skin texture and pores, do not smooth, do not beautify, do not change the face shape. No text, no watermark."
   }
  ]
 }
