@@ -1,0 +1,20 @@
+{
+ "src": "fxtwitter",
+ "author": "donstop4886",
+ "name": "파딱",
+ "date": "Thu Dec 10 12:21:25 +0000 2026",
+ "text": "본인 사진 수정해서 올린 인스타에 댓글 박은 아이들 슈화 ㄷㄷ",
+ "views": 464087,
+ "likes": 7809,
+ "retweets": 1342,
+ "quote": null,
+ "url": "https://x.com/donstop4886/status/2131001337488056480",
+ "id": "2131001337488056480",
+ "videos": [],
+ "errors": [
+  "from_vx: HTTP Error 403: Forbidden"
+ ],
+ "kind": "사진만",
+ "card": null,
+ "quote_url": null
+}

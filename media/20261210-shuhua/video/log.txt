@@ -1,0 +1,19 @@
+ERROR: [twitter] 2131001337488056480: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+영상 없는 글(사진만): https://x.com/donstop4886/status/2131001337488056480
+total 35804
+drwxr-xr-x 2 runner runner    4096 Dec 10 14:56 .
+drwxr-xr-x 3 runner runner    4096 Dec 10 14:56 ..
+-rw-r--r-- 1 runner runner 7908119 Dec 10 14:56 img2.jpg
+-rw-r--r-- 1 runner runner 5039679 Dec 10 14:56 img3.jpg
+-rw-r--r-- 1 runner runner 3299234 Dec 10 14:56 img4.jpg
+-rw-r--r-- 1 runner runner 7418068 Dec 10 14:56 img5.jpg
+-rw-r--r-- 1 runner runner 2493953 Dec 10 14:56 img6.jpg
+-rw-r--r-- 1 runner runner 2071939 Dec 10 14:56 img7.jpg
+-rw-r--r-- 1 runner runner 4163741 Dec 10 14:56 img8.jpg
+-rw-r--r-- 1 runner runner 3953108 Dec 10 14:56 img9.jpg
+-rw-r--r-- 1 runner runner     205 Dec 10 14:56 log.txt
+-rw-r--r-- 1 runner runner  203045 Dec 10 14:56 p1_1.jpg
+-rw-r--r-- 1 runner runner   74491 Dec 10 14:56 p1_2.jpg
+-rw-r--r-- 1 runner runner     499 Dec 10 14:56 x1.json
