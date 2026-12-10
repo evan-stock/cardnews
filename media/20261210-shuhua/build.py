@@ -53,7 +53,8 @@ react = [{"out": str(D / "04.jpg"), "sub": "누리꾼 반응",
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
 # 표지: 뉴스1 미니 9집 쇼케이스 사진(07.06, 사용자 12.10 "카리스마 있는 걸로") 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
-src = Image.open(V / os.environ.get("SRC", "img3.jpg")).convert("RGB")
+_sp = os.environ.get("SRC", "user_up.jpg")  # 사용자 12.10 제공 사진(제미나이 화질 개선). 확정값: ZM=1.15 OX=160 OY=150 CTOP=720 CW=380 CX0=680 CFRONT=0 MGAIN=1.5 BGBLUR=10
+src = Image.open((C if _sp.startswith("user") else V) / _sp).convert("RGB")
 ZM, OY, OX = float(os.environ.get("ZM", 1.5)), int(os.environ.get("OY", 40)), int(os.environ.get("OX", 80))
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
 if OX < 0:  # 인물을 오른쪽으로: 왼쪽 모자란 만큼 민무늬 벽을 가장자리 색으로 늘림
@@ -67,6 +68,8 @@ if not mk.exists():
 _g = float(os.environ.get("MGAIN", 3))  # 사용자 12.10 쇼케이스 사진: 팔이 반투명하게 잡혀 마스크를 진하게
 pm = Image.open(mk).convert("L").point(lambda v: min(255, int(v * _g))).filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
+if os.environ.get("BGBLUR"):  # 뒤 사람이 또렷해져 배경만 흐리게
+    dim = Image.composite(base, base.filter(ImageFilter.GaussianBlur(int(os.environ["BGBLUR"]))), pm)
 _r = Image.open(V / "p1_2.jpg").convert("RGB").crop((30, 735, 930, 905))  # 슈화 댓글 한 줄만
 capc = Image.new("RGB", (_r.width + 56, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
 cw = int(os.environ.get("CW", 520)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
