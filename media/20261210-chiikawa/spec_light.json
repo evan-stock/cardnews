@@ -1,0 +1,113 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/02.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/yh_stairs.png",
+  "fit": "contain",
+  "src": "연합뉴스TV(12.10) 화면 · 원본 인스타그램 영상",
+  "title": "12월 10일 새벽 4시\n계단까지 '오픈런' 줄",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/03.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/threads_ul.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "스레드 원글(12.10)",
+  "title": "앱 주문은 오류로 '먹통'\n매장 앞엔 차까지 몰렸다",
+  "box_w": 760,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/04.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/yh_board.png",
+  "fit": "contain",
+  "src": "연합뉴스TV(12.10) 화면 · 원본 인스타그램 영상",
+  "title": "주문 번호는 벌써 '6천 번'대\n1시간 넘게 기다렸다",
+  "box_w": 1000,
+  "cap_max_h": 820
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/05.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/notice.png",
+  "fit": "contain",
+  "src": "온라인 커뮤니티(12.10)",
+  "title": "그리고 매장마다 붙은 안내문\n'준비된 수량 모두 소진'",
+  "box_w": 900,
+  "cap_max_h": 840
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/06.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/boxes.png",
+  "fit": "contain",
+  "src": "사진: 온라인 커뮤니티 · 주장: 지디넷코리아(12.10) 보도",
+  "title": "\"100개를 4명이 다 사 갔다\"\n'1인 구매 제한'이 없었다",
+  "box_w": 1000,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/07.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/daangn35.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "pad": 30,
+  "src": "당근 판매글 화면(12.10)",
+  "title": "몇 시간 뒤 당근엔\n'치이카와만 35개' 판매글",
+  "box_w": 1000,
+  "cap_max_h": 700
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/08.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/cap_daangn.png",
+  "fit": "contain",
+  "box_bg": [
+   16,
+   16,
+   16
+  ],
+  "src": "당근 검색 화면(12.10 오후 2시)",
+  "title": "4,800원 해피밀 4개 장난감\n당근엔 '4만원'에 올라왔다",
+  "box_w": 900,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "/home/claude/cardnews/media/20261210-chiikawa/09.jpg",
+  "cap": "/home/claude/cardnews/media/20261210-chiikawa/cand/zdnet_ul.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 30,
+  "src": "지디넷코리아(12.10) 기사 화면",
+  "title": "일본은 이미 막았다\n'구매권' 있는 사람만, 1인 '4개'",
+  "box_w": 1000,
+  "cap_max_h": 800
+ }
+]
