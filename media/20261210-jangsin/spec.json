@@ -1,0 +1,116 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/02.jpg",
+  "cap": "media/20261210-jangsin/cand/c_lash.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: JTBC 「사건반장」(12.9 방송) · 제보자 사진",
+  "title": "냉동 돼지국밥에서 나온 고기\n'속눈썹'이 그대로 붙어 있었다",
+  "box_w": 1000,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/03.jpg",
+  "cap": "media/20261210-jangsin/cand/c_post1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: 유튜브 '장사의 신' 라이브(12.9), 아이디 가림",
+  "title": "구매자 쪽이 스레드에 올린 첫 글\n\"원래 '이런 게' 있는 거야?\"",
+  "box_w": 560,
+  "title_size": 60,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/04.jpg",
+  "cap": "media/20261210-jangsin/cand/c_refund.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: 유튜브 '장사의 신' 라이브(12.9)",
+  "title": "업체는 바로 잘못을 인정하고\n이미 먹은 '9~11월분'까지 환불",
+  "box_w": 1000,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/05.jpg",
+  "cap": "media/20261210-jangsin/cand/c_inyuk.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: 유튜브 '장사의 신' 라이브(12.9), 아이디 가림",
+  "title": "그런데 글쓴이 계정에 달린 답글\n\"먹지 말자 '인육국밥'..\"",
+  "box_w": 1000,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/06.jpg",
+  "cap": "media/20261210-jangsin/cand/c_post2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: 유튜브 '장사의 신' 라이브(12.9), 아이디 가림",
+  "title": "'지인이 썼다'며 지웠다가\n옛 '인육' 기사까지 붙여 다시",
+  "box_w": 620,
+  "title_size": 60,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/07.jpg",
+  "cap": "media/20261210-jangsin/cand/c_spoon.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: JTBC 「사건반장」(12.9 방송)",
+  "title": "스레드 글은 '100만' 회 넘게 퍼졌고\n방송엔 환불 뒤 얘기가 빠졌다",
+  "box_w": 1000,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261210-jangsin/08.jpg",
+  "cap": "media/20261210-jangsin/cand/c_eun.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화면: 유튜브 '장사의 신' 라이브(12.9)",
+  "title": "손질 못 거른 건 '우리 잘못'\n'인육' 글은 고소하겠다",
+  "box_w": 900,
+  "title_size": 60
+ }
+]
