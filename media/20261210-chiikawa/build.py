@@ -60,4 +60,4 @@ ims = [Image.open(D/f"{i:02d}.jpg").resize((288,360)) for i in range(1,n+1)]
 a = Image.new("RGB",(288*5,360*2),(255,255,255))
 for i,im in enumerate(ims): a.paste(im,((i%5)*288,(i//5)*360))
 a.save(D/"all.jpg", quality=88); print("done")
-subprocess.run([sys.executable, str(D/"build_cover_card.py")], check=True)  # 표지: 매장 인파 + 공식 해피밀 사진 카드
+# 표지: A안(인파|상자 반반) AI 화질 개선본 state/gemini_image/chiikawa_coverA_hq.jpg → cand/cover_bgA_hq.jpg (render는 v7에서 따로 실행)
