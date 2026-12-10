@@ -30,7 +30,9 @@ jobs:
         run: |
           python3 -c "import json;print('\n'.join(json.load(open('drafts/yt_list.json')).get('detail',[])))" > /tmp/d.txt
           python3 -c "import json;print('\n'.join(json.load(open('drafts/yt_list.json')).get('frames',[])))" > /tmp/f.txt
-          sudo apt-get install -y -qq ffmpeg >/dev/null
+          # 2026-12-07: 목록 갱신 없이 설치하면 옛 주소(404)로 받으려다 실패 → 먼저 갱신, 실패 시 한 번 더
+          sudo apt-get update -qq || true
+          sudo apt-get install -y -qq -o Acquire::Retries=3 ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
           : > state/bench/detail.jsonl
           while read u; do [ -z "$u" ] && continue
             yt-dlp -j --skip-download "$u" 2>>state/bench/log.txt | python3 -c "import json,sys;d=json.load(sys.stdin);print(json.dumps({k:d.get(k) for k in ['id','title','duration','upload_date','view_count','like_count','comment_count','description','tags']},ensure_ascii=False))" >> state/bench/detail.jsonl || true
