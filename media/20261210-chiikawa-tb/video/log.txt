@@ -1,0 +1,6 @@
+total 16
+drwxr-xr-x 2 runner runner 4096 Dec 10 05:28 .
+drwxr-xr-x 3 runner runner 4096 Dec 10 05:25 ..
+-rw-r--r-- 1 runner runner   13 Dec 10 05:28 img2.jpg
+-rw-r--r-- 1 runner runner   13 Dec 10 05:28 img3.jpg
+-rw-r--r-- 1 runner runner    0 Dec 10 05:28 log.txt
