@@ -19,7 +19,7 @@ for y in range(H):
     fd.line([(0, y), (W, y)], fill=v)
 base.paste(Image.new("RGB", (W, H)), (0, 0), fade)
 base.save(C/"cover_bg.jpg", quality=95)
-slides = [{"t": "치이카와 오픈런 현상황\n'되팔렘' 망한 이유", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")}]
+slides = [{"t": "난리 난 치이카와 해피밀\n되팔이들 'ㅈ된' 이유", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")}]
 f = render(slides, str(D/"_r"))
 Path(f[0]).replace(D/"01.jpg"); (D/"_r").rmdir()
 
@@ -60,3 +60,4 @@ ims = [Image.open(D/f"{i:02d}.jpg").resize((288,360)) for i in range(1,n+1)]
 a = Image.new("RGB",(288*5,360*2),(255,255,255))
 for i,im in enumerate(ims): a.paste(im,((i%5)*288,(i//5)*360))
 a.save(D/"all.jpg", quality=88); print("done")
+subprocess.run([sys.executable, str(D/"build_cover_card.py")], check=True)  # 표지: 매장 인파 + 공식 해피밀 사진 카드
