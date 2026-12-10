@@ -12,3 +12,12 @@ drwxr-xr-x 4 runner runner   4096 Dec 10 22:48 ..
 -rw-r--r-- 1 runner runner 390288 Dec 10 22:48 img8.jpg
 -rw-r--r-- 1 runner runner 175243 Dec 10 22:48 img9.jpg
 -rw-r--r-- 1 runner runner      0 Dec 10 22:48 log.txt
+total 19304
+drwxr-xr-x 2 runner runner    4096 Dec 10 22:50 .
+drwxr-xr-x 5 runner runner    4096 Dec 10 22:50 ..
+-rw-r--r-- 1 runner runner 1220313 Dec 10 22:50 img1.jpg
+-rw-r--r-- 1 runner runner 7933813 Dec 10 22:50 img2.jpg
+-rw-r--r-- 1 runner runner  736582 Dec 10 22:50 img3.jpg
+-rw-r--r-- 1 runner runner 4591355 Dec 10 22:50 img4.jpg
+-rw-r--r-- 1 runner runner 5269279 Dec 10 22:50 img5.jpg
+-rw-r--r-- 1 runner runner     726 Dec 10 22:50 log.txt
