@@ -1,25 +1,19 @@
 {
- "_for": "오늘의쓸모 20261210-pdcheat 표지 후보 화질 개선(PD수첩 장면)",
+ "_for": "오늘의쓸모 20261210-pdcheat2 표지 배경(AI, 실존 인물 아님)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "pdcheat_cam_hq",
+   "name": "pdcheat2_bg1",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Upscale and restore this exact video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, colors and every object exactly the same; only remove blur, noise and compression artifacts and sharpen details naturally. Do not add any text, logos or watermark. Do not change or invent any numbers or letters. The image shows fingers holding a tiny pinhole camera module with a glowing white LED, dark red blurred background.",
-   "refs": [
-    "state/gemini_image/refs/pdcheat_cam_ref.jpg"
-   ]
+   "prompt": "Cinematic dark photo of an empty American standardized-test exam hall at night: rows of wooden desks with answer sheets (OMR bubble sheets) and pencils, one desk in the foreground with a smartphone glowing face-up on top of an answer sheet, a thick stack of US hundred-dollar bills beside it. Moody low-key lighting, cold blue window light and warm desk lamp, shallow depth of field, photorealistic, 35mm. The lower 40% of the frame is darker and calmer (desk surface and shadows) so text can sit there. No people, no faces, no text, no logos, no watermark."
   },
   {
-   "name": "pdcheat_score_hq",
+   "name": "pdcheat2_bg2",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Upscale and restore this exact video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, colors and every object exactly the same; only remove blur, noise and compression artifacts and sharpen details naturally. Do not add any text, logos or watermark. Do not change or invent any numbers or letters. It is a monitor showing a dark result box with Korean text.",
-   "refs": [
-    "state/gemini_image/refs/pdcheat_score_ref.jpg"
-   ]
+   "prompt": "Cinematic photo, back view of an anonymous young man in a black sweatshirt with a lanyard, seen from behind at a desk in a dim exam hall, talking on a phone, face not visible at all. Rows of desks with answer sheets, a stack of US hundred-dollar bills on the desk. Moody low-key lighting, cold blue tones with warm lamp, shallow depth of field, photorealistic. Lower 40% darker for text. No face, no text, no logos, no watermark."
   }
  ]
 }
