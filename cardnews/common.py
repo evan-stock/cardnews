@@ -37,6 +37,8 @@ def env(name, required=True, default=None):
 def slot_time(slot, day=None):
     """해당 슬롯의 게시 시각(오늘 기준)."""
     day = day or now().date()
+    if slot not in CFG["slots"]:  # 2026-12-07: 원고에 'morning'이 들어가 KeyError로만 끝났던 것 → 원인을 바로 보이게
+        raise SystemExit(f"::error::원고의 slot '{slot}' 은 config.yaml에 없음. 쓸 수 있는 값: {', '.join(CFG['slots'])}")
     hh, mm = map(int, CFG["slots"][slot]["publish_at"].split(":"))
     return dt.datetime.combine(day, dt.time(hh, mm), tzinfo=TZ)
 
