@@ -93,7 +93,7 @@ ps = Image.new("L", (W, H), 0); ps.paste(pm.point(lambda v: int(v * 0.75)), (18,
 dim.paste(Image.new("RGB", (W, H)), (0, 0), ps.filter(ImageFilter.GaussianBlur(22)))
 dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "장사의신 '인육국밥' 논란\n전액 환불해 주자 벌어진 일")
+COVER = os.environ.get("COVER", "'인육국밥' 소리 들은 장사의신\n25팩 환불해 주자 벌어진 일")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 0.75, "shade_top": 0.5}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); (D / "_r").rmdir()
 N = 9
