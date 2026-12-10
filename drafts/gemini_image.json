@@ -1,14 +1,20 @@
 {
- "_for": "오늘의쓸모 20261210-jiseongo 표지: 경찰 공개 사진(연합뉴스) 화질 높이기 + 4:5로 아래 몸통 이어 그리기",
- "refs": ["state/gemini_image/refs/jiseongo_mug_ref.jpg"],
+ "_for": "오늘의쓸모 20261210-jecheon 표지: 혈흔 묻은 옷으로 경찰서에 들어서는 30대 여성 뒷모습(참고 이미지, AI 생성 표기)",
+ "refs": [],
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "jiseongo_mug_hq",
+   "name": "jecheon_cover_a",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Restore and upscale this real police ID photo into a sharp, high resolution, natural photograph. Keep the man's identity EXACTLY the same: same face shape, eyes, nose, mouth, mole, light stubble, hair style and hair strands, expression and head angle. Do not beautify, do not slim, do not change age, keep natural skin texture. Compose as a 4:5 portrait: the man centered horizontally, top of the hair about 8% below the top edge, and extend his plain black crew-neck t-shirt, shoulders and upper torso naturally down to the bottom edge. Plain smooth light grey studio wall background like the original. Remove all compression artifacts and blur. No text, no logos, no watermark, no borders."
+   "prompt": "Vertical 4:5, hyper-realistic photo that looks like a real Korean news photograph, cinematic tension. Late night in winter in Seoul, South Korea. A woman in her early 30s seen strictly FROM BEHIND, walking alone up the few steps toward the brightly lit glass entrance door of a Korean police station. She wears a light beige knit sweater and light jeans; dark red blood stains are clearly visible smeared on her sleeves and the back hem of the sweater. Her hair is a messy shoulder-length dark bob. Her face is NOT visible at all. Inside the glass doors, white fluorescent light; beside the door a blue and red police light glow reflects on the wet pavement. A parked car with headlights on is blurred behind her on the left. Strong contrast between cold blue police light and the dark red stains, shallow depth of field focused on the blood-stained sleeve. Mood: chilling, 'is this real?' shock. No readable text, no signs with letters, no logos, no watermark. The bottom 40% of the image must be dark, simple wet asphalt and shadow, leaving empty space for headline text."
+  },
+  {
+   "name": "jecheon_cover_b",
+   "aspect": "4:5",
+   "size": "2K",
+   "prompt": "Vertical 4:5, hyper-realistic documentary-style photo like a real Korean breaking-news photograph. Night, a Korean police station lobby entrance seen from outside through glass doors. A woman in her early 30s stands just inside the doorway, shown from behind and slightly to the side so her face is hidden by her hair, wearing a white padded winter jacket with dark red blood stains on the cuffs and front edge. A uniformed Korean police officer inside, blurred, is turning toward her in surprise. Cold blue-white fluorescent light inside, red-blue patrol car light reflecting on the glass. Shallow depth of field, focus on the blood-stained cuff. Mood: chilling, unsettling, 'is this real?'. Face of the woman must not be visible. No readable text, no letters on signs, no logos, no watermark. The bottom 40% of the frame is dark and simple (dark floor and shadow) to leave space for headline text."
   }
  ]
 }
