@@ -1,0 +1,139 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261210-sbsclosing/02.jpg",
+  "src": "영상: SBS 8뉴스(12.10)",
+  "frames": [
+   {
+    "img": "media/20261210-sbsclosing/src/rep_speaker.png",
+    "crop": [
+     200,
+     62,
+     700,
+     374
+    ],
+    "sub": "가결되었음을\n'선포합니다'"
+   },
+   {
+    "img": "media/20261210-sbsclosing/src/rep_ppp_absent.png",
+    "crop": [
+     380,
+     60,
+     1250,
+     604
+    ],
+    "sub": "국민의힘 의원들이 불참한 가운데\n'찬성 169표'로 가결됐습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261210-sbsclosing/03.jpg",
+  "src": "영상: SBS 8뉴스 클로징(12.10)",
+  "frames": [
+   {
+    "img": "media/20261210-sbsclosing/src/close_wide6.png",
+    "crop": [
+     0,
+     0,
+     1250,
+     781
+    ],
+    "sub": "지난 몇 년간 우리는 탄핵이라는\n단어를 '수없이' 들었습니다"
+   },
+   {
+    "img": "media/20261210-sbsclosing/src/close_cu10.png",
+    "crop": [
+     0,
+     0,
+     1100,
+     688
+    ],
+    "sub": "탄핵마다 이유와 명분이\n있었습니다만"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261210-sbsclosing/04.jpg",
+  "src": "영상: SBS 8뉴스 클로징(12.10)",
+  "frames": [
+   {
+    "img": "media/20261210-sbsclosing/src/close_cu18.png",
+    "crop": [
+     0,
+     40,
+     1000,
+     665
+    ],
+    "sub": "탄핵을 거듭하는 동안 대한민국의\n민주주의는 '무엇을 얻었고'"
+   },
+   {
+    "img": "media/20261210-sbsclosing/src/close_cu10.png",
+    "crop": [
+     60,
+     60,
+     960,
+     623
+    ],
+    "sub": "국민들의 일상은\n'얼마나 나아졌을까요'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261210-sbsclosing/05.jpg",
+  "src": "영상: SBS 8뉴스 클로징(12.10)",
+  "frames": [
+   {
+    "img": "media/20261210-sbsclosing/src/close_cu18.png",
+    "crop": [
+     80,
+     80,
+     880,
+     580
+    ],
+    "sub": "갈등을 풀고\n국민의 삶을 살피는 일"
+   },
+   {
+    "img": "media/20261210-sbsclosing/src/close_wide6.png",
+    "crop": [
+     0,
+     0,
+     1250,
+     781
+    ],
+    "sub": "탄핵을 외치는 정치권이\n'제 역할을 잊은 건' 아닌지\n돌아봐야 할 때입니다"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-sbsclosing/06.jpg",
+  "cap": "media/20261210-sbsclosing/src/rep_johuidae.png",
+  "cap_crop": [
+   150,
+   60,
+   1010,
+   598
+  ],
+  "fit": "cover",
+  "src": "SBS 8뉴스(12.10)가 소개한 여론조사 2건",
+  "title": "탄핵 찬반 34 대 44\n두 조사 모두 '반대'가 많았다"
+ },
+ {
+  "kind": "single",
+  "out": "media/20261210-sbsclosing/07.jpg",
+  "cap": "media/20261210-sbsclosing/src/fm_cap.png",
+  "fit": "contain",
+  "box_w": 1000,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 에펨코리아 유머 게시판(12.10 20:53)",
+  "title": "클로징 영상 올라오자마자\n'조회수 50만' 넘었다",
+  "pad": 14
+ }
+]
