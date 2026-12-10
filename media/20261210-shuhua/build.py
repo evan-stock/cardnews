@@ -53,7 +53,7 @@ react = [{"out": str(D / "04.jpg"), "sub": "누리꾼 반응",
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
 # 표지: 뉴스1 미니 9집 쇼케이스 사진(07.06, 사용자 12.10 "카리스마 있는 걸로") 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
-_sp = os.environ.get("SRC", "user_up2.jpg")  # 사용자 12.10 확정 화보 사진(제미나이 화질 개선). 확정값: ZM=1.0 OX=0 OY=110 CTOP=780 CW=450 CX0=600 CARD_POST=1 NOCUT=1
+_sp = os.environ.get("SRC", "user_shift.jpg")  # 사용자 12.10 화보 사진(화질 개선) 인물 오른쪽 규칙판(shift_bg.py 700). 확정값: ZM=1.15 OX=40 OY=90 CTOP=520 CW=440 CX0=14 CPADR=110 CFRONT=0 MGAIN=1.2
 src = Image.open((C if (C / _sp).exists() else V) / _sp).convert("RGB")
 ZM, OY, OX = float(os.environ.get("ZM", 1.5)), int(os.environ.get("OY", 40)), int(os.environ.get("OX", 80))
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
@@ -71,7 +71,8 @@ dim = base.copy()
 if os.environ.get("BGBLUR"):  # 뒤 사람이 또렷해져 배경만 흐리게
     dim = Image.composite(base, base.filter(ImageFilter.GaussianBlur(int(os.environ["BGBLUR"]))), pm)
 _r = Image.open(V / "p1_2.jpg").convert("RGB").crop((30, 735, 930, 905))  # 슈화 댓글 한 줄만
-capc = Image.new("RGB", (_r.width + 56, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
+_rp = int(os.environ.get("CPADR", 28))  # 오른쪽 여백(머리카락이 덮을 자리)
+capc = Image.new("RGB", (_r.width + 28 + _rp, _r.height + 40), (255, 255, 255)); capc.paste(_r, (28, 20))
 cw = int(os.environ.get("CW", 520)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
 cx0, cy0 = int(os.environ.get("CX0", 30)), int(os.environ.get("CTOP", 600))
 cmk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cmk).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=26, fill=255)
