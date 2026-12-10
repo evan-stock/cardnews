@@ -1,13 +1,19 @@
 {
- "_for": "오늘의쓸모 20261210-pdcheat2 표지 배경 v3(AI 가상 인물, 실존 인물 아님)",
+ "_for": "오늘의쓸모 20261210-qbtc21 표지 배경(AI 생성, 구글 양자 논문 비트코인 21초)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "pdcheat2_bg3",
+   "name": "qbtc21_bg1",
    "aspect": "4:5",
    "size": "2K",
-   "prompt": "Cinematic editorial photo, vertical 4:5. A wealthy-looking young East Asian man in his early 20s stands on the LEFT third of the frame, side profile facing right, in a luxury camel wool coat over a black turtleneck, expensive gold wristwatch, holding a smartphone and looking down at it with an arrogant smirk; the upper half of his face is in shadow so he is not identifiable. In his other hand a thick white envelope with US hundred-dollar bills sticking out. Background: a blurred hallway of an American standardized test center with a sign 'TEST CENTER' out of focus and rows of exam desks seen through a glass door. Cold blue ambient light with warm rim light on him, shallow depth of field, high detail, natural skin texture. The right side of the frame at his face height is clean blurred background (empty space). The bottom 35% of the frame is darker and calm. No other text, no logos, no watermark."
+   "prompt": "Hyper-realistic editorial photo, vertical 4:5, movie-poster tension. A huge golden quantum computer (dilution refrigerator chandelier: stacked gold discs connected by many thin copper and silver coaxial cables) hangs in a dark lab in the upper half of the frame. Right in front of it, at the exact center, a single large physical gold Bitcoin coin is frozen in mid-air at the instant it splits apart: a bright jagged crack runs through the B symbol, tiny gold fragments and sparks fly outward, captured with a fast shutter. Thin electric-blue light beams from the quantum computer hit the coin. Strong contrast between warm gold and cold electric blue, faint haze with light rays, shallow depth of field focused on the cracking coin. Mood: unsettling, 'is my coin safe?'. The bottom 40% of the frame is dark, simple and nearly black for text. No people, no text, no logos, no watermark."
+  },
+  {
+   "name": "qbtc21_bg2",
+   "aspect": "4:5",
+   "size": "2K",
+   "prompt": "Hyper-realistic cinematic photo, vertical 4:5. A pile of physical gold Bitcoin coins sits on a dark circuit board in the center, protected by a heavy brass padlock; the padlock shackle is snapping open and glowing electric blue as if hacked. Behind, out of focus, the golden chandelier of a quantum computer with copper cables glows. A thin digital countdown glow '00:21' floats faintly above the coins in blue light. Red-orange warm light on the coins vs cold blue light from the lock, smoky haze, fast-shutter feeling, shallow depth of field. Mood: tension and anxiety. The bottom 40% of the frame is dark, simple and nearly black for text. No people, no other text, no logos, no watermark."
   }
  ]
 }
