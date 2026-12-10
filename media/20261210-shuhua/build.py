@@ -54,7 +54,7 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 
 # 표지: 뉴스1 미니 9집 쇼케이스 사진(07.06, 사용자 12.10 "카리스마 있는 걸로") 키워 오른쪽으로, 댓글 카드는 왼쪽 인물 뒤
 _sp = os.environ.get("SRC", "user_up.jpg")  # 사용자 12.10 제공 사진(제미나이 화질 개선). 확정값: ZM=1.15 OX=160 OY=150 CTOP=720 CW=380 CX0=680 CFRONT=0 MGAIN=1.5 BGBLUR=10
-src = Image.open((C if _sp.startswith("user") else V) / _sp).convert("RGB")
+src = Image.open((C if (C / _sp).exists() else V) / _sp).convert("RGB")
 ZM, OY, OX = float(os.environ.get("ZM", 1.5)), int(os.environ.get("OY", 40)), int(os.environ.get("OX", 80))
 s_ = W * ZM / src.width; src = src.resize((round(W * ZM), round(src.height * s_)), Image.LANCZOS)
 if OX < 0:  # 인물을 오른쪽으로: 왼쪽 모자란 만큼 민무늬 벽을 가장자리 색으로 늘림
@@ -89,7 +89,7 @@ COVERS = {"A": "겨드랑이 털 합성한 계정에\n슈화 \"네 '거지 같�
           "B": "'털 합성' 사진 올린 계정에\n슈화가 직접 단 댓글",
           "C": "日 누리꾼 지적이라며 '털 합성'\n슈화 \"좀 더 재밌어졌냐\""}
 for k, t in COVERS.items():
-    files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 0.6, "shade_top": 0.55},
+    files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
                     {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
     Image.open(files[0]).convert("RGB").save(C / f"cover_{k}.jpg", quality=94)
     for f in files: Path(f).unlink()
