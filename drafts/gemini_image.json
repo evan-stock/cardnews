@@ -1,16 +1,14 @@
 {
- "_for": "오늘의쓸모 20261210-shuhua 표지: 화보 사진 왼쪽으로 배경 확장(인물 오른쪽)",
+ "_for": "오늘의쓸모 20261210-sbsclosing 표지: SBS 8뉴스 앵커 방송 화면 화질 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "shuhua_out",
+   "name": "sbsclosing_up",
    "aspect": "4:5",
    "size": "2K",
-   "refs": [
-    "state/gemini_image/shuhua_up2.jpg"
-   ],
-   "prompt": "Outpaint this exact photo. Make a wider vertical 4:5 image where the same woman is placed on the RIGHT side of the frame (her face center at about 68% of the width), shown large from the top of the head to the chest, top of the head slightly cropped. Extend the plain warm beige studio wall on the LEFT side so the left 40% of the frame is mostly empty wall with the same soft lighting and subtle shadow. Keep the person exactly identical: same face, features, mole, gaze, makeup, hair strands, hand, black strap outfit, lighting. Do not change or beautify the face. Keep natural skin texture. No text, no watermark."
+   "refs": ["state/gemini_image/sbsclosing_ref.jpg"],
+   "prompt": "Upscale and restore this exact TV news broadcast frame to a sharp, high-resolution, clean image. Keep the composition, framing, crop, colors and lighting exactly the same. Keep the man completely identical: same face, facial features, expression, eyes, hair, suit, tie and lapel pin. Remove video compression blur and blocky artifacts, make the face, hair and suit fabric crisp and natural like a high quality broadcast camera still. Keep the night city skyline background the same but cleaner. Do not add any text, logos or new objects. Do not beautify or change the person."
   }
  ]
 }
