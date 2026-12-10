@@ -32,7 +32,7 @@ for y in range(H):
 base.paste(Image.new("RGB", (W, H)), (0, 0), fade)
 base.save(C/"cover_bg.jpg", quality=95)
 slides = [
-  {"t": "\"요즘 술집은 전자레인지\"\n9천원 닭곰탕 '정체'", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")},
+  {"t": "요즘 술집 안주 실태\n그냥 거대한 '전자레인지'", "b": "", "lay": "one", "image": str(C/"cover_bg.jpg")},
 ]
 f = render(slides, str(D/"_r"))
 Path(f[0]).replace(D/"01.jpg"); (D/"_r").rmdir()
