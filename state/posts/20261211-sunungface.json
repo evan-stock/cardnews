@@ -2,7 +2,7 @@
  "id": "20261211-sunungface",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-11T15:19:05.023393+09:00",
  "publish_at": "2026-12-11T15:19:05.023460+09:00",
  "topic": "2027 수능 만점자 4명 중 처음으로 실명·얼굴 공개한 광주 문성고 박준혁 군(AI 부정행위 의심 속)",
@@ -71,5 +71,8 @@
   "media/20261211-sunungface/08.jpg"
  ],
  "tg_msg": 3615,
- "claimed_at": "2026-12-11T15:19:11.377320+09:00"
+ "claimed_at": "2026-12-11T15:19:11.377320+09:00",
+ "ig_media_id": "17883749565554931",
+ "permalink": "https://www.instagram.com/p/DgzEeruljY9/",
+ "published_at": "2026-12-11T15:20:30.710849+09:00"
 }
