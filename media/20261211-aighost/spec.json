@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/02.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost/video/y1.mp4",
+    "t": 74,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "로키드, 여기서 지금\n'소리'가 났거든?"
+   },
+   {
+    "video": "media/20261211-aighost/video/y1.mp4",
+    "t": 79,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "AI: 파란색 상의를 입은 형체가\n'몸을 숙이고' 있어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/03.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost/video/y1.mp4",
+    "t": 90,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "여자야? 남자야?\n몇 살처럼 보여?"
+   },
+   {
+    "video": "media/20261211-aighost-c/video/y1.mp4",
+    "t": 3.5,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "AI: 20대 중반 여자가\n'당신을 바라보고' 있어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/04.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-c/video/y1.mp4",
+    "t": 29,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "AI: TV 앞에 '쪼그려 앉아'\n당신을 바라보고 있어요"
+   },
+   {
+    "video": "media/20261211-aighost-c/video/y1.mp4",
+    "t": 37.5,
+    "crop": [
+     160,
+     60,
+     1040,
+     610
+    ],
+    "sub": "AI: 여기서 '나가는 게'\n좋을 것 같아요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/05.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-c/video/y1.mp4",
+    "t": 63,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "이게 저는 '못 보는' 거잖아요\n지금"
+   },
+   {
+    "video": "media/20261211-aighost-c/video/y1.mp4",
+    "t": 69,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "아무도 없는데 '주차 센서'로\n사물을 감지한다고 하잖아요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/06.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 5,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "AI: 보이지 않는 것들도\n제가 '감지'할 수 있어요"
+   },
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 35,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "지금 이 지하실에서\n한기가 '엄청' 올라와요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/07.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 62,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "로키드, 지금 '지하실'로\n내려왔어"
+   },
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 86,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "몇 명 있어?"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/08.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 90.5,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "AI: 셀 수 없을 정도로\n'정말 많이' 있어요"
+   },
+   {
+    "video": "media/20261211-aighost-b/video/y1.mp4",
+    "t": 96,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "지금 내 눈에는 안 보이거든?\n'너만' 느낄 수 있는 거지?"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-aighost/09.jpg",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "frames": [
+   {
+    "video": "media/20261211-aighost-d/video/y1.mp4",
+    "t": 6,
+    "crop": [
+     160,
+     60,
+     1040,
+     610
+    ],
+    "sub": "일단 여기는\n'느낌이 좋지 않아요'"
+   },
+   {
+    "video": "media/20261211-aighost-d/video/y1.mp4",
+    "t": 38,
+    "crop": [
+     120,
+     40,
+     1040,
+     615
+    ],
+    "sub": "혹시나 '야간 투시경'을\n가져왔습니다"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261211-aighost/10.jpg",
+  "video": "media/20261211-aighost-d/video/y1.mp4",
+  "t": 68,
+  "crop": [
+   120,
+   40,
+   1040,
+   615
+  ],
+  "cap_sub": "아까 여기 있었지, 그 형체가",
+  "src": "영상: 유튜브 Extreme han(12.11)",
+  "title": "사람 눈엔 안 보이는데\nAI만 본 '형체', 믿으시나요?"
+ }
+]
