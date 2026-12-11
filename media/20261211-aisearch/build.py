@@ -20,16 +20,20 @@ Image.open(C / "hs_down.jpg").convert("RGB").crop((470, 135, 1100, 405))
 from PIL import ImageDraw as _ID; _hd = Image.open(C / "hs_down.jpg").convert("RGB").crop((470, 135, 1100, 405)); _ID.Draw(_hd).rectangle((300, 238, 330, 270), fill=_hd.getpixel((290, 255))); _hd.save(C / "cap_hs_down.jpg", quality=95)
 
 SRC = "출처: 온라인 커뮤니티 확산 캡처(12.11)"
+# 사용자 12.11: 엑스 글 흐름 그대로(모두의 AI 광명시 → 막는 장치 없음 → 다른 지자체도 → 결국 막힘 → API값은 세금)
 CARDS = [
-    ("02", "cap_gm_menu", SRC, "광명시청 홈페이지 AI 검색에\n'GPT-6·클로드·제미나이' 메뉴", 760, 860),
-    ("03", "cap_pelican", SRC, "시청 안내용 검색창인데\n'펠리컨 그림'까지 그려 줌", 1000, 900),
-    ("04", "cap_hs", SRC, "화성시청도 똑같이\n'로그인 없이' 최신 AI 선택", 1000, 900),
-    ("05", "cap_hs_down", "화성시청 홈페이지 직접 접속(12.11 저녁)", "결국 오늘 저녁\n'서비스 일시중단'", 1000, 900),
+    ("02", "cap_gm_menu", SRC, "'모두의 AI' 내건 광명시\n시청 검색창에 'GPT-6·클로드'", 760, 860,
+     "로그인 없이 누구나 최신 AI 모델을 골라 쓸 수 있었다"),
+    ("03", "cap_pelican", SRC, "시청 안내용 검색창인데\n'아무 질문'이나 다 답해 줌", 1000, 700,
+     "행정 질문만 받게 막는 장치가 안 보였다"),
+    ("04", "cap_hs", SRC, "다른 지자체도 똑같았다\n화성시청도 '로그인 없이'", 900, 720,
+     "같은 AI 검색을 쓰는 곳이 더 있어 우려가 커졌다"),
+    ("05", "cap_hs_down", "화성시청 홈페이지 직접 접속(12.11 저녁)", "결국 오늘 저녁\n'서비스 일시중단'", 1000, 900,
+     "광명시 AI 검색 주소도 지금은 첫 화면으로 돌아간다"),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
-         "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh}
-        for n, img, src, t, bw, mh in CARDS]
-spec[3]["body"] = "광명시 AI 검색 주소도 지금은 첫 화면으로 돌아간다"
+         "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "body": bd, "box_w": bw, "cap_max_h": mh}
+        for n, img, src, t, bw, mh, bd in CARDS]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
@@ -46,8 +50,8 @@ for y in range(H):
     for x in range(W): gp[x, y] = a
 bg = Image.composite(Image.new("RGB", (W, H), (8, 8, 10)), bg, g)
 bg.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "광명·화성시청 AI 검색에\n'최신 AI' 다 열어 줬더니")
-CTA = os.environ.get("CTA", "우리 동네 시청은 괜찮을까?\n세금 새는 행정, 계속 챙겨 봅니다")
+COVER = os.environ.get("COVER", "시청 홈페이지 AI 검색이\n'전국민 공짜 AI' 된 이유")
+CTA = os.environ.get("CTA", "오늘 하루 쓴 AI값은\n결국 우리 세금")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.78)), "shade_top": 0.45},
                 {"t": CTA, "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
