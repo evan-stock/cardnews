@@ -32,7 +32,28 @@ a.save(C / "cap_article.jpg", quality=95)
 
 # 4장: 여시 첫 댓글 / 5장: 언플·이미지세탁 댓글 (닉네임·프로필 가림)
 ycrop("yeosi2.jpg", (0, 140, 988, 465), hide=[(40, 150, 520, 262)]).save(C / "cap_c1.jpg", quality=95)
-ycrop("yeosi6.jpg", (0, 1292, 988, 1845), hide=[(40, 1295, 520, 1400), (40, 1585, 560, 1690)]).save(C / "cap_c2.jpg", quality=95)
+# 2026-12-12 사용자 요청: 여시 댓글 캡처 추가(원본 픽셀 좌표, 닉네임 가림)
+def ocrop(src, box, hide=()):
+    im = Image.open(C / src).convert("RGB")
+    for h in hide: blur(im, h)
+    return im.crop(box)
+
+def stack(parts, gap=24):
+    w = max(p.width for p in parts); h = sum(p.height for p in parts) + gap * (len(parts) - 1)
+    f = Image.new("RGB", (w, h), (255, 255, 255)); y = 0
+    for p in parts:
+        f.paste(p, (0, y)); y += p.height + gap
+    return f
+
+NAME = lambda y: (30, y - 10, 1000, y + 115)  # 닉네임·시간 줄
+# 5장: 남초 겨냥 댓글 3개(표 얻으려는거 / 남초에 기부 / 편들어달라고 노선)
+stack([ocrop("yeosi5.jpg", (0, 200, 1080, 400), [NAME(215)]),
+       ocrop("yeosi6.jpg", (0, 140, 1080, 320), [NAME(150)]),
+       ocrop("yeosi3.jpg", (0, 200, 1080, 450), [NAME(210)])]).save(C / "cap_c3.jpg", quality=95)
+# 6장: 언플·이미지세탁 댓글 3개
+stack([ocrop("yeosi5.jpg", (0, 1460, 1080, 1720), [NAME(1475)]),
+       ocrop("yeosi6.jpg", (0, 1420, 1080, 1680), [NAME(1430)]),
+       ocrop("yeosi6.jpg", (0, 1740, 1080, 1990), [NAME(1745)])]).save(C / "cap_c2.jpg", quality=95)
 
 
 # 3장: 마이데일리(TV조선 인용) 제목 + 기부 내역 문단 (네이트 뉴스 화면)
@@ -51,8 +72,10 @@ CARDS = [
      "소속사에도 안 알리고\n'3억' 기부한 김수현", 1000, 520),
     ("fin04", "cap_c1", "여성시대(다음 카페) 댓글(12.11)",
      "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 420),
-    ("fin05", "cap_c2", "여성시대(다음 카페) 댓글(12.11)",
-     "'언플', '이미지 세탁'\n같은 댓글이 줄줄이", 1000, 700),
+    ("fin05", "cap_c3", "여성시대(다음 카페) 댓글(12.11)",
+     "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글들", 1000, 820),
+    ("fin06", "cap_c2", "여성시대(다음 카페) 댓글(12.11)",
+     "\"소속사 언플\", \"이미지세탁\"\n댓글도 줄줄이", 1000, 820),
 ]
 if (C / "cap_fact.jpg").exists():
     CARDS.insert(1, ("fin03", "cap_fact", "마이데일리(12.11)",
@@ -63,11 +86,11 @@ spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(C / "fin06.jpg"), "sub": "누리꾼 반응",
-          "items": ["소속사 언플 기사인데 소속사가 몰랐대..\n글고 김수현이 회사 대표아냐? ㅋㅋㅋ",
-                    "남자들 표 얻으려는거 개 속보인닭ㅋㅋㅋ",
-                    "지편들어주는 남초에 기부ㅋㅋㅋㅋ",
-                    "장병들 어리둥절할듯"],
+react = [{"out": str(C / "fin07.jpg"), "sub": "누리꾼 반응",
+          "items": ["장병들 어리둥절할듯",
+                    "빈수레가 요란쓰",
+                    "웃기다그냥ㅋ",
+                    "돈많네~~~~~~~"],
           "title": os.environ.get("RT", "다친 장병 돕는 기부까지\n'남초 언플'로 만드는 곳"),
           "note": "출처: 여성시대(다음 카페) 댓글(12.11)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))

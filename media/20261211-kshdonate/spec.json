@@ -54,6 +54,23 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261211-kshdonate/cand/fin05.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_c3.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "여성시대(다음 카페) 댓글(12.11)",
+  "title": "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글들",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin06.jpg",
   "cap": "media/20261211-kshdonate/cand/cap_c2.jpg",
   "fit": "contain",
   "box_bg": [
@@ -62,9 +79,9 @@
    255
   ],
   "src": "여성시대(다음 카페) 댓글(12.11)",
-  "title": "'언플', '이미지 세탁'\n같은 댓글이 줄줄이",
+  "title": "\"소속사 언플\", \"이미지세탁\"\n댓글도 줄줄이",
   "box_w": 1000,
-  "cap_max_h": 700,
+  "cap_max_h": 820,
   "title_size": 60
  }
 ]
