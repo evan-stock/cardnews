@@ -68,7 +68,7 @@ if _n.exists():
     f.save(C / "cap_fact.jpg", quality=95)
 
 # 2026-12-12 사용자 요청: 기부 소식은 한 장(한 줄 제목), 여시 댓글은 엑스 글(@nowyeosi) 이미지를 자르지 않고 그대로
-XC = {"x2": ("yeosi2.jpg", 95, 900), "x5a": ("yeosi5.jpg", 95, 900), "x5b": ("yeosi5.jpg", 1440, 2030), "x6b": ("yeosi6.jpg", 1410, 2030)}
+XC = {"x2": ("yeosi2.jpg", 95, 900), "x5a": ("yeosi5.jpg", 95, 900), "x5b": ("yeosi5.jpg", 1440, 2030), "x6b": ("yeosi6.jpg", 1410, 2030), "x3": ("yeosi3.jpg", 95, 735)}
 for k, (f, a, b) in XC.items():  # 엑스 이미지 그대로(가림·편집 없이 위아래 범위만)
     Image.open(C / f).convert("RGB").crop((0, a, 1080, b)).save(C / f"{k}.jpg", quality=95)
 XS = "엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"
@@ -77,7 +77,8 @@ CARDS = [
     ("fin03", "x2", XS, "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 800),
     ("fin04", "x5a", XS, "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글", 1000, 800),
     ("fin05", "x5b", XS, "\"소속사 언플 기사인데\n소속사가 몰랐대..\"", 1000, 800),
-    ("fin06", "x6b", XS, "\"이미지세탁 하려는거 티나노\"", 1000, 840),
+    ("fin06", "x3", XS, "\"김새론에겐 내용증명 보내고\"\n고 김새론 꺼낸 댓글도", 1000, 800),
+    ("fin07", "x6b", XS, "\"이미지세탁 하려는거 티나노\"", 1000, 840),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
@@ -85,7 +86,7 @@ spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(C / "fin07.jpg"), "sub": "누리꾼 반응",
+react = [{"out": str(C / "fin08.jpg"), "sub": "누리꾼 반응",
           "items": ["장병들 어리둥절할듯",
                     "빈수레가 요란쓰",
                     "웃기다그냥ㅋ",

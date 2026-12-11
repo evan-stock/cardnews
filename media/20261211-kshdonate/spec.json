@@ -71,6 +71,23 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261211-kshdonate/cand/fin06.jpg",
+  "cap": "media/20261211-kshdonate/cand/x3.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)",
+  "title": "\"김새론에겐 내용증명 보내고\"\n고 김새론 꺼낸 댓글도",
+  "box_w": 1000,
+  "cap_max_h": 800,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin07.jpg",
   "cap": "media/20261211-kshdonate/cand/x6b.jpg",
   "fit": "contain",
   "box_bg": [
