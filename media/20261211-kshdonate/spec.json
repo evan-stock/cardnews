@@ -11,7 +11,7 @@
    255
   ],
   "src": "조이뉴스24(12.11)",
-  "title": "소속사도 몰래 '3억' 기부한 김수현",
+  "title": "북한 지뢰에 다친 장병들에게\n소속사도 몰래 '3억' 기부",
   "box_w": 1000,
   "cap_max_h": 640,
   "title_size": 60
@@ -99,6 +99,23 @@
   "title": "\"이미지세탁 하려는거 티나노\"",
   "box_w": 1000,
   "cap_max_h": 840,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin08.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_theqoo.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "더쿠 게시글(12.11), 인스타 @bythepulse 캡처",
+  "title": "그리고 오늘 더쿠에선\n\"김수현 통고소 했나봄\"",
+  "box_w": 1000,
+  "cap_max_h": 900,
   "title_size": 60
  }
 ]

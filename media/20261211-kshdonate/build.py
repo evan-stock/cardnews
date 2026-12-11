@@ -93,12 +93,13 @@ for k, (f, a, b) in XC.items():  # 엑스 이미지 그대로, 위아래 범위�
     mosaic_names(Image.open(C / f).convert("RGB").crop((0, a, 1080, b))).save(C / f"{k}.jpg", quality=95)
 XS = "엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"
 CARDS = [
-    ("fin02", "cap_article", "조이뉴스24(12.11)", "소속사도 몰래 '3억' 기부한 김수현", 1000, 640),
+    ("fin02", "cap_article", "조이뉴스24(12.11)", "북한 지뢰에 다친 장병들에게\n소속사도 몰래 '3억' 기부", 1000, 640),
     ("fin03", "x2", XS, "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 800),
     ("fin04", "x5a", XS, "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글", 1000, 800),
     ("fin05", "x5b", XS, "\"소속사 언플 기사인데\n소속사가 몰랐대..\"", 1000, 800),
     ("fin06", "x3", XS, "\"김새론에겐 내용증명 보내고\"\n고 김새론 꺼낸 댓글도", 1000, 800),
     ("fin07", "x6b", XS, "\"이미지세탁 하려는거 티나노\"", 1000, 840),
+    ("fin08", "cap_theqoo", "더쿠 게시글(12.11), 인스타 @bythepulse 캡처", "그리고 오늘 더쿠에선\n\"김수현 통고소 했나봄\"", 1000, 900),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
@@ -106,13 +107,5 @@ spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(C / "fin08.jpg"), "sub": "누리꾼 반응",
-          "items": ["장병들 어리둥절할듯",
-                    "빈수레가 요란쓰",
-                    "웃기다그냥ㅋ",
-                    "돈많네~~~~~~~"],
-          "title": os.environ.get("RT", "다친 장병 돕는 기부까지\n'남초 언플'로 만드는 곳"),
-          "note": "출처: 엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"}]
-(D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
-subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+# 2026-12-12: 마지막 장은 누리꾼 반응 대신 더쿠 고소 인증글 캡처(사용자 요청)
 print("ok")
