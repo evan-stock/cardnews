@@ -19,6 +19,23 @@
  {
   "kind": "single",
   "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin03.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_fact.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "마이데일리(12.11)",
+  "title": "본인도 '1사단 수색대대' 출신\n발목 잃은 대대장에 2억5000만 원",
+  "box_w": 1000,
+  "cap_max_h": 780,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261211-kshdonate/cand/fin04.jpg",
   "cap": "media/20261211-kshdonate/cand/cap_c1.jpg",
   "fit": "contain",

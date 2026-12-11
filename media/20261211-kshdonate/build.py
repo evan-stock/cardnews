@@ -34,6 +34,18 @@ a.save(C / "cap_article.jpg", quality=95)
 ycrop("yeosi2.jpg", (0, 140, 988, 465), hide=[(40, 150, 520, 262)]).save(C / "cap_c1.jpg", quality=95)
 ycrop("yeosi6.jpg", (0, 1292, 988, 1845), hide=[(40, 1295, 520, 1400), (40, 1585, 560, 1690)]).save(C / "cap_c2.jpg", quality=95)
 
+
+# 3장: 마이데일리(TV조선 인용) 제목 + 기부 내역 문단 (네이트 뉴스 화면)
+_n = C / "nate_mydaily.jpg"
+if _n.exists():
+    n = Image.open(_n).convert("RGB")
+    A = n.crop((20, 140, 840, 385)).copy(); ImageDraw.Draw(A).rectangle((540, 155, 690, 240), fill=(255, 255, 255)); B = n.crop((20, 1715, 840, 2020)).copy()
+    underline(B, 490, 740, 1825 - 1715 + 6)   # 발목이 절단되는 중
+    underline(B, 20, 590, 1886 - 1715 + 6)    # 상을 입은 수색대대장에게 2억5000만원
+    underline(B, 20, 625, 1945 - 1715 + 6)    # 부상한 장병 2명에게 각각 2500만원씩
+    f = Image.new("RGB", (820, A.height + 30 + B.height), (255, 255, 255)); f.paste(A, (0, 0)); f.paste(B, (0, A.height + 30))
+    f.save(C / "cap_fact.jpg", quality=95)
+
 CARDS = [
     ("fin02", "cap_article", "조이뉴스24(12.11)",
      "소속사에도 안 알리고\n'3억' 기부한 김수현", 1000, 520),
@@ -44,7 +56,7 @@ CARDS = [
 ]
 if (C / "cap_fact.jpg").exists():
     CARDS.insert(1, ("fin03", "cap_fact", "마이데일리(12.11)",
-                     "지뢰에 발목 잃은 대대장 2억5000만\n'1사단 수색대대' 출신 김수현", 1000, 700))
+                     "본인도 '1사단 수색대대' 출신\n발목 잃은 대대장에 2억5000만 원", 1000, 780))
 spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
          "title_size": 60} for n, img, src, t, bw, mh in CARDS]
