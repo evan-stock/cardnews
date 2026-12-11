@@ -1,0 +1,16 @@
+ERROR: [twitter] 2131271375495344615: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+영상 없는 글(사진만): https://x.com/DontDieTillAgi/status/2131271375495344615
+ERROR: [twitter] 2131287689869799810: No video could be found in this tweet
+사진 받음 p2_1.jpg
+영상 없는 글(사진만): https://x.com/GONI_GOOD/status/2131287689869799810
+total 468
+drwxr-xr-x 2 runner runner   4096 Dec 11 09:52 .
+drwxr-xr-x 3 runner runner   4096 Dec 11 09:52 ..
+-rw-r--r-- 1 runner runner    388 Dec 11 09:52 log.txt
+-rw-r--r-- 1 runner runner 189002 Dec 11 09:52 p1_1.jpg
+-rw-r--r-- 1 runner runner 103190 Dec 11 09:52 p1_2.jpg
+-rw-r--r-- 1 runner runner 159096 Dec 11 09:52 p2_1.jpg
+-rw-r--r-- 1 runner runner   1450 Dec 11 09:52 x1.json
+-rw-r--r-- 1 runner runner   1241 Dec 11 09:52 x2.json

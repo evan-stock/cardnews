@@ -1,0 +1,131 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/02.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_gm_menu.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "광명시청 홈페이지 검색창에\n'GPT·클로드' 선택 메뉴",
+  "box_w": 760,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/03.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_byline_head.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "바이라인네트워크 단독 기사(12.11)",
+  "title": "소문이 퍼지자\n'광쫀쿠'라는 별명까지",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/04.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_pelican.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "시청 안내용 검색창인데\n'펠리컨 그림'까지 그려 줬다",
+  "box_w": 1000,
+  "cap_max_h": 700
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/05.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_prebid2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "이 홈페이지 관리 사업은\n'5.3억' 규모",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/06.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_nara.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "나라원시스템 홈페이지(12.11)",
+  "title": "사업을 따낸 업체는\n3년간 공공사업 '787억' 수주",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/07.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_uselog.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "업체 데모 사이트에선\n'남의 질문 기록'까지 노출",
+  "body": "업체: 실제 시스템 아닌 데모 사이트",
+  "box_w": 1000,
+  "cap_max_h": 720
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/08.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_byline_flat.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "바이라인네트워크 단독 기사(12.11)",
+  "title": "하루 1,000회 넘게 몰리자 결국 차단\n업체 \"'고정 금액'만 낸다\"",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/09.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_logos.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "같은 AI 쓰는 곳은 '약 800곳'\n화성시청도 똑같이 열려 있었다",
+  "box_w": 1000,
+  "cap_max_h": 760
+ }
+]
