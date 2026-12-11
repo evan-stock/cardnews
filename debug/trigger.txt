@@ -1,1 +1,4 @@
-shot 20261211-kshdonate https://m.news.nate.com/view/20261211n15128 nate_mydaily clean noimg
+get 20261212-punch https://m.news.nate.com/view/20261211n31245 nate1.html
+get 20261212-punch https://m.news.nate.com/view/20261211n28970 nate2.html
+get 20261212-punch https://m.news.nate.com/view/20261211n30572 nate3.html
+get 20261212-punch https://m.news.nate.com/view/20261211n30121 nate4.html
