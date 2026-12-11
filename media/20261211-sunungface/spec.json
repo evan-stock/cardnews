@@ -1,0 +1,104 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "out": "media/20261211-sunungface/02.jpg",
+  "cap": "media/20261211-sunungface/cand/n1_clap.jpg",
+  "cap_crop": [
+   180,
+   40,
+   1315,
+   820
+  ],
+  "src": "사진: 뉴스1(12.11, 광주 문성고)",
+  "title": "광주 문성고 3학년 박준혁 군\n만점자 4명 중 '처음' 얼굴 공개",
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 860,
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sunungface/03.jpg",
+  "cap": "media/20261211-sunungface/cand/cap_khan.jpg",
+  "src": "주간경향(11.26) 기사 화면",
+  "title": "다른 만점자들은 끝내 숨었다\n이유는 'AI 부정행위' 의심",
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "out": "media/20261211-sunungface/04.jpg",
+  "cap": "media/20261211-sunungface/cand/n1_seat.jpg",
+  "cap_crop": [
+   330,
+   0,
+   1284,
+   800
+  ],
+  "src": "사진: 뉴스1(12.11)",
+  "title": "그런데 박 군은 정면 돌파\n침묵하면 '의심만 커진다'고 봤다",
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "out": "media/20261211-sunungface/05.jpg",
+  "cap": "media/20261211-sunungface/cand/n1_friends.jpg",
+  "cap_crop": [
+   100,
+   110,
+   1330,
+   700
+  ],
+  "src": "사진: 뉴스1(12.11) · 발언: 조선일보 인터뷰",
+  "title": "숨지 않을 수 있었던 이유\n\"나에겐 '든든한 증인들'이 있기에\"",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "out": "media/20261211-sunungface/06.jpg",
+  "cap": "media/20261211-sunungface/cand/md_four.jpg",
+  "cap_crop": [
+   0,
+   0,
+   700,
+   338
+  ],
+  "src": "사진·발언: 무등일보(12.11), 같은 반 친구들",
+  "title": "SNS에 의심 글 올라오자 친구들이\n\"저희가 '100% 보증합니다'\"",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "out": "media/20261211-sunungface/07.jpg",
+  "cap": "media/20261211-sunungface/cand/n1_speech.jpg",
+  "cap_crop": [
+   240,
+   60,
+   1110,
+   770
+  ],
+  "src": "사진: 뉴스1(12.11) · 발언: 연합뉴스 인터뷰",
+  "title": "AI 부정행위엔 이렇게 일침\n\"능력에 맞지 않는 삶, '과연 행복할지'\"",
+  "title_size": 56
+ }
+]
