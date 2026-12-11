@@ -1,0 +1,54 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-jhd-evt/v4/02.jpg",
+  "cap": "media/20261211-jhd-evt/src/full_yon_a.png",
+  "cap_max_h": 1000,
+  "box_w": 1000,
+  "src": "출처: 에브리타임 연세대 신촌캠(12.11) 화면 · 전문 1/2",
+  "title": "연세대 25학번은 실명을 걸고\n\"무엇이 '내란'인가?\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-jhd-evt/v4/03.jpg",
+  "cap": "media/20261211-jhd-evt/src/full_yon_b.png",
+  "cap_max_h": 1000,
+  "box_w": 1000,
+  "src": "출처: 에브리타임 연세대 신촌캠(12.11) 화면 · 전문 2/2",
+  "title": "그리고 끝맺은 한마디\n\"이제 국민들도 '한계다'\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 24,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-jhd-evt/v4/04.jpg",
+  "cap": "media/20261211-jhd-evt/src/full_ko.png",
+  "cap_max_h": 1200,
+  "box_w": 800,
+  "src": "출처: 고려대 사학과 학생 선언문(12.10) 전문, 온라인 커뮤니티 확산",
+  "title": "고려대 26학번도 실명으로\n\"제발 '헌법은 찢지 마세요'\"",
+  "title_size": 56
+ }
+]

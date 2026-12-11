@@ -1,0 +1,65 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-jhd-evt/02.jpg",
+  "cap": "media/20261211-jhd-evt/src/cap1.png",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 에브리타임 경북대 대구캠(12.10) 화면",
+  "title": "익명 에타엔 이런 글도\n대선 개입이 아니라 '재판 중 출마'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-jhd-evt/03.jpg",
+  "cap": "media/20261211-jhd-evt/src/cap2.png",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 에브리타임 한양대 서울캠(12.10) 댓글 화면",
+  "title": "여기 달린 댓글 한 줄\n'파기환송' 했더니 '탄핵'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-jhd-evt/04y.jpg",
+  "cap": "media/20261211-jhd-evt/src/cap_yon.png",
+  "cap_max_h": 900,
+  "src": "출처: 에브리타임 연세대 신촌캠(12.11) 화면",
+  "title": "연세대 25학번은 실명을 걸고\n\"무엇이 '내란'인가?\"",
+  "box_w": 880
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 30,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-jhd-evt/05k.jpg",
+  "cap": "media/20261211-jhd-evt/src/cap_ko.png",
+  "cap_max_h": 900,
+  "src": "출처: 고려대 사학과 학생 선언문(12.10), 온라인 커뮤니티 확산",
+  "title": "고려대 26학번도 실명으로\n\"제발 '헌법은 찢지 마세요'\""
+ }
+]
