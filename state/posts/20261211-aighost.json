@@ -2,7 +2,7 @@
  "id": "20261211-aighost",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-11T23:43:48.619244+09:00",
  "publish_at": "2026-12-11T23:43:48.619319+09:00",
  "topic": "챗GPT·제미나이 기반 AI 안경(로키드)을 쓰고 흉가에 들어간 유튜버 Extreme han, AI가 '20대 중반 여자가 바라보고 있다', 지하실엔 '셀 수 없을 정도로 많다'고 답한 영상",
@@ -76,5 +76,8 @@
   "media/20261211-aighost/10.jpg"
  ],
  "tg_msg": 3659,
- "claimed_at": "2026-12-11T23:43:55.486620+09:00"
+ "claimed_at": "2026-12-11T23:43:55.486620+09:00",
+ "ig_media_id": "18661347268010453",
+ "permalink": "https://www.instagram.com/p/Dgz-PckFLJQ/",
+ "published_at": "2026-12-11T23:45:13.521756+09:00"
 }
