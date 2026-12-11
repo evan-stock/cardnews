@@ -3,7 +3,7 @@ name: "today-worthy-cardnews-v6"
 description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사·작성·렌더·게시하거나 소재를 추천할 때 사용."
 ---
 
-# 오늘의쓸모 카드뉴스 제작법 (지금 유효한 규칙만. 근거·실수 기록·옛 규칙·버전 이력은 git 이력 2026-12-11 이전판에 있음)
+# 오늘의쓸모 카드뉴스 제작법 (지금 유효한 규칙만. 근거·실수 기록·옛 규칙·버전 이력이 담긴 원본은 `docs/skill_today-worthy-cardnews-v6_원본_20261211.md`. 평소엔 읽지 않고, 규칙이 애매할 때만 찾아본다)
 
 저장소: github.com/evan-stock/cardnews (main). 채팅 원고 모드(`drafts/current.json` → manual-draft)로 만든다. 날짜가 붙은 규칙끼리 부딪히면 최신 것이 우선.
 
