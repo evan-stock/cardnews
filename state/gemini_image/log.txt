@@ -1,5 +1,8 @@
 이미지 모델: ['gemini-2.5-flash-image', 'gemini-3-pro-image-preview', 'gemini-3-pro-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-image', 'gemini-3.1-flash-lite-image']
 후보 모델: ['gemini-3.1-flash-image', 'gemini-2.5-flash-image', 'gemini-3.1-flash-image-preview', 'gemini-3.1-flash-lite-image']
-aighost_face_up gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
+punch_press05_up gemini-3.1-flash-image HTTP 402 {   "error": {     "code": 402,     "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your projec
 예비 키로 바꿈
-aighost_face_up: 성공 (gemini-3.1-flash-image)
+punch_press05_up: 성공 (gemini-3.1-flash-image)
+punch_press03_up: 성공 (gemini-3.1-flash-image)
+punch_p06c_up: 성공 (gemini-3.1-flash-image)
+punch_press04_up: 성공 (gemini-3.1-flash-image)
