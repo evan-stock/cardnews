@@ -2,7 +2,7 @@
  "id": "20261211-aisearch",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-11T20:09:01.408439+09:00",
  "publish_at": "2026-12-11T20:09:01.408512+09:00",
  "topic": "광명시청 홈페이지 AI 검색에 최상위 AI 모델(GPT·클로드 페이블 등)이 로그인 없이 공짜로 열려 '광쫀쿠' 논란, 화성시청도 같은 메뉴",
@@ -85,5 +85,8 @@
   "media/20261211-aisearch/10.jpg"
  ],
  "tg_msg": 3636,
- "claimed_at": "2026-12-11T20:09:10.363313+09:00"
+ "claimed_at": "2026-12-11T20:09:10.363313+09:00",
+ "ig_media_id": "18137054761805738",
+ "permalink": "https://www.instagram.com/p/Dgzlq8QG9UJ/",
+ "published_at": "2026-12-11T20:10:02.243090+09:00"
 }
