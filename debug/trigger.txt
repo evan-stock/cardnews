@@ -1,6 +1,1 @@
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf9mQbgAES7w0?format=jpg&name=orig yeosi1.jpg
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf95EbcAAkt0_?format=jpg&name=orig yeosi2.jpg
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf-MBa8AA-fpd?format=jpg&name=orig yeosi3.jpg
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf-e4bYAAlYd_?format=jpg&name=orig yeosi4.jpg
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf-2baIAA_TwR?format=jpg&name=orig yeosi5.jpg
-get 20261211-kshdonate https://pbs.twimg.com/media/HZPf_JKbQAAL6Er?format=jpg&name=orig yeosi6.jpg
+shot 20261211-kshdonate https://m.news.nate.com/view/20261211n15128 nate_mydaily clean noimg
