@@ -2,7 +2,7 @@
  "id": "20261211-sigukrelay",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-11T14:47:00.806106+09:00",
  "publish_at": "2026-12-11T14:47:00.806186+09:00",
  "topic": "조희대 대법원장 탄핵소추 가결 뒤 대학가 시국선언 릴레이(한양대·고려대·자유연세·중앙대·교통대·아주대·동국대)",
@@ -78,5 +78,6 @@
   "media/20261211-sigukrelay/08.jpg",
   "media/20261211-sigukrelay/09.jpg"
  ],
- "tg_msg": 3605
+ "tg_msg": 3605,
+ "claimed_at": "2026-12-11T14:47:15.919120+09:00"
 }
