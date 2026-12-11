@@ -2,7 +2,7 @@
  "id": "20261211-jhd-evt",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-11T10:40:40.848586+09:00",
  "publish_at": "2026-12-11T10:40:40.848655+09:00",
  "topic": "조희대 대법원장 탄핵소추 가결 뒤 연고대생 실명 선언문·에타 반응·친여 커뮤니티 반대",
@@ -69,5 +69,8 @@
   "media/20261211-jhd-evt/07.jpg"
  ],
  "tg_msg": 3594,
- "claimed_at": "2026-12-11T10:40:46.429633+09:00"
+ "claimed_at": "2026-12-11T10:40:46.429633+09:00",
+ "ig_media_id": "17989655034105595",
+ "permalink": "https://www.instagram.com/p/DgykoFhAERC/",
+ "published_at": "2026-12-11T10:41:41.090999+09:00"
 }
