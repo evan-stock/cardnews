@@ -9,7 +9,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/02.jpg",
+  "out": "media/20261211-sigukrelay/v3/02.jpg",
   "cap": "media/20261211-sigukrelay/src/full_hy.png",
   "cap_max_h": 932,
   "box_w": 646,
@@ -27,7 +27,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/03.jpg",
+  "out": "media/20261211-sigukrelay/v3/03.jpg",
   "cap": "media/20261211-sigukrelay/src/full_ko.png",
   "cap_max_h": 932,
   "box_w": 695,
@@ -45,7 +45,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/04.jpg",
+  "out": "media/20261211-sigukrelay/v3/04.jpg",
   "cap": "media/20261211-sigukrelay/src/full_jy.png",
   "cap_max_h": 932,
   "box_w": 656,
@@ -63,7 +63,25 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/05.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_ca.png",
+  "cap_max_h": 932,
+  "box_w": 625,
+  "title_size": 56,
+  "src": "출처: 중앙대 철학과 26학번 4인 성명문(12.11), 온라인 커뮤니티 확산",
+  "title": "이 대통령 모교 중앙대 26학번 4명도\n\"그들의 독주는 '부끄러운 줄을 모른다'\"",
+  "out": "media/20261211-sigukrelay/v3/05.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/06.jpg",
   "cap": "media/20261211-sigukrelay/src/full_kt.png",
   "cap_max_h": 932,
   "box_w": 694,
@@ -81,7 +99,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/06.jpg",
+  "out": "media/20261211-sigukrelay/v3/07.jpg",
   "cap": "media/20261211-sigukrelay/src/full_aj_a.png",
   "cap_max_h": 932,
   "box_w": 619,
@@ -99,7 +117,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/07.jpg",
+  "out": "media/20261211-sigukrelay/v3/08.jpg",
   "cap": "media/20261211-sigukrelay/src/full_aj_b.png",
   "cap_max_h": 932,
   "box_w": 661,
@@ -117,7 +135,7 @@
    255,
    255
   ],
-  "out": "media/20261211-sigukrelay/v1/08.jpg",
+  "out": "media/20261211-sigukrelay/v3/09.jpg",
   "cap": "media/20261211-sigukrelay/src/full_dg.png",
   "cap_max_h": 932,
   "box_w": 788,
