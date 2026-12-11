@@ -61,7 +61,7 @@ cv.save(S / "cover_bg.jpg", quality=95)
 # CTA 배경: 지하실 장면
 cb = Image.open(grab("b", 81, S / "base.jpg")).convert("RGB").crop((120, 40, 1040, 615))
 ImageOps.fit(cb, (W, H)).filter(ImageFilter.GaussianBlur(6)).save(S / "cta_bg.jpg", quality=92)
-COVER = os.environ.get("COVER", "흉가에서 AI한테\n'귀신 있냐' 물었더니")
+COVER = os.environ.get("COVER", "흉가에서 AI 안경한테\n'귀신 있냐' 물었더니")
 CTA_T = os.environ.get("CTA_T", "흉가 좋아하는 친구에게\n보내주세요")
 CTA_B = os.environ.get("CTA_B", "팔로우하면 매일 화제 소식")
 react = [{"kind": "reactions", "out": str(D / "10.jpg"), "bg": str(S / "cta_bg.jpg"), "sub": "유튜브 댓글 반응",
