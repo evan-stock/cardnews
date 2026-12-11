@@ -107,7 +107,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 - **본문 장**: 왼쪽 정렬, 노란 `sub` → 굵은 `t`(62px) → `b`(Medium 33px), 본문 2~3줄 이내. 가운데 정렬은 `"bal":"center"`.
 - **CTA**: 표지 사진 흐리고 어둡게 + 굵은 문구(가운데) + 얇은 한 줄 + 흰 외곽선 '＋ 팔로우 @today.worthy' 버튼 + 하단 로고.
 - **로고**: `brand/logo_typo_A.png`(`config.yaml` `brand.logo`). 표지·CTA 하단 중앙 54px, 본문 40px·약간 투명. 프로필 사진 `brand/profile_today_worthy.png`.
-- **글꼴**: 제목 Pretendard Black(PretendardT), 얇은 줄·본문 Pretendard Medium(`assets/fonts/Pretendard-Medium.otf`). 저장소 글꼴만 써서 작업공간 렌더 = GitHub 렌더.
+- **글꼴**: 제목 Pretendard Black(PretendardT, `assets/fonts/Pretendard-Black.otf`, 카드·릴스 커버·릴스 영상 글자 모두), 얇은 줄·본문 Pretendard Medium(`assets/fonts/Pretendard-Medium.otf`). 저장소 글꼴만 써서 작업공간 렌더 = GitHub 렌더.
 - **크기·색**: 1080x1350(4:5) 유지(API는 4:5까지, 3:4·9:16 안 됨). 격자 3:4라 양옆 약 34px 잘리니 글자·얼굴은 좌우 60px 안쪽. 브랜드 색: 검정 바탕 + 흰 굵은 제목 + 노랑(#FFD84D) + 하단 로고. 게시물마다 색·폰트 바꾸지 않는다.
 - **피드**: 이미 올린 캐러셀 사진은 못 바꾼다(릴스는 커버 수정 가능). 조회 낮은 옛 게시물은 삭제 대신 보관 제안.
 - **되돌리기**: 옛 디자인 브랜치 `design-v1-before-oneshot`(f353bc2), v2 확정 `design-v2-oneshot`. 게시물 단위는 `lay` 빼기, 로고만은 `config.yaml` `brand.logo`.
@@ -207,12 +207,12 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 - **가로 영상 중심 릴스 = 띠형**: 1080x1920, 배경 검정 단색(흐린 영상 깔지 않음, 커버도), 위 고정 = 로고 → 노란 꼬리표(채운 박스) → 굵은 제목 3줄 이내(Black 78, 마지막 줄 노랑), 가운데 영상 띠 1080x720(y=660), 아래 장면별 자막 = 작은 줄(날짜·장소·상황, Medium 38) + 굵은 2줄(Black 68, 둘째 줄 노랑). 세로 영상도 띠 비율로 잘라 섞을 수 있다. 장면 2~4초, 마지막 핵심만 길게. 방송사 로고·자막띠 제거. 만드는 법 `scripts/landscape_reel/band_build.py`에서 tag·제목(L)·장면(S)만 바꿈.
   - 커버는 reel_overlay.py 양식(로고 + 118px 제목, 기준선 y=1675). 세로 고화질 사진은 꽉, 가로 사진은 늘리지 말고 흐린 배경 위 가로 띠(1080x720, y=330). 정치 구호·국기는 크롭에서 뺀다.
   - 깜박임 금지: 장면별로 `color=black` 위 overlay 하지 말고 영상 자체를 바탕으로 쓰거나 `pad=1080:1920:0:660:black`. 렌더 뒤 `ffmpeg -i reel.mp4 -vf "crop=1080:400:0:760,signalstats,metadata=mode=print:key=lavfi.signalstats.YAVG:file=-" -an -f null -`로 한두 프레임만 확 어두워지는 곳이 있으면 고친다.
-  - API 업로드 실패 방지: 파일은 반드시 `media/<게시 id>/`. concat 뒤 한 번 더 인코딩(오디오 48kHz AAC 160k, `setpts=PTS-STARTPTS`·`asetpts=PTS-STARTPTS`, `-use_editlist 0`, `-movflags +faststart`).
+  - API 업로드 실패 방지: 파일은 반드시 `media/<게시 id>/`(릴스면 `media/<id>-reel/`). 파이프라인이 `media/<게시 id>/<파일명>`으로 받기 때문에 다른 폴더면 컨테이너 ERROR. concat 뒤 한 번 더 인코딩(오디오 48kHz AAC 160k, `setpts=PTS-STARTPTS`·`asetpts=PTS-STARTPTS`, `-use_editlist 0`, `-movflags +faststart`).
   - 이탈리아형(`scripts/landscape_reel/build.py`)은 비교용으로만.
 - **지도 애니메이션 릴스**: 장소가 여러 개인 뉴스(여러 도시 시위, 경로, 나라별 반응)면 먼저 제안. `scripts/map_reel/README.md`, 예시 원고 `drafts/map_reel/20261030-italymap.json` 복사 → `python3 scripts/map_reel/build.py <원고> [--video]` → `media/<id>/map_reel.mp4` + `map_reel_cover.jpg`. 장면 5개 안팎·장면당 3.3초·25초 안팎, 정리 장면 굵은 줄은 우리 입장을 세게.
 
 ## 엑스·유튜브에서 소재 찾기 (프로젝트 지침 '엑스 소재 찾기'가 정본, 여기는 도구 쓰는 법)
-- 순위표부터: x-radar 워크플로(`scripts/x_radar.py`, 설정 `drafts/x_radar.yaml`)가 10분마다 `radar-state` 브랜치에 쌓는다. `git fetch --depth 1 origin radar-state` → `git show FETCH_HEAD:board.md`(시간당 조회 순위), `git show FETCH_HEAD:track.json`(전문·영상 여부·측정 기록). 기준 시각이 40분 넘게 지났으면 감지기가 멈춘 것이니 알린다. 계정 추가·삭제는 `drafts/x_radar.yaml` accounts를 고쳐 push.
+- 순위표부터: x-radar 워크플로(`scripts/x_radar.py`, 설정 `drafts/x_radar.yaml`)가 10분마다 `radar-state` 브랜치에 쌓는다. `git fetch --depth 1 origin radar-state` → `git show FETCH_HEAD:board.md`(시간당 조회 순위), `git show FETCH_HEAD:track.json`(전문·영상 여부·측정 기록). 기준 시각이 40분 넘게 지났으면 감지기가 멈춘 것이니 알린다. 계정 추가·삭제는 `drafts/x_radar.yaml` accounts를 고쳐 push. 숫자만 보고 보내는 텔레그램 알림은 꺼 둠(`alerts: false`), 2시간마다 고르는 예약 작업도 사용 중지.
 - 직접 모을 때: debug get으로 `https://api.fxtwitter.com/2/profile/<계정>/statuses`(`media/<날짜>-xtl/cand/<계정>.json`) → `python3 scripts/x_screen/rank.py media/<날짜>-xtl/cand 24`.
 - 언론사 계정(yonhaptweet·hanitweet·joongangilbo·JTBC_news 등)과 기사 요약·링크만 올리는 글은 넣지 않고 개인이 겪은 일·커뮤니티 캡처·현장 영상 위주(2026.12.01). 프로젝트 지침(연합·한겨레·중앙 포함)과 다르면 지침을 따른다.
 - 인용 글이면 원글과 원글의 이어진 댓글까지 확인한다(핵심 장면이 댓글에만 있기도 함).
