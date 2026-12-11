@@ -1,14 +1,26 @@
 {
- "_for": "오늘의쓸모 20261210-sbsclosing 표지: SBS 8뉴스 앵커 방송 화면 화질 개선",
+ "_for": "오늘의쓸모 20261211-sunungface 표지: 박준혁 군 꽃다발 사진(뉴스1) 자연스러운 표지 배경·화질 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "sbsclosing_up",
+   "name": "sunungface_a",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/sbsclosing_ref.jpg"],
-   "prompt": "Upscale and restore this exact TV news broadcast frame to a sharp, high-resolution, clean image. Keep the composition, framing, crop, colors and lighting exactly the same. Keep the man completely identical: same face, facial features, expression, eyes, hair, suit, tie and lapel pin. Remove video compression blur and blocky artifacts, make the face, hair and suit fabric crisp and natural like a high quality broadcast camera still. Keep the night city skyline background the same but cleaner. Do not add any text, logos or new objects. Do not beautify or change the person."
+   "refs": [
+    "state/gemini_image/sunungface_ref_photo.jpg"
+   ],
+   "prompt": "Turn this press photo into a vertical 4:5 portrait photo. Upscale and restore it to a sharp, clean, high-resolution image. Keep the same person, pose, bouquet and the plain light classroom wall behind him; extend the scene naturally above his head and below the bouquet so he stands in the upper-middle of the frame with his head near the top third, and the lower quarter of the image is his body and the bouquet (space for a title will be added later). Remove the blurry student on the right edge. Gentle natural background blur. Keep the young man 100% identical to the reference photo: same face shape, eyes, eyebrows, nose, lips, skin texture with his real acne marks, same bowl haircut, same black varsity jacket with white trim, same checkered shirt collar, same bouquet. Do not beautify, slim, or change his face or expression. Do not add any text, letters, logos or watermark. Photorealistic press photo, natural soft indoor light, sharp focus on face, high resolution, no plastic skin, no AI look."
+  },
+  {
+   "name": "sunungface_b",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/sunungface_ref_photo.jpg",
+    "state/gemini_image/sunungface_ref_comp.jpg"
+   ],
+   "prompt": "Use the first image for the young man's exact identity and the second image for the composition: the same young man holding the bouquet, standing in front of a warm wooden slat wall of a Korean high school lobby (softly out of focus), vertical 4:5. Make it look like one real photo taken by a press photographer with a long lens: matching light direction and color temperature between the person and the wall, natural hair edges, natural contact shadow, realistic depth of field. Upscale and restore to sharp high resolution. Keep his head in the upper half and the bouquet in the lower part. Keep the young man 100% identical to the reference photo: same face shape, eyes, eyebrows, nose, lips, skin texture with his real acne marks, same bowl haircut, same black varsity jacket with white trim, same checkered shirt collar, same bouquet. Do not beautify, slim, or change his face or expression. Do not add any text, letters, logos or watermark. Photorealistic press photo, natural soft indoor light, sharp focus on face, high resolution, no plastic skin, no AI look."
   }
  ]
 }
