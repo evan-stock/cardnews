@@ -1,0 +1,63 @@
+"""20261211-kshdonate 김수현, 북한 지뢰 부상 장병에 3억 기부(12.11) × 여성시대 반응.
+양식: 표지 lay one(조이뉴스24 사진) + 안쪽 6번(light) + 마지막 누리꾼 반응(react_light, 비판 한 줄로 마무리, 질문 없음).
+저장소 루트에서 실행. 표지는 manual(render)로."""
+import json, os, subprocess, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]; os.chdir(R); sys.path.insert(0, str(R))
+from PIL import Image, ImageDraw, ImageFilter
+D = Path("media/20261211-kshdonate"); C = D / "cand"
+S = 1080 / 988  # 여시 댓글 캡처(1080x2186)를 988폭 좌표로 잰 값 → 원본
+
+def underline(im, x0, x1, y, w=5):
+    ImageDraw.Draw(im).rectangle((x0, y, x1, y + w), fill=(226, 32, 32))
+
+def blur(im, box):
+    b = tuple(round(v) for v in box); r = im.crop(b).filter(ImageFilter.GaussianBlur(14)); im.paste(r, b[:2])
+
+def ycrop(src, box988, hide=()):
+    im = Image.open(C / src).convert("RGB")
+    for h in hide: blur(im, [v * S for v in h])
+    return im.crop(tuple(round(v * S) for v in box988))
+
+# 표지 바탕: 조이뉴스24 사진(여시 글 첫 이미지 윗부분)
+y1 = Image.open(C / "yeosi1.jpg").convert("RGB")
+y1.crop((0, 0, 1080, 1340)).resize((1080, 1350), Image.LANCZOS).save(C / "cover_bg.jpg", quality=95)
+
+# 2장: 기사 문단(조이뉴스24)
+a = y1.crop((40, 1370, 1040, 1745)).copy()
+underline(a, 556, 975, 1521 - 1370 + 6)  # "중상을 입은 육군 장병들"
+underline(a, 35, 480, 1589 - 1370 + 6)   # "을 위해 3억 원을 기부했다"
+underline(a, 83, 750, 1655 - 1370 + 6)   # "별도로 알리지 않고 개인적으로 기부에"
+a.save(C / "cap_article.jpg", quality=95)
+
+# 4장: 여시 첫 댓글 / 5장: 언플·이미지세탁 댓글 (닉네임·프로필 가림)
+ycrop("yeosi2.jpg", (0, 140, 988, 465), hide=[(40, 150, 520, 262)]).save(C / "cap_c1.jpg", quality=95)
+ycrop("yeosi6.jpg", (0, 1292, 988, 1845), hide=[(40, 1295, 520, 1400), (40, 1585, 560, 1690)]).save(C / "cap_c2.jpg", quality=95)
+
+CARDS = [
+    ("fin02", "cap_article", "조이뉴스24(12.11)",
+     "소속사에도 안 알리고\n'3억' 기부한 김수현", 1000, 520),
+    ("fin04", "cap_c1", "여성시대(다음 카페) 댓글(12.11)",
+     "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 420),
+    ("fin05", "cap_c2", "여성시대(다음 카페) 댓글(12.11)",
+     "'언플', '이미지 세탁'\n같은 댓글이 줄줄이", 1000, 700),
+]
+if (C / "cap_fact.jpg").exists():
+    CARDS.insert(1, ("fin03", "cap_fact", "마이데일리(12.11)",
+                     "지뢰에 발목 잃은 대대장 2억5000만\n'1사단 수색대대' 출신 김수현", 1000, 700))
+spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
+         "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
+         "title_size": 60} for n, img, src, t, bw, mh in CARDS]
+(D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
+
+react = [{"out": str(C / "fin06.jpg"), "sub": "누리꾼 반응",
+          "items": ["소속사 언플 기사인데 소속사가 몰랐대..\n글고 김수현이 회사 대표아냐? ㅋㅋㅋ",
+                    "남자들 표 얻으려는거 개 속보인닭ㅋㅋㅋ",
+                    "지편들어주는 남초에 기부ㅋㅋㅋㅋ",
+                    "장병들 어리둥절할듯"],
+          "title": os.environ.get("RT", "다친 장병 돕는 기부까지\n'남초 언플'로 만드는 곳"),
+          "note": "출처: 여성시대(다음 카페) 댓글(12.11)"}]
+(D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+print("ok")

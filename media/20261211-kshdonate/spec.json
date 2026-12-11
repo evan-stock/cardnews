@@ -1,0 +1,53 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin02.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_article.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "조이뉴스24(12.11)",
+  "title": "소속사에도 안 알리고\n'3억' 기부한 김수현",
+  "box_w": 1000,
+  "cap_max_h": 520,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin04.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_c1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "여성시대(다음 카페) 댓글(12.11)",
+  "title": "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'",
+  "box_w": 1000,
+  "cap_max_h": 420,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-kshdonate/cand/fin05.jpg",
+  "cap": "media/20261211-kshdonate/cand/cap_c2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "여성시대(다음 카페) 댓글(12.11)",
+  "title": "'언플', '이미지 세탁'\n같은 댓글이 줄줄이",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "title_size": 60
+ }
+]
