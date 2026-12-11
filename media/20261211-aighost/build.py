@@ -64,12 +64,20 @@ cv.save(S / "cover_bg.jpg", quality=95)
 # CTA 배경: 지하실 장면
 cb = Image.open(grab("b", 81, S / "base.jpg")).convert("RGB").crop((120, 40, 1040, 615))
 ImageOps.fit(cb, (W, H)).filter(ImageFilter.GaussianBlur(6)).save(S / "cta_bg.jpg", quality=92)
-COVER = os.environ.get("COVER", "빈 방을 본 AI 안경\n\"여자가 당신을 '바라보고' 있어요\"")
+COVER = os.environ.get("COVER", "흉가 지하실 \"몇 명 있어?\" 묻자\nAI \"'셀 수 없을 정도로'\"")
 CTA_T = os.environ.get("CTA_T", "흉가 좋아하는 친구에게\n보내주세요")
 CTA_B = os.environ.get("CTA_B", "팔로우하면 매일 화제 소식")
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.55)), "shade_top": 0.1},
-                {"t": CTA_T, "b": CTA_B, "image": str(S / "cta_bg.jpg")}], str(D / "_r"))
-Path(files[0]).replace(D / "01.jpg"); Path(files[1]).replace(D / "11.jpg")
+react = [{"kind": "reactions", "out": str(D / "11.jpg"), "bg": str(S / "cta_bg.jpg"), "sub": "유튜브 댓글 반응",
+  "items": ["지하실에 사람 형체 여러 개가 쳐다보고 있다고 말한 게\n진짜 이 영상 중에 제일 무서웠네요",
+            "ai가 주인님 성향 맞춰서 구라도 치고\n잘 놀아주네 ㅋㅋㅋ",
+            "지하실에서 어지간한 사람이었으면\n소리 지르면서 뛰쳐 올라왔음..ㅠㅋㅋㅋㅋ",
+            "영안이 트인 사람과 ai 안경을 쓰고\n흉가 체험 가는 콘텐츠 어떨까요?",
+            "기술력이 더 발전해서 귀신을\n과학으로 해석할 수 있는 날이 오길"],
+  "title": "AI가 본 건 '귀신'일까 '착각'일까", "note": "출처: 유튜브 Extreme han 영상 댓글(12.11)"}]
+(D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "react.json")], check=True)
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / "cover_ai.jpg"), "shade": float(os.environ.get("SHADE", 0.55)), "shade_top": 0.1}], str(D / "_r"))
+Path(files[0]).replace(D / "01.jpg")
 for f in (D / "_r").glob("*"): f.unlink()
 (D / "_r").rmdir()
 ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 12)]
