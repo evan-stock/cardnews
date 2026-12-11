@@ -47,10 +47,7 @@ spec = [
    fr("b", 96, "지금 내 눈에는 안 보이거든?\n'너만' 느낄 수 있는 거지?")]},
  {"kind": "stack", "out": str(D / "09.jpg"), "src": SRC, "frames": [
    fr("d", 6, "일단 여기는\n'느낌이 좋지 않아요'", crop=[160, 60, 1040, 610]),
-   fr("d", 38, "혹시나 '야간 투시경'을\n가져왔습니다")]},
- {"kind": "single", "out": str(D / "10.jpg"), "video": V["d"], "t": 68, "crop": CROP,
-  "cap_sub": "아까 여기 있었지, 그 형체가", "src": SRC,
-  "title": "사람 눈엔 안 보이는데\nAI만 본 '형체', 믿으시나요?"},
+   fr("d", 38, "혹시나 '야간 투시경'을\n가져왔습니다")]}
 ]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
@@ -67,7 +64,7 @@ ImageOps.fit(cb, (W, H)).filter(ImageFilter.GaussianBlur(6)).save(S / "cta_bg.jp
 COVER = os.environ.get("COVER", "흉가 지하실 \"몇 명 있어?\" 묻자\nAI \"'셀 수 없을 정도로'\"")
 CTA_T = os.environ.get("CTA_T", "흉가 좋아하는 친구에게\n보내주세요")
 CTA_B = os.environ.get("CTA_B", "팔로우하면 매일 화제 소식")
-react = [{"kind": "reactions", "out": str(D / "11.jpg"), "bg": str(S / "cta_bg.jpg"), "sub": "유튜브 댓글 반응",
+react = [{"kind": "reactions", "out": str(D / "10.jpg"), "bg": str(S / "cta_bg.jpg"), "sub": "유튜브 댓글 반응",
   "items": ["지하실에 사람 형체 여러 개가 쳐다보고 있다고 말한 게\n진짜 이 영상 중에 제일 무서웠네요",
             "ai가 주인님 성향 맞춰서 구라도 치고\n잘 놀아주네 ㅋㅋㅋ",
             "지하실에서 어지간한 사람이었으면\n소리 지르면서 뛰쳐 올라왔음..ㅠㅋㅋㅋㅋ",
@@ -76,11 +73,11 @@ react = [{"kind": "reactions", "out": str(D / "11.jpg"), "bg": str(S / "cta_bg.j
   "title": "AI가 본 건 '귀신'일까 '착각'일까", "note": "출처: 유튜브 Extreme han 영상 댓글(12.11)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "react.json")], check=True)
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / "cover_ai.jpg"), "shade": float(os.environ.get("SHADE", 0.55)), "shade_top": 0.1}], str(D / "_r"))
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / os.environ.get("CIMG", "cover_hud.jpg")), "shade": float(os.environ.get("SHADE", 0.8)), "shade_top": 0.1}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg")
 for f in (D / "_r").glob("*"): f.unlink()
 (D / "_r").rmdir()
-ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 12)]
+ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 11)]
 a = Image.new("RGB", (360 * 4, 450 * 3))
 for i, im in enumerate(ims): a.paste(im, ((i % 4) * 360, (i // 4) * 450))
 a.save(D / "all.jpg", quality=88)

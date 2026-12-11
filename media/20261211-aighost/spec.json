@@ -230,20 +230,5 @@
     "sub": "혹시나 '야간 투시경'을\n가져왔습니다"
    }
   ]
- },
- {
-  "kind": "single",
-  "out": "media/20261211-aighost/10.jpg",
-  "video": "media/20261211-aighost-d/video/y1.mp4",
-  "t": 68,
-  "crop": [
-   120,
-   40,
-   1040,
-   615
-  ],
-  "cap_sub": "아까 여기 있었지, 그 형체가",
-  "src": "영상: 유튜브 Extreme han(12.11)",
-  "title": "사람 눈엔 안 보이는데\nAI만 본 '형체', 믿으시나요?"
  }
 ]

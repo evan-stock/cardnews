@@ -9,6 +9,8 @@ G = (60, 255, 120)
 F = ImageFont.truetype("assets/fonts/Pretendard-Black.otf", 26)
 glow = Image.new("RGBA", im.size, (0, 0, 0, 0)); g = ImageDraw.Draw(glow)
 BOX = [(18, 270, 205, 900, "형체 감지"), (545, 240, 700, 790, "형체 감지"), (690, 540, 875, 870, "형체 감지"), (860, 110, 1062, 760, "형체 감지")]
+if os.environ.get("EMPTY"):  # 실제 지하실 사진(귀신 없음) 빈 자리에 감지 박스만: 덜 무서운 안
+    BOX = [(30, 300, 200, 880, "형체 감지"), (650, 170, 820, 760, "형체 감지"), (430, 560, 600, 880, "형체 감지"), (900, 110, 1060, 780, "형체 감지")]
 for x0, y0, x1, y1, lab in BOX:
     L = 38
     for (ax, ay, bx, by) in [(x0, y0, x0 + L, y0), (x0, y0, x0, y0 + L), (x1 - L, y0, x1, y0), (x1, y0, x1, y0 + L),
@@ -24,5 +26,5 @@ out = Image.alpha_composite(Image.alpha_composite(im.convert("RGBA"), blur), glo
 # 왼쪽 위 녹화 표시
 d = ImageDraw.Draw(out); f2 = ImageFont.truetype("assets/fonts/Pretendard-Black.otf", 30)
 d.ellipse((40, 44, 62, 66), fill=(235, 40, 40)); d.text((74, 38), "AI VISION", font=f2, fill=G)
-out.save(S / "cover_ai.jpg", quality=95)
+out.save(S / os.environ.get("OUT", "cover_ai.jpg"), quality=95)
 print("ok")
