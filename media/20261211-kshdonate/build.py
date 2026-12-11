@@ -67,19 +67,18 @@ if _n.exists():
     f = Image.new("RGB", (820, A.height + 30 + B.height), (255, 255, 255)); f.paste(A, (0, 0)); f.paste(B, (0, A.height + 30))
     f.save(C / "cap_fact.jpg", quality=95)
 
+# 2026-12-12 사용자 요청: 기부 소식은 한 장(한 줄 제목), 여시 댓글은 엑스 글(@nowyeosi) 이미지를 자르지 않고 그대로
+XC = {"x2": ("yeosi2.jpg", 95, 900), "x5a": ("yeosi5.jpg", 95, 900), "x5b": ("yeosi5.jpg", 1440, 2030), "x6b": ("yeosi6.jpg", 1410, 2030)}
+for k, (f, a, b) in XC.items():  # 엑스 이미지 그대로(가림·편집 없이 위아래 범위만)
+    Image.open(C / f).convert("RGB").crop((0, a, 1080, b)).save(C / f"{k}.jpg", quality=95)
+XS = "엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"
 CARDS = [
-    ("fin02", "cap_article", "조이뉴스24(12.11)",
-     "소속사에도 안 알리고\n'3억' 기부한 김수현", 1000, 520),
-    ("fin04", "cap_c1", "여성시대(다음 카페) 댓글(12.11)",
-     "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 420),
-    ("fin05", "cap_c3", "여성시대(다음 카페) 댓글(12.11)",
-     "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글들", 1000, 820),
-    ("fin06", "cap_c2", "여성시대(다음 카페) 댓글(12.11)",
-     "\"소속사 언플\", \"이미지세탁\"\n댓글도 줄줄이", 1000, 820),
+    ("fin02", "cap_article", "조이뉴스24(12.11)", "소속사도 몰래 '3억' 기부한 김수현", 1000, 640),
+    ("fin03", "x2", XS, "그런데 여초 커뮤 첫 댓글은\n'우리까지 알 필요 있을까'", 1000, 800),
+    ("fin04", "x5a", XS, "\"남자들 표 얻으려는거\"\n남초 겨냥이라는 댓글", 1000, 800),
+    ("fin05", "x5b", XS, "\"소속사 언플 기사인데\n소속사가 몰랐대..\"", 1000, 800),
+    ("fin06", "x6b", XS, "\"이미지세탁 하려는거 티나노\"", 1000, 840),
 ]
-if (C / "cap_fact.jpg").exists():
-    CARDS.insert(1, ("fin03", "cap_fact", "마이데일리(12.11)",
-                     "본인도 '1사단 수색대대' 출신\n발목 잃은 대대장에 2억5000만 원", 1000, 780))
 spec = [{"kind": "single", "theme": "light", "out": str(C / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
          "title_size": 60} for n, img, src, t, bw, mh in CARDS]
@@ -92,7 +91,7 @@ react = [{"out": str(C / "fin07.jpg"), "sub": "누리꾼 반응",
                     "웃기다그냥ㅋ",
                     "돈많네~~~~~~~"],
           "title": os.environ.get("RT", "다친 장병 돕는 기부까지\n'남초 언플'로 만드는 곳"),
-          "note": "출처: 여성시대(다음 카페) 댓글(12.11)"}]
+          "note": "출처: 엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 print("ok")
