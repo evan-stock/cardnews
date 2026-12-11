@@ -1,25 +1,16 @@
 {
- "_for": "오늘의쓸모 20261211-aighost 표지: 지하실 감지 박스 안에 얼굴 없는 실루엣(사용자 요청)",
+ "_for": "오늘의쓸모 20261211-aighost 표지: 초록 AI 안경 유튜버 실제 장면 화질 개선만",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "aighost_sil1",
+   "name": "aighost_face_up",
    "aspect": "4:5",
    "size": "2K",
    "refs": [
-    "state/gemini_image/aighost_baseup_ref.jpg"
+    "state/gemini_image/aighost_face_ref.jpg"
    ],
-   "prompt": "Keep this exact photo of a dark cluttered basement lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add four faint shadowy human silhouettes standing still, like dark translucent shapes of people, with NO visible faces and NO facial features at all: just blurry dark outlines of head, shoulders and body, like smoke or shadow. Place them: one at the far left among the shelves (left 3-19% of width, from 22% to 65% of height), one small one in the middle behind the boxes (40-55% width, 41-65% height), one standing against the white wall right of the flashlight beam (60-76% width, 13-56% height), one in front of the brown door at the far right (83-98% width, 8-58% height). They are semi-transparent, the wall visible through them, soft edges, slightly darker than the surroundings, subtle and eerie but not gory or monstrous. Keep the bottom 35% unchanged. No text, no boxes, no faces."
-  },
-  {
-   "name": "aighost_sil2",
-   "aspect": "4:5",
-   "size": "2K",
-   "refs": [
-    "state/gemini_image/aighost_baseup_ref.jpg"
-   ],
-   "prompt": "Keep this exact photo of a dark cluttered basement lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add four faint shadowy human silhouettes standing still, like dark translucent shapes of people, with NO visible faces and NO facial features at all: just blurry dark outlines of head, shoulders and body, like smoke or shadow. Place them: one at the far left among the shelves (left 3-19% of width, from 22% to 65% of height), one small one in the middle behind the boxes (40-55% width, 41-65% height), one standing against the white wall right of the flashlight beam (60-76% width, 13-56% height), one in front of the brown door at the far right (83-98% width, 8-58% height). They are semi-transparent, the wall visible through them, soft edges, clearly visible as dark human shapes, subtle and eerie but not gory or monstrous. Keep the bottom 35% unchanged. No text, no boxes, no faces."
+   "prompt": "Upscale and restore this exact dark video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the man's position, pose, face, facial features, expression, hair, fur-collar jacket, the glowing green lenses of his glasses, the flashlight and the dark wooden room exactly the same. Keep natural skin texture, do not smooth or beautify. Slightly lift the shadows on his face so it is readable while keeping the dark eerie mood. Remove compression blur and noise. Do not add any text, people, figures or new objects."
   }
  ]
 }
