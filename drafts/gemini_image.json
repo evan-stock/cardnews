@@ -1,14 +1,14 @@
 {
- "_for": "오늘의쓸모 20261210-sbsclosing 표지: SBS 8뉴스 앵커 방송 화면 화질 개선",
+ "_for": "오늘의쓸모 20261211-chaegeum 표지: '방송 끝나고 저랑 얘기 좀 하입시다' 먹방 생방송 장면 화질 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "sbsclosing_up",
+   "name": "chaegeum_up",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/sbsclosing_ref.jpg"],
-   "prompt": "Upscale and restore this exact TV news broadcast frame to a sharp, high-resolution, clean image. Keep the composition, framing, crop, colors and lighting exactly the same. Keep the man completely identical: same face, facial features, expression, eyes, hair, suit, tie and lapel pin. Remove video compression blur and blocky artifacts, make the face, hair and suit fabric crisp and natural like a high quality broadcast camera still. Keep the night city skyline background the same but cleaner. Do not add any text, logos or new objects. Do not beautify or change the person."
+   "refs": ["state/gemini_image/chaegeum_ref.jpg"],
+   "prompt": "Upscale and restore this exact live-stream video frame to a sharp, high-resolution, clean photo. Keep the woman completely identical: same face, facial features, expression, hand covering her mouth, hair, white hoodie, spoon. Keep natural skin texture, do not smooth or beautify. Keep the restaurant background, wooden wall, window, food and stone pots the same but crisp. Keep the Korean subtitle text on the right exactly as it is ('방송 끝나고 / 저랑 얘기 좀 하입시다'), same position and white text with black outline, sharp and legible. Extend the scene naturally to a 4:5 vertical frame by continuing the table and background below, the woman centered slightly left with her head fully in frame. Remove video compression blur and blocky artifacts. Do not add any other text, logos or new objects."
   }
  ]
 }
