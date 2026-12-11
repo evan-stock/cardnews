@@ -2,6 +2,7 @@ name: manual-draft
 # 채팅에서 쓴 원고(drafts/current.json)를 렌더링. Claude API 비용 없음.
 on:
   push:
+    branches: [main]  # 2026.12.11: 다른 스레드 작업 브랜치에 원고가 같이 올라가면 렌더·텔레그램 미리보기가 한 번 더 가던 문제
     paths: ["drafts/current.json"]
 permissions:
   contents: write
