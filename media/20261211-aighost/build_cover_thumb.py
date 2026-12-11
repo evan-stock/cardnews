@@ -20,7 +20,7 @@ for y in range(TOP):  # 위 페이드
 out.paste(ph_img, (0, TOP), m)
 # 우리 초록 박스: 원본 박스(썸네일 x672~, y126~194) 자리를 덮음
 G = (80, 255, 120); F = ImageFont.truetype("assets/fonts/Pretendard-Black.otf", 46)
-L = ["AI: 셀 수 없을 정도로", "정말 많이 있어요"]
+L = os.environ.get("BOXT", "AI: 셀 수 없을 정도로|정말 많이 있어요").split("|")
 d0 = ImageDraw.Draw(out); tw = max(d0.textlength(l, font=F) for l in L)
 bx1 = W + 10; bx0 = W - 24 - int(tw) - 56
 oy0 = TOP + int(126 * k) - 30; by0 = oy0; by1 = by0 + 2 * 62 + 44
