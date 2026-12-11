@@ -1,0 +1,67 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/02.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_gm_menu.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "광명시청 홈페이지 AI 검색에\n'GPT-6·클로드·제미나이' 메뉴",
+  "box_w": 760,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/03.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_pelican.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "시청 안내용 검색창인데\n'펠리컨 그림'까지 그려 줌",
+  "box_w": 1000,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/04.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_hs.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "화성시청도 똑같이\n'로그인 없이' 최신 AI 선택",
+  "box_w": 1000,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/05.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_hs_down.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "화성시청 홈페이지 직접 접속(12.11 저녁)",
+  "title": "결국 오늘 저녁\n'서비스 일시중단'",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "body": "광명시 AI 검색 주소도 지금은 첫 화면으로 돌아간다"
+ }
+]
