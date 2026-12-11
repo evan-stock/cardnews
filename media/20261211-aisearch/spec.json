@@ -11,7 +11,7 @@
    255
   ],
   "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
-  "title": "광명시청 홈페이지 AI 검색에\n'GPT-6·클로드 페이블'이 공짜",
+  "title": "'모두의 AI' 내건 광명시청\n검색창에 'GPT-6·클로드' 메뉴",
   "body": "로그인 없이 누구나 원하는 모델을 골라 쓸 수 있었다",
   "box_w": 760,
   "cap_max_h": 860
@@ -28,8 +28,7 @@
    255
   ],
   "src": "바이라인네트워크 단독 기사(12.11)",
-  "title": "소문이 나자 '광쫀쿠'\n코딩·수학 숙제까지 몰렸다",
-  "body": "커뮤니티에선 광쫀쿠(광명시 공짜 AI)라는 별명까지",
+  "title": "소문이 퍼지자 '광쫀쿠'\n코딩·수학 숙제까지 몰렸다",
   "box_w": 1000,
   "cap_max_h": 760
  },
@@ -45,7 +44,7 @@
    255
   ],
   "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
-  "title": "그런데 시청 안내용인데\n'아무 질문'이나 다 답해 줌",
+  "title": "시청 안내용인데\n'펠리컨·페르마'까지 다 답함",
   "body": "행정 질문만 받게 막는 장치가 안 보였다",
   "box_w": 1000,
   "cap_max_h": 700
@@ -54,6 +53,23 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261211-aisearch/05.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_prebid.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "이 홈페이지 관리 사업은\n'5.3억'에 기술 점수 90%",
+  "body": "광명시 홈페이지 유지관리 용역(2026~2027) 입찰 정보",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/06.jpg",
   "cap": "media/20261211-aisearch/cand/cap_nara.jpg",
   "fit": "contain",
   "box_bg": [
@@ -62,32 +78,31 @@
    255
   ],
   "src": "나라원시스템 홈페이지(12.11)",
-  "title": "이걸 만든 외주업체는\n'3년 787억' 수주한 나라원시스템",
-  "body": "커뮤니티에선 광명시 홈페이지 유지관리 5.3억 원 낙찰 주장도",
+  "title": "따낸 외주업체는 나라원시스템\n3년간 공공사업 '787억' 수주",
   "box_w": 1000,
   "cap_max_h": 760
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261211-aisearch/06.jpg",
-  "cap": "media/20261211-aisearch/cand/cap_hs.jpg",
+  "out": "media/20261211-aisearch/07.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_uselog.jpg",
   "fit": "contain",
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
-  "title": "같은 일, 다른 지자체에도\n화성시청도 '로그인 없이'",
-  "body": "같은 방식 AI 검색을 쓰는 다른 기관도 비슷할 수 있다는 우려",
-  "box_w": 900,
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "게다가 업체 데모 사이트엔\n'남의 질문 기록'까지 노출",
+  "body": "업체 해명: 광명시 실제 시스템이 아닌 자사 데모 사이트(바이라인네트워크)",
+  "box_w": 1000,
   "cap_max_h": 720
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261211-aisearch/07.jpg",
+  "out": "media/20261211-aisearch/08.jpg",
   "cap": "media/20261211-aisearch/cand/cap_byline_flat.jpg",
   "fit": "contain",
   "box_bg": [
@@ -96,15 +111,47 @@
    255
   ],
   "src": "바이라인네트워크 단독 기사(12.11)",
-  "title": "'세금 낭비' 지적이 나오자\n업체 \"정액제라 '우리가 부담'\"",
-  "body": "평소 하루 수백 회 → 이날 1,000회 넘게 쓰였다",
+  "title": "하루 수백 회 → '1,000회' 돌파\n업체 \"정액제라 우리가 부담\"",
   "box_w": 1000,
   "cap_max_h": 760
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261211-aisearch/08.jpg",
+  "out": "media/20261211-aisearch/09.jpg",
+  "cap": "media/20261211-aisearch/cand/dc_logos.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 정리글 캡처(12.11)",
+  "title": "문제는 같은 AI 쓰는 곳이\n'약 800곳'",
+  "body": "업체 소개 화면에 광명시·화성시 로고도 있다",
+  "box_w": 1000,
+  "cap_max_h": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/10.jpg",
+  "cap": "media/20261211-aisearch/cand/cap_hs.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 온라인 커뮤니티 확산 캡처(12.11)",
+  "title": "실제로 화성시청도\n'로그인 없이' 똑같이 열림",
+  "box_w": 900,
+  "cap_max_h": 720
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261211-aisearch/11.jpg",
   "cap": "media/20261211-aisearch/cand/cap_hs_down.jpg",
   "fit": "contain",
   "box_bg": [
