@@ -1,1 +1,2 @@
-aighost_base_up: 성공 (gemini-3.1-flash-image)
+aighost_sil1: 성공 (gemini-3.1-flash-image)
+aighost_sil2: 성공 (gemini-3.1-flash-image)
