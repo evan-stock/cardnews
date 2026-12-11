@@ -1,0 +1,14 @@
+{
+ "id": "20261211-aighost",
+ "finished_at": "2026-12-11T21:19:34+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=c-O7J5bnTp4",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
