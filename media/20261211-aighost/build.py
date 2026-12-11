@@ -73,7 +73,7 @@ react = [{"kind": "reactions", "out": str(D / "10.jpg"), "bg": str(S / "cta_bg.j
   "title": "AI가 본 건 '귀신'일까 '착각'일까", "note": "출처: 유튜브 Extreme han 영상 댓글(12.11)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "react.json")], check=True)
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / os.environ.get("CIMG", "cover_face.jpg")), "shade": float(os.environ.get("SHADE", 0.8)), "shade_top": 0.1}], str(D / "_r"))
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / os.environ.get("CIMG", "cover_thumb.jpg")), "shade": float(os.environ.get("SHADE", 0.3)), "shade_top": 0.1}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg")
 for f in (D / "_r").glob("*"): f.unlink()
 (D / "_r").rmdir()
