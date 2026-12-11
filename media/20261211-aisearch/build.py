@@ -20,15 +20,22 @@ Image.open(C / "hs_down.jpg").convert("RGB").crop((470, 135, 1100, 405))
 from PIL import ImageDraw as _ID; _hd = Image.open(C / "hs_down.jpg").convert("RGB").crop((470, 135, 1100, 405)); _ID.Draw(_hd).rectangle((300, 238, 330, 270), fill=_hd.getpixel((290, 255))); _hd.save(C / "cap_hs_down.jpg", quality=95)
 
 SRC = "출처: 온라인 커뮤니티 확산 캡처(12.11)"
-# 사용자 12.11: 엑스 글 흐름 그대로(모두의 AI 광명시 → 막는 장치 없음 → 다른 지자체도 → 결국 막힘 → API값은 세금)
+BL = "바이라인네트워크 단독 기사(12.11)"
+# 사용자 12.11: 엑스 글 흐름 그대로 + 업체·세금 이야기(업체, 계약, 세금 낭비 지적)
 CARDS = [
-    ("02", "cap_gm_menu", SRC, "'모두의 AI' 내건 광명시\n시청 검색창에 'GPT-6·클로드'", 760, 860,
-     "로그인 없이 누구나 최신 AI 모델을 골라 쓸 수 있었다"),
-    ("03", "cap_pelican", SRC, "시청 안내용 검색창인데\n'아무 질문'이나 다 답해 줌", 1000, 700,
+    ("02", "cap_gm_menu", SRC, "광명시청 홈페이지 AI 검색에\n'GPT-6·클로드 페이블'", 760, 860,
+     "로그인 없이 누구나 원하는 모델을 골라 쓸 수 있었다"),
+    ("03", "cap_byline_head", BL, "코딩·수학 숙제까지\n'공짜 고가 AI'로 소문", 1000, 760,
+     "커뮤니티에선 광쫀쿠(광명시 공짜 AI)라는 별명까지"),
+    ("04", "cap_pelican", SRC, "시청 안내용 검색창인데\n'아무 질문'이나 다 답해 줌", 1000, 700,
      "행정 질문만 받게 막는 장치가 안 보였다"),
-    ("04", "cap_hs", SRC, "다른 지자체도 똑같았다\n화성시청도 '로그인 없이'", 900, 720,
-     "같은 AI 검색을 쓰는 곳이 더 있어 우려가 커졌다"),
-    ("05", "cap_hs_down", "화성시청 홈페이지 직접 접속(12.11 저녁)", "결국 오늘 저녁\n'서비스 일시중단'", 1000, 900,
+    ("05", "cap_nara", "나라원시스템 홈페이지(12.11)", "만든 곳은 외주업체 '나라원시스템'\n공공사업 3년간 787억 수주", 1000, 760,
+     "커뮤니티에선 광명시 홈페이지 유지관리 5.3억 원 낙찰 주장도"),
+    ("06", "cap_hs", SRC, "다른 지자체도 똑같았다\n화성시청도 '로그인 없이'", 900, 720,
+     "같은 방식 AI 검색을 쓰는 다른 기관도 비슷할 수 있다는 우려"),
+    ("07", "cap_byline_flat", BL, "'세금 낭비' 지적에 업체는\n\"정액제라 '비용은 우리가'\"", 1000, 760,
+     "평소 하루 수백 회 → 이날 1,000회 넘게 쓰였다"),
+    ("08", "cap_hs_down", "화성시청 홈페이지 직접 접속(12.11 저녁)", "결국 오늘 저녁\n'서비스 일시중단'", 1000, 900,
      "광명시 AI 검색 주소도 지금은 첫 화면으로 돌아간다"),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
@@ -50,17 +57,17 @@ for y in range(H):
     for x in range(W): gp[x, y] = a
 bg = Image.composite(Image.new("RGB", (W, H), (8, 8, 10)), bg, g)
 bg.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "시청 홈페이지 AI 검색이\n'전국민 공짜 AI' 된 이유")
-CTA = os.environ.get("CTA", "오늘 하루 쓴 AI값은\n결국 우리 세금")
+COVER = os.environ.get("COVER", "광쫀쿠 논란 터진 광명시청\n'고가 AI 공짜' 된 이유")
+CTA = os.environ.get("CTA", "정액제든 아니든\n계약금은 결국 우리 세금")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.78)), "shade_top": 0.45},
                 {"t": CTA, "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
-Image.open(files[1]).convert("RGB").save(D / "06.jpg", quality=94)
+Image.open(files[1]).convert("RGB").save(D / "09.jpg", quality=94)
 for f in files: Path(f).unlink()
 (D / "_r").rmdir()
-N = 6
+N = 9
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
-sheet = Image.new("RGB", (3 * 540, 2 * 675), "white")
+sheet = Image.new("RGB", (3 * 540, 3 * 675), "white")
 for k, im in enumerate(ims):
     sheet.paste(im.resize((540, 675)), ((k % 3) * 540, (k // 3) * 675))
 sheet.save(D / "all.jpg", quality=85)
