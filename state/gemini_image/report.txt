@@ -1,2 +1,1 @@
-aighost_base1: 성공 (gemini-3.1-flash-image)
-aighost_base2: 성공 (gemini-3.1-flash-image)
+aighost_base_up: 성공 (gemini-3.1-flash-image)
