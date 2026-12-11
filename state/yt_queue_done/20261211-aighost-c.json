@@ -1,0 +1,17 @@
+{
+ "id": "20261211-aighost-c",
+ "finished_at": "2026-12-11T21:37:04+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=c-O7J5bnTp4",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261211-aighost-c/video/y1.mp4",
+   "mb": 19.0,
+   "view_count": 29026,
+   "title": "지금 여기에 귀신이 있습니까?"
+  }
+ ]
+}
