@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/02.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_hy.png",
+  "cap_max_h": 932,
+  "box_w": 646,
+  "src": "출처: 한양대 정책과학대학 학생회 인스타그램(12.10)",
+  "title": "한양대 정책과학대학 학생회는 직인까지\n\"사법권에 대한 '직접적인 침해'\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/03.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_ko.png",
+  "cap_max_h": 932,
+  "box_w": 695,
+  "src": "출처: 고려대 총학생회 중앙비상대책위원회 선언문, 온라인 커뮤니티 확산",
+  "title": "고려대 총학생회도 성명\n\"국회는 '탄핵소추의 무게'를 직시하라\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/04.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_jy.png",
+  "cap_max_h": 932,
+  "box_w": 656,
+  "src": "출처: 연세대 재학생 단체 자유연세 선언문(12.11), 온라인 커뮤니티 확산",
+  "title": "연세대 학생단체는 더 세게\n\"이재명 대통령은 '재판부터 받아라'\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261211-sigukrelay/src/full_ca.png",
+  "cap_max_h": 932,
+  "box_w": 625,
+  "title_size": 56,
+  "src": "출처: 중앙대 철학과 26학번 4인 성명문(12.11), 온라인 커뮤니티 확산",
+  "title": "이 대통령 모교 중앙대 26학번 4명도\n\"그들의 독주는 '부끄러운 줄을 모른다'\"",
+  "out": "media/20261211-sigukrelay/v3/05.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/06.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_kt.png",
+  "cap_max_h": 932,
+  "box_w": 694,
+  "src": "출처: 에브리타임 한국교통대 게시글(12.11), 온라인 커뮤니티 확산",
+  "title": "교통대 25학번은 실명으로\n\"권력은 헌법 앞에 '부끄럽지 않은가'\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/07.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_aj_a.png",
+  "cap_max_h": 932,
+  "box_w": 619,
+  "src": "출처: 아주대 학생 2인 선언문(12.11) 전문 1/2, 온라인 커뮤니티 확산",
+  "title": "아주대 26학번 두 명도 실명으로\n\"법은 권력 앞에 '고개 숙이지 않는다'\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/08.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_aj_b.png",
+  "cap_max_h": 932,
+  "box_w": 661,
+  "src": "출처: 아주대 학생 2인 선언문(12.11) 전문 2/2",
+  "title": "이어서 분명히 한 한 줄\n\"조희대라는 '한 개인의 지위'가 아니다\"",
+  "title_size": 56
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "pad": 20,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261211-sigukrelay/v3/09.jpg",
+  "cap": "media/20261211-sigukrelay/src/full_dg.png",
+  "cap_max_h": 932,
+  "box_w": 788,
+  "src": "출처: 에브리타임 동국대 서울캠 게시글(12.11), 온라인 커뮤니티 확산",
+  "title": "동국대 에타엔 익명 선언문\n\"사법권을 짓밟는 '헌법 유린'\"",
+  "title_size": 56
+ }
+]
