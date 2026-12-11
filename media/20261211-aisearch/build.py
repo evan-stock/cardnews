@@ -56,7 +56,7 @@ for y in range(H):
     for x in range(W): gp[x, y] = a
 bg = Image.composite(Image.new("RGB", (W, H), (8, 8, 10)), bg, g)
 bg.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "돈 내야 쓰는 최상위 AI\n광명시에서 '공짜'로 풀린 이유")  # 사용자 12.11(조회수 분석 스레드에서 정한 방향)
+COVER = os.environ.get("COVER", "코딩·숙제까지 몰려간 광명시청\n최상위 AI '공짜' 사태")  # 사용자 12.11 최종 확정(1번)
 CTA = os.environ.get("CTA", "이걸 승인한 시청,\n세금은 누가 책임지나")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.78)), "shade_top": 0.45},
                 {"t": CTA, "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
