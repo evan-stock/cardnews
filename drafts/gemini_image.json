@@ -1,14 +1,25 @@
 {
- "_for": "오늘의쓸모 20261210-sbsclosing 표지: SBS 8뉴스 앵커 방송 화면 화질 개선",
+ "_for": "오늘의쓸모 20261211-aighost 표지: 흉가 지하실에 AI 안경이 감지한 형체들 재현(사용자 요청, 캡션에 AI 생성 표기)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "sbsclosing_up",
+   "name": "aighost_base1",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/sbsclosing_ref.jpg"],
-   "prompt": "Upscale and restore this exact TV news broadcast frame to a sharp, high-resolution, clean image. Keep the composition, framing, crop, colors and lighting exactly the same. Keep the man completely identical: same face, facial features, expression, eyes, hair, suit, tie and lapel pin. Remove video compression blur and blocky artifacts, make the face, hair and suit fabric crisp and natural like a high quality broadcast camera still. Keep the night city skyline background the same but cleaner. Do not add any text, logos or new objects. Do not beautify or change the person."
+   "refs": [
+    "state/gemini_image/aighost_base_ref.jpg"
+   ],
+   "prompt": "Keep this exact photo of a dark cluttered basement of an abandoned house lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add four or five ghostly human figures standing silently in the basement: in the dark corners, behind the boxes and at the bottom of the stairs, at different distances. They are semi-transparent and faint, the background slightly visible through their bodies, pale grey skin, long dark hair covering faces, some just dark silhouettes. One young woman with long black hair crouches closer to the camera, staring straight at the viewer. Only the edges caught by the flashlight are visible, the rest dissolves into darkness. Subtle camcorder grain, cold bluish tint on the figures. Realistic horror film still, chilling, eerie. Keep the bottom 35% of the image dark and simple. No text, no logos, no frames, no boxes drawn."
+  },
+  {
+   "name": "aighost_base2",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/aighost_base_ref.jpg"
+   ],
+   "prompt": "Keep this exact photo of a dark cluttered basement of an abandoned house lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add three ghostly human figures standing silently in the basement: in the dark corners, behind the boxes and at the bottom of the stairs, at different distances. They are very faint, half dissolved into shadow, the background slightly visible through their bodies, pale grey skin, long dark hair covering faces, some just dark silhouettes. One young woman with long black hair crouches closer to the camera, staring straight at the viewer. Only the edges caught by the flashlight are visible, the rest dissolves into darkness. Subtle camcorder grain, cold bluish tint on the figures. Realistic horror film still, chilling, eerie. Keep the bottom 35% of the image dark and simple. No text, no logos, no frames, no boxes drawn."
   }
  ]
 }
