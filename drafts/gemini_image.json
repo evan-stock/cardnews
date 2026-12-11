@@ -1,25 +1,16 @@
 {
- "_for": "오늘의쓸모 20261211-aighost 표지: 흉가 지하실에 AI 안경이 감지한 형체들 재현(사용자 요청, 캡션에 AI 생성 표기)",
+ "_for": "오늘의쓸모 20261211-aighost 표지: 지하실 실제 장면 화질 개선만",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "aighost_base1",
+   "name": "aighost_base_up",
    "aspect": "4:5",
    "size": "2K",
    "refs": [
     "state/gemini_image/aighost_base_ref.jpg"
    ],
-   "prompt": "Keep this exact photo of a dark cluttered basement of an abandoned house lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add four or five ghostly human figures standing silently in the basement: in the dark corners, behind the boxes and at the bottom of the stairs, at different distances. They are semi-transparent and faint, the background slightly visible through their bodies, pale grey skin, long dark hair covering faces, some just dark silhouettes. One young woman with long black hair crouches closer to the camera, staring straight at the viewer. Only the edges caught by the flashlight are visible, the rest dissolves into darkness. Subtle camcorder grain, cold bluish tint on the figures. Realistic horror film still, chilling, eerie. Keep the bottom 35% of the image dark and simple. No text, no logos, no frames, no boxes drawn."
-  },
-  {
-   "name": "aighost_base2",
-   "aspect": "4:5",
-   "size": "2K",
-   "refs": [
-    "state/gemini_image/aighost_base_ref.jpg"
-   ],
-   "prompt": "Keep this exact photo of a dark cluttered basement of an abandoned house lit by a flashlight: same composition, framing, walls, boxes, objects, lighting and colors. Add three ghostly human figures standing silently in the basement: in the dark corners, behind the boxes and at the bottom of the stairs, at different distances. They are very faint, half dissolved into shadow, the background slightly visible through their bodies, pale grey skin, long dark hair covering faces, some just dark silhouettes. One young woman with long black hair crouches closer to the camera, staring straight at the viewer. Only the edges caught by the flashlight are visible, the rest dissolves into darkness. Subtle camcorder grain, cold bluish tint on the figures. Realistic horror film still, chilling, eerie. Keep the bottom 35% of the image dark and simple. No text, no logos, no frames, no boxes drawn."
+   "prompt": "Upscale and restore this exact dark basement video frame to a sharp, high-resolution, clean photo. Keep the composition, framing, crop, every object, colors and flashlight lighting exactly the same. Remove video compression blur and blocky artifacts. Do not add any people, figures, ghosts, text or new objects."
   }
  ]
 }
