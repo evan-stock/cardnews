@@ -69,8 +69,28 @@ if _n.exists():
 
 # 2026-12-12 사용자 요청: 기부 소식은 한 장(한 줄 제목), 여시 댓글은 엑스 글(@nowyeosi) 이미지를 자르지 않고 그대로
 XC = {"x2": ("yeosi2.jpg", 95, 900), "x5a": ("yeosi5.jpg", 95, 900), "x5b": ("yeosi5.jpg", 1440, 2030), "x6b": ("yeosi6.jpg", 1410, 2030), "x3": ("yeosi3.jpg", 95, 735)}
-for k, (f, a, b) in XC.items():  # 엑스 이미지 그대로(가림·편집 없이 위아래 범위만)
-    Image.open(C / f).convert("RGB").crop((0, a, 1080, b)).save(C / f"{k}.jpg", quality=95)
+def mosaic_names(im):
+    """닉네임·시간 줄(회색 글씨 줄)과 그 왼쪽 프사를 모자이크(2026-12-12 사용자 요청)."""
+    import numpy as np
+    a = np.asarray(im).astype(int); g = a[:, 150:1000]
+    mx, mn = g.max(2), g.min(2)
+    gray = ((mn > 110) & (mx < 200) & (mx - mn < 25)).sum(1)
+    dark = (mx < 90).sum(1)
+    rows = (gray > 8) & (dark < 4)
+    ys = [y for y in range(len(rows)) if rows[y]]
+    bands = []
+    for y in ys:
+        if bands and y - bands[-1][1] <= 22: bands[-1][1] = y
+        else: bands.append([y, y])
+    for y0, y1 in bands:
+        if y1 - y0 < 15 or y1 - y0 > 130: continue
+        b = (20, max(0, y0 - 12), 760, min(im.height, y1 + 10))
+        r = im.crop(b); w, h = r.size
+        im.paste(r.resize((max(1, w // 24), max(1, h // 24))).resize((w, h), Image.NEAREST), b[:2])
+    return im
+
+for k, (f, a, b) in XC.items():  # 엑스 이미지 그대로, 위아래 범위만 + 닉네임 모자이크
+    mosaic_names(Image.open(C / f).convert("RGB").crop((0, a, 1080, b))).save(C / f"{k}.jpg", quality=95)
 XS = "엑스 @nowyeosi(여성시대 댓글 캡처, 12.11)"
 CARDS = [
     ("fin02", "cap_article", "조이뉴스24(12.11)", "소속사도 몰래 '3억' 기부한 김수현", 1000, 640),
