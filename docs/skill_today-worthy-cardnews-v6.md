@@ -87,14 +87,14 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
    - `line`(대사형): 사진(870×670 안, y 358부터) + 57px 아래 흰 ExtraBold 48 대사 한 줄.
    - 글 톤(가장 중요): 위 두 줄은 커뮤 음슴체("~됨", "~임"), 노란 줄은 댓글 같은 반응("ㅋㅋ", "ㄷㄷ", 드립 인용). 카드 안에서 팩트체크로 흐름을 끊지 않는다. 사실 아닌 주장은 '소문', '~라는 말'로만 쓰고 사실 설명은 캡션에.
    - 커뮤니티 캡처를 그대로 쓰지 않는다. 그림 자리에는 관련 실제 자료화면(분석 사이트·차트·기사 제목·공식 화면)을 크롬으로 직접 캡처해 넣고, 드립은 말풍선·노란 줄로 옮긴다. 닉네임 안 씀. 자료화면이 없으면 AI 그림(출처 'AI 생성')이나 출처 있는 무료 사진.
-   - 구성: 표지 → 소재 소개 2장 → 전개 → 원글 핵심 드립 → 댓글 반응 2~3장 → 마무리 드립 → CTA. 9~10장. 실행 `python scripts/sseol_mag_card.py media/<id>/spec.json` → `out/`.
+   - 구성: 표지 → 소재 소개 2장 → 전개 → 원글 핵심 드립 → 댓글 반응 2~3장 → 마무리 드립 → CTA. 9~10장. 실행 `python scripts/sseol_mag_card.py media/<id>/spec.json` → `out/01.jpg…`와 `out/all.jpg`.
 
 ## 디자인 v2 '한 장 승부 틀' (lay one)
 - 켜는 법: 표지 장(slides[0])에 `"lay":"one"` → 표지·본문·CTA 모두 새 틀. 빼면 옛 틀(design-v1).
 - **표지**: 사진 꽉 + 아래 어둡게. `t` 두 줄: 1줄 배경 설명(SemiBold, 굵은 줄의 0.85배), 2줄 굵은 결과(Black 100px, 넘치면 자동 축소). 굵은 줄은 11자 안팎(13자 넘으면 작아짐). 좌우 여백 80px, 가운데 정렬, '작은따옴표' 노랑. 원고별 `sz`(굵은 줄 px)·`k1`(첫 줄 비율)로 조정. 위쪽 딱지 없음.
 - **표지 사진 선정·배치**: ① 문구가 말하는 상황이 보이는 장면(누가 누구에게 무엇을)으로 고른다. 문구와 무관한 얼굴 클로즈업 금지. ② 가로 영상 장면을 4:5로 억지로 잘라 얼굴만 키우지 않는다. 원본의 선명한 부분을 가로 폭에 맞춰 맨 위부터 채우고 아래 250px 안팎만 페이드로 검정에 섞어 바로 밑에 글씨. 벽면 늘리기·흐린 배경·검은 빈 띠 금지. 예: `media/20261207-jsh3pump/cand/cover3.jpg`. ③ 글씨가 얼굴·핵심 동작을 가리지 않게, 원본 자막·로고는 잘라낸다. ④ 렌더 후 01.jpg를 직접 열어 확인하고 미리보기.
-- **반반 표지**: 사진 두 장을 나란히 붙일 땐 가운데 페이드가 기본(칼선·흰 구분선은 사용자가 원할 때만). 각각 높이 1350으로 맞춰 한쪽 540px + 110px씩 잘라 가운데 220px를 smoothstep으로 섞고, 얼굴은 자기 쪽 반 가운데(x=270/810). 예: `media/20261202-uro/half_fade_raw.jpg`. 순서: 재료(필요하면 제미나이 화질 개선·AI 사진) → 페이드 합성 → 합친 사진 전체를 제미나이로 화질 개선(`drafts/gemini_image.json`, refs 합성본, 4:5, "구도·페이드·얼굴 그대로, 화질만") → lay one. AI로 만든 쪽은 캡션에 "표지 ○○ 사진은 AI 생성 이미지".
-- **인물 사진 + 원형 방송 장면 표지**(기준 `20261207-hemsworth`): 유명인이 방송·행사에 나온 소재. 배경 = 인물 공식·언론 사진(카메라 보는 컷) 4:5 꽉, 워터마크 잘라냄, 캡션에 '표지 사진: ○○(날짜 행사)'. 원형 자료화면 = 핵심 방송 장면(원본 자막 보이게), 흰 테두리 9px + 그림자, 지름 470 안팎, 오른쪽(중심 x≈880, y≈450). 인물이 원 앞에 오게 rembg로 따서 다시 붙인다. 제목은 lay one 그대로(첫 줄 실제 발언 인용이 잘 먹힘). 코드 `media/20261207-hemsworth/build_cover_v5.py`.
+- **반반 표지**: 사진 두 장을 나란히 붙일 땐 가운데 페이드가 기본(칼선·흰 구분선은 사용자가 원할 때만). 각각 높이 1350으로 맞춰 한쪽 540px + 110px씩 잘라 가운데 220px를 smoothstep으로 섞고, 얼굴은 자기 쪽 반 가운데(x=270/810). 예: `media/20261202-uro/half_fade_raw.jpg`, `media/20261130-meomuru/cand/cover2.jpg`(가운데 약 200px 선형). 순서: 재료(필요하면 제미나이 화질 개선·AI 사진) → 페이드 합성 → 합친 사진 전체를 제미나이로 화질 개선(`drafts/gemini_image.json`, refs 합성본, 4:5, "구도·페이드·얼굴 그대로, 화질만") → lay one. AI로 만든 쪽은 캡션에 "표지 ○○ 사진은 AI 생성 이미지".
+- **인물 사진 + 원형 방송 장면 표지**(기준 `20261207-hemsworth`): 유명인이 방송·행사에 나온 소재. 배경 = 인물 공식·언론 사진(카메라 보는 컷) 4:5 꽉, 워터마크 잘라냄, 캡션에 '표지 사진: ○○(날짜 행사)'. 원형 자료화면 = 핵심 방송 장면(원본 자막 보이게), 흰 테두리 9px + 그림자, 지름 470 안팎, 오른쪽(중심 x≈880, y≈450). 인물이 원 앞에 오게 rembg(`u2net_human_seg`)로 따서(`cand/person.png`) 원 위에 다시 붙인다. 제목은 lay one 그대로(첫 줄 실제 발언 인용이 잘 먹힘). 코드 `media/20261207-hemsworth/build_cover_v5.py`.
 - **단독 인물 사진 표지 = 누끼 + 그림자가 기본**(기준 `20261208-nimol`): rembg(`isnet-general-use` 또는 `u2net_human_seg`)로 인물을 따고, 알파 75% 세기를 (+18, +14)로 밀어 GaussianBlur 22 그림자를 깐 뒤 인물을 붙인다. 원형 자료화면과 함께면 배경 → 원 → 그림자 → 인물, 인물 머리·어깨가 원 일부를 가리게. 원본이 가로 1000 미만이면 먼저 gemini-image로 화질 개선(`"model":"gemini-3.1-flash-image"`, `"size":"2K"`, 프롬프트에 'keep natural skin texture… do not smooth'. 2.5 flash 금지). 코드 `media/20261208-nimol/build_cover_v2.py`. 누끼 경계가 거칠면 다시 딴다.
 - **신상공개·증명사진처럼 정면 사진 표지 = 정가운데 인물 + 앞쪽 자료화면**(기준 `20261210-jiseongo`, 아래 캡처 카드 구도보다 우선): 화질이 낮으면 drafts/gemini_image.json으로 '얼굴·머리·점·표정 그대로, 화질만 높이고 4:5로 몸통 이어 그리기'(워터마크는 먼저 잘라냄). 배경이 깔끔하면 누끼 없이 원본 그대로, 가로 정가운데, 머리 위 여백 조금, 어깨가 양옆을 거의 채우게. 배경 벽 톤 그대로, 그림자 은은하게. 자료화면 카드(유튜브·방송)는 인물 앞(위에 덮어) 왼쪽 아래, 가슴~어깨 높이, 가로 400 안팎, 각진 사각·테두리 없음, 카드 아래가 제목 바로 위에 닿게. 제목은 lay one.
 - **인물 사진 + 직접 쓴 댓글·발언 캡처 카드 표지**(기준 `20261209-ningning2`, 코드 `media/20261209-ningning/build.py`의 ZM·OY·SHIFT·CW·CX0·CTOP만 바꿔 씀): 인물이 한쪽에 치우친 사진·화보·발언 캡처가 핵심일 때.
@@ -166,15 +166,15 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
    - candidates.jpg를 직접 보고 관련 사진만. 영상 두 장면을 붙인 기사 사진은 반씩 잘라 쓴다. 표지·2장은 주인공 표정이나 상징 장면이 크게.
    - 가로·저해상도는 렌더러가 '위 원본 + 흐린 배경', 세로는 꽉 채움. 세로로 긴 캡처는 필요한 부분만 가로형으로 잘라 cand에 커밋.
    - 엉뚱한 인물·광고·로고·무관한 스톡 사진 금지.
-   - **누가 SNS에 쓴 글(엑스·트루스소셜·인스타) 자체가 소재인 장**은 원본 게시물 캡처(이름·아이디·본문·날짜 보이게, 조회수·광고·다른 앱 UI 제거, 가로형)를 2번 캡처 카드(`post_cap_card.py`, 원고 해당 장 `{"raw":true}`)로. 출처는 photo_credits, 번역(`b`)은 그 장에. 첨부 이미지도 같은 틀에. 사라진 스토리는 원 게시물이나 기사 캡처로 대신하고 캡션에 밝힌다.
+   - **누가 SNS에 쓴 글(엑스·트루스소셜·인스타) 자체가 소재인 장**은 원본 게시물 캡처(이름·아이디·본문·날짜 보이게, 조회수·광고·다른 앱 UI 제거, 가로형)를 2번 캡처 카드로(`python scripts/post_cap_card.py spec.json`, 원고 해당 장 `{"raw":true}`). 찾기는 로그인된 앱 안 브라우저나 기사 캡처를 `image_pages`로. 출처는 photo_credits, 번역(`b`)은 그 장에. 첨부 이미지도 같은 틀에. 사라진 스토리는 원 게시물이나 기사 캡처로 대신하고 캡션에 밝힌다.
    - **연구·실험 결과 설명 장**은 엑스 캡처로 때우지 않는다. 원 연구의 설명 방식(조건별 나란히, 칸 하나 = 실험 한 번)을 우리 디자인으로 다시 그리고, 가능하면 모션그래픽 영상 장(1080x1350 mp4, 원고 `video`). 실험 영상이 있으면 2장에. 예: `media/20261108-robohack/build_motion.py`.
 3. **실제 영상 소재는 적극 활용**
    - `drafts/video.json`(`{"id":..., "urls":[...]}`) → fetch-video가 `media/<id>/video/`에 받는다. 사용자가 채팅에 준 영상은 `media/<id>/video/src.mp4`로 커밋.
    - 엑스 링크만 주면 묻지 말고 바로 video.json으로 받는다(yt-dlp → 실패 시 `scripts/x_video.py`). 세로 원본 1080x1920, 60MB 넘으면 50MB 안쪽으로 재압축. 링크마다 `x<i>.json`(작성자·시각·본문·수치)으로 원출처·시점·장소 확인. 사건·시위·전쟁 영상은 재탕이 많으니 기사·공식으로 확인될 때만 '지금 ○○'.
    - 안 받아지면 `x<i>.json`의 `kind` 확인: `사진만`·`기사링크`·`인용글(영상 없음)`·`글만/삭제됨`은 원래 영상이 없는 글. 이유를 한 줄로 알리고 다른 글을 찾는다. 로그는 `media/<id>/video/log.txt`.
-   - 엑스 직접 찾기: WebSearch에 엑스가 거의 안 잡히니 "못 본다" 하지 말고 로그인된 브라우저로 `https://x.com/search?q=<검색어> filter:videos&f=top`(최근 `f=live`, `since:YYYY-MM-DD`) → `get_page_text` → `[...document.querySelectorAll('article a[href*="/status/"]')].map(a=>a.href)`. 해외 사건은 현지어 검색어도. 브라우저가 안 되면 이유를 말하고 링크를 달라고 한다.
+   - 엑스 직접 찾기: WebSearch에 엑스가 거의 안 잡히니 "못 본다" 하지 말고 로그인된 데스크톱 앱 안 브라우저(ToolSearch `mcp__remote-devices__Claude_Browser__`로 도구를 한 번에 불러 `preview_start`)로 `https://x.com/search?q=<검색어> filter:videos&f=top`(최근 `f=live`, `since:YYYY-MM-DD`) → `get_page_text` → `javascript_tool`로 `[...document.querySelectorAll('article a[href*="/status/"]')].map(a=>a.href)`. 해외 사건은 현지어 검색어도. 브라우저가 안 되면 이유를 말하고 링크를 달라고 한다.
    - 프레임 모음(ffmpeg tile)으로 핵심 장면 시각을 찾는다.
-   - 카드 안 영상 장: `"video":{"src","start","dur","x","y"}`. 예: 1장 사진 표지 → 2장 글자 없는 실제 영상 → 3장부터 설명.
+   - 카드 안 영상 장: `"video":{"src","start","dur","x","y"}`. 글자가 있으면 같은 디자인 오버레이가 붙고, 없으면 원본만 나온다. 예: 1장 사진 표지 → 2장 글자 없는 실제 영상 → 3장부터 설명.
    - 다른 앱 워터마크(틱톡 로고 등), 조회수·라이브 표시·커서·음량 아이콘, 다른 매체 로고·원본 자막은 크롭으로 날린다. 자막이 특정 정당·집단 탓을 하면 꼭 지운다.
 4. **원고 → 렌더 → 직접 확인(줄 넘침·사진 잘림) → 미리보기.** 미리보기에는 항상 노리는 감정 + 추천 노래 2~3곡 + 표지 AI 프롬프트.
    - 렌더는 채팅 작업공간에서: 준비 `pip install --break-system-packages -r requirements.txt && python3 -m playwright install chromium` → `drafts/current.json`을 `mode: render`로 쓰고 `TELEGRAM_BOT_TOKEN= TZ=Asia/Seoul python3 -m cardnews.manual drafts/current.json` → `media/<id>/01.jpg…` 확인. 이 단계에서는 커밋·push하지 않는다(manual-draft가 또 돎). collect도 먼저 여기서, 막히면 그때만 GitHub로.
@@ -185,6 +185,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 5. **게시** (마지막 미리보기에 사용자가 "올려"라고 했을 때만)
    - **"바로 게시해"면 텔레그램을 거치지 않는다**: 작업공간에서 렌더(`media/<id>/01.jpg…`) → current.json은 건드리지 않고 `state/posts/<id>.json`을 직접 쓴다(`status:"approved"`, `publish_at`=지금 KST, `manual:true`, `files`, `caption_full`=build_caption 결과, `topic`·`slot`·`credits`·`sources`; 기존 state 형식 복사). files 경로는 반드시 `media/<게시물 id>/` 아래(다른 폴더면 인스타 400). media와 함께 커밋·push → `gh api -X POST repos/evan-stock/cardnews/actions/workflows/pipeline.yml/dispatches -f ref=main -f 'inputs[cmd]=watch'`. "텔레로 보내"거나 예약일 때만 텔레그램 승인 방식.
    - **게시 후 끝까지 확인**: ① published가 되면 크롬으로 @today.worthy를 열어 같은 게시물이 하나만 있는지 보고 링크를 전한다(state 파일만 보고 확인했다고 하지 않는다) ② 건너뜀·실패면 바로 다시 건다(두 번 안 올라감) ③ 10분 넘게 안 올라가면 이유를 바로 알린다 ④ pipeline 예약 실행(09·12·15·18·21시 KST) 무렵엔 수동 publish를 겹쳐 걸지 않는다. 게시는 main에서만.
+   - `mode: send` + `publish_now: true`(즉시), 또는 `publish_at` + `approved: true`(채팅 승인 후 예약).
    - 텔레그램 승인 즉시 게시: 원고에 `"publish_at"`=지금(KST ISO), `approved` 빼고 `mode: send`. 그 외 `publish_at` + `approved: true`는 예약.
    - 예약은 pipeline 3시간 간격 확인과 watch가 올린다(API 안 씀). 보류는 state의 status를 `held`(rejected는 7일 뒤 정리).
    - 캐러셀은 최소 2장. 표지 한 장 승부면 2장째에 팔로우 CTA 장을 붙인다.
@@ -192,14 +193,16 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
    - 캐러셀의 릴스 버전은 만들거나 보내지 않는다(`config.yaml` reels.enabled: false). 콜라보 게시 안 함. 게시 시각 제안 시 요일 확인(주말에 '출퇴근길' 금지).
 
 ## 릴스
-- 기본 레이아웃(세로 꽉): 9:16에 꽉 채우고(핵심 피사체 따라 크롭) 로고(44px) → (해당 시) 빨간 태그 → 굵은 제목(Pretendard Black 118px, 줄당 10자 이내, 줄간격 140, x=70, 마지막 줄 노랑, 마지막 줄 기준선 y=1675 고정) + 그라데이션 y 950→1380(0→215). 만드는 법: `python scripts/reel_overlay.py cand/overlay.png "줄1\n줄2" [태그] [커버배경]` → ffmpeg로 얹어 `video/vN.mp4` → 원고 `"format":"reel","overlay_text":false,"cover":{"img":"cand/reel_cover_final.jpg","final":true}`. 커버는 AI 커버나 선명하고 핵심 피사체가 보이는 프레임.
+- 기본 레이아웃(세로 꽉): 9:16에 꽉 채우고(핵심 피사체 따라 크롭) 로고(44px) → (해당 시) 빨간 태그 → 굵은 제목(Pretendard Black 118px, 줄당 10자 이내, 줄간격 140, x=70, 마지막 줄 노랑, 마지막 줄 기준선 y=1675 고정) + 그라데이션 y 950→1380(0→215). 만드는 법: `python scripts/reel_overlay.py cand/overlay.png "줄1\n줄2" [태그] [커버배경 cand/reel_cover_final.jpg]` → ffmpeg로 얹어 `video/vN.mp4` → 원고 `"format":"reel","overlay_text":false,"cover":{"img":"cand/reel_cover_final.jpg","final":true}`. 커버는 AI 커버나 선명하고 핵심 피사체가 보이는 프레임.
+- 원고 형식: `"format":"reel"`, `"video":{"src":"video/v4.mp4","start":0,"dur":18,"x":0.5,"y":0.5,"frame":1.5}`, `"cover":{"t":"줄1\n줄2\n'강조'","sub":"말줄임 부제…"}`, `mode: send`. 위쪽 제목 레이아웃(렌더러 기본 overlay)은 쓰지 않고 위 `"overlay_text": false` 방식으로 한다. `"tag":"실제 영상"`은 아래 태그 규칙에 맞을 때만.
+- 다른 앱 화면 녹화본 크롭 예: 720x1280 원본 상단 자막·우상단 로고 → `crop=534:950:93:330` 후 1080x1920.
 - 빨간 '● 실제 영상' 태그는 'AI 아니야?' 싶을 만큼 믿기 힘든 장면에만. 아이돌 무대·방송 화면·평범한 사건·AI 커버 릴스엔 안 단다. 애매하면 뺀다.
 - 영상 여러 개면 가장 '와' 하는 장면 위주로 15~20초. 라벨('다른 각도에서')·느린 반복 안 넣는다.
 - **TTS 내레이션은 넣지 않는다.** 원본 소리 그대로, 설명은 자막. 원본 소리가 앵커 등 남의 목소리뿐이면 원출처 영상(유튜버·공식)을 받아 그 소리를 쓴다.
 - 같은 소재 캐러셀과 릴스는 id를 따로(`<id>-reel`). 캐러셀 폴더의 옛 `reel.mp4`는 `reel_old.mp4`로.
 - 릴스는 팔로워 유입용, 캐러셀은 보너스 조회 적립용. 실제 영상이 강하면 릴스도 제안한다. 릴스 본문·고정 댓글에서 캐러셀로 안내.
 - 격자는 캐러셀만, 릴스는 릴스 탭에만(`config.yaml` reels.share_to_feed: false). 게시물별로 격자에도 넣으려면 state에 `share_to_feed: true`.
-- 업로드: 기본은 사용자가 앱에서(API 릴스는 나중에 음악을 못 넣음). 바로·예약 게시를 맡기면 `state/posts/<id>-reel.json`(또는 `<id>.json`)에 `"format":"reel","status":"approved","publish_at"`, `files`, `cover`, `caption_full`을 쓰고 커밋한 뒤 반드시 watch를 같이 켠다(위 gh api 명령). 커버를 바꾸면 `media/<id>/reel_cover.jpg`를 덮어쓴다.
+- 업로드: 기본은 사용자가 앱에서(API 릴스는 나중에 음악을 못 넣음). 바로·예약 게시를 맡기면 `state/posts/<id>-reel.json`(또는 `<id>.json`)에 `"format":"reel","status":"approved","publish_at"`(바로면 지금), `"files":["media/<id>/reel.mp4"]`, `"cover":"media/<id>/reel_cover.jpg"`, `"caption_full"`(build_caption 결과)을 쓰고 커밋한 뒤 반드시 watch를 같이 켠다(위 gh api 명령). 커버를 바꾸면 `media/<id>/reel_cover.jpg`를 덮어쓴다.
 - 릴스 커버만 필요하면 `drafts/thumb.json` → thumb 워크플로. 커버 제목 한 줄 10자(띄어쓰기 포함) 이내.
 - **가로 영상 중심 릴스 = 띠형**: 1080x1920, 배경 검정 단색(흐린 영상 깔지 않음, 커버도), 위 고정 = 로고 → 노란 꼬리표(채운 박스) → 굵은 제목 3줄 이내(Black 78, 마지막 줄 노랑), 가운데 영상 띠 1080x720(y=660), 아래 장면별 자막 = 작은 줄(날짜·장소·상황, Medium 38) + 굵은 2줄(Black 68, 둘째 줄 노랑). 세로 영상도 띠 비율로 잘라 섞을 수 있다. 장면 2~4초, 마지막 핵심만 길게. 방송사 로고·자막띠 제거. 만드는 법 `scripts/landscape_reel/band_build.py`에서 tag·제목(L)·장면(S)만 바꿈.
   - 커버는 reel_overlay.py 양식(로고 + 118px 제목, 기준선 y=1675). 세로 고화질 사진은 꽉, 가로 사진은 늘리지 말고 흐린 배경 위 가로 띠(1080x720, y=330). 정치 구호·국기는 크롭에서 뺀다.
