@@ -1,16 +1,43 @@
 {
- "_for": "오늘의쓸모 20261211-aighost 표지: 초록 AI 안경 유튜버 실제 장면 화질 개선만",
+ "_for": "오늘의쓸모 20261212-punch 안쪽 사진 장: 언론 사진 4:5로 자른 뒤 화질 개선만",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "aighost_face_up",
+   "name": "punch_press05_up",
    "aspect": "4:5",
    "size": "2K",
    "refs": [
-    "state/gemini_image/aighost_face_ref.jpg"
+    "state/gemini_image/punch_press05_45.jpg"
    ],
-   "prompt": "Upscale and restore this exact dark video frame to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the man's position, pose, face, facial features, expression, hair, fur-collar jacket, the glowing green lenses of his glasses, the flashlight and the dark wooden room exactly the same. Keep natural skin texture, do not smooth or beautify. Slightly lift the shadows on his face so it is readable while keeping the dark eerie mood. Remove compression blur and noise. Do not add any text, people, figures or new objects."
+   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
+  },
+  {
+   "name": "punch_press03_up",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/punch_press03_45.jpg"
+   ],
+   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
+  },
+  {
+   "name": "punch_p06c_up",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/punch_p06c_45.jpg"
+   ],
+   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
+  },
+  {
+   "name": "punch_press04_up",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/punch_press04_45.jpg"
+   ],
+   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
   }
  ]
 }
