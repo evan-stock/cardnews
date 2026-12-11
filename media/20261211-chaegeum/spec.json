@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261211-chaegeum/02.jpg",
+  "src": "영상: 아프리카TV(현 SOOP) 생방송",
+  "frames": [
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_09.jpg",
+    "sub": "먹방 생방송 중 '낯선 남성'이 말을 건다"
+   },
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_13.jpg",
+    "sub": "방송 끝나면 따로 보자는 요구"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-chaegeum/03.jpg",
+  "src": "영상: 아프리카TV(현 SOOP) 생방송",
+  "frames": [
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_17.jpg",
+    "sub": "정체는 오전 방송 '채팅금지' 시청자"
+   },
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_37.jpg",
+    "sub": "채팅금지 당한 게 억울했던 것"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-chaegeum/04.jpg",
+  "src": "영상: 아프리카TV(현 SOOP) 생방송",
+  "frames": [
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_33.jpg",
+    "sub": "경고부터 했어야 한다며"
+   },
+   {
+    "img": "media/20261211-chaegeum/cand/p_v1_44.jpg",
+    "sub": "그가 원한 건 '사과'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-chaegeum/05.jpg",
+  "src": "영상: 아프리카TV(현 SOOP) 생방송",
+  "frames": [
+   {
+    "img": "media/20261211-chaegeum/cand/p_v2_29.jpg",
+    "sub": ""
+   },
+   {
+    "img": "media/20261211-chaegeum/cand/p_v2_33.jpg",
+    "sub": "그 한마디 하려고 '대전에서 부산'까지"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261211-chaegeum/06.jpg",
+  "src": "영상: 아프리카TV(현 SOOP) 생방송",
+  "frames": [
+   {
+    "img": "media/20261211-chaegeum/cand/p_v2_37.jpg",
+    "sub": ""
+   },
+   {
+    "img": "media/20261211-chaegeum/cand/p_v2_44.jpg",
+    "sub": "결국 '경찰에 신고'"
+   }
+  ]
+ }
+]
