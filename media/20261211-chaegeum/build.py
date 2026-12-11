@@ -14,31 +14,33 @@ from cardnews.render import render
 D = Path("media/20261211-chaegeum"); C = D / "cand"
 SRC = "영상: 아프리카TV(현 SOOP) 먹방 생방송 화면"
 
-CARDS = [
-    ("02", "v1_09", "식당에서 먹방 생방송 중\n낯선 남성이 '다가왔다'"),
-    ("03", "v1_17", "알고 보니 그날 오전 방송에서\n'채팅금지' 당한 시청자"),
-    ("04", "v1_37", "채팅금지 당한 게 억울해서\n직접 '따지러' 온 것"),
-    ("05", "v1_33", "\"경고부터 했어야지\"\n그가 요구한 건 '사과'"),
-    ("06", "v2_33", "그 한마디 하겠다고\n'대전에서 부산'까지"),
-    ("07", "v2_37", "그러고는 BJ에게\n\"방송 끄고 '나와라'\""),
-    ("08", "v2_44", "위험할 수 있다고 본 BJ\n결국 '경찰에 신고'"),
+# 2026.12.11 사용자: "4번 양식으로 화면 자르지 말고" → 원본 장면 그대로(16:9)를 16:10 칸에 위아래 검은 띠로 맞춤
+def pad(name):
+    im = Image.open(C / f"{name}.jpg").convert("RGB"); w, h = im.size
+    H2 = round(w * 675 / 1080); out = Image.new("RGB", (w, H2), (0, 0, 0)); out.paste(im, (0, (H2 - h) // 2))
+    out.save(C / f"p_{name}.jpg", quality=95); return str(C / f"p_{name}.jpg")
+SRC = "영상: 아프리카TV(현 SOOP) 생방송"
+PAIRS = [
+    ("02", ("v1_09", "먹방 생방송 중 '낯선 남성'이 말을 건다"), ("v1_13", "방송 끝나면 따로 보자는 요구")),
+    ("03", ("v1_17", "정체는 오전 방송 '채팅금지' 시청자"), ("v1_37", "채팅금지 당한 게 억울했던 것")),
+    ("04", ("v1_33", "경고부터 했어야 한다며"), ("v1_44", "그가 원한 건 '사과'")),
+    ("05", ("v2_29", ""), ("v2_33", "그 한마디 하려고 '대전에서 부산'까지")),
+    ("06", ("v2_37", ""), ("v2_44", "결국 '경찰에 신고'")),
 ]
-spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"c_{img}.jpg"),
-         "fit": "contain", "box_bg": [255, 255, 255], "src": SRC, "title": t, "box_w": 1000, "cap_max_h": 820}
-        for n, img, t in CARDS]
+spec = [{"kind": "stack", "out": str(D / f"{n}.jpg"), "src": SRC,
+         "frames": [{"img": pad(a[0]), "sub": a[1]}, {"img": pad(b[0]), "sub": b[1]}]} for n, a, b in PAIRS]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "09.jpg"), "sub": "누리꾼 반응",
+react = [{"kind": "reactions", "out": str(D / "07.jpg"), "bg": str(C / "v1_05.jpg"), "sub": "누리꾼 반응",
           "items": ["블랙도아니고 채금으로..?",
                     "대단하긴 하네. 보통은 운전해서 가다가\n화풀리고 현타와서 차 돌릴텐데",
                     "협박 맞잖아? 스토킹도 성립하나?",
-                    "한국도 넓다. 저런 미친놈이 다 있네",
                     "ㄹㅇ 야방하는 여자방송인들 대단한거 같음;;"],
           "title": "채금 한 번에 '부산 원정'",
           "note": "출처: 개드립 게시글 댓글(12.11)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
-subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "react.json")], check=True)
 
 # 표지: 놀란 얼굴 장면(v1_05) 확대·살짝 선명하게 → lay one
 src = Image.open(C / "v1_05.jpg").convert("RGB").crop((285, 6, 1185, 783))  # 얼굴 중심 x=735, 워터마크 아래 잘라 냄
@@ -55,8 +57,8 @@ render(cov, str(D / "cover_one"))
 os.replace(D / "cover_one" / "01.jpg", D / "01.jpg")
 
 # 미리보기 한 장
-fs = [D / f"{i:02d}.jpg" for i in range(1, 10)]
+fs = [D / f"{i:02d}.jpg" for i in range(1, 8)]
 th = [Image.open(f).resize((360, 450)) for f in fs]
-sheet = Image.new("RGB", (360 * 5, 450 * 2), (0, 0, 0))
-for i, t in enumerate(th): sheet.paste(t, ((i % 5) * 360, (i // 5) * 450))
+sheet = Image.new("RGB", (360 * 4, 450 * 2), (0, 0, 0))
+for i, t in enumerate(th): sheet.paste(t, ((i % 4) * 360, (i // 4) * 450))
 sheet.save(D / "all.jpg", quality=85)
