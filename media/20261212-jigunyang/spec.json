@@ -1,0 +1,104 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/02.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_header.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 뉴스(2026.12.11)",
+  "title": "결국 '지구냥이' 본인이\nMBC '첫 인터뷰'에 응했다",
+  "box_w": 1000,
+  "cap_max_h": 600,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/03.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_t0.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 뉴스(2026.12.11) · 밑줄 편집",
+  "title": "'진격의 거인'에서 세상을,\n'RPG 게임'에서 수학을 배웠다",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/04.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_t1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 뉴스(2026.12.11) · 밑줄 편집",
+  "title": "공부법보다 '가장 먼저' 고민한 건\n'B4 시험지 넘기는 스냅'",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/05.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_note.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 보도 화면(해명글 노트 재구성)",
+  "title": "해명으로 올린 노트엔\n중3 수학 '접현각'",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/06.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_t3.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 서면 인터뷰(2026.12.11) · 밑줄 편집",
+  "title": "진도율 10% 미만 해명은\n'양자역학 원래 알았다'",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-jigunyang/07.jpg",
+  "cap": "media/20261212-jigunyang/cand/c_t4.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "MBC 뉴스(2026.12.11) · 밑줄 편집",
+  "title": "글 지운 이유는 '개인정보',\n성적표 AI 조작은 '0%'",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "title_size": 60
+ }
+]
