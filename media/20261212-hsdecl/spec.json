@@ -1,0 +1,74 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-hsdecl/02.jpg",
+  "cap": "media/20261212-hsdecl/cand/c_decl.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "출처: 분당중앙고 1학년 학생 일동 시국선언문(12.11) · 문화예술의전당 게재",
+  "title": "분당중앙고 1학년 '학생 일동'\n조희대 탄핵 반대 시국선언",
+  "box_w": 760,
+  "cap_max_h": 900,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-hsdecl/03.jpg",
+  "cap": "media/20261212-hsdecl/cand/c_quote.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "출처: 시국선언문 전문(12.11) · 밑줄 편집",
+  "title": "대통령·민주당에 직접 물었다\n\"이것이 '국민 주권 정부'입니까\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-hsdecl/04.jpg",
+  "cap": "media/20261212-hsdecl/cand/c_ppom.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "출처: 뽐뿌 자유게시판(12.12 11:20) · 아주경제 보도 화면",
+  "title": "다음 날 진보 성향 커뮤니티엔\n\"얘네들 다 '총X'시켜야\"",
+  "box_w": 860,
+  "cap_max_h": 820,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-hsdecl/05.jpg",
+  "cap": "media/20261212-hsdecl/cand/c_aju.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 24,
+  "src": "출처: 아주경제(2026.12.12) 기사 화면 · 줄 나눔·밑줄 편집",
+  "title": "댓글은 한술 더 떴다\n\"초등학생 시국선언도 'X살'해야\"",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "title_size": 60
+ }
+]
