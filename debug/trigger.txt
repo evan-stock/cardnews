@@ -1,4 +1,2 @@
-get 20261212-punch https://news.nateimg.co.kr/orgImg/mk/2026/12/11/news-p.v1.20261211.1b994760a2894571ac0523cce7917551_P1.png og1.png
-get 20261212-punch https://news.nateimg.co.kr/orgImg/kh/2026/12/11/news-p.v1.20261211.f204cd6be3b44c93a623a0aa4858ebb9_P1.png og2.png
-get 20261212-punch https://news.nateimg.co.kr/orgImg/ae/2026/12/11/ae_1796992864689_422430_0.png og3.png
-get 20261212-punch https://news.nateimg.co.kr/orgImg/hk/2026/12/11/ZA.46714477.1.jpg og4.jpg
+get 20261212-snudecl https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg SeoulNatlUnivMainGateAtNight.jpg
+get 20261212-snudecl https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg Seoul_National_University_Main_Gate_at_Night.jpg
