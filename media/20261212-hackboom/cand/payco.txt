@@ -1,0 +1,438 @@
+머니투데이
+MT리포트
+증권
+the300
+theL
+the바이오
+유니콘팩토리
+홈  >  IT/과학
+2026.12.12(토)
+NHN페이코 개인·가맹점 606만명 개인정보 유출…계좌·주민번호 포함
+이찬종 기자
+입력 2026.12.08 14:42
+구글 검색선호 출처로 추가↗
+2
+NHN페이코 개인정보 유출 항목./사진=NHN페이코 홈페이지 갈무리
+
+NHN페이코가 해킹을 당해 개인회원 약 570만명과 가맹점 회원 약 36만명의 개인정보가 유출됐다. 아이디·비밀번호, 결제 비밀번호, 카드 정보 등은 유출되지 않은 것으로 확인됐다.
+
+NHN페이코는 지난 5일 오후 2~6시 외부인의 인프라 비인가 접근으로 개인정보가 유출됐다고 8일 밝혔다. 외부 공격은 지난달 29일 오전 5시25분 쯤 시작됐다. 공격자는 소프트웨어 취약점을 이용해 관리자 권한을 탈취한 뒤, 서버 관리 영역에 악성 프로그램을 설치했다. NHN페이코는 지난 6일 유출 사실을 인지했다.
+
+이름, 주소, 휴대 전화번호, 계좌번호는 암호화된 상태로 유출됐고 생년월일, 성별, 국적, CI(연계 정보)는 암호화되지 않은 상태로 공통적으로 유출됐다. 암호화된 정보는 암호를 푸는데 필요한 열쇠는 유출되지 않은 것으로 확인됐다.
+
+일부 이용자는 주민등록번호, 신분증 사본 이미지 등이 암호화된 상태로 추가 유출됐다. 직장정보(직장명·부서·직위 등), 자금 출처, 거래 목적 등은 암호화되지 않은 상태로 추가 유출됐다.
+
+NHN페이코는 이날부터 문자로 유출 항목과 피해 예방·구제 방법을 개별 안내할 예정이다. 이용자는 홈페이지 내 '개인정보 유출 조회하기' 서비스를 통해 유출 여부와 항목을 확인할 수 있다.
+
+NHN페이코는 △공격 차단 및 침해 경로 제거 △시스템 보호 강화 △유출 범위 조사 △관계기관 보고·신고 △안내·전담 창구 운영 △계정 및 거래 보호 등 사고 대응 조치를 실시했다.
+
+정승규 NHN페이코 대표이사는 "믿고 맡긴 정보를 안전하게 지키는 건 가장 기본적인 책무인데, 이를 지키지 못한 책임을 무겁게 통감한다"며 "페이코 이용자의 신뢰를 되찾기 위해 최선을 다하겠다"고 밝혔다.
+
+<저작권자 © ‘돈이 보이는 리얼타임 뉴스’ 머니투데이. 무단전재 및 재배포, AI학습 이용 금지>
+
+이찬종 기자
+coldbell@mt.co.kr
+
+IT산업을 출입합니다. 활기차게 취재하겠습니다.
+
+이 기사를 읽고 어떠셨나요?
+
+0
+
+좋아요
+
+0
+
+속상해요
+
+0
+
+놀라워요
+
+2
+
+화나요
+
+실시간 급상승
+
+0.9
+
+초
+
+1
+"40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+9
+2
+244억 주고 샀는데 반년 넘게 '텅텅'…손예진, 역삼동 빌딩 '반전'
+26
+3
+[숨부파]골프장·사우나 갖춘 1960년대 아파트…'원조 타워팰리스'를 아시나요
+9
+4
+결혼식 날 매장 문 닫아달라는 MZ 직원…"복지라고 생각" 정지선 황당
+32
+5
+시급 1억원...젠슨 황 대신한 11일 '임시 CEO', 267억 받는다
+끝까지 읽은 기사
+1
+'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은
+21분
+2
+"연준이 강세장 죽인다"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]
+8분
+3
+'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]
+7분
+4
+네타냐후 결국 퇴출…이스라엘 새 내각 대이란 정책은
+7분
+5
+전장서 아들 잃은 장군, 별명은 '미스터 스트레이트'…아이젠코트 누구[글로벌키맨]
+7분
+공감 많은 기사
+1
+이혜영, 30년간 모은 명품백 공개…"딸은 관심 없어"
+14
+2
+"40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+11
+3
+'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은
+11
+4
+주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…"아들 원해"
+10
+5
+'가난 코스프레 논란' 도경완, 이번엔 한정판 시계 자랑
+10
+댓글 많은 기사
+1
+"40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+8
+2
+조희대 대법원장 탄핵심판, 헌법재판관 간담회 소집…주심 배당
+1
+3
+'조희대 대법원장 파면' 여부 결정할 헌법재판관 9명 면면은?
+1
+4
+서울대 의대 정시 합격선 413~414점 예상...인서울은?
+1
+5
+'친중 논란' 강금실 "미국과도 많은 교류…취임하면 방미부터"
+1
+많이 본 기사
+IT/과학
+종합
+소니, 워크맨 기술 담은 USB DAC 출시…스마트폰서 고음질 음악 감상
+시키지 않아도 일한다…앤트로픽, 능동형 AI '클로드 듀엣' 출시
+'모두의 AI' 출시 앞두고 메타·오픈AI·구글, AI 에이전트 공세
+배민·쿠팡이츠 "AI 주문 안받아요"…카카오 연동도 넉달째 '검토 중'
+구글, 제미나이에 클로드·오픈AI까지 품는다…기업 AI 시장 공략
+최신 멀티미디어
+아이비-최정원, 록시와 벨마[★포토]
+GIF
+[더영상] ①이삭 2000만뷰 ②토르 한국 좋아하네 ③원이의 눈물
+최신기사
+IT/과학
+종합
+[AI+]"AI는 너무 이기고 싶다" 가수 없는 노래가 1위…AI가 바꾼 문화생활
+"한 번 열린 빗장, 잠그기 어려워"…구글 고정밀 지도 반출, 통제 필요
+AI의 암호체계 위협에…AI전략위 긴급 세미나 열고 PQC정책 검토
+펄어비스 '붉은사막 인핸스드', TGA '최고의 커뮤니티 지원' 수상
+가짜정보 확산 막으려면?…한·미·일·대만 전문가, 머리 맞댔다
+
+증권
+
+시황뉴스
+종목뉴스
+금융상품
+가상자산
+증권가
+
+the300
+
+국회
+청와대
+외교/국방/통일
+지자체·지역/일반
+뷰300
+
+theL
+
+법뉴스
+법조리포트
+생활속법률
+법정블루스
+공소·중수聽
+LawPeople
+법률기고
+
+the바이오
+
+뉴스
+내몸읽기
+의료in리포트
+건강아카이브
+헬스투데이
+디지털헬스
+
+the그린
+
+패키지
+
+MT리포트
+핫이슈
+연재
+기획
+
+뉴스
+
+금융
+경제
+산업
+생활경제
+사회
+사회정책
+부동산
+문화
+IT/과학
+국제
+미래산업
+오피니언
+속보
+
+연예
+
+스포츠
+
+멀티미디어
+
+영상
+포토
+
+기자프로필
+
+제보
+
+알림
+
+주소 서울특별시 종로구 청계천로 11 청계한국빌딩 (서린동) 
+
+대표번호 02-724-7700 
+
+제호 머니투데이
+
+
+
+
+등록번호 서울 아 01084 
+
+등록일 2009.12.24 
+
+사업자등록번호 762-86-02890
+
+
+
+
+발행일 2000.01.01 
+
+ISSN 2636-0055 
+
+대표이사/발행인/편집인 강호병
+
+공식 SNS
+유튜브 채널
+
+[인증범위]온라인 뉴스 서비스 운영(머니투데이)
+[유효기간]2023.11.04~2026.11.03
+
+회사소개
+인재채용
+개인정보처리방침
+청소년보호정책(책임자:신택균)
+이용약관
+광고안내
+제휴안내
+콘텐츠구매/저작권규약
+고충처리
+보도윤리강령
+브릴리언트 코리아
+
+머니투데이의 모든 기사(콘텐츠)는 저작권법의 보호를 받으며, 무단 전재 복사 배포 AI 학습 등을 금지합니다. COPYRIGHT © MONEYTODAY ALL RIGHTS RESERVED.
+
+[링크]
+https://www.mt.co.kr/ 머니투데이
+https://www.mt.co.kr/mtreport MT리포트
+https://www.mt.co.kr/stock 증권
+https://www.mt.co.kr/politics the300
+https://www.mt.co.kr/law theL
+https://www.mt.co.kr/thebio the바이오
+https://www.unicornfactory.co.kr/ 유니콘팩토리
+https://www.mt.co.kr/en 
+https://www.mt.co.kr/oauth/membership/redirect 로그인
+https://www.mt.co.kr/oauth/membership/join 회원가입
+https://www.mt.co.kr/stock 
+https://www.mt.co.kr/politics 
+https://www.mt.co.kr/law 
+https://www.mt.co.kr/thebio 
+https://www.mt.co.kr/thegreen 
+https://www.unicornfactory.co.kr/ 
+https://www.mt.co.kr/mtreport 
+https://www.mt.co.kr/hotissue 
+https://www.mt.co.kr/series 
+https://www.mt.co.kr/planning 
+https://www.mt.co.kr/finance 
+https://www.mt.co.kr/economy 
+https://www.mt.co.kr/industry 
+https://www.mt.co.kr/living 
+https://www.mt.co.kr/society 
+https://www.mt.co.kr/policy 
+https://www.mt.co.kr/estate 
+https://www.mt.co.kr/culture 
+https://www.mt.co.kr/tech 
+https://www.mt.co.kr/world 
+https://www.mt.co.kr/future 
+https://www.mt.co.kr/opinion 
+https://www.mt.co.kr/breakingnews 
+https://www.mt.co.kr/entertainment 
+https://www.mt.co.kr/sports 
+https://www.mt.co.kr/video 
+https://www.mt.co.kr/photo 
+https://www.mt.co.kr/reporter 
+https://www.mt.co.kr/tip-off 
+https://vip.mt.co.kr/epaper/epaperFirstEdition.html 
+https://www.mt.co.kr/oauth/membership/redirect 
+https://www.mt.co.kr/oauth/membership/join 
+https://www.mt.co.kr/ 홈
+https://www.mt.co.kr/tech IT/과학
+https://www.google.com/preferences/source?q=mt.co.kr 구글 검색선호 출처로 추가↗
+https://www.mt.co.kr/viewer/img?path=https%3A%2F%2Fthumb.mt.co.kr%2Fcdn-cgi%2Fimage%2Ff%3Davif%2F21%2F2026%2F12%2F2026120814171931611_1.jpg&mode=view 
+https://www.mt.co.kr/society/2026/12/12/2026121015455731951 "40대는 후드티도 입지 마" 영포티 금지 목록 우수수
+https://www.mt.co.kr/entertainment/2026/12/11/2026121121041894998 주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…"아들 원해"
+https://www.mt.co.kr/entertainment/2026/12/12/2026121217124439407 결혼식 날 매장 문 닫아달라는 MZ 직원…"복지라고 생각" 정지선 황당
+https://www.mt.co.kr/entertainment/2026/12/12/2026121211051025345 "운동은 전혀 하지 않았다"...허각, 24kg 감량 비결
+https://www.mt.co.kr/entertainment/2026/12/12/2026121213304719412 '가난 코스프레 논란' 도경완, 이번엔 한정판 시계 자랑
+https://www.mt.co.kr/reporter/26845 
+mailto:coldbell@mt.co.kr coldbell@mt.co.kr
+https://www.mt.co.kr/article/2026121015455731951 "40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+https://www.mt.co.kr/article/2026121213285714441 244억 주고 샀는데 반년 넘게 '텅텅'…손예진, 역삼동 빌딩 '반전'
+https://www.mt.co.kr/article/2026121114194523328 [숨부파]골프장·사우나 갖춘 1960년대 아파트…'원조 타워팰리스'를 아시나요
+https://www.mt.co.kr/article/2026121217124439407 결혼식 날 매장 문 닫아달라는 MZ 직원…"복지라고 생각" 정지선 황당
+https://www.mt.co.kr/article/2026121211571555681 시급 1억원...젠슨 황 대신한 11일 '임시 CEO', 267억 받는다
+https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085 '음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은
+https://www.mt.co.kr/world/2026/12/11/2026121111173841534 "연준이 강세장 죽인다"…매파적 금리 인상 후폭풍, 국채시장의 경고[오미주]
+https://www.mt.co.kr/world/2026/12/11/2026121106355094578 '엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]
+https://www.mt.co.kr/world/2026/12/11/2026121018404299101 네타냐후 결국 퇴출…이스라엘 새 내각 대이란 정책은
+https://www.mt.co.kr/world/2026/12/11/2026121110134417207 전장서 아들 잃은 장군, 별명은 '미스터 스트레이트'…아이젠코트 누구[글로벌키맨]
+https://www.mt.co.kr/entertainment/2026/12/11/2026121107532529827 이혜영, 30년간 모은 명품백 공개…"딸은 관심 없어"
+https://www.mt.co.kr/society/2026/12/12/2026121015455731951 "40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085 '음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은
+https://www.mt.co.kr/entertainment/2026/12/11/2026121121041894998 주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…"아들 원해"
+https://www.mt.co.kr/entertainment/2026/12/12/2026121213304719412 '가난 코스프레 논란' 도경완, 이번엔 한정판 시계 자랑
+https://www.mt.co.kr/society/2026/12/12/2026121015455731951 "40대는 후드티도 입지 마" 금지 목록 우수수…2030 '영포티' 조롱, 왜
+https://www.mt.co.kr/society/2026/12/11/2026121109111529478 조희대 대법원장 탄핵심판, 헌법재판관 간담회 소집…주심 배당
+https://www.mt.co.kr/society/2026/12/11/2026121110053443377 '조희대 대법원장 파면' 여부 결정할 헌법재판관 9명 면면은?
+https://www.mt.co.kr/policy/2026/12/11/2026121110233636694 서울대 의대 정시 합격선 413~414점 예상...인서울은?
+https://www.mt.co.kr/politics/2026/12/11/2026121113100489022 '친중 논란' 강금실 "미국과도 많은 교류…취임하면 방미부터"
+https://www.mt.co.kr/tech/2026/12/09/2026120909231764983 소니, 워크맨 기술 담은 USB DAC 출시…스마트폰서 고음질 음악 감상
+https://www.mt.co.kr/tech/2026/12/11/2026121107462793221 시키지 않아도 일한다…앤트로픽, 능동형 AI '클로드 듀엣' 출시
+https://www.mt.co.kr/tech/2026/12/10/2026121014453591831 '모두의 AI' 출시 앞두고 메타·오픈AI·구글, AI 에이전트 공세
+https://www.mt.co.kr/tech/2026/12/11/2026120914292833725 배민·쿠팡이츠 "AI 주문 안받아요"…카카오 연동도 넉달째 '검토 중'
+https://www.mt.co.kr/tech/2026/12/10/2026121009141074768 구글, 제미나이에 클로드·오픈AI까지 품는다…기업 AI 시장 공략
+https://www.mt.co.kr/entertainment/2026/12/10/2026121006460743897  								김소현 "8살 연하 손준호, 장윤정과 있는 모습에 눈물" 							
+https://www.mt.co.kr/entertainment/2026/12/10/2026121020130161662  								배우 윤문식 집만 18채 '어마어마'..."재혼 전 아들·딸에 6채씩 증여" 							
+https://www.mt.co.kr/entertainment/2026/12/10/2026121008151060935  								'재혼' 이경실 "딸 혼전동거 괜찮아...이혼보다 낫다" 							
+https://www.mt.co.kr/entertainment/2026/12/11/2026121105121973957  								'음주운전' 김지수, 프라하서 원룸살이..."막 산다" 휑한 집 공개 							
+https://www.mt.co.kr/entertainment/2026/12/09/2026120920573255792  								강경준 성 안 따랐다...장신영 아들, 중앙대·동국대 합격증 '화제' 							
+https://www.mt.co.kr/photo/202612101623538637 
+https://www.mt.co.kr/photo/202612101623538637 아이비-최정원, 록시와 벨마[★포토]
+https://www.mt.co.kr/society/2026/12/12/2026121115132498004 GIF
+https://www.mt.co.kr/society/2026/12/12/2026121115132498004 [더영상] ①이삭 2000만뷰 ②토르 한국 좋아하네 ③원이의 눈물
+https://www.mt.co.kr/tech/2026/12/12/2026121108541496409 [AI+]"AI는 너무 이기고 싶다" 가수 없는 노래가 1위…AI가 바꾼 문화생활
+https://www.mt.co.kr/tech/2026/12/11/2026121117223424580 "한 번 열린 빗장, 잠그기 어려워"…구글 고정밀 지도 반출, 통제 필요
+https://www.mt.co.kr/tech/2026/12/11/2026121110195039858 AI의 암호체계 위협에…AI전략위 긴급 세미나 열고 PQC정책 검토
+https://www.mt.co.kr/tech/2026/12/11/2026121116444336723 펄어비스 '붉은사막 인핸스드', TGA '최고의 커뮤니티 지원' 수상
+https://www.mt.co.kr/tech/2026/12/11/2026121111102276242 가짜정보 확산 막으려면?…한·미·일·대만 전문가, 머리 맞댔다
+https://www.mt.co.kr/world/2026/12/12/2026121217590893891  							117세 세계 최고령자 사망…장수 비결은 "누구와도 다투지 않아" 							 							
+https://www.mt.co.kr/society/2026/12/12/2026121217585063815  							남북통일에 가장 '회의적'인 국가는 일본…평화 지원 의사도 최저 							 								
+https://www.mt.co.kr/entertainment/2026/12/12/2026121217124439407  							결혼식 날 매장 문 닫아달라는 MZ 직원…"복지라고 생각" 정지선 황당 							 				
+https://www.mt.co.kr/policy/2026/12/12/2026121217384027361  							"폭정·독재와 싸우겠다"..오세훈 대법원장 탄핵 반대 서명운동 동참 							 						
+https://www.mt.co.kr/society/2026/12/12/2026121217332128718  							약수역 사거리 인도 덮쳐 2명 숨지게 한 60대…급발진 주장 속 구속 기로 							 		
+https://www.mt.co.kr/stock 증권
+https://www.mt.co.kr/stock/marketnews 시황뉴스
+https://www.mt.co.kr/stock/stocknews 종목뉴스
+https://www.mt.co.kr/stock/money-products 금융상품
+https://www.mt.co.kr/stock/crypto 가상자산
+https://www.mt.co.kr/stock/general 증권가
+https://www.mt.co.kr/politics the300
+https://www.mt.co.kr/politics/assembly 국회
+https://www.mt.co.kr/politics/presidential 청와대
+https://www.mt.co.kr/politics/diplomacy 외교/국방/통일
+https://www.mt.co.kr/politics/region 지자체·지역/일반
+https://www.mt.co.kr/politics/view300 뷰300
+https://www.mt.co.kr/law theL
+https://www.mt.co.kr/law/news 법뉴스
+https://www.mt.co.kr/law/report 법조리포트
+https://www.mt.co.kr/law/daily-laws 생활속법률
+https://www.mt.co.kr/law/court-blues 법정블루스
+https://www.mt.co.kr/law/prosecution-office 공소·중수聽
+https://www.mt.co.kr/law/people LawPeople
+https://www.mt.co.kr/law/column 법률기고
+https://www.mt.co.kr/thebio the바이오
+https://www.mt.co.kr/thebio/news 뉴스
+https://www.mt.co.kr/thebio/well 내몸읽기
+https://www.mt.co.kr/thebio/newmedics 의료in리포트
+https://www.mt.co.kr/thebio/healtharchive 건강아카이브
+https://www.mt.co.kr/thebio/healthtoday 헬스투데이
+https://www.mt.co.kr/thebio/digital-health 디지털헬스
+https://www.mt.co.kr/thegreen the그린
+https://www.mt.co.kr/thegreen the그린
+https://www.mt.co.kr/mtreport MT리포트
+https://www.mt.co.kr/hotissue 핫이슈
+https://www.mt.co.kr/series 연재
+https://www.mt.co.kr/planning 기획
+https://www.mt.co.kr/finance 금융
+https://www.mt.co.kr/economy 경제
+https://www.mt.co.kr/industry 산업
+https://www.mt.co.kr/living 생활경제
+https://www.mt.co.kr/society 사회
+https://www.mt.co.kr/policy 사회정책
+https://www.mt.co.kr/estate 부동산
+https://www.mt.co.kr/culture 문화
+https://www.mt.co.kr/tech IT/과학
+https://www.mt.co.kr/world 국제
+https://www.mt.co.kr/future 미래산업
+https://www.mt.co.kr/opinion 오피니언
+https://www.mt.co.kr/breakingnews 속보
+https://www.mt.co.kr/entertainment 연예
+https://www.mt.co.kr/sports 스포츠
+https://www.mt.co.kr/video 영상
+https://www.mt.co.kr/photo 포토
+https://www.mt.co.kr/reporter 기자프로필
+https://www.mt.co.kr/tip-off 제보
+https://www.mt.co.kr/notice 알림
+https://www.mt.co.kr/ 
+https://www.youtube.com/user/Moneytodaynews 
+https://www.instagram.com/moneytodaynews/ 
+https://www.facebook.com/mt.co.kr 
+https://twitter.com/moneytodaynews 
+https://www.tiktok.com/@moneytodaynews 
+https://blog.naver.com/moneytodaynews 
+https://www.youtube.com/@singlefire 
+https://www.youtube.com/channel/UCKXWYKTnQiRGPpkkAdiFhUw 
+https://www.youtube.com/channel/UCu95uXPp1liUyv8w_lAuYyg 
+https://www.mtcorp.co.kr/ 회사소개
+https://careers.mtcorp.co.kr/ 인재채용
+https://www.mt.co.kr/company/info/privacy 개인정보처리방침
+https://www.mtcorp.co.kr/information/safe-for-teenagers 청소년보호정책(책임자:신택균)
+https://www.mt.co.kr/company/info/tou 이용약관
+https://www.mtcorp.co.kr/partners/advertisement 광고안내
+https://www.mtcorp.co.kr/partners/cooperation 제휴안내
+https://www.mtcorp.co.kr/partners/copyright/contents-contract 콘텐츠구매/저작권규약
+https://www.mtcorp.co.kr/information/grievance-procedures 고충처리
+https://www.mt.co.kr/company/info/policy 보도윤리강령
+https://www.google.com/preferences/source?q=mt.co.kr  					 						 							 							구글 						 						 							구글 뉴스에서
+https://v.daum.net/channel/5/home  					 						 							 							채널구독 						 						 							다음 뉴스
+https://media.naver.com/channel/promotion?oid=008  					 						 							 							채널구독 						 						 							네이버 뉴
+https://ads.mtgroup.kr/RealMedia/ads/click_lx.ads/mt_pc/news/L10/617852312/x96/moneytoday/MT_PC_PV/MT_PC_News_PV.html/46483277743273644750634142786177 
