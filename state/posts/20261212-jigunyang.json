@@ -2,7 +2,7 @@
  "id": "20261212-jigunyang",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-12T19:25:46.660140+09:00",
  "publish_at": "2026-12-12T19:25:46.660140+09:00",
  "topic": "오르비 '4개월 25등급' 지구냥이, MBC 단독 서면 인터뷰서 AI 부정 의혹 첫 입장(진격의 거인·RPG 공부법, 글 삭제 이유, 성적표 AI 조작 0%)",
@@ -64,5 +64,6 @@
   "media/20261212-jigunyang/06.jpg",
   "media/20261212-jigunyang/07.jpg",
   "media/20261212-jigunyang/08.jpg"
- ]
+ ],
+ "claimed_at": "2026-12-12T19:27:18.150730+09:00"
 }
