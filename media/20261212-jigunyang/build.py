@@ -35,10 +35,12 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
           "items": ["게임에서 삼각함수 수준도 안 나오고\n애니에서 고전문학 안 가르침",
-                    "재시험 치르게하면 금방 판명될텐데",
-                    "교실 1개 차단하는 소형 전파 차단기 필요하다"],
-          "title": "'재시험'이면 끝날 일?",
-          "note": "출처: MBC 기사 댓글(12.12)"}]
+                    "이거 진짜일려면 수성 금성에서\n공부하는 초사이어인이어야 함",
+                    "하 요새 현타오네 AI 딸깍하면 될걸\n하루 8시간씩 수학에 박고 있었다니",
+                    "지구 공부해본 사람이면\n지구본 얘기를 할 수가 없음",
+                    "재시험 치르게 하면 금방 판명될텐데"],
+          "title": "해명할수록 커지는 '의문'",
+          "note": "출처: MBC 기사 댓글(12.12) · 오르비 댓글(12.06)"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 # 표지 배경: 해명글 책 더미 사진(MBC 보도 화면) + 3장 밑줄 캡처 카드
