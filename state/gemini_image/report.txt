@@ -1,4 +1,2 @@
-punch_press05_up: 성공 (gemini-3.1-flash-image)
-punch_press03_up: 성공 (gemini-3.1-flash-image)
-punch_p06c_up: 성공 (gemini-3.1-flash-image)
-punch_press04_up: 성공 (gemini-3.1-flash-image)
+bitu_riders: 성공 (gemini-3.1-flash-image)
+bitu_delivery: 성공 (gemini-3.1-flash-image)
