@@ -57,7 +57,7 @@ m = Image.linear_gradient("L").resize((1080, 260))
 im.paste(Image.new("RGB", (1080, 260), (0, 0, 0)), (0, top.height - 260), m)
 ImageEnhance.Sharpness(im).enhance(1.25).save(C / "cover_bg.jpg", quality=95)
 cov = [{"lay": "one", "image": str(C / "cover_bg.jpg"),
-        "t": "빚투로 2억 날린 40대 가장\n퇴근 후 '밤 11시'까지 하는 일", "b": ""}]
+        "t": "빚투로 2억 날린 40대 가장\n\"아빠가 '배달원'이고 자랑스럽겠다\"", "b": ""}]
 render(cov, str(D / "cover_one"))
 os.replace(D / "cover_one" / "01.jpg", D / "01.jpg")
 
