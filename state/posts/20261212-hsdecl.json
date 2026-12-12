@@ -2,7 +2,7 @@
  "id": "20261212-hsdecl",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-12T21:27:28.026126+09:00",
  "publish_at": "2026-12-12T21:27:28.026126+09:00",
  "topic": "분당중앙고 1학년 '조희대 탄핵 반대' 시국선언(12.11)에 뽐뿌 '얘네들 다 총X시켜야' 글·댓글(12.12) → 비판 반응",
@@ -63,5 +63,8 @@
   "media/20261212-hsdecl/05.jpg",
   "media/20261212-hsdecl/06.jpg"
  ],
- "claimed_at": "2026-12-12T21:28:47.748724+09:00"
+ "claimed_at": "2026-12-12T21:28:47.748724+09:00",
+ "ig_media_id": "18112897421526420",
+ "permalink": "https://www.instagram.com/p/Dg2TjcVmzfF/",
+ "published_at": "2026-12-12T21:29:58.076287+09:00"
 }
