@@ -110,17 +110,9 @@ for k, t in COVERS.items():
 (D / "_r").rmdir()
 shutil.copy(C / f"cover_{os.environ.get('PICK', 'A')}.jpg", D / "01.jpg")
 
-# 마지막 장(lay one CTA)
-files = render([{"t": "x", "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
-                {"t": "입장이 다르면\n'고등학생'에게도 이래도 되나", "b": "생각나는 친구에게 보내주세요",
-                 "image": str(C / "cover_bg.jpg"), "cta": True}], str(D / "_r"))
-shutil.copy(files[-1], D / "07.jpg")
-for f in files: Path(f).unlink()
-(D / "_r").rmdir()
-
-ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 8)]
-sheet = Image.new("RGB", (4 * 432, 2 * 540), "white")
-for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), ((k % 4) * 432, (k // 4) * 540))
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 7)]
+sheet = Image.new("RGB", (3 * 432, 2 * 540), "white")
+for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), ((k % 3) * 432, (k // 3) * 540))
 sheet.save(D / "all.jpg", quality=85)
 cs = Image.new("RGB", (len(COVERS) * 540, 675), "white")
 for k, key in enumerate(COVERS): cs.paste(Image.open(C / f"cover_{key}.jpg").resize((540, 675)), (k * 540, 0))
