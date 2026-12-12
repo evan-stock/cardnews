@@ -1,2 +1,5 @@
-get 20261212-snudecl https://upload.wikimedia.org/wikipedia/commons/3/3d/SeoulNatlUnivMainGateAtNight.jpg SeoulNatlUnivMainGateAtNight.jpg
-get 20261212-snudecl https://upload.wikimedia.org/wikipedia/commons/8/8f/Seoul_National_University_Main_Gate_at_Night.jpg Seoul_National_University_Main_Gate_at_Night.jpg
+shot 20261212-hackboom https://news.tf.co.kr/read/ogmeta/2075100.htm tf_door desk
+shot 20261212-hackboom https://economist.co.kr/article/view/ecn202612100053 lotteon desk
+shot 20261212-hackboom https://www.kukinews.com/article/view/kuk202612120023 pulmuone desk
+shot 20261212-hackboom https://www.mt.co.kr/tech/2026/12/08/2026120814171931611 payco desk
+shot 20261212-hackboom https://byline.network/2026/11/22-629/ kepco desk
