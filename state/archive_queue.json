@@ -35,18 +35,6 @@
   ]
  },
  {
-  "id": "20261204-adulttkd",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-adulttkd/01.jpg",
-   "media/20261204-adulttkd/02.jpg",
-   "media/20261204-adulttkd/03.jpg",
-   "media/20261204-adulttkd/04.jpg",
-   "media/20261204-adulttkd/05.jpg",
-   "media/20261204-adulttkd/06.jpg"
-  ]
- },
- {
   "id": "20261204-bakurowall",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -59,99 +47,6 @@
    "media/20261204-bakurowall/all.jpg",
    "media/20261204-bakurowall/cta_compare.jpg",
    "media/20261204-bakurowall/cta_compare2.jpg"
-  ]
- },
- {
-  "id": "20261204-jensenhear",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-jensenhear/01.jpg",
-   "media/20261204-jensenhear/01.mp4",
-   "media/20261204-jensenhear/02.jpg",
-   "media/20261204-jensenhear/02.mp4",
-   "media/20261204-jensenhear/03.jpg",
-   "media/20261204-jensenhear/03.mp4",
-   "media/20261204-jensenhear/04.jpg",
-   "media/20261204-jensenhear/04.mp4",
-   "media/20261204-jensenhear/05.jpg",
-   "media/20261204-jensenhear/05.mp4",
-   "media/20261204-jensenhear/06.jpg",
-   "media/20261204-jensenhear/06.mp4",
-   "media/20261204-jensenhear/07.jpg",
-   "media/20261204-jensenhear/07.mp4",
-   "media/20261204-jensenhear/08.jpg",
-   "media/20261204-jensenhear/08.mp4",
-   "media/20261204-jensenhear/09.jpg",
-   "media/20261204-jensenhear/09.mp4",
-   "media/20261204-jensenhear/10.jpg",
-   "media/20261204-jensenhear/10.mp4",
-   "media/20261204-jensenhear/all.jpg"
-  ]
- },
- {
-  "id": "20261204-jensenhear2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-jensenhear2/01.jpg",
-   "media/20261204-jensenhear2/02.jpg",
-   "media/20261204-jensenhear2/03.jpg",
-   "media/20261204-jensenhear2/04.jpg",
-   "media/20261204-jensenhear2/05.jpg",
-   "media/20261204-jensenhear2/06.jpg",
-   "media/20261204-jensenhear2/07.jpg",
-   "media/20261204-jensenhear2/08.jpg",
-   "media/20261204-jensenhear2/09.jpg",
-   "media/20261204-jensenhear2/10.jpg"
-  ]
- },
- {
-  "id": "20261204-kennedy-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-kennedy-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261204-kimgeonhak",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-kimgeonhak/01.jpg",
-   "media/20261204-kimgeonhak/02.jpg",
-   "media/20261204-kimgeonhak/03.jpg",
-   "media/20261204-kimgeonhak/04.jpg",
-   "media/20261204-kimgeonhak/05.jpg",
-   "media/20261204-kimgeonhak/06.jpg",
-   "media/20261204-kimgeonhak/all.jpg"
-  ]
- },
- {
-  "id": "20261204-muskbtc-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-muskbtc-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261204-musknpc-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-musknpc-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261204-satoshi7",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261204-satoshi7/01.jpg",
-   "media/20261204-satoshi7/02.jpg",
-   "media/20261204-satoshi7/03.jpg",
-   "media/20261204-satoshi7/04.jpg",
-   "media/20261204-satoshi7/05.jpg",
-   "media/20261204-satoshi7/06.jpg",
-   "media/20261204-satoshi7/07.jpg",
-   "media/20261204-satoshi7/08.jpg",
-   "media/20261204-satoshi7/09.jpg",
-   "media/20261204-satoshi7/10.jpg"
   ]
  },
  {
@@ -718,6 +613,53 @@
   ]
  },
  {
+  "id": "20261211-aighost",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261211-aighost/01.jpg",
+   "media/20261211-aighost/02.jpg",
+   "media/20261211-aighost/03.jpg",
+   "media/20261211-aighost/04.jpg",
+   "media/20261211-aighost/05.jpg",
+   "media/20261211-aighost/06.jpg",
+   "media/20261211-aighost/07.jpg",
+   "media/20261211-aighost/08.jpg",
+   "media/20261211-aighost/09.jpg",
+   "media/20261211-aighost/10.jpg"
+  ]
+ },
+ {
+  "id": "20261211-aisearch",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261211-aisearch/01.jpg",
+   "media/20261211-aisearch/02.jpg",
+   "media/20261211-aisearch/03.jpg",
+   "media/20261211-aisearch/04.jpg",
+   "media/20261211-aisearch/05.jpg",
+   "media/20261211-aisearch/06.jpg",
+   "media/20261211-aisearch/07.jpg",
+   "media/20261211-aisearch/08.jpg",
+   "media/20261211-aisearch/09.jpg",
+   "media/20261211-aisearch/10.jpg",
+   "media/20261211-aisearch/all.jpg"
+  ]
+ },
+ {
+  "id": "20261211-chaegeum",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261211-chaegeum/01.jpg",
+   "media/20261211-chaegeum/02.jpg",
+   "media/20261211-chaegeum/03.jpg",
+   "media/20261211-chaegeum/04.jpg",
+   "media/20261211-chaegeum/05.jpg",
+   "media/20261211-chaegeum/06.jpg",
+   "media/20261211-chaegeum/07.jpg",
+   "media/20261211-chaegeum/all.jpg"
+  ]
+ },
+ {
   "id": "20261211-gurobridge",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -789,6 +731,20 @@
    "media/20261211-sunungface/07.jpg",
    "media/20261211-sunungface/08.jpg",
    "media/20261211-sunungface/all.jpg"
+  ]
+ },
+ {
+  "id": "20261212-snudecl",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261212-snudecl/01.jpg",
+   "media/20261212-snudecl/02.jpg",
+   "media/20261212-snudecl/03.jpg",
+   "media/20261212-snudecl/04.jpg",
+   "media/20261212-snudecl/05.jpg",
+   "media/20261212-snudecl/06.jpg",
+   "media/20261212-snudecl/07.jpg",
+   "media/20261212-snudecl/08.jpg"
   ]
  }
 ]
