@@ -2,7 +2,7 @@
  "id": "20261213-bitu4050",
  "slot": "night",
  "slot_label": "밤",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-13T02:29:57.828037+09:00",
  "publish_at": "2026-12-13T02:29:57.828037+09:00",
  "topic": "연합뉴스경제TV 인사이트30 '빚투 실패로 노후 전재산 잃은 4050 근황'(12.12) — 2억 빚투 청산 후 배달 부업 40대, 단일종목 레버리지 비판",
@@ -80,5 +80,8 @@
   "media/20261213-bitu4050/09.jpg",
   "media/20261213-bitu4050/10.jpg"
  ],
- "claimed_at": "2026-12-13T02:42:30.916037+09:00"
+ "claimed_at": "2026-12-13T02:42:30.916037+09:00",
+ "ig_media_id": "18140389241508421",
+ "permalink": "https://www.instagram.com/p/Dg23fxFFK6O/",
+ "published_at": "2026-12-13T02:44:02.240105+09:00"
 }
