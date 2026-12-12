@@ -44,20 +44,25 @@ subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")]
 # 표지 배경: 해명글 책 더미 사진(MBC 보도 화면) + 3장 밑줄 캡처 카드
 bg = Image.open(C / "mbc4_note_books.png").convert("RGB").crop((660, 0, 1290, 819))
 base = ImageOps.fit(bg, (W, H), centering=(0.35, 0.3))
-card = Image.open(C / "c_t0.jpg").crop((40, 368, 1000, 722)); cw = 880
-card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS); ch = card.height
-cx0, cy0 = (W - cw) // 2, int(os.environ.get("CTOP", 300))
-sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 16, cx0 + cw, cy0 + ch + 16), 26, fill=180)
-base.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(22)))
-mk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, cw - 1, ch - 1), 26, fill=255)
-base.paste(card, (cx0, cy0), mk); base.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "AI 부정 의혹 '지구냥이' 첫 인터뷰\n'\"진격거\"'로 세상 배웠다",
-          "B": "4달 만에 수능 1등급 '지구냥이'\n첫 인터뷰서 한 '황당 발언'",
-          "C": "AI 부정 의혹 '지구냥이'\n'\"게임으로 수학 배웠다\"'"}
+base.save(C / "cover_bg.jpg", quality=95)
+COVERS = {"A": "4달 만에 수능 1등급 '지구냥이'\nAI 부정 의혹에 '첫 입장'",
+          "B": "AI 부정 의혹 '지구냥이'\n첫 인터뷰서 한 '해명'"}
+LABELS = ['"진격의 거인에서 세상을 배웠고"', '"RPG 게임에서 수학을 배웠다"']
+from PIL import ImageFont
+def label(im):
+    f = ImageFont.truetype("assets/fonts/Pretendard-ExtraBold.otf", 50)
+    d0 = ImageDraw.Draw(im); y = 700
+    for t in LABELS:
+        w = d0.textlength(t, font=f); x0 = (W - w) / 2 - 34
+        ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+        od.rounded_rectangle((x0, y, W - x0, y + 96), 16, fill=(24, 24, 26, 225))
+        im.paste(ov, (0, 0), ov); ImageDraw.Draw(im).text(((W - w) / 2, y + 18), t, font=f, fill=(255, 255, 255))
+        y += 112
+    return im
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 1.0, "shade_top": 0.42},
                     {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-    Image.open(files[0]).convert("RGB").save(C / f"cover_{k}.jpg", quality=94)
+    label(Image.open(files[0]).convert("RGB")).save(C / f"cover_{k}.jpg", quality=94)
     for f in files: Path(f).unlink()
 (D / "_r").rmdir()
 import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', 'A')}.jpg", D / "01.jpg")
