@@ -1,0 +1,71 @@
+"""20261212-jigunyang '지구냥이'(오르비 4개월 25등급) MBC 단독 첫 인터뷰 후속. 표지 lay one + 안쪽 6번(light) + 누리꾼 반응(react_light).
+구성은 사용자 참고 게시물(기사 본문 캡처 + 빨간 밑줄) 따름. 저장소 루트에서 실행."""
+import json, os, subprocess, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]; os.chdir(R); sys.path.insert(0, str(R))
+if os.path.exists("/opt/pw-browsers/chromium"):
+    from playwright.sync_api._generated import BrowserType
+    _o = BrowserType.launch
+    BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
+from PIL import Image, ImageDraw, ImageFilter, ImageOps
+from cardnews.render import render
+D = Path("media/20261212-jigunyang"); C = D / "cand"; W, H = 1080, 1350
+def cp(src, box, out):
+    im = Image.open(C / src).convert("RGB")
+    (im.crop(box) if box else im).save(C / out, quality=95)
+cp("mbc_header.png", (30, 300, 1480, 730), "c_header.jpg")
+cp("t0_jingyeok.png", (0, 360, 1042, 1075), "c_t0.jpg")
+cp("t1_snu_b4.png", (0, 0, 1023, 820), "c_t1.jpg")
+cp("mbc6_jeophyeon.png", None, "c_note.jpg")
+cp("t3_linear.png", (0, 170, 1064, 1050), "c_t3.jpg")
+cp("t4_delete.png", (0, 0, 1080, 900), "c_t4.jpg")
+M = "MBC 뉴스(2026.12.11) · 밑줄 편집"
+CARDS = [
+ ("02", "c_header", "MBC 뉴스(2026.12.11)", "결국 '지구냥이' 본인이\nMBC '첫 인터뷰'에 응했다", 1000, 600),
+ ("03", "c_t0", M, "'진격의 거인'에서 세상을,\n'RPG 게임'에서 수학을 배웠다", 1000, 820),
+ ("04", "c_t1", M, "'1년 안에 서울대' 보낼 자신,\n'B4 넘기는 스냅'까지 고민", 1000, 820),
+ ("05", "c_note", "MBC 보도 화면(해명글 노트 재구성)", "해명으로 올린 노트엔\n중3 수학 '접현각'", 1000, 700),
+ ("06", "c_t3", "MBC 서면 인터뷰(2026.12.11) · 밑줄 편집", "진도율 10% 미만 해명은\n'양자역학 원래 알았다'", 1000, 840),
+ ("07", "c_t4", M, "글 지운 이유는 '개인정보',\n성적표 AI 조작은 '0%'", 1000, 840),
+]
+spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"), "fit": "contain",
+         "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh, "title_size": 60}
+        for n, img, src, t, bw, mh in CARDS]
+(D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
+react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
+          "items": ["게임에서 삼각함수 수준도 안 나오고\n애니에서 고전문학 안 가르침",
+                    "재시험 치르게하면 금방 판명될텐데",
+                    "교실 1개 차단하는 소형 전파 차단기 필요하다"],
+          "title": "'재시험'이면 끝날 일?",
+          "note": "출처: MBC 기사 댓글(12.12)"}]
+(D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+# 표지 배경: 해명글 책 더미 사진(MBC 보도 화면) + 3장 밑줄 캡처 카드
+bg = Image.open(C / "mbc4_note_books.png").convert("RGB").crop((660, 0, 1290, 819))
+base = ImageOps.fit(bg, (W, H), centering=(0.35, 0.3))
+card = Image.open(C / "c_t0.jpg").crop((40, 368, 1000, 722)); cw = 880
+card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS); ch = card.height
+cx0, cy0 = (W - cw) // 2, int(os.environ.get("CTOP", 300))
+sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 16, cx0 + cw, cy0 + ch + 16), 26, fill=180)
+base.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(22)))
+mk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, cw - 1, ch - 1), 26, fill=255)
+base.paste(card, (cx0, cy0), mk); base.save(C / "cover_bg.jpg", quality=95)
+COVERS = {"A": "AI 부정 의혹 '지구냥이' 첫 인터뷰\n'\"진격거\"'로 세상 배웠다",
+          "B": "4달 만에 수능 1등급 '지구냥이'\n첫 인터뷰서 한 '황당 발언'",
+          "C": "AI 부정 의혹 '지구냥이'\n'\"게임으로 수학 배웠다\"'"}
+for k, t in COVERS.items():
+    files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 1.0, "shade_top": 0.42},
+                    {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
+    Image.open(files[0]).convert("RGB").save(C / f"cover_{k}.jpg", quality=94)
+    for f in files: Path(f).unlink()
+(D / "_r").rmdir()
+import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', 'A')}.jpg", D / "01.jpg")
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 9)]
+sheet = Image.new("RGB", (4 * 432, 2 * 540), "white")
+for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), ((k % 4) * 432, (k // 4) * 540))
+sheet.save(D / "all.jpg", quality=85)
+cs = Image.new("RGB", (len(COVERS) * 540, 675), "white")
+for k, key in enumerate(COVERS): cs.paste(Image.open(C / f"cover_{key}.jpg").resize((540, 675)), (k * 540, 0))
+cs.save(C / "cover_compare.jpg", quality=85)
+print("ok")
