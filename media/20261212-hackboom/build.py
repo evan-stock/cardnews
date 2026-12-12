@@ -72,7 +72,7 @@ subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "graphics.js
 
 from cardnews.render import render
 COVER = os.environ.get("COVER", "해킹 폭증한 올해 현재 상황\n공동현관 '비번까지' 털렸다")
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / "cover.jpg"), "shade": float(os.environ.get("SHADE", 0.6)), "shade_top": 0.1},
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(S / "cover.jpg"), "shade": float(os.environ.get("SHADE", 0.3)), "shade_top": 0.1},
                 {"t": "다음은 '내 정보'\n차례일지도 모릅니다", "b": "생각나는 친구에게 보내주세요", "image": BG}], str(D / "_r"))
 Path(files[0]).replace(D / "01.jpg"); Path(files[1]).replace(D / "10.jpg")
 for f in (D / "_r").glob("*"): f.unlink()
