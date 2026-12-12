@@ -1,6 +1,5 @@
-shot 20261212-hsdecl https://www.fmkorea.com/10649956337 fm_angry
-shot 20261212-hsdecl https://www.fmkorea.com/10649630446 fm_bundang
-shot 20261212-hsdecl https://www.ajunews.com/view/20261212182321981 aju desk clean
-shot 20261212-hsdecl https://www.beloud.com/news/151939872 beloud
-shot 20261212-hsdecl http://lullu.net/63147 lullu
-shot 20261212-hsdecl https://www.dt.co.kr/article/12100227 dt desk clean noimg
+get 20261212-hsdecl https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_Korea_(2020).jpg sc2020.jpg
+get 20261212-hsdecl https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_Building_Outside.jpg scout.jpg
+shot 20261212-hsdecl https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Korea_(2020).jpg sc2020page noimg
+shot 20261212-hsdecl https://commons.wikimedia.org/wiki/File:Supreme_Court_Building_Outside.jpg scoutpage noimg
+shot 20261212-hsdecl https://commons.wikimedia.org/wiki/Category:Supreme_Court_of_Korea sccat
