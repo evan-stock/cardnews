@@ -1,0 +1,31 @@
+ERROR: [twitter] 2131375938172858504: No video could be found in this tweet
+사진 받음 p1_1.jpg
+사진 받음 p1_2.jpg
+영상 없는 글(사진만): https://x.com/sosinang1234_2/status/2131375938172858504
+ERROR: [twitter] 2131377522814402747: No video could be found in this tweet
+사진 받음 q2_1.jpg
+사진 받음 q2_2.jpg
+사진 받음 q2_3.jpg
+영상 없는 글(인용글(영상 없음)): https://x.com/sosinang1234_2/status/2131377731719827946
+ERROR: [twitter] 2131383849699696779: No video could be found in this tweet
+사진 받음 q3_1.jpg
+사진 받음 q3_2.jpg
+사진 받음 q3_3.jpg
+사진 받음 q3_4.jpg
+영상 없는 글(인용글(영상 없음)): https://x.com/sosinang1234_2/status/2131383989781058006
+total 992
+drwxr-xr-x 2 runner runner   4096 Dec 12 04:36 .
+drwxr-xr-x 3 runner runner   4096 Dec 12 04:36 ..
+-rw-r--r-- 1 runner runner    723 Dec 12 04:36 log.txt
+-rw-r--r-- 1 runner runner 164090 Dec 12 04:36 p1_1.jpg
+-rw-r--r-- 1 runner runner  84844 Dec 12 04:36 p1_2.jpg
+-rw-r--r-- 1 runner runner  88264 Dec 12 04:36 q2_1.jpg
+-rw-r--r-- 1 runner runner  85294 Dec 12 04:36 q2_2.jpg
+-rw-r--r-- 1 runner runner  91896 Dec 12 04:36 q2_3.jpg
+-rw-r--r-- 1 runner runner 174208 Dec 12 04:36 q3_1.jpg
+-rw-r--r-- 1 runner runner 129529 Dec 12 04:36 q3_2.jpg
+-rw-r--r-- 1 runner runner  74441 Dec 12 04:36 q3_3.jpg
+-rw-r--r-- 1 runner runner  78484 Dec 12 04:36 q3_4.jpg
+-rw-r--r-- 1 runner runner    668 Dec 12 04:36 x1.json
+-rw-r--r-- 1 runner runner    772 Dec 12 04:36 x2.json
+-rw-r--r-- 1 runner runner    913 Dec 12 04:36 x3.json
