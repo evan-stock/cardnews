@@ -1,43 +1,21 @@
 {
- "_for": "오늘의쓸모 20261212-punch 안쪽 사진 장: 언론 사진 4:5로 자른 뒤 화질 개선만",
+ "_for": "오늘의쓸모 20261213-bitu4050 반반 표지: 왼쪽 밤 배달 오토바이 행렬, 오른쪽 음식 배달 (AI 생성)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "punch_press05_up",
-   "aspect": "4:5",
+   "name": "bitu_riders",
+   "aspect": "3:4",
    "size": "2K",
-   "refs": [
-    "state/gemini_image/punch_press05_45.jpg"
-   ],
-   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
+   "refs": [],
+   "prompt": "Photorealistic documentary press photo, shot from behind at street level at night in Seoul, South Korea. Three or four delivery riders on scooters with black square insulated delivery boxes on the back, wearing helmets and padded winter jackets, riding in a row down a wet city street. Red brake lights and traffic lights glowing, blurred Korean shop signs and street lamps in the background, yellow-black traffic bollards on the left. Cold, lonely, tired late-night mood, cinematic but realistic, slight film grain. Vertical 3:4. No readable text, no logos, no brand names, no faces visible, no watermark."
   },
   {
-   "name": "punch_press03_up",
-   "aspect": "4:5",
+   "name": "bitu_delivery",
+   "aspect": "3:4",
    "size": "2K",
-   "refs": [
-    "state/gemini_image/punch_press03_45.jpg"
-   ],
-   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
-  },
-  {
-   "name": "punch_p06c_up",
-   "aspect": "4:5",
-   "size": "2K",
-   "refs": [
-    "state/gemini_image/punch_p06c_45.jpg"
-   ],
-   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
-  },
-  {
-   "name": "punch_press04_up",
-   "aspect": "4:5",
-   "size": "2K",
-   "refs": [
-    "state/gemini_image/punch_press04_45.jpg"
-   ],
-   "prompt": "Upscale and restore this exact photo to a sharp, high-resolution 4:5 photo. Keep the composition, framing, the baby Japanese macaque's position, pose, face, eyes, expression, fur, the orange orangutan plush toy and the background exactly the same. Keep natural fur texture, do not smooth, stylize or beautify. Remove compression blur, JPEG artifacts and noise only. Do not add any text, watermark, animals, people or new objects, and do not change colors."
+   "refs": [],
+   "prompt": "Photorealistic documentary press photo at night in Seoul, South Korea. A middle-aged Korean man in his 40s, a delivery worker in a black padded winter jacket and a helmet, standing at an apartment building glass entrance, holding a white plastic bag with a food container in one hand and checking a smartphone delivery app in the other. His face is turned down and mostly in shadow, not identifiable. Warm lobby light behind the glass door, cold blue night outside. Tired, heavy, melancholic mood, realistic skin and fabric texture, slight film grain. Vertical 3:4. No readable text, no logos, no brand names, no watermark."
   }
  ]
 }
