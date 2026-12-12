@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c02.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_post.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 700,
+  "sub": "12월 11일 밤 9시 54분, 에브리타임",
+  "src": "출처: 에브리타임 연합 게시판(12.11) 화면",
+  "title": "\"서울대 대표로 시국선언 올립니다\"\n'조희대 탄핵 찬성' 선언문"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c03.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_sig.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "선언문 맨 아래",
+  "src": "선언문 끝부분 (실명 가림)",
+  "title": "끝엔 학과·학번에\n'실명'까지 적었다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c04.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_cm1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 720,
+  "sub": "8분 뒤 달린 서울대생 댓글",
+  "src": "출처: 에브리타임(12.11) 댓글 화면, 실명 가림",
+  "title": "\"농경제 조○○ '없는데?'\"\n\"진짜 없네\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c05.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_search.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 800,
+  "sub": "같은 날 밤 10시 5분, 해명 요구 글",
+  "src": "출처: 에브리타임(12.11) 화면, 실명 가림",
+  "title": "서울대 구성원 검색엔\n'농경제 조○○'이 없었다",
+  "box_w": 760
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c06.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_del.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "밤 10시 10분",
+  "src": "출처: 에브리타임(12.11) 댓글 화면",
+  "title": "\"사칭인가요?\" 해명 요구에\n원글은 20분도 안 돼 '삭제'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261212-snudecl/cand/c07.jpg",
+  "cap": "media/20261212-snudecl/cand/cap_dc.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap_max_h": 900,
+  "sub": "밤 10시 14분, 디시인사이드",
+  "src": "출처: 디시인사이드 더불어민주당 비대위 갤러리(12.11) 화면",
+  "title": "그런데 삭제 직후\n민주당 갤러리선 '추천 109'",
+  "box_w": 900
+ }
+]
