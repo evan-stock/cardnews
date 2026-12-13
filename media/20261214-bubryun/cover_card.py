@@ -23,7 +23,7 @@ if not mp.exists():
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mp)
 pm = Image.open(mp).convert("L").filter(ImageFilter.GaussianBlur(1.5))
 # 카드
-f = Image.open(C / "full_111.5.png").convert("RGB")
+f = Image.open(C / ("full_" + E("CF", "111.5") + ".png")).convert("RGB")
 head = f.crop((0, 150, 720, 326)); sub = f.crop((0, 872, 720, 1026))
 card = Image.new("RGB", (720, head.height + sub.height)); card.paste(head, (0, 0)); card.paste(sub, (0, head.height))
 cw = int(E("CW", 480)); card = card.resize((cw, round(card.height * cw / 720)), Image.LANCZOS); ch = card.height
