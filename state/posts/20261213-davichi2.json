@@ -2,7 +2,7 @@
  "id": "20261213-davichi2",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-13T12:32:04.069908+09:00",
  "topic": "다비치 12.12 KSPO돔 콘서트 '원더우먼' 2절 남녀 바꿔 개사, 여초 커뮤니티 논란과 반론",
  "category": "연예",
@@ -71,5 +71,8 @@
   "media/20261213-davichi2/08.jpg"
  ],
  "publish_at": "2026-12-13T12:32:04.069908+09:00",
- "claimed_at": "2026-12-13T12:33:22.370924+09:00"
+ "claimed_at": "2026-12-13T12:33:22.370924+09:00",
+ "ig_media_id": "18199886401393682",
+ "permalink": "https://www.instagram.com/p/Dg37GmzEeVY/",
+ "published_at": "2026-12-13T12:34:46.788353+09:00"
 }
