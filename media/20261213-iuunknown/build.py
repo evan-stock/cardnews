@@ -102,12 +102,12 @@ if not mk.exists():
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mk)
 pm = Image.open(mk).convert("L").point(lambda v: min(255, int(v * 1.2))).filter(ImageFilter.GaussianBlur(1.2))
 dim = base.copy()
-_n = dl.crop((360, 45, 840, 115)); _b = dl.crop((360, 245, 840, 291))
-_r = Image.new("RGB", (480, 70 + 18 + 46), PB); _r.paste(_n, (0, 0)); _r.paste(_b, (0, 88))
-ul(_r, 24, 242, 88 + 42, 4)
+_n = dl.crop((360, 45, 840, 115)); _c = dl.crop((360, 170, 840, 215)); _b = dl.crop((360, 245, 840, 291))
+_r = Image.new("RGB", (480, 70 + 14 + 45 + 14 + 46), PB); _r.paste(_n, (0, 0)); _r.paste(_c, (0, 84)); _r.paste(_b, (0, 143))
+ul(_r, 24, 242, 143 + 42, 4)
 capc = Image.new("RGB", (_r.width + 150, _r.height + 60), PB); capc.paste(_r, (110, 30))
-cw = int(os.environ.get("CW", 480)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
-cx0, cy0 = int(os.environ.get("CX0", 585)), int(os.environ.get("CTOP", 245))
+cw = int(os.environ.get("CW", 452)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
+cx0, cy0 = int(os.environ.get("CX0", 618)), int(os.environ.get("CTOP", 225))
 cmk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cmk).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=24, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=24, fill=170)
 dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
@@ -116,7 +116,7 @@ psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "팔로워 '3,336만' 인스타 싹 밀고 무언 라방\n아이유 '미스터리' 행보"}
+COVERS = {"A": "팔로워 '3,337만' 인스타 싹 밀고 무언 라방\n아이유 '미스터리' 행보"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
