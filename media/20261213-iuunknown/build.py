@@ -30,7 +30,7 @@ ul(cmp_, 384, 602, 10 + 287); ul(cmp_, 384, 595, a.height + 50 + 287)
 cmp_.save(C / "cap_compare.jpg", quality=95)
 
 # 3장: 소속사 첫 게시물 영상(8분 1초) 한 장면
-fr = Image.open(C / "teaser_frame.png").convert("RGB").crop((0, 150, 817, 1170))
+fr = Image.open(C / "teaser_frame2.png").convert("RGB").crop((0, 120, 672, 960))
 fr.save(C / "cap_teaser.jpg", quality=95)
 
 # 4장: 텐아시아 기사(제목 + 해당 문단)
@@ -49,6 +49,9 @@ p5 = dl.crop((0, 0, 1000, 345)).copy()
 ul(p5, 384, 602, 287); ul(p5, 384, 672, 324)
 p5.save(C / "cap_date.jpg", quality=95)
 
+# 7장: '이 별로부터' MV(52초) 화상통화 장면
+Image.open(C / "mv_planet.png").convert("RGB").crop((30, 0, 1250, 900)).save(C / "cap_mv.jpg", quality=95)
+
 # 6장 사진: 뉴스1(10.22) 성수동 행사 (12.11 게시물에 안 쓴 img2)
 i2 = Image.open(V / "img2.jpg").convert("RGB")
 i2.crop((0, 0, i2.width, round(i2.width * 0.8))).save(C / "ph_six.jpg", quality=93)
@@ -64,6 +67,8 @@ CARDS = [
      "그리고 소개글에 붙은 한 줄\n'2027.01.04 6PM'", 1000, 760),
     ("06", "ph_six", "사진: 뉴스1(10.22)",
      "'LILAC' 이후 6년 만의 정규 6집\n9월 선공개곡도 'Unknown Planet'", 1000, 700),
+    ("07", "cap_mv", "IU '이 별로부터(Unknown Planet)' MV",
+     "팬들은 '평행세계' 이야기로 해석\n다른 세계에 사는 또 다른 아이유?", 1000, 760),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
@@ -72,7 +77,7 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "07.jpg"), "sub": "누리꾼 반응",
+react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
           "items": ["이번 프로모션 너무 새로워서 정규 진짜 기대됨",
                     "첫 라이브라서 너무 설렜어요 ㅋㅋㅋ",
                     "Unknown person we truly know!!!",
@@ -83,31 +88,11 @@ react = [{"out": str(D / "07.jpg"), "sub": "누리꾼 반응",
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-# 표지: 뉴스1 10.22 사진(img1, 인물 왼쪽), 소속사 프로필 카드 오른쪽 입~턱 높이, 인물 뒤
-src = Image.open(V / "img1.jpg").convert("RGB")
-ZM, OX, OY = float(os.environ.get("ZM", 1.0)), int(os.environ.get("OX", 450)), int(os.environ.get("OY", 0))
-sc = H * ZM / src.height; src = src.resize((round(src.width * sc), round(H * ZM)), Image.LANCZOS)
-base = src.crop((OX, OY, OX + W, OY + H))
-mk = C / f"person_{ZM}_{OX}_{OY}.png"
-if not mk.exists():
-    from rembg import remove, new_session
-    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mk)
-pm = Image.open(mk).convert("L").point(lambda v: min(255, int(v * 1.2))).filter(ImageFilter.GaussianBlur(1.2))
-dim = base.copy()
-_n = ed.crop((360, 45, 840, 115)); _b = ed.crop((360, 245, 840, 295))
-_r = Image.new("RGB", (480, 70 + 18 + 50), PB); _r.paste(_n, (0, 0)); _r.paste(_b, (0, 88))
-ul(_r, 24, 236, 88 + 44, 4)
-capc = Image.new("RGB", (_r.width + 150, _r.height + 60), PB); capc.paste(_r, (110, 30))
-cw = int(os.environ.get("CW", 500)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
-cx0, cy0 = int(os.environ.get("CX0", 545)), int(os.environ.get("CTOP", 560))
-cmk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cmk).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=24, fill=255)
-sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=24, fill=170)
-dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
-dim.paste(capc, (cx0, cy0), cmk)
-psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
-lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
-dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
-dim.save(C / "cover_bg.jpg", quality=95)
+# 표지: 소속사 첫 게시물 영상(12.12) 말없이 휴대폰 보는 장면(사용자 12.13 지정). 저화질이라 키우고 선명하게.
+tf = Image.open(C / "teaser_frame.png").convert("RGB")
+OY = int(os.environ.get("OY", 380)); tf = tf.crop((0, OY, 817, OY + round(817 * 1.25)))
+tf = tf.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+tf.save(C / "cover_bg.jpg", quality=95)
 COVERS = {"A": "3336만 인스타 싹 비운 아이유\n라방선 '입꾹닫'한 이유",
           "B": "인스타 비우고 라방선 말 한마디 없던\n아이유 '진짜 이유'",
           "C": "프사·게시물 다 지운 아이유\n'Unknown Person'의 정체"}
@@ -119,7 +104,7 @@ for k, t in COVERS.items():
     for f in files: Path(f).unlink()
 (D / "_r").rmdir()
 import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', list(COVERS)[0])}.jpg", D / "01.jpg")
-N = 7
+N = 8
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
 sheet = Image.new("RGB", (N * 432, 540), "white")
 for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), (k * 432, 0))

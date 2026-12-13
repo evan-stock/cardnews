@@ -83,5 +83,22 @@
   "box_w": 1000,
   "cap_max_h": 700,
   "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/07.jpg",
+  "cap": "media/20261213-iuunknown/cand/cap_mv.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "IU '이 별로부터(Unknown Planet)' MV",
+  "title": "팬들은 '평행세계' 이야기로 해석\n다른 세계에 사는 또 다른 아이유?",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
  }
 ]
