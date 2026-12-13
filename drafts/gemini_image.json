@@ -1,21 +1,14 @@
 {
- "_for": "오늘의쓸모 20261213-bitu4050 반반 표지: 왼쪽 밤 배달 오토바이 행렬, 오른쪽 음식 배달 (AI 생성)",
+ "_for": "ㅋㅋ상회 12/14 '대한민국 30대 평균 여자 얼굴 특' (AI 생성, 실존 인물 아님)",
  "model": "gemini-3.1-flash-image",
- "style": "",
+ "style": "no text, ordinary Korean people",
  "prompts": [
   {
-   "name": "bitu_riders",
-   "aspect": "3:4",
+   "name": "kk_women30_face",
+   "aspect": "4:5",
    "size": "2K",
    "refs": [],
-   "prompt": "Photorealistic documentary press photo, shot from behind at street level at night in Seoul, South Korea. Three or four delivery riders on scooters with black square insulated delivery boxes on the back, wearing helmets and padded winter jackets, riding in a row down a wet city street. Red brake lights and traffic lights glowing, blurred Korean shop signs and street lamps in the background, yellow-black traffic bollards on the left. Cold, lonely, tired late-night mood, cinematic but realistic, slight film grain. Vertical 3:4. No readable text, no logos, no brand names, no faces visible, no watermark."
-  },
-  {
-   "name": "bitu_delivery",
-   "aspect": "3:4",
-   "size": "2K",
-   "refs": [],
-   "prompt": "Photorealistic documentary press photo at night in Seoul, South Korea. A middle-aged Korean man in his 40s, a delivery worker in a black padded winter jacket and a helmet, standing at an apartment building glass entrance, holding a white plastic bag with a food container in one hand and checking a smartphone delivery app in the other. His face is turned down and mostly in shadow, not identifiable. Warm lobby light behind the glass door, cold blue night outside. Tired, heavy, melancholic mood, realistic skin and fabric texture, slight film grain. Vertical 3:4. No readable text, no logos, no brand names, no watermark."
+   "prompt": "Photorealistic candid smartphone group selfie of six ordinary Korean women in their mid-30s standing very close together on a busy Seoul street in the early evening in winter, blurred crowd and shop signs behind. Framed from the chest up so faces are large. They look like members of the same office friend group: same face type, same body type, same shoulder-length C-curl perm hair, several with big claw hair clips, natural light makeup, slightly tired eyes. But each woman has a clearly different face, not the same person repeated. Outfits: long wool coats rotated in beige, grey and black, two with knit scarves, one holding an iced americano in winter, one with a company ID lanyard peeking out. Different expressions for each person: one with a peace sign, one half-smiling, one tired neutral face, one laughing with hand over mouth, one taking the selfie with arm extended, one squinting. All looking at the camera. Bright, clean, polished photo look. Funny relatable meme vibe. No text, no letters, no logos, no watermark. Portrait 4:5."
   }
  ]
 }
