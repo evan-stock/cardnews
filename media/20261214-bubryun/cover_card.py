@@ -26,7 +26,8 @@ pm = Image.open(mp).convert("L").filter(ImageFilter.GaussianBlur(1.5))
 f = Image.open(C / ("full_" + E("CF", "111.5") + ".png")).convert("RGB")
 head = f.crop((0, 150, 720, 326)); sub = f.crop((0, 872, 720, 1026))
 card = Image.new("RGB", (720, head.height + sub.height)); card.paste(head, (0, 0)); card.paste(sub, (0, head.height))
-cw = int(E("CW", 480)); card = card.resize((cw, round(card.height * cw / 720)), Image.LANCZOS); ch = card.height
+if E("CARD"): card = Image.open(C / E("CARD")).convert("RGB")
+cw = int(E("CW", 480)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS); ch = card.height
 cx0, cy0 = int(E("CX0", 36)), int(E("CTOP", 560))
 out = base.copy()
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=22, fill=170)
