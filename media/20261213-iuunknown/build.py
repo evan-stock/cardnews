@@ -130,8 +130,9 @@ for k, t in COVERS.items():
 import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', list(COVERS)[0])}.jpg", D / "01.jpg")
 N = 9
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
-sheet = Image.new("RGB", (N * 432, 540), "white")
-for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), (k * 432, 0))
+w_, h_, g_ = 540, 675, 12; cols = 3; rows = (N + 2) // 3
+sheet = Image.new("RGB", (cols * w_ + (cols + 1) * g_, rows * h_ + (rows + 1) * g_), "white")
+for k, im in enumerate(ims): sheet.paste(im.resize((w_, h_)), (g_ + (k % cols) * (w_ + g_), g_ + (k // cols) * (h_ + g_)))
 sheet.save(D / "all.jpg", quality=85)
 cs = Image.new("RGB", (len(COVERS) * 540, 675), "white")
 for k, key in enumerate(COVERS): cs.paste(Image.open(C / f"cover_{key}.jpg").resize((540, 675)), (k * 540, 0))
