@@ -113,7 +113,7 @@ psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "인스타 싹 밀고 말도 끊었다\n아이유 '미스터리' 행보", "B": "8분 내내 말없이 폰만 본\n'정체불명' 아이유", "C": "소개글엔 'Unknown Person'\n정체 숨긴 아이유 '미스터리'"}
+COVERS = {"A": "인스타 싹 밀고 묵언 라방\n아이유 '미스터리' 행보", "B": "8분 내내 말없이 폰만 본\n'정체불명' 아이유", "C": "소개글엔 'Unknown Person'\n정체 숨긴 아이유 '미스터리'"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
