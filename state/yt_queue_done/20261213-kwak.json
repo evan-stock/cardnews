@@ -1,0 +1,28 @@
+{
+ "id": "20261213-kwak",
+ "finished_at": "2026-12-13T21:51:28+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=jmL1WDUU2u4",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261213-kwak/video/y1.mp4",
+   "mb": 35.2,
+   "view_count": 470274,
+   "title": "'권력의 오만함'... 대법원장 탄핵 공개 반대한 민주당 곽상언 의원 - BBC News 코리아"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/shorts/UFcVnHS7btA",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261213-kwak/video/y2.mp4",
+   "mb": 15.3,
+   "view_count": 24200,
+   "title": "민주당 곽상언 의원, '대법원장 탄핵 반대'한 이유 - BBC News 코리아"
+  }
+ ]
+}
