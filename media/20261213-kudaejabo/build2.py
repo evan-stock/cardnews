@@ -12,35 +12,20 @@ W, H = 1080, 1350
 FB = "assets/fonts/Pretendard-Black.otf"
 YE = (255, 216, 77); RED = (226, 32, 32)
 
-# ── 1장 표지 ──
-p1 = Image.open(C / "p1.jpg").convert("RGB")           # 1080x1440
-cv = p1.crop((0, 40, 1080, 1390))
-a = np.zeros((H, 1), np.float32)
-for y in range(H):
-    t = (y - 700) / 450
-    a[y] = 0 if t < 0 else min(1, t) ** 1.3 * 0.94
-shade = Image.fromarray((np.repeat(a, W, 1) * 255).astype(np.uint8))
-cv.paste(Image.new("RGB", (W, H), (0, 0, 0)), (0, 0), shade)
-# 원형: 찢긴 대자보 더미 확대
-DI = 330
-z = p1.crop((180, 700, 520, 1040)).resize((DI, DI), Image.LANCZOS)
-m = Image.new("L", (DI, DI), 0); ImageDraw.Draw(m).ellipse((0, 0, DI, DI), fill=255)
-cx, cy = 790, 560
-sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((cx - DI // 2 + 10, cy - DI // 2 + 14, cx + DI // 2 + 10, cy + DI // 2 + 14), fill=150)
-cv.paste(Image.new("RGB", (W, H), (0, 0, 0)), (0, 0), sh.filter(ImageFilter.GaussianBlur(16)))
-d = ImageDraw.Draw(cv)
-d.ellipse((cx - DI // 2 - 10, cy - DI // 2 - 10, cx + DI // 2 + 10, cy + DI // 2 + 10), fill=RED)
-cv.paste(z, (cx - DI // 2, cy - DI // 2), m)
-# 제목: 왼쪽 정렬 굵은 3줄, 마지막 줄 노랑
-T = os.environ.get("COVER", "밤사이 누군가에 의해\n갈기갈기 찢긴\n고려대 대자보 근황").split("\n")
-f = ImageFont.truetype(FB, 88); lh = 116
-y0 = 1180 - lh * (len(T) - 1)
-for i, ln in enumerate(T):
-    d.text((64, y0 + i * lh), ln, font=f, fill=YE if i == len(T) - 1 else (255, 255, 255), anchor="ls")
-logo = Image.open("brand/logo_typo_A.png").convert("RGBA")
-logo = logo.resize((round(logo.width * 44 / logo.height), 44), Image.LANCZOS)
-cv.paste(logo, ((W - logo.width) // 2, 1262), logo)
-cv.save(O / "01.jpg", quality=93)
+# ── 1장 표지: 우리 lay one 양식(사용자 지시 12.13) ──
+if os.path.exists("/opt/pw-browsers/chromium"):
+    from playwright.sync_api._generated import BrowserType
+    _o = BrowserType.launch
+    BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
+sys.path.insert(0, str(R)); import shutil
+from cardnews.render import render
+p1 = Image.open(C / "p1.jpg").convert("RGB"); p1.crop((0, 0, 1080, 1350)).save(C / "cover_bg.jpg", quality=95)
+T = os.environ.get("COVER", "밤사이 누군가에 의해 갈기갈기 찢긴\n고려대 '대자보 근황'")
+files = render([{"t": T, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 1.0},
+                {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(O / "_r"))
+shutil.copy(files[0], O / "01.jpg")
+for f in files: Path(f).unlink()
+(O / "_r").rmdir()
 
 # ── 2~4장 흰 바탕 사진 + 아래 글 (6번 light) ──
 spec = [
@@ -59,12 +44,12 @@ spec = [
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(O / "spec.json")], check=True)
 
 # ── 5장 반응 박스 ──
-G = [{"kind": "boxes", "out": str(O / "05.jpg"), "sub": "온라인 반응",
+G = [{"out": str(O / "05.jpg"), "sub": "온라인 반응",
       "items": ["그렇게 당당하면 낮에\n사람들 지나다닐 때 찢지?", "다 찢어버리네", "CCTV 확인 필요", "홍위병 생각나네"],
       "title": "찢은 사람은 '아직 모른다'",
       "note": "출처: 온라인 반응(12.13), 한국경제(12.13) 보도"}]
 (O / "react.json").write_text(json.dumps(G, ensure_ascii=False, indent=1))
-subprocess.run([sys.executable, "scripts/graphic_cards.py", str(O / "react.json")], check=True)
+subprocess.run([sys.executable, "scripts/react_light.py", str(O / "react.json")], check=True)
 
 ims = [Image.open(O / f"{k:02d}.jpg") for k in range(1, 6)]
 sheet = Image.new("RGB", (5 * 432, 540), "white")
