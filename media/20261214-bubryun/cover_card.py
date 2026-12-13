@@ -16,6 +16,8 @@ g = Image.open(C / "gemini_up.png").convert("RGB").resize((W, H), Image.LANCZOS)
 bgc = g.getpixel((30, 30))
 big = g.resize((round(W * ZM), round(H * ZM)), Image.LANCZOS)
 base = Image.new("RGB", (W, H), bgc); base.paste(big, (DX, DY))
+if DX > 0:  # 왼쪽 빈 곳은 원본 가장자리 열을 늘려 이음(이음매 없게)
+    edge = base.crop((DX, 0, DX + 6, H)).resize((1, H)).resize((DX, H)); base.paste(edge, (0, 0))
 # 왼쪽 빈 곳(확대로 생긴 가장자리)은 가장자리 색으로 채워져 있음
 mp = C / f"mask_cardcover_{ZM}_{DX}_{DY}.png"
 if not mp.exists():
