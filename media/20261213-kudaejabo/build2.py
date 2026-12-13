@@ -20,7 +20,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 sys.path.insert(0, str(R)); import shutil
 from cardnews.render import render
 p1 = Image.open(C / "p1.jpg").convert("RGB"); p1.crop((0, 0, 1080, 1350)).save(C / "cover_bg.jpg", quality=95)
-T = os.environ.get("COVER", "밤사이 누군가에 의해 갈기갈기 찢긴\n고려대 '대자보 근황'")
+T = os.environ.get("COVER", "'탄핵 반대' 대자보 줄줄이 붙자\n고대 게시판에 '벌어진 일'")
 files = render([{"t": T, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": 1.0},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(O / "_r"))
 shutil.copy(files[0], O / "01.jpg")
