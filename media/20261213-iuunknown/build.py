@@ -72,18 +72,15 @@ CARDS = [
      "'LILAC' 이후 6년 만의 정규 6집\n9월 선공개곡도 'Unknown Planet'", 1000, 700),
     ("07", "cap_mv", "IU '이 별로부터(Unknown Planet)' MV",
      "팬들은 '평행세계' 이야기로 해석\n다른 세계에 사는 또 다른 아이유?", 1000, 760),
-    ("08", "cap_tour", "월드투어 포스터: 이담엔터테인먼트(11.23)",
-     "그리고 1월 16일 방콕부터 월드투어\n한국 여성 솔로 최초 '도쿄돔' 입성까지", 860, 720),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
          "title_size": 60}
         for n, img, src, t, bw, mh in CARDS]
-spec[6]["body"] = "10개 도시 19회 공연"
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "09.jpg"), "sub": "누리꾼 반응",
+react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
           "items": ["이번 프로모션 너무 새로워서 정규 진짜 기대됨",
                     "첫 라이브라서 너무 설렜어요 ㅋㅋㅋ",
                     "Unknown person we truly know!!!",
@@ -95,9 +92,9 @@ react = [{"out": str(D / "09.jpg"), "sub": "누리꾼 반응",
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
 # 표지: 소속사 첫 게시물 영상(12.12) 말없이 휴대폰 보는 장면(사용자 12.13 지정) + 인물 표지 캡처 카드 구도(인물 왼쪽, 오른쪽 입~턱 높이 카드, 인물 뒤).
-tf = Image.open(C / "teaser_frame.png").convert("RGB")
+tf = Image.open(C / "teaser_frame_x2.png").convert("RGB")  # EDSR x2 업스케일(12.13 사용자 요청)
 SW, OX, OY = int(os.environ.get("SW", 1080)), int(os.environ.get("OX", 0)), int(os.environ.get("OY", 480))
-tf = tf.resize((SW, round(tf.height * SW / tf.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+tf = tf.resize((SW, round(tf.height * SW / tf.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=1.5, percent=40, threshold=2))
 base = tf.crop((OX, OY, OX + W, OY + H))
 mk = C / f"person_t_{SW}_{OX}_{OY}.png"
 if not mk.exists():
@@ -119,7 +116,7 @@ psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "팔로워 '3,336만' 인스타 싹 밀고 무언 라방\n아이유 미스터리 행보"}
+COVERS = {"A": "팔로워 '3,336만' 인스타 싹 밀고 무언 라방\n아이유 '미스터리' 행보"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
@@ -128,7 +125,7 @@ for k, t in COVERS.items():
     for f in files: Path(f).unlink()
 (D / "_r").rmdir()
 import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', list(COVERS)[0])}.jpg", D / "01.jpg")
-N = 9
+N = 8
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
 w_, h_, g_ = 540, 675, 12; cols = 3; rows = (N + 2) // 3
 sheet = Image.new("RGB", (cols * w_ + (cols + 1) * g_, rows * h_ + (rows + 1) * g_), "white")
