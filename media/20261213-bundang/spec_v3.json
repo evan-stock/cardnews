@@ -1,0 +1,135 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/02.jpg",
+  "cap": "media/20261213-bundang/cand/p_apt.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 서울경제(양지마을 전경) · 내용: 한국경제(7.20)",
+  "title": "29억에 집 팔면서\n산 사람에게 '17억7천' 근저당",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 56,
+  "sub": "지난 7월",
+  "pad": 0
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/03.jpg",
+  "cap": "media/20261213-bundang/cand/p_debate.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 연합뉴스(7.23 부동산 대토론회) · 내용: 한국경제(7.22)",
+  "title": "은행 대출은 최대 2억인데\n집주인 대출은 '17억7천'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "왜 '사금융' 논란이 됐나",
+  "pad": 0
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/04.jpg",
+  "cap": "media/20261213-bundang/cand/c_nakw.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 나경원 의원 엑스(7.21 오후 2:48) · 밑줄 편집",
+  "title": "나경원 \"사실상 '외상'으로\n횡재 거래 가능했나\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "야당 반응",
+  "pad": 24
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/05.jpg",
+  "cap": "media/20261213-bundang/cand/c_pres2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 이재명 대통령 엑스(12.13 오전 11:48) · 밑줄 편집",
+  "title": "대통령 \"매수인\n'조합원 자격' 문제 때문\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "등기부터 넘긴 이유",
+  "pad": 24
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/06.jpg",
+  "cap": "media/20261213-bundang/cand/c_crack.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 이재명 대통령 엑스(12.13 오전 8:57) · 밑줄 편집",
+  "title": "\"불법 투기는 처벌은 물론\n'투기이익 이상 환수'\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "같은 날 아침엔",
+  "pad": 24
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/07.jpg",
+  "cap": "media/20261213-bundang/cand/c_pres1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 이재명 대통령 엑스(12.13 오전 11:48) · 문단 이어붙임·밑줄 편집",
+  "title": "\"조작 비난은\n'명예훼손 범죄'\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64,
+  "sub": "3시간 뒤 직접 반박",
+  "pad": 24
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/08.jpg",
+  "cap": "media/20261213-bundang/cand/p_nw1c.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴시스(12.11) · 내용: 한국경제(7.22), 이재명 대통령 엑스(12.13)",
+  "title": "7월엔 '10월 말'이라더니\n오늘은 '11월'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "그런데 잔금 날짜가",
+  "pad": 0
+ }
+]
