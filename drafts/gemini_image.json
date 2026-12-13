@@ -1,14 +1,14 @@
 {
- "_for": "오늘의쓸모 20261213-bundang 표지: 이재명 대통령 실제 보도사진(파이낸셜뉴스·청와대통신사진기자단 12.11) 화질만 개선",
+ "_for": "오늘의쓸모 20261213-kwak 표지: BBC 코리아 인터뷰 장면 화질만 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "bundang_bg_up2",
+   "name": "kwak_cover_up",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_bundang_bg2.jpg"],
-   "prompt": "Upscale and restore this exact press photo. Keep the composition, framing, crop, person, face, expression, glasses, hair, suit, tie, pin badge, microphones, podium and background exactly the same. Only increase resolution and sharpness, remove JPEG blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text or watermark. Vertical 4:5."
+   "refs": ["state/gemini_image/ref_kwak_cover.jpg"],
+   "prompt": "Upscale and restore this exact video still. Keep the composition, framing, crop, person, face, expression, open mouth, hair, grey suit, white shirt, gold tie, lapel pin, lavalier mic, bookshelves, hand fan and background exactly the same. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text or watermark. Vertical 4:5."
   }
  ]
 }
