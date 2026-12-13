@@ -88,14 +88,34 @@ react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-# 표지: 소속사 첫 게시물 영상(12.12) 말없이 휴대폰 보는 장면(사용자 12.13 지정). 저화질이라 키우고 선명하게.
+# 표지: 소속사 첫 게시물 영상(12.12) 말없이 휴대폰 보는 장면(사용자 12.13 지정) + 인물 표지 캡처 카드 구도(인물 왼쪽, 오른쪽 입~턱 높이 카드, 인물 뒤).
 tf = Image.open(C / "teaser_frame.png").convert("RGB")
-OY = int(os.environ.get("OY", 380)); tf = tf.crop((0, OY, 817, OY + round(817 * 1.25)))
-tf = tf.resize((W, H), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
-tf.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "3336만 인스타 싹 비운 아이유\n라방선 '입꾹닫'한 이유",
-          "B": "인스타 비우고 라방선 말 한마디 없던\n아이유 '진짜 이유'",
-          "C": "프사·게시물 다 지운 아이유\n'Unknown Person'의 정체"}
+SW, OX, OY = int(os.environ.get("SW", 1080)), int(os.environ.get("OX", 0)), int(os.environ.get("OY", 480))
+tf = tf.resize((SW, round(tf.height * SW / tf.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+base = tf.crop((OX, OY, OX + W, OY + H))
+mk = C / f"person_t_{SW}_{OX}_{OY}.png"
+if not mk.exists():
+    from rembg import remove, new_session
+    remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mk)
+pm = Image.open(mk).convert("L").point(lambda v: min(255, int(v * 1.2))).filter(ImageFilter.GaussianBlur(1.2))
+dim = base.copy()
+_n = dl.crop((360, 45, 840, 115)); _b = dl.crop((360, 245, 840, 291))
+_r = Image.new("RGB", (480, 70 + 18 + 46), PB); _r.paste(_n, (0, 0)); _r.paste(_b, (0, 88))
+ul(_r, 24, 242, 88 + 42, 4)
+capc = Image.new("RGB", (_r.width + 150, _r.height + 60), PB); capc.paste(_r, (110, 30))
+cw = int(os.environ.get("CW", 480)); capc = capc.resize((cw, round(capc.height * cw / capc.width)), Image.LANCZOS); ch = capc.height
+cx0, cy0 = int(os.environ.get("CX0", 585)), int(os.environ.get("CTOP", 245))
+cmk = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cmk).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=24, fill=255)
+sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=24, fill=170)
+dim.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+dim.paste(capc, (cx0, cy0), cmk)
+psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
+lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
+dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
+dim.save(C / "cover_bg.jpg", quality=95)
+COVERS = {"A": "인스타 싹 밀더니 이번엔\n8분 내내 '폰만 본' 아이유",
+          "B": "3336만 인스타 다 지운 아이유\n이번엔 '말 한마디' 없었다",
+          "C": "인스타 싹 비운 아이유\n'Unknown Person'의 정체"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
