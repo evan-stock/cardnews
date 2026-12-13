@@ -1,0 +1,88 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/02.jpg",
+  "cap": "media/20261213-davichi/video/p1_3.jpg",
+  "fit": "contain",
+  "src": "사진: 온라인 커뮤니티 확산 사진(12.12 공연)",
+  "title": "어제 열린 다비치 콘서트,\n평소처럼 '원더우먼' 부르다가",
+  "box_w": 1000,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/03.jpg",
+  "cap": "media/20261213-davichi/video/p1_1.jpg",
+  "fit": "contain",
+  "src": "사진: 온라인 커뮤니티 확산 사진(12.12 공연)",
+  "title": "2절 가사를 반대로 바꿔\n'남자 버전'으로 개사함",
+  "box_w": 1000,
+  "cap_max_h": 780
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/04.jpg",
+  "cap": "media/20261213-davichi/video/p2_1.jpg",
+  "fit": "contain",
+  "src": "출처: 온라인 커뮤니티(여초 카페) 갈무리(12.13)",
+  "title": "이를 두고 여초 커뮤니티에서\n'황당'하다는 반응과",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 640,
+  "cap_max_h": 860
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/05.jpg",
+  "cap": "media/20261213-davichi/cand/c_eng.jpg",
+  "fit": "contain",
+  "src": "출처: 온라인 커뮤니티(여초 카페) 갈무리(12.13)",
+  "title": "엥.... '입갤' ㅋㅋ",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 700,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/06.jpg",
+  "cap": "media/20261213-davichi/cand/c_sil.jpg",
+  "fit": "contain",
+  "src": "출처: 온라인 커뮤니티(여초 카페) 갈무리(12.13)",
+  "title": "대체로 '실망'했다는 의견",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 660,
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-davichi/v7/07.jpg",
+  "cap": "media/20261213-davichi/cand/c6.jpg",
+  "fit": "contain",
+  "src": "출처: 온라인 커뮤니티(여초 카페) 갈무리(12.13)",
+  "title": "'감다뒤'라면서\n신속 '롤백' 촉구 ㄷㄷ",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 760,
+  "cap_max_h": 860
+ }
+]
