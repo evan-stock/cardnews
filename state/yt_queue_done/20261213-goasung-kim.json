@@ -1,0 +1,28 @@
+{
+ "id": "20261213-goasung-kim",
+ "finished_at": "2026-12-13T22:38:25+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=Kdkv2HMaEmQ",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261213-goasung-kim/video/y1.mp4",
+   "mb": 13.6,
+   "view_count": 77543,
+   "title": "내가 25살에 SBS 아나운서를 그만둔 이유(1)"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=_VWZdGU0NMY",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261213-goasung-kim/video/y2.mp4",
+   "mb": 7.2,
+   "view_count": 582953,
+   "title": "20대 중반에 인생 숙제를 끝내면 어떤 기분일까?"
+  }
+ ]
+}
