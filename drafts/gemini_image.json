@@ -7,7 +7,7 @@
    "name": "bundang_bg_up",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["media/20261213-bundang/cand/bg_raw.jpg"],
+   "refs": ["state/gemini_image/ref_bundang_bg.jpg"],
    "prompt": "Upscale and restore this exact press photo. Keep the composition, framing, crop, person, face, expression, glasses, hair, suit, tie, pin badge, microphones, podium and background exactly the same. Only increase resolution and sharpness, remove JPEG blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text or watermark. Vertical 4:5."
   }
  ]
