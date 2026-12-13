@@ -31,10 +31,10 @@ for f in files: Path(f).unlink()
 spec = [
  {"kind": "single", "theme": "light", "out": str(O / "02.jpg"), "cap": str(C / "p1.jpg"), "fit": "contain",
   "box_w": 800, "cap_max_h": 830, "title_size": 56, "src": "사진: 온라인 커뮤니티 확산 사진(12.13)",
-  "title": "13일 온라인에 퍼진\n고려대 교내 게시판 '실시간'"},
+  "title": "유리 안은 테이프 자국만\n바닥엔 찢긴 종이 '10여 장'"},
  {"kind": "single", "theme": "light", "out": str(O / "03.jpg"), "cap": str(C / "p2.jpg"), "fit": "contain",
   "box_w": 800, "cap_max_h": 830, "title_size": 56, "src": "사진: 온라인 커뮤니티 확산 사진(12.13)",
-  "title": "'조희대 탄핵 반대' 대자보 10여 장이\n붙어 있던 바로 그 게시판"},
+  "title": "이틀 전 이 게시판엔\n'탄핵 반대' 대자보가 줄줄이"},
  {"kind": "single", "theme": "light", "out": str(O / "04.jpg"), "cap": str(C / "pro_daejabo.jpg"), "fit": "contain",
   "box_bg": [255, 255, 255], "pad": 20, "box_w": 1000, "cap_max_h": 600, "title_size": 60,
   "src": "출처: 온라인에 올라온 대자보(12.12)",
