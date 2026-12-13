@@ -67,7 +67,7 @@ CARDS = [
     ("04", "cap_tena", "텐아시아(12.13) 기사 화면",
      "12일 밤엔 개인 계정 기습 라이브\n인사 없이 '신곡'만 틀고 끝", 1000, 760),
     ("05", "cap_date", "아이유 인스타그램(12.13)",
-     "그리고 소개글에 붙은 한 줄\n'2027.01.04 6PM'", 1000, 760),
+     "답은 정규 6집 '언노운 퍼슨'\n2027년 1월 4일 오후 6시", 1000, 760),
     ("06", "ph_six", "사진: 뉴스1(10.22)",
      "'LILAC' 이후 6년 만의 정규 6집\n9월 선공개곡도 'Unknown Planet'", 1000, 700),
     ("07", "cap_mv", "IU '이 별로부터(Unknown Planet)' MV",
@@ -77,6 +77,7 @@ spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": 
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
          "title_size": 60}
         for n, img, src, t, bw, mh in CARDS]
+spec[2]["body"] = "전곡 하이라이트 메들리를 연주곡으로 공개"
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
