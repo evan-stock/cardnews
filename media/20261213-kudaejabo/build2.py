@@ -31,7 +31,7 @@ for f in files: Path(f).unlink()
 spec = [
  {"kind": "single", "theme": "light", "out": str(O / "02.jpg"), "cap": str(C / "p1.jpg"), "fit": "contain",
   "box_w": 800, "cap_max_h": 830, "title_size": 56, "src": "사진: 온라인 커뮤니티 확산 사진(12.13)",
-  "title": "유리 안은 테이프 자국만\n바닥엔 찢긴 종이 '10여 장'"},
+  "title": "밤새 고대 이과캠 대자보\n누군가 '신경질적으로' 다 뜯었다고"},
  {"kind": "single", "theme": "light", "out": str(O / "03.jpg"), "cap": str(C / "p2.jpg"), "fit": "contain",
   "box_w": 800, "cap_max_h": 830, "title_size": 56, "src": "사진: 온라인 커뮤니티 확산 사진(12.13)",
   "title": "이틀 전 이 게시판엔\n'탄핵 반대' 대자보가 줄줄이"},
