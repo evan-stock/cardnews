@@ -11,11 +11,11 @@
    255
   ],
   "src": "사진: 서울경제(양지마을 전경) · 내용: 한국경제(7.20)",
-  "title": "29억에 집 팔면서\n산 사람에게 '17억7천' 근저당",
+  "title": "분당 집 29억에 팔면서\n산 사람에게 '17억7천' 근저당",
   "box_w": 1000,
   "cap_max_h": 760,
   "title_size": 56,
-  "sub": "지난 7월",
+  "sub": "발단은 지난 7월",
   "pad": 0
  },
  {
@@ -30,11 +30,11 @@
    255
   ],
   "src": "사진: 연합뉴스(7.23 부동산 대토론회) · 내용: 한국경제(7.22)",
-  "title": "은행 대출은 최대 2억인데\n집주인 대출은 '17억7천'",
+  "title": "일반인 은행 대출은 최대 2억\n집주인 대출은 '17억7천'",
   "box_w": 1000,
   "cap_max_h": 760,
-  "title_size": 60,
-  "sub": "왜 '사금융' 논란이 됐나",
+  "title_size": 58,
+  "sub": "이게 왜 논란이었냐면",
   "pad": 0
  },
  {
@@ -53,32 +53,13 @@
   "box_w": 1000,
   "cap_max_h": 760,
   "title_size": 60,
-  "sub": "야당 반응",
+  "sub": "당시 야당도 같은 지적",
   "pad": 24
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261213-bundang/05.jpg",
-  "cap": "media/20261213-bundang/cand/c_pres2.jpg",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "출처: 이재명 대통령 엑스(12.13 오전 11:48) · 밑줄 편집",
-  "title": "대통령 \"매수인\n'조합원 자격' 문제 때문\"",
-  "box_w": 1000,
-  "cap_max_h": 760,
-  "title_size": 60,
-  "sub": "등기부터 넘긴 이유",
-  "pad": 24
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261213-bundang/06.jpg",
   "cap": "media/20261213-bundang/cand/c_crack.jpg",
   "fit": "contain",
   "box_bg": [
@@ -91,13 +72,13 @@
   "box_w": 1000,
   "cap_max_h": 760,
   "title_size": 60,
-  "sub": "같은 날 아침엔",
+  "sub": "그리고 오늘(12.13) 아침, 대통령 글",
   "pad": 24
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261213-bundang/07.jpg",
+  "out": "media/20261213-bundang/06.jpg",
   "cap": "media/20261213-bundang/cand/c_pres1.jpg",
   "fit": "contain",
   "box_bg": [
@@ -110,7 +91,26 @@
   "box_w": 1000,
   "cap_max_h": 760,
   "title_size": 64,
-  "sub": "3시간 뒤 직접 반박",
+  "sub": "비판이 이어지자 3시간 뒤",
+  "pad": 24
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-bundang/07.jpg",
+  "cap": "media/20261213-bundang/cand/c_pres2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "출처: 이재명 대통령 엑스(12.13 오전 11:48) · 밑줄 편집",
+  "title": "등기 먼저 넘겨준 건\n'매수인 조합원 자격' 때문",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 58,
+  "sub": "같은 글에서 해명도",
   "pad": 24
  },
  {
@@ -125,11 +125,11 @@
    255
   ],
   "src": "사진: 뉴시스(12.11) · 내용: 한국경제(7.22), 이재명 대통령 엑스(12.13)",
-  "title": "7월엔 '10월 말'이라더니\n오늘은 '11월'",
+  "title": "7월 청와대는 '10월 말'\n오늘 대통령은 '11월'",
   "box_w": 1000,
   "cap_max_h": 760,
   "title_size": 60,
-  "sub": "그런데 잔금 날짜가",
+  "sub": "그런데 잔금 날짜는 달라",
   "pad": 0
  }
 ]
