@@ -11,47 +11,7 @@
   "slides": [
    {
     "lay": "one",
-    "t": "대통령·한준호 '허위사실 경고'에 野\n\"'방귀 뀐 놈'이 성낸다\""
-   },
-   {
-    "t": "x",
-    "b": ""
-   }
-  ]
- },
- {
-  "id": "20261213-fakesin-hb",
-  "slot": "lunch",
-  "mode": "render",
-  "topic": "대통령 허위사실 반반 표지 후보 b",
-  "images": [
-   "cover_half",
-   "cover_half"
-  ],
-  "slides": [
-   {
-    "lay": "one",
-    "t": "대통령 \"허위사실 엄벌\" 26분 뒤\n한준호도 \"'책임' 묻겠다\""
-   },
-   {
-    "t": "x",
-    "b": ""
-   }
-  ]
- },
- {
-  "id": "20261213-fakesin-hc",
-  "slot": "lunch",
-  "mode": "render",
-  "topic": "대통령 허위사실 반반 표지 후보 c",
-  "images": [
-   "cover_half",
-   "cover_half"
-  ],
-  "slides": [
-   {
-    "lay": "one",
-    "t": "청문회서 말 바꾼 후보자가\n\"허위사실 '책임' 묻겠다\""
+    "t": "대통령·한준호 허위사실 경고에 野\n\"'방귀 뀐 놈'이 성낸다\""
    },
    {
     "t": "x",
