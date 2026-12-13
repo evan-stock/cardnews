@@ -30,7 +30,7 @@ ul(cmp_, 384, 602, 10 + 287); ul(cmp_, 384, 595, a.height + 50 + 287)
 cmp_.save(C / "cap_compare.jpg", quality=95)
 
 # 3장: 소속사 첫 게시물 영상(8분 1초) 한 장면
-fr = Image.open(C / "teaser_frame2.png").convert("RGB").crop((0, 120, 672, 960))
+fr = Image.open(C / "teaser_frame2.png").convert("RGB").crop((0, 260, 672, 1100))
 fr.save(C / "cap_teaser.jpg", quality=95)
 
 # 4장: 텐아시아 기사(제목 + 해당 문단)
@@ -52,6 +52,9 @@ p5.save(C / "cap_date.jpg", quality=95)
 # 7장: '이 별로부터' MV(52초) 화상통화 장면
 Image.open(C / "mv_planet.png").convert("RGB").crop((30, 0, 1250, 900)).save(C / "cap_mv.jpg", quality=95)
 
+# 8장: 월드투어 포스터(이담엔터테인먼트, 11.23 공개)
+Image.open(C / "tour_poster.png").convert("RGB").crop((0, 0, 952, 820)).save(C / "cap_tour.jpg", quality=95)
+
 # 6장 사진: 뉴스1(10.22) 성수동 행사 (12.11 게시물에 안 쓴 img2)
 i2 = Image.open(V / "img2.jpg").convert("RGB")
 i2.crop((0, 0, i2.width, round(i2.width * 0.8))).save(C / "ph_six.jpg", quality=93)
@@ -60,24 +63,27 @@ CARDS = [
     ("02", "cap_compare", "아이유 인스타그램·소속사 공식 인스타그램(12.13)",
      "개인 계정엔 'Unknown Person'\n소속사 계정엔 'A Known Person'", 1000, 760),
     ("03", "cap_teaser", "아이유 소속사 공식 인스타그램(12.12)",
-     "소속사 계정 첫 게시물은 8분 영상\n말없이 '휴대폰만' 봤다", 760, 760),
+     "소속사 계정 영상도 말 한마디 없이\n녹음실에서 '폰만 보고' 끝", 760, 760),
     ("04", "cap_tena", "텐아시아(12.13) 기사 화면",
-     "12일 밤엔 기습 라이브\n인사 없이 '신곡'만 틀고 끝", 1000, 760),
+     "12일 밤엔 개인 계정 기습 라이브\n인사 없이 '신곡'만 틀고 끝", 1000, 760),
     ("05", "cap_date", "아이유 인스타그램(12.13)",
      "그리고 소개글에 붙은 한 줄\n'2027.01.04 6PM'", 1000, 760),
     ("06", "ph_six", "사진: 뉴스1(10.22)",
      "'LILAC' 이후 6년 만의 정규 6집\n9월 선공개곡도 'Unknown Planet'", 1000, 700),
     ("07", "cap_mv", "IU '이 별로부터(Unknown Planet)' MV",
      "팬들은 '평행세계' 이야기로 해석\n다른 세계에 사는 또 다른 아이유?", 1000, 760),
+    ("08", "cap_tour", "월드투어 포스터: 이담엔터테인먼트(11.23)",
+     "그리고 1월 16일 방콕부터 월드투어\n한국 여성 솔로 최초 '도쿄돔' 입성까지", 860, 720),
 ]
 spec = [{"kind": "single", "theme": "light", "out": str(D / f"{n}.jpg"), "cap": str(C / f"{img}.jpg"),
          "fit": "contain", "box_bg": [255, 255, 255], "src": src, "title": t, "box_w": bw, "cap_max_h": mh,
          "title_size": 60}
         for n, img, src, t, bw, mh in CARDS]
+spec[6]["body"] = "10개 도시 19회 공연"
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
-react = [{"out": str(D / "08.jpg"), "sub": "누리꾼 반응",
+react = [{"out": str(D / "09.jpg"), "sub": "누리꾼 반응",
           "items": ["이번 프로모션 너무 새로워서 정규 진짜 기대됨",
                     "첫 라이브라서 너무 설렜어요 ㅋㅋㅋ",
                     "Unknown person we truly know!!!",
@@ -113,7 +119,7 @@ psh = pm.filter(ImageFilter.GaussianBlur(22)).point(lambda v: v * 0.75)
 lay = Image.new("L", (W, H), 0); lay.paste(psh, (18, 14))
 dim.paste(Image.new("RGB", (W, H)), (0, 0), lay); dim.paste(base, (0, 0), pm)
 dim.save(C / "cover_bg.jpg", quality=95)
-COVERS = {"A": "인스타 싹 밀고 무언 라방\n아이유 '미스터리' 행보", "B": "8분 내내 말없이 폰만 본\n'정체불명' 아이유", "C": "소개글엔 'Unknown Person'\n정체 숨긴 아이유 '미스터리'"}
+COVERS = {"A": "팔로워 '3,336만' 인스타 싹 밀고 무언 라방\n아이유 미스터리 행보"}
 if os.environ.get("COVERS_JSON"): COVERS = json.loads(os.environ["COVERS_JSON"])
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 1.0)), "shade_top": float(os.environ.get("SHADE_TOP", 0.42))},
@@ -122,7 +128,7 @@ for k, t in COVERS.items():
     for f in files: Path(f).unlink()
 (D / "_r").rmdir()
 import shutil; shutil.copy(C / f"cover_{os.environ.get('PICK', list(COVERS)[0])}.jpg", D / "01.jpg")
-N = 8
+N = 9
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
 sheet = Image.new("RGB", (N * 432, 540), "white")
 for k, im in enumerate(ims): sheet.paste(im.resize((432, 540)), (k * 432, 0))
