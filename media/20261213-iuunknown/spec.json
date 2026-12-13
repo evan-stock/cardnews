@@ -1,0 +1,87 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/02.jpg",
+  "cap": "media/20261213-iuunknown/cand/cap_compare.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "아이유 인스타그램·소속사 공식 인스타그램(12.13)",
+  "title": "개인 계정엔 'Unknown Person'\n소속사 계정엔 'A Known Person'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/03.jpg",
+  "cap": "media/20261213-iuunknown/cand/cap_teaser.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "아이유 소속사 공식 인스타그램(12.12)",
+  "title": "소속사 계정 첫 게시물은 8분 영상\n말없이 '휴대폰만' 봤다",
+  "box_w": 760,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/04.jpg",
+  "cap": "media/20261213-iuunknown/cand/cap_tena.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "텐아시아(12.13) 기사 화면",
+  "title": "12일 밤엔 기습 라이브\n인사 없이 '신곡'만 틀고 끝",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/05.jpg",
+  "cap": "media/20261213-iuunknown/cand/cap_date.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "아이유 인스타그램(12.13)",
+  "title": "그리고 소개글에 붙은 한 줄\n'2027.01.04 6PM'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261213-iuunknown/06.jpg",
+  "cap": "media/20261213-iuunknown/cand/ph_six.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "사진: 뉴스1(10.22)",
+  "title": "'LILAC' 이후 6년 만의 정규 6집\n9월 선공개곡도 'Unknown Planet'",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "title_size": 60
+ }
+]
