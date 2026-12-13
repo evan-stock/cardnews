@@ -316,7 +316,10 @@ def _do_publish(post):
     if post.get("kind") == "short":
         return publish_short(post)
     push_media(post)
-    urls = [media_url(post["id"], os.path.basename(f)) for f in post["files"]]
+    def _rel(f):  # 2026.12.14: media/<id>/v6/01.jpg 같은 하위 폴더 파일은 하위 경로째 쓴다(전엔 basename만 써서 상위 01.jpg가 올라감)
+        r = os.path.relpath(os.path.join(MEDIA.parent, f), MEDIA / post["id"])
+        return os.path.basename(f) if r.startswith("..") else r.replace(os.sep, "/")
+    urls = [media_url(post["id"], _rel(f)) for f in post["files"]]
     try:
         if post.get("format") == "reel":
             cover = media_url(post["id"], os.path.basename(post["cover"])) if post.get("cover") else None
