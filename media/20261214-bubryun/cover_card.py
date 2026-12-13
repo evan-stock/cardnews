@@ -24,6 +24,14 @@ if not mp.exists():
     from rembg import remove, new_session
     remove(base, session=new_session("isnet-general-use"), only_mask=True).save(mp)
 pm = Image.open(mp).convert("L").filter(ImageFilter.GaussianBlur(1.5))
+if E("BGDARK"):  # 배경만 어둡게 + 가장자리 비네트(인물 강조)
+    import numpy as np
+    k = float(E("BGDARK")); yy, xx = np.mgrid[0:H, 0:W]
+    v = 1 - 0.35 * np.clip(((xx - 700) ** 2 / 900 ** 2 + (yy - 500) ** 2 / 900 ** 2), 0, 1)
+    dark = (np.asarray(base).astype(np.float32) * (k * v)[..., None]).clip(0, 255).astype("uint8")
+    bd = Image.fromarray(dark); bd.paste(base, (0, 0), Image.open(mp).convert("L")); base_bg = bd
+else:
+    base_bg = base
 # 카드
 f = Image.open(C / ("full_" + E("CF", "111.5") + ".png")).convert("RGB")
 head = f.crop((0, 150, 720, 326)); sub = f.crop((0, 872, 720, 1026))
@@ -31,7 +39,7 @@ card = Image.new("RGB", (720, head.height + sub.height)); card.paste(head, (0, 0
 if E("CARD"): card = Image.open(C / E("CARD")).convert("RGB")
 cw = int(E("CW", 480)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS); ch = card.height
 cx0, cy0 = int(E("CX0", 36)), int(E("CTOP", 560))
-out = base.copy()
+out = base_bg.copy()
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + cw, cy0 + ch + 14), radius=22, fill=170)
 out.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
 cm = Image.new("L", (cw, ch), 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, cw - 1, ch - 1), radius=22, fill=255)
