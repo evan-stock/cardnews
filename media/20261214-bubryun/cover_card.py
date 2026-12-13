@@ -48,6 +48,9 @@ if E("NOCARD"): out = base.copy()  # 카드 없이 인물 강조만
 ps = Image.new("L", (W, H), 0); ps.paste(pm.point(lambda v: int(v * 0.75)), (18, 14))
 out.paste(Image.new("RGB", (W, H)), (0, 0), ps.filter(ImageFilter.GaussianBlur(22)))
 out.paste(base, (0, 0), pm)
+if E("FRONT"):  # 카드를 인물 앞에(신상공개형 구도)
+    out.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+    out.paste(card, (cx0, cy0), cm)
 out.save(C / "card_cover.jpg", quality=95)
 T = E("T", '법륜스님 "청년들의 민주화 세대 반감"\n\'탄압\'하고 있는 세태')
 r = render([{"t": T, "b": "", "lay": "one", "image": str(C / "card_cover.jpg")}], str(D / "_r"))[0]
