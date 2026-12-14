@@ -1,0 +1,18 @@
+{
+ "id": "20261214-kimeojun-toast",
+ "finished_at": "2026-12-14T17:38:19+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=usDNtljdgMI",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261214-kimeojun-toast/video/y1.mp4",
+   "mb": 52.1,
+   "error": "재시도 실패",
+   "view_count": 23911327,
+   "title": "이삭토스트 1인칭 알바생 시점"
+  }
+ ]
+}
