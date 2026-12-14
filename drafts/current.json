@@ -1,21 +1,23 @@
 [
  {
-  "id": "20261214-muskt-photo",
+  "id": "20261214-muskt-photo2",
   "slot": "evening",
   "mode": "collect",
-  "topic": "머스크 표지 사진 후보(11월 선전 방문)",
-  "image_pages": [
-   "https://www.thestandard.com.hk/china/article/349007/Do-you-love-China-Musks-young-son-says-yes-on-Tesla-chiefs-first-Shenzhen-visit",
-   "https://cnevpost.com/2026/11/19/elon-musk-tesla-keep-boosting-china-output/",
-   "https://cnevpost.com/2026/11/17/elon-musk-visit-china-renewing-hopes-fsd/",
-   "https://www.bastillepost.com/global/article/6380329-elon-musk-calls-himself-huge-china-fan-during-visit-to-shenzhen",
-   "https://www.globaltimes.cn/page/202611/1374628.shtml",
-   "https://www.scmp.com/news/china/diplomacy/article/3375042/elon-musk-says-his-6-year-old-son-loves-china-because-its-toy-paradise",
-   "https://www.automotiveworld.com/news/musk-vows-china-export-boost-despite-spacex-talks",
-   "https://ec.ltn.com.tw/article/breakingnews/5646798",
-   "https://www.specialtimes.co.kr/news/articleView.html?idxno=488207",
-   "https://www.thenews.com.pk/latest/1427523-elon-musks-t-country-warning-in-china-sparks-debate-online"
+  "topic": "머스크 표지 사진 후보2",
+  "image_urls": [
+   "https://cnevpost.com/wp-content/uploads/2026/11/2026111904591558-1200x675.jpg",
+   "https://assets.newsweek.com/wp-content/uploads/2026/07/GettyImages-2276188853.jpg?w=1600&quality=80",
+   "https://cnevpost.com/wp-content/uploads/2026/11/2026111707341797-1200x675.jpg",
+   "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-xl-font.jpeg",
+   "https://elmundomx.com/wp-content/uploads/2026/05/Elon-Musk-viaja-a-China-con-Trump-y-busca-negocios-millonarios-mientras-enfrenta-criticas-por-Tesla.jpg",
+   "https://rp-online.de/imgs/32/7/5/2/2/3/6/7/6/tok_5da95b47eba751ddc1f2811cb2405b49/w1900_h1356_x1500_y1071_DPA_bfunk_dpa_5FA04E004B283F95-cf3287baaf840d0b.jpg",
+   "https://www.reuters.com/resizer/v2/WMOGTXHMRFLHZNE5SXDSBHU5AY.jpg?auth=c730d4e835f88d59e4a88383f9d595b01a6bbd8be4310186d5ca4b24c201bbae&width=1200&quality=80",
+   "https://people.com/thmb/yNRx58cFq7hVnN2lhGhBDY676HQ=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1249x0:1251x2)/elon-musk-son3-051426-58b2fffe9cae41bca16d13e0a0768e24.jpg"
   ],
-  "slides": [{"t": "x"}]
+  "slides": [
+   {
+    "t": "x"
+   }
+  ]
  }
 ]
