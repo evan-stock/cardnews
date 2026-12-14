@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261214-ahnlab/02.jpg",
+  "cap": "media/20261214-ahnlab/cand/s02.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "화면: 국회의원 재산 조회(2026.3 공개, 2025.12.31 기준)",
+  "title": "작년 말 신고한 재산 1,257억\n그중 '안랩 주식'만 1,117억",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261214-ahnlab/03.jpg",
+  "cap": "media/20261214-ahnlab/cand/s03.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "화면: 안랩 주가(12.14 오전 11:15)",
+  "title": "오늘 보안주 폭등에\n안랩 하루 만에 '24%' 급등",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261214-ahnlab/04.jpg",
+  "cap": "media/20261214-ahnlab/cand/s04.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "화면: 계산기(186만 주 × 26만 원)",
+  "title": "주가 26만 원만 쳐도\n안랩 주식만 '4,836억'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ }
+]
