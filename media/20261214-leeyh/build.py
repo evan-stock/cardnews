@@ -14,7 +14,7 @@ from cardnews.render import render
 D = Path("media/20261214-leeyh"); C = D / "cand"; C.mkdir(exist_ok=True)
 V = str(D / "video/y1.mp4")
 S = "영상: 유튜브 '이영훈 변호사'(12.14)"
-Y0 = int(os.environ.get("Y0", 365))
+Y0 = int(os.environ.get("Y0", 480))
 CROP = [0, Y0, 1080, Y0 + 675]  # 위 제목 자막(y 280~340)·아래 말자막(y 1180~)을 뺀 얼굴 구간
 
 # (장, [(초, 말자막), (초, 말자막)])  말자막은 실제 말(받아쓰기 시각) 기준
