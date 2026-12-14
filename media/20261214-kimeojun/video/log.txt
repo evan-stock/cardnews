@@ -1,0 +1,9 @@
+WARNING: [youtube] 97l3EabS64I: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+WARNING: [youtube] 97l3EabS64I: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] 97l3EabS64I: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: https://www.youtube.com/watch?v=97l3EabS64I#sec=7350-7710
+total 12
+drwxr-xr-x 2 runner runner 4096 Dec 14 08:30 .
+drwxr-xr-x 3 runner runner 4096 Dec 14 08:30 ..
+-rw-r--r-- 1 runner runner  866 Dec 14 08:30 log.txt
