@@ -1,0 +1,71 @@
+{
+ "id": "20261214-muskt",
+ "slot": "evening",
+ "slot_label": "저녁",
+ "status": "approved",
+ "created_at": "2026-12-14T12:37:31.956486+09:00",
+ "topic": "머스크, 중국 선전에서 'T로 시작하는 나라' 지정학적 마찰 발언(2026.11.18 TomorrowX 화상 대담, 12.13 재확산)",
+ "category": "국제",
+ "core": "",
+ "risk": "발언은 공식 영상 원문 번역. 'T=대만'은 언론 해석으로 표기.",
+ "sources": [
+  {
+   "publisher": "iConnections 유튜브(TomorrowX Summit 공식 영상)",
+   "date": "2026.11.18",
+   "url": "https://www.youtube.com/watch?v=DY8clym2-jQ"
+  },
+  {
+   "publisher": "HK01(중천신문 전재)",
+   "date": "2026.11.20",
+   "url": "https://global.hk01.com/即时国际/60413174/"
+  },
+  {
+   "publisher": "The News International",
+   "date": "2026.12.13",
+   "url": "https://www.thenews.com.pk/latest/1427523-elon-musks-t-country-warning-in-china-sparks-debate-online"
+  },
+  {
+   "publisher": "NBC News",
+   "date": "2023.09.14",
+   "url": "https://www.nbcnews.com/news/world/taiwan-slams-elon-musk-says-not-sale-part-china-rcna105006"
+  }
+ ],
+ "slides": [
+  {
+   "t": "",
+   "b": ""
+  },
+  {
+   "t": "",
+   "b": ""
+  },
+  {
+   "t": "",
+   "b": ""
+  },
+  {
+   "t": "",
+   "b": ""
+  },
+  {
+   "t": "",
+   "b": ""
+  }
+ ],
+ "caption_full": "[머스크가 중국에서 'T로 시작하는 나라'를 꺼냈습니다]\n\n일론 머스크가 11월 18일(현지시간) 미국 오스틴에서 열린 TomorrowX 서밋에 중국 선전에서 화상으로 연결해 \"아마 앞으로 몇 년 안에 'T'로 시작하는 어떤 나라를 두고 지정학적 마찰이 좀 있을 것\"이라고 말했습니다. 나라 이름은 끝내 말하지 않았습니다.\n\n바로 앞에서는 \"올 때마다 중국의 규모와 위엄에 놀란다, 나는 중국 팬\"이라고 했고, 뒤이어 테슬라 상하이 공장에 들러 직원들에게 고맙다는 말을 하러 왔다며 \"미중이 교역 잘하고 사이좋을수록 세계에 좋은 일\"이라고 덧붙였습니다. 머스크는 이때 트럼프 대통령의 APEC 정상회의 방중 일정에 맞춰 선전을 찾았습니다.\n\n중화권·해외 언론은 이 'T'를 대만으로 읽었습니다. 머스크는 2023년 9월에도 대만을 하와이에 빗대 '중국의 일부'처럼 말했다가, 대만 외교부장에게 \"대만은 중국의 일부가 아니고 결코 팔 물건도 아니다\"라는 반박을 들었습니다. 이 발언은 12월 13일 해외 매체 보도로 다시 화제가 됐습니다.\n\n머스크가 말한 'T', 어디라고 보시나요?\n\n생각나는 친구에게 보내주세요! 팔로우하면 매일 화제 소식을 먼저 받아보실 수 있습니다.\n\n출처: iConnections 유튜브(TomorrowX Summit 공식 영상) 2026.11.18, HK01(중천신문 전재) 2026.11.20, The News International 2026.12.13\n사진: 영상: TomorrowX Summit(iConnections) 공식 영상, 표지 사진: 게티이미지(뉴스위크 게재)\n\n#일론머스크 #머스크 #대만 #미중관계 #테슬라",
+ "credits": [
+  "영상: TomorrowX Summit(iConnections) 공식 영상",
+  "표지 사진: 게티이미지(뉴스위크 게재)"
+ ],
+ "manual": true,
+ "decided_at": "2026-12-14T12:37:31.956486+09:00",
+ "files": [
+  "media/20261214-muskt/01.jpg",
+  "media/20261214-muskt/02.mp4",
+  "media/20261214-muskt/03.mp4",
+  "media/20261214-muskt/04.mp4",
+  "media/20261214-muskt/05.mp4"
+ ],
+ "publish_at": "2026-12-14T12:37:31.956486+09:00",
+ "note": "사용자 '올려'(12.14 12:37 KST), 표지 1 + 영상 4, CTA 뺌"
+}
