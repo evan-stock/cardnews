@@ -1,0 +1,47 @@
+[
+ {
+  "kind": "capture",
+  "out": "media/20261214-metadown/v2/02.jpg",
+  "bg": "media/20261214-metadown/cand/cover.jpg",
+  "sub": "다운디텍터 인도",
+  "cap": "media/20261214-metadown/cand/dd_insta.jpg",
+  "cap_w": 900,
+  "stamp": "6건 → 1,061건",
+  "title": "오후 1시 14분\n인스타 신고 '수직 상승'",
+  "note": "Business Today(12.14) 기사 속 다운디텍터 화면"
+ },
+ {
+  "kind": "number",
+  "out": "media/20261214-metadown/v2/03.jpg",
+  "bg": "media/20261214-metadown/cand/cover.jpg",
+  "sub": "다운디텍터 미국",
+  "big": "32,900",
+  "unit": "건+",
+  "desc": "인스타그램 오류 신고",
+  "title": "미국에선 인스타 신고만\n'3만 건' 넘었다",
+  "note": "한국시간 오후 1시 36분 기준 · Deccan Herald(12.14)"
+ },
+ {
+  "kind": "table",
+  "out": "media/20261214-metadown/v2/04.jpg",
+  "bg": "media/20261214-metadown/cand/cover.jpg",
+  "kicker": "무엇이 안 됐나",
+  "head": "세 앱이\n'동시에' 멈췄다",
+  "rows": [
+   {
+    "k": "인스타그램",
+    "v": "피드 '안 뜸'"
+   },
+   {
+    "k": "왓츠앱",
+    "v": "사진·파일 '전송 실패'"
+   },
+   {
+    "k": "페이스북",
+    "v": "게시물 '못 올림'"
+   }
+  ],
+  "foot": "메타는 아직 '원인 발표 없음'",
+  "note": "India News Network·Business Today(12.14)"
+ }
+]
