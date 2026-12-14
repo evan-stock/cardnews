@@ -54,16 +54,18 @@ subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json"
 CT = float(os.environ.get("CT", 29.8))
 p = C / "cover_src.png"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(CT), "-i", V, "-frames:v", "1", str(p)], check=True)
-im = Image.open(p).convert("RGB")
-cy = int(os.environ.get("CY", 372)); cx = int(os.environ.get("CX", 90)); ch = 1172 - cy  # 위 제목 자막 아래 ~ 말자막 위
-ph = im.crop((cx, cy, 1080 - cx, cy + ch)); k = 1080 / ph.width
-ph = ph.resize((1080, round(ph.height * k)), Image.LANCZOS)
-bg = Image.new("RGB", (1080, 1350), (0, 0, 0)); bg.paste(ph, (0, 0))
-a = np.array(bg).astype(np.float32); F = 250; y1 = ph.height
-ramp = np.clip((np.arange(1350) - (y1 - F)) / F, 0, 1); ramp = ramp * ramp * (3 - 2 * ramp)
-a *= (1 - ramp)[:, None, None]
-Image.fromarray(a.astype(np.uint8)).save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "\"구독자 떨어져 나갈 거 알지만…\"\n대법원장 탄핵 '반대' 이유")
+# 사진을 카드 끝까지 채운다(검은 띠 없음). 셔츠 위 말자막 띠는 바로 아래 셔츠 띠로 덮고 경계를 섞는다.
+im = np.array(Image.open(p).convert("RGB")).astype(np.float32)
+X0, X1, S0, S1 = 350, 730, 1172, 1252  # 말자막 상자(가운데)만, 바로 아래 같은 폭 셔츠로 덮음
+patch = im[S1:S1 + (S1 - S0), X0:X1].copy()
+from PIL import ImageFilter
+mk = Image.new("L", (X1 - X0, S1 - S0), 0); from PIL import ImageDraw
+ImageDraw.Draw(mk).rectangle((14, 10, X1 - X0 - 15, S1 - S0 - 11), fill=255)
+w = np.array(mk.filter(ImageFilter.GaussianBlur(7))).astype(np.float32)[..., None] / 255
+im[S0:S1, X0:X1] = im[S0:S1, X0:X1] * (1 - w) + patch * w
+cy = int(os.environ.get("CY", 372))
+Image.fromarray(im[cy:cy + 1350].astype(np.uint8)).save(C / "cover_bg.jpg", quality=95)
+COVER = os.environ.get("COVER", "경찰대 수석·반부패부 검사 출신\n대법원장 탄핵 '반대' 이유")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94); os.remove(files[0]); Path(files[1]).unlink(); (D / "_r").rmdir()
