@@ -35,7 +35,7 @@ cover.paste(Image.new("RGB", (W, H)), (0, 0), s2.filter(ImageFilter.GaussianBlur
 cover.paste(base, (0, 0), pm)
 cover.save(C / "cover_bg2.jpg", quality=95)
 COVER = os.environ.get("COVER", "김어준이 본 이순채 인기\n\"'노동을 안 해본' 세대여서\"")
-files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg2.jpg"), "shade": 0.6, "shade_top": 0.55},
+files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg2.jpg"), "shade": float(os.environ.get("SHADE", 0.72)), "shade_top": 0.55},
                 {"t": "x", "b": "", "image": str(C / "cover_bg2.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94); os.remove(files[0]); Path(files[1]).unlink(); (D / "_r").rmdir()
 ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 8)]
