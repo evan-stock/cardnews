@@ -35,7 +35,7 @@ def _req(method, path, **params):
                          **({"json": params} if method == "POST" else {"params": params}))
     j = r.json()
     if r.status_code != 200 or "error" in j:
-        raise RuntimeError(f"인스타 API 오류 {r.status_code}: {j}")
+        raise RuntimeError(f"인스타 API 오류 {r.status_code} ({method} {path.split('/')[-1]} {str(params.get('image_url') or params.get('creation_id') or params.get('media_type') or '')[-40:]}): {j}")
     return j
 
 
