@@ -491,7 +491,7 @@ def chat_id_helper():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["prepare", "tick", "watch", "publish", "chat-id", "refresh-token", "prune", "ping", "comment"])
+    ap.add_argument("cmd", choices=["prepare", "tick", "watch", "publish", "chat-id", "refresh-token", "prune", "ping", "comment", "probe"])
     ap.add_argument("--slot", choices=list(CFG["slots"]))
     ap.add_argument("--id")
     ap.add_argument("--force", action="store_true")
@@ -521,6 +521,20 @@ def main():
             print("이미 단 댓글:", post["comment_id"]); return
         j = instagram._req("POST", f"{post['ig_media_id']}/comments", message=post["comment"])
         post["comment_id"] = j.get("id"); save_post(post); print("댓글 완료:", j)
+    elif a.cmd == "probe":  # 2026-12-14: 게시 없이 인스타 API 상태 확인(계정 조회 + 이미지 등록만, 게시 안 함)
+        ig = instagram
+        env = lambda k: os.environ[k]
+        try:
+            print("계정:", ig._req("GET", env("IG_USER_ID"), fields="username,media_count"))
+        except Exception as e:
+            print("계정 조회 실패:", e)
+        for pid in (a.id or "").split(","):
+            pid, _, fn = pid.partition(":")
+            u = media_url(pid, fn or "01.jpg")
+            try:
+                print("등록 OK:", u, ig._req("POST", f"{env('IG_USER_ID')}/media", image_url=u, is_carousel_item=True))
+            except Exception as e:
+                print("등록 실패:", u, e)
     elif a.cmd == "ping":
         tg.send_text("✅ 오늘의쓸모 자동화 연결 테스트 성공!\nGitHub Actions → 텔레그램 연결이 잘 됐어요.")
 
