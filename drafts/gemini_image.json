@@ -1,14 +1,25 @@
 {
- "_for": "오늘의쓸모 20261213-kwak 표지: BBC 코리아 인터뷰 장면 화질만 개선",
+ "_for": "오늘의쓸모 20261214-kimeojun 표지: 뉴스공장 12/14 김어준 화면 화질 개선 + 4:5 확장",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "kwak_cover_up",
+   "name": "kimeojun_up24",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_kwak_cover.jpg"],
-   "prompt": "Upscale and restore this exact video still. Keep the composition, framing, crop, person, face, expression, open mouth, hair, grey suit, white shirt, gold tie, lapel pin, lavalier mic, bookshelves, hand fan and background exactly the same. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text or watermark. Vertical 4:5."
+   "refs": [
+    "state/gemini_image/ref_kimeojun_24.jpg"
+   ],
+   "prompt": "Upscale and restore this exact live broadcast video still, and extend the canvas to a vertical 4:5 portrait. Keep the person, face, expression, open mouth, glasses, beard, long hair, navy newsboy cap, pink turtleneck, black jacket, hand gesture, microphone, in-ear monitor and the dark navy studio background exactly the same. Extend the dark navy studio wall above and the jacket/desk below naturally. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text, logos or watermark. Vertical 4:5."
+  },
+  {
+   "name": "kimeojun_up225",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": [
+    "state/gemini_image/ref_kimeojun_225.jpg"
+   ],
+   "prompt": "Upscale and restore this exact live broadcast video still, and extend the canvas to a vertical 4:5 portrait. Keep the person, face, expression, open mouth, glasses, beard, long hair, navy newsboy cap, pink turtleneck, black jacket, hand gesture, microphone, in-ear monitor and the dark navy studio background exactly the same. Extend the dark navy studio wall above and the jacket/desk below naturally. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text, logos or watermark. Vertical 4:5."
   }
  ]
 }
