@@ -77,14 +77,13 @@ seg(4, 9.0, 1.4, 1190, [(0, 1.4, '너무 흥분한 나머지…', '에너지 드
 seg(5, 10.4, 2.6, 800, [(0, 2.6, '다시 보기', '1999년 초판 리자몽 위로', '음료가 콸콸')])
 # 6) 반응 + 2막(정보·의문점)
 seg(6, 13.0, 9.8, 230, [
-    (0, 2.6, '게시자 주장 (팩에서 바로 깐 카드)', '"최고 등급 PSA 10', '받을 상태였다"'),
-    (2.6, 5.0, '실제로 PSA 10 초판 리자몽은', '2022년 3월 경매에서', '42만 달러에 팔림'),
-    (5.0, 7.4, '그런데 해외 누리꾼들 지적', '앵글마다 캔이 카드에', '닿았다 안 닿았다?'),
-    (7.4, 9.8, '탁자보엔 밈코인 플랫폼 로고, 올린 사람은 밈코인 개발자', '진짜 사고일까', '조회수용 연출일까?'),
+    (0, 3.3, '게시자 주장 (팩에서 바로 깐 카드)', '"최고 등급 PSA 10', '받을 상태였다"'),
+    (3.3, 6.5, '실제로 PSA 10 초판 리자몽은', '2022년 3월 경매에서', '42만 달러에 팔림'),
+    (6.5, 9.8, '탁자보엔 밈코인 플랫폼 로고, 올린 사람은 밈코인 개발자', '진짜 사고일까', '조회수용 연출일까?'),
 ], vol=0.18)
 open(f'{R}/list.txt', 'w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in segs))
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{R}/list.txt',
-                '-vf', 'setpts=PTS-STARTPTS', '-af', 'asetpts=PTS-STARTPTS,acompressor=threshold=0.06:ratio=8:attack=5:release=200:makeup=1,alimiter=limit=0.22',  # 비명 너무 시끄럽다(사용자 12.15) → 크게 줄임
+                '-vf', 'setpts=PTS-STARTPTS', '-af', 'asetpts=PTS-STARTPTS,alimiter=limit=0.2:level=0',  # 비명 너무 시끄럽다(사용자 12.15) → 크게 줄임
                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
                 '-c:a', 'aac', '-ar', '48000', '-b:a', '160k', '-use_editlist', '0', '-movflags', '+faststart', f'{D}/reel.mp4'], check=True)
 print('done')
