@@ -1,18 +1,14 @@
 [
  {
-  "id": "20261214-metadown-photo",
+  "id": "20261214-choiminseo",
   "slot": "evening",
   "mode": "collect",
-  "topic": "메타 장애 사진 후보",
-  "image_pages": [
-   "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14",
-   "https://www.deccanherald.com/technology/instagram-facebook-whatsapp-down-for-several-users-4253270",
-   "https://www.indianewsnetwork.com/en/meta-platforms-facebook-instagram-whatsapp-down-users-report-access-issues-20261214",
-   "https://www.kenyans.co.ke/news/130254-facebook-whatsapp-and-instagram-users-report-outage-across-meta-apps",
-   "https://adaderana.lk/news/253280",
-   "https://www.digit.in/news/apps/facebook-and-instagram-down-in-india-and-other-countries-thousands-of-users-unable-are-not-able-to-use-meta-social-platforms.html",
-   "https://en.wikipedia.org/wiki/Meta_Platforms",
-   "https://en.wikipedia.org/wiki/2021_Facebook_outage"
-  ]
+  "topic": "수능 만점자 최민서 + 대학별고사 AI 커닝 사진",
+  "image_urls": [
+   "https://img3.yna.co.kr/photo/yna/YH/2026/11/18/PYH2026111820430006300_P4.jpg",
+   "https://img8.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112903510001300_P4.jpg",
+   "https://img2.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214150400530_01_i_P4.jpg"
+  ],
+  "referer": "https://www.yna.co.kr/"
  }
 ]
