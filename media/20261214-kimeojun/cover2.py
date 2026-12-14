@@ -9,10 +9,10 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from PIL import Image, ImageDraw, ImageFilter
 from cardnews.render import render
 D = Path("media/20261214-kimeojun"); C = D / "cand"; W, H = 1080, 1350
-src = Image.open(C / os.environ.get("KIMSRC", "kim_user.jpg")).convert("RGB")
-k = float(os.environ.get("K", 3.0)); kim = src.resize((round(src.width * k), round(src.height * k)), Image.LANCZOS)
+src = Image.open(C / os.environ.get("KIMSRC", "gemini_up.png")).convert("RGB")
+k = float(os.environ.get("K", 1.6)); kim = src.resize((round(src.width * k), round(src.height * k)), Image.LANCZOS)
 kim = kim.filter(ImageFilter.UnsharpMask(radius=3, percent=60, threshold=2))
-kx, ky = int(os.environ.get("KX", -90)), int(os.environ.get("KY", 60))
+kx, ky = int(os.environ.get("KX", -144)), int(os.environ.get("KY", -570))
 base = Image.new("RGB", (W, H)); base.paste(kim, (kx, ky))
 if ky + kim.height < H:  # 아래 빈 곳은 마지막 줄을 늘려 채움(어두운 제목 자리)
     row = kim.crop((0, kim.height - 4, kim.width, kim.height)).resize((kim.width, H - ky - kim.height + 4))
