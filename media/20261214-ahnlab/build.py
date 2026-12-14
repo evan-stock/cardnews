@@ -48,7 +48,7 @@ c2.paste(im, (0, (H - im.height) // 2)); c2.save(C / "c02.jpg", quality=95)
 
 COVERS = {"A": "보안주 폭등으로\n주식 '4배' 넘게 뛴 국회의원", "B": "보안주 폭등으로\n주식만 '5천억' 된 국회의원"}
 for k, t in COVERS.items():
-    files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": E("SHADE", 0.45), "shade_top": 0.6},
+    files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": E("SHADE", 1.0)},
                     {"t": "", "b": "", "raw": True, "image": str(C / "c02.jpg")}], str(D / "_r"))
     Image.open(files[0]).convert("RGB").save(D / f"cover_{k}.jpg", quality=94)
     Image.open(files[1]).convert("RGB").save(D / "02.jpg", quality=94)
