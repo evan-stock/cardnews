@@ -1,23 +1,18 @@
 [
  {
-  "id": "20261214-muskt-photo2",
+  "id": "20261214-metadown-photo",
   "slot": "evening",
   "mode": "collect",
-  "topic": "머스크 표지 사진 후보2",
-  "image_urls": [
-   "https://cnevpost.com/wp-content/uploads/2026/11/2026111904591558-1200x675.jpg",
-   "https://assets.newsweek.com/wp-content/uploads/2026/07/GettyImages-2276188853.jpg?w=1600&quality=80",
-   "https://cnevpost.com/wp-content/uploads/2026/11/2026111707341797-1200x675.jpg",
-   "https://www.teslarati.com/wp-content/uploads/2026/12/tesla-xl-font.jpeg",
-   "https://elmundomx.com/wp-content/uploads/2026/05/Elon-Musk-viaja-a-China-con-Trump-y-busca-negocios-millonarios-mientras-enfrenta-criticas-por-Tesla.jpg",
-   "https://rp-online.de/imgs/32/7/5/2/2/3/6/7/6/tok_5da95b47eba751ddc1f2811cb2405b49/w1900_h1356_x1500_y1071_DPA_bfunk_dpa_5FA04E004B283F95-cf3287baaf840d0b.jpg",
-   "https://www.reuters.com/resizer/v2/WMOGTXHMRFLHZNE5SXDSBHU5AY.jpg?auth=c730d4e835f88d59e4a88383f9d595b01a6bbd8be4310186d5ca4b24c201bbae&width=1200&quality=80",
-   "https://people.com/thmb/yNRx58cFq7hVnN2lhGhBDY676HQ=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(1249x0:1251x2)/elon-musk-son3-051426-58b2fffe9cae41bca16d13e0a0768e24.jpg"
-  ],
-  "slides": [
-   {
-    "t": "x"
-   }
+  "topic": "메타 장애 사진 후보",
+  "image_pages": [
+   "https://www.businesstoday.in/technology/news/story/whatsapp-and-instagram-down-users-report-widespread-disruption-across-meta-platforms-573007-2026-12-14",
+   "https://www.deccanherald.com/technology/instagram-facebook-whatsapp-down-for-several-users-4253270",
+   "https://www.indianewsnetwork.com/en/meta-platforms-facebook-instagram-whatsapp-down-users-report-access-issues-20261214",
+   "https://www.kenyans.co.ke/news/130254-facebook-whatsapp-and-instagram-users-report-outage-across-meta-apps",
+   "https://adaderana.lk/news/253280",
+   "https://www.digit.in/news/apps/facebook-and-instagram-down-in-india-and-other-countries-thousands-of-users-unable-are-not-able-to-use-meta-social-platforms.html",
+   "https://en.wikipedia.org/wiki/Meta_Platforms",
+   "https://en.wikipedia.org/wiki/2021_Facebook_outage"
   ]
  }
 ]
