@@ -2,7 +2,7 @@
  "id": "20261214-leeyh",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-15T08:26:39.534354+09:00",
  "topic": "검사 출신 이영훈 변호사 조희대 대법원장 탄핵 반대 쇼츠(12.14)",
  "category": "정치",
@@ -70,5 +70,8 @@
  ],
  "publish_at": "2026-12-15T08:26:39.534354+09:00",
  "note": "사용자 '올려'(12.15 08:26 KST). 참고 acmedia 구성, 표지 카드 없음.",
- "claimed_at": "2026-12-15T08:28:59.425791+09:00"
+ "claimed_at": "2026-12-15T08:28:59.425791+09:00",
+ "ig_media_id": "18166934719499135",
+ "permalink": "https://www.instagram.com/p/Dg8ouypDppH/",
+ "published_at": "2026-12-15T08:30:27.284643+09:00"
 }
