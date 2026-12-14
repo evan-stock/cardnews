@@ -1,0 +1,74 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "pad": 0,
+  "box_w": 940,
+  "cap_max_h": 800,
+  "title_size": 60,
+  "out": "media/20261214-metadown/v6/02.jpg",
+  "cap": "media/20261214-metadown/cand7/skynet_t.png",
+  "src": "X @Skynetonsol(12.14 오전 5시 25분)",
+  "title": "14일 새벽, 이 글이 올라왔다\n'42시간 뒤 인터넷이 멈춘다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "pad": 0,
+  "box_w": 940,
+  "cap_max_h": 800,
+  "title_size": 60,
+  "out": "media/20261214-metadown/v6/03.jpg",
+  "cap": "media/20261214-metadown/cand7/yes_t.png",
+  "src": "X @Skynetonsol 답글",
+  "title": "'인류는 이제 끝이냐'는 질문엔\n답은 단 한 마디 'Yes'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "box_w": 940,
+  "cap_max_h": 800,
+  "title_size": 60,
+  "out": "media/20261214-metadown/v6/04.jpg",
+  "cap": "media/20261214-metadown/cand6/h_gukje.png",
+  "src": "국제뉴스(12.14) 기사 화면",
+  "title": "그리고 8시간 뒤\n인스타·페북·왓츠앱 '먹통'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "box_w": 940,
+  "cap_max_h": 800,
+  "title_size": 60,
+  "out": "media/20261214-metadown/v6/05.jpg",
+  "cap": "media/20261214-metadown/cand7/aju.png",
+  "src": "아주경제(12.14) 기사 화면",
+  "title": "같은 날 MS 클라우드도 멈춰\n항공편 '200여 편' 결항"
+ }
+]
