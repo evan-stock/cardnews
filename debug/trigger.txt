@@ -1,6 +1,4 @@
-get 20261213-bundang https://image.fnnews.com/resource/media/image/2026/12/13/202612131223503982_l.jpg p_fn.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/11/NISI20261211_0021564469_web.jpg p_nw1.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566553_web.jpg p_nw2.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566686_web.jpg p_nw3.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566528_web.jpg p_nw4.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566566_web.jpg p_nw5.jpg
+shot 20261214-kimeojun https://n.news.naver.com/mnews/article/437/0000525478?sid=102 jtbc desk
+shot 20261214-kimeojun https://www.fmkorea.com/best/10656135208 fm1
+shot 20261214-kimeojun https://www.fmkorea.com/best/10656021505 fm0
+shot 20261214-kimeojun https://bbs.ruliweb.com/community/board/300148/read/38845389 rw1
