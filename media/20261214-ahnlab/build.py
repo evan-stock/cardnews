@@ -46,7 +46,7 @@ c2 = Image.new("RGB", (W, H), "white")
 im = cap.resize((W, round(cap.height * W / cap.width)), Image.LANCZOS)
 c2.paste(im, (0, (H - im.height) // 2)); c2.save(C / "c02.jpg", quality=95)
 
-COVERS = {"A": "보안주 폭등으로\n주식 '4배' 넘게 뛴 국회의원", "B": "보안주 폭등으로\n주식만 '5천억' 된 국회의원"}
+COVERS = {"A": "보안주 폭등으로\n자산 '4배' 뛴 국회의원", "B": "보안주 폭등으로\n자산 '5천억' 된 국회의원"}
 for k, t in COVERS.items():
     files = render([{"t": t, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": E("SHADE", 1.0)},
                     {"t": "", "b": "", "raw": True, "image": str(C / "c02.jpg")}], str(D / "_r"))
