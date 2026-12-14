@@ -2,7 +2,7 @@
  "id": "20261214-kimeojun",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-14T18:17:09.672293+09:00",
  "topic": "김어준 뉴스공장(12.14) 이삭토스트 알바 이순채 영상에 '저건 아무것도 아니잖아요', '노동을 안 해본 세대여서 그런 거 아닌가'",
  "category": "사회",
@@ -38,5 +38,8 @@
  ],
  "publish_at": "2026-12-14T18:17:09.672293+09:00",
  "note": "사용자 '올려줘'(12.14 18:16 KST).",
- "claimed_at": "2026-12-14T18:20:35.097798+09:00"
+ "claimed_at": "2026-12-14T18:20:35.097798+09:00",
+ "ig_media_id": "18042033236904989",
+ "permalink": "https://www.instagram.com/p/Dg7Hm_DlbWh/",
+ "published_at": "2026-12-14T18:21:46.990824+09:00"
 }
