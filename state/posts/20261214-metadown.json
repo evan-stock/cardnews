@@ -2,7 +2,7 @@
  "id": "20261214-metadown",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-14T16:14:59.219702+09:00",
  "topic": "스카이넷 '42시간 뒤 인터넷 중단' 글 뒤 메타·MS 같은 날 장애",
  "category": "테크",
@@ -79,5 +79,8 @@
  ],
  "publish_at": "2026-12-14T16:14:59.219702+09:00",
  "note": "6번 양식. 사용자 '올려줘'(12.14 16:13 KST).",
- "claimed_at": "2026-12-14T16:16:43.995133+09:00"
+ "claimed_at": "2026-12-14T16:16:43.995133+09:00",
+ "ig_media_id": "18019108875002705",
+ "permalink": "https://www.instagram.com/p/Dg65bhFm6HY/",
+ "published_at": "2026-12-14T16:18:03.107010+09:00"
 }
