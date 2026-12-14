@@ -1,0 +1,18 @@
+[
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v3/02.jpg",
+  "cap":"media/20261214-metadown/cand6/g_dd.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"Business Today(12.14) 기사 속 다운디텍터 화면","box_w":940,"cap_max_h":700,"title_size":60,
+  "title":"한국시간 오후 1시 14분\n인스타 신고 '6건→1,061건'"},
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v3/03.jpg",
+  "cap":"media/20261214-metadown/cand6/g_gukje.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"국제뉴스(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"20여 분 뒤엔 오류 신고가\n'3만 2,900건' 넘었다"},
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v3/04.jpg",
+  "cap":"media/20261214-metadown/cand6/g_react.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"금강일보(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"다들 '나만 안 되나' 했는데\n화면엔 '문제가 발생했습니다'"},
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v3/05.jpg",
+  "cap":"media/20261214-metadown/cand6/g_meta.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"금강일보(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"전 세계가 멈췄는데\n메타 답은 '확인 중' 한마디"}
+]
