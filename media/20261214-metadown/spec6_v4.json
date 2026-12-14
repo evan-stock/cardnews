@@ -1,0 +1,14 @@
+[
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v4/02.jpg",
+  "cap":"media/20261214-metadown/cand6/h_gukje.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"국제뉴스(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"오후 1시 36분 기준\n오류 신고 '3만 2,900건'"},
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v4/03.jpg",
+  "cap":"media/20261214-metadown/cand6/h_react.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"금강일보(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"AI 뮤즈까지 멈추고\n화면엔 '문제가 발생했습니다'"},
+ {"kind":"single","theme":"light","out":"media/20261214-metadown/v4/04.jpg",
+  "cap":"media/20261214-metadown/cand6/h_meta.png","fit":"contain","box_bg":[255,255,255],"pad":0,
+  "src":"금강일보(12.14) 기사 화면","box_w":940,"cap_max_h":800,"title_size":60,
+  "title":"전 세계가 멈췄는데\n메타 답은 '확인 중' 한마디"}
+]
