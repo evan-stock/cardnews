@@ -1,6 +1,1 @@
-get 20261213-bundang https://image.fnnews.com/resource/media/image/2026/12/13/202612131223503982_l.jpg p_fn.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/11/NISI20261211_0021564469_web.jpg p_nw1.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566553_web.jpg p_nw2.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566686_web.jpg p_nw3.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566528_web.jpg p_nw4.jpg
-get 20261213-bundang https://img1.newsis.com/2026/12/13/NISI20261213_0021566566_web.jpg p_nw5.jpg
+refsep
