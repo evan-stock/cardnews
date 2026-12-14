@@ -8,7 +8,7 @@
   "images": [
    "cover2",
    "cover2",
-   "s3_6",
+   "cover2",
    "cover2",
    "cover2",
    "cover2"
@@ -29,9 +29,14 @@
     }
    },
    {
-    "raw": true,
     "t": "",
-    "b": ""
+    "b": "",
+    "video": {
+     "src": "cand/s3_6.mp4",
+     "start": 0,
+     "dur": 7.1,
+     "audio": true
+    }
    },
    {
     "t": "",
