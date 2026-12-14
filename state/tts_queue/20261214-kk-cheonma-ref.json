@@ -1,0 +1,9 @@
+{
+ "id": "20261214-kk-cheonma-ref",
+ "render": false,
+ "items": [
+  {"key": "t00", "text": "산 정상석에 눈칠했다고 욕먹고 있는 등산객", "voice": {"voice_id": "tc_68257f68bc6e3c161ab5078d", "model": "ssfm-v30", "tempo": 1.25}},
+  {"key": "f08", "text": "하다하다 돌맘들도 있네 ㅋㅋㅋ", "voice": {"voice_id": "tc_6aa23da1f9559d89ed550d7e", "model": "ssfm-v30", "tempo": 1.15}},
+  {"key": "f10", "text": "검은 장갑이 야물게 잘하네 ㅋㅋ", "voice": {"voice_id": "tc_6aa23da1f9559d89ed550d7e", "model": "ssfm-v30", "tempo": 1.15}}
+ ]
+}
