@@ -1,8 +1,22 @@
 [
- {"kind":"single","theme":"dark","out":"media/20261215-kuwreath/02.jpg","cap":"media/20261215-kuwreath/cand/wreath_crop.jpg","box_w":940,"cap_max_h":780,
-  "src":"온라인 커뮤니티 확산 사진(12.14, 원 게시자 미상)",
-  "title":"\"윤석열 주체사상 가짜뉴스에\n'세뇌된 일베 이대남은 각성하라'\""},
- {"kind":"single","theme":"dark","out":"media/20261215-kuwreath/03.jpg","cap":"media/20261215-kuwreath/cand/gate_crop.jpg","box_w":760,"cap_max_h":800,
-  "src":"온라인 커뮤니티 확산 사진(12.14, 원 게시자 미상)",
-  "title":"옆 화환은 고려대를 겨냥\n\"'독재대학을 규탄한다'\""}
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-kuwreath/02.jpg",
+  "cap": "media/20261215-kuwreath/cand/gate_crop.jpg",
+  "box_w": 760,
+  "cap_max_h": 800,
+  "src": "온라인 커뮤니티 확산 사진(12.14, 원 게시자 미상)",
+  "title": "\"윤석열 주체사상 가짜뉴스에\n'세뇌된 일베 이대남은 각성하라'\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-kuwreath/03.jpg",
+  "cap": "media/20261215-kuwreath/cand/wreath_right.jpg",
+  "box_w": 560,
+  "cap_max_h": 820,
+  "src": "온라인 커뮤니티 확산 사진(12.14, 원 게시자 미상)",
+  "title": "옆 화환은 고려대를 겨냥\n\"'독재대학을 규탄한다'\""
+ }
 ]
