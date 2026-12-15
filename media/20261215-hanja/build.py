@@ -25,7 +25,7 @@ p5.crop((180, 0, 2884, 1300)).save(C / "shops.jpg", quality=95)
 Image.open(V / "p1_1.jpg").convert("RGB").save(C / "floor.jpg", quality=95)
 
 # ---------- 01 표지 + 06 CTA ----------
-COVER = E("COVER", "\"한국은 왜 한자 버렸나\"\n일본 작가가 내놓은 '답'")
+COVER = E("COVER", "일본인 : 한국인들 한자 안버렸다\n한자를 버린건 '일본'이다")  # 12.16 사용자: 디시 제목 그대로
 CTA = E("CTA", "한자 버린 나라는\n과연 어디일까")
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": CTA, "b": "생각나는 친구에게 보내주세요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
