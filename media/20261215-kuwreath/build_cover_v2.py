@@ -34,7 +34,7 @@ d.rounded_rectangle((cx, cy + card.height + 14, cx + tw + 28, cy + card.height +
 d.text((cx + 14, cy + card.height + 20), lab, font=f, fill=(12, 12, 14))
 out = os.environ.get("OUT", "cover_v2")
 bg.save(C / f"{out}_bg.jpg", quality=95)
-T = os.environ.get("COVER", "대자보 찢긴 고려대 정문에 근조화환\n\"이대남은 '각성하라'\"")
+T = os.environ.get("COVER", "대자보 찢긴 고려대에 근조화환\n\"일베 이대남은 '각성하라'\"")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 0.6, "image": str(C / f"{out}_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / f"{out}_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(C / f"{out}.jpg", quality=94)
