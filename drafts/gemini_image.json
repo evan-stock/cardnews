@@ -1,25 +1,14 @@
 {
- "_for": "오늘의쓸모 20261214-kimeojun 표지: 뉴스공장 12/14 김어준 화면 화질 개선 + 4:5 확장",
+ "_for": "오늘의쓸모 20261215-missgrand 표지: GrandTV 민낯 심사 망토 장면 화질 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "kimeojun_up24",
-   "aspect": "4:5",
+   "name": "missgrand_cape_up",
+   "aspect": "1:1",
    "size": "2K",
-   "refs": [
-    "state/gemini_image/ref_kimeojun_24.jpg"
-   ],
-   "prompt": "Upscale and restore this exact live broadcast video still, and extend the canvas to a vertical 4:5 portrait. Keep the person, face, expression, open mouth, glasses, beard, long hair, navy newsboy cap, pink turtleneck, black jacket, hand gesture, microphone, in-ear monitor and the dark navy studio background exactly the same. Extend the dark navy studio wall above and the jacket/desk below naturally. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text, logos or watermark. Vertical 4:5."
-  },
-  {
-   "name": "kimeojun_up225",
-   "aspect": "4:5",
-   "size": "2K",
-   "refs": [
-    "state/gemini_image/ref_kimeojun_225.jpg"
-   ],
-   "prompt": "Upscale and restore this exact live broadcast video still, and extend the canvas to a vertical 4:5 portrait. Keep the person, face, expression, open mouth, glasses, beard, long hair, navy newsboy cap, pink turtleneck, black jacket, hand gesture, microphone, in-ear monitor and the dark navy studio background exactly the same. Extend the dark navy studio wall above and the jacket/desk below naturally. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture and pores, do not smooth or beautify, do not change any facial feature. Do not add text, logos or watermark. Vertical 4:5."
+   "refs": ["state/gemini_image/ref_missgrand_cape.jpg"],
+   "prompt": "Upscale and restore this exact live broadcast video still. Keep the composition, framing, the bald woman's face, expression, pose, outstretched arms, white draped gown, silver choker and earrings, the white cape with the printed text 'A FACE WITHOUT MAKE UP IS STILL MY FACE' exactly as it is, and the blue starry stage with the 'MGI ALL STARS' LED sign exactly the same. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture, do not smooth or beautify, do not change any facial feature or proportions. Do not add any new text, logos or watermark. Square 1:1."
   }
  ]
 }
