@@ -2,7 +2,7 @@
  "id": "20261215-adotall",
  "slot": "morning",
  "slot_label": "아침",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-15T11:14:36.626525+09:00",
  "topic": "정부 '모두의AI'(SKT 에이닷올)가 최태원 회장 소송·이혼·불륜 질문엔 답을 막고 이재용·이부진 질문엔 답함, 10:36부터 정상 답변",
  "category": "테크",
@@ -74,5 +74,8 @@
  ],
  "publish_at": "2026-12-15T11:14:36.626525+09:00",
  "note": "사용자 '바꾸면 올려줘'(12.15 11:14 KST), 표지 제목 3번.",
- "claimed_at": "2026-12-15T11:16:40.097542+09:00"
+ "claimed_at": "2026-12-15T11:16:40.097542+09:00",
+ "ig_media_id": "18005564160043759",
+ "permalink": "https://www.instagram.com/p/Dg8751_l5pF/",
+ "published_at": "2026-12-15T11:18:00.464957+09:00"
 }
