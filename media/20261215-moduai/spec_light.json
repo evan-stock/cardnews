@@ -18,6 +18,24 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-moduai/03.jpg",
+  "cap": "media/20261215-moduai/cand/fm_judge_full.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 700,
+  "cap_max_h": 790,
+  "title_size": 60,
+  "sub": "15일 오전 10시 41분 화면",
+  "src": "에펨코리아 이용자 게시물(12.15)",
+  "title": "'대법원장 탄핵 잘못된 점' 물으니\n'부적절한 용어와 표현'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-moduai/04.jpg",
   "cap": "media/20261215-moduai/cand/cl_chey.png",
   "fit": "contain",
   "box_bg": [
@@ -41,7 +59,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/04.jpg",
+  "out": "media/20261215-moduai/05.jpg",
   "cap": "media/20261215-moduai/cand/carwash_vs.png",
   "fit": "contain",
   "box_bg": [
@@ -57,7 +75,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/05.jpg",
+  "out": "media/20261215-moduai/06.jpg",
   "cap": "media/20261215-moduai/cand/pp_simsimi.jpg",
   "cap_crop": [
    0,
@@ -76,5 +94,23 @@
   "title_size": 60,
   "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
   "title": "\"사과 이미지 만들어줘\" 하자\n'아스키 아트'로 그렸다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-moduai/07.jpg",
+  "cap": "media/20261215-moduai/cand/cl_pizza_kakao.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 700,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "\"양천향교역 인근 화덕피자집\" 질문",
+  "src": "클리앙 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
+  "title": "맛집 물어봤더니 톡톡박사는\n'로그인 화면'부터"
  }
 ]
