@@ -45,25 +45,37 @@ def seg(k, ss, dur, caps, x=150, vol=0.8):
 
 
 def render():
-    """장면별로 따로 만들어 이어 붙이면 장면마다 첫 프레임이 검게 깜박임(사용자 12.15 지적) → 원본 하나를 trim으로 잘라 한 번에 이어 붙인다."""
+    """장면별로 따로 만들어 이어 붙이면 장면마다 첫 프레임이 검게 깜박임(사용자 12.15 지적) → 원본 하나를 trim으로 잘라 한 번에 이어 붙인다.
+    장면 전환이 딱딱하다(12.15) → 장면 사이 0.3초 디졸브(xfade·acrossfade), 원본 프레임 수(23.976) 그대로 써서 30fps 변환 떨림 없앰."""
     global ci
+    T = 0.3; FR = '24000/1001'
     n = len(SEGS)
-    fc = f"[0:v]split={n}" + ''.join(f'[v{i}]' for i in range(n)) + f";[0:a]asplit={n}" + ''.join(f'[a{i}]' for i in range(n))
+    # 장면마다 원본을 따로 입력(-ss 앞 탐색, 빠름). split+trim 은 원본 전체를 메모리에 쌓아 너무 느림.
+    inputs = []; fc = ''
     for i, (ss, dur, x, _) in enumerate(SEGS):
-        fc += (f";[v{i}]trim=start={ss}:duration={dur},setpts=PTS-STARTPTS,crop=1620:1080:{x}:0,scale=1080:{BH}:flags=lanczos,setsar=1,fps=30[w{i}]"
-               f";[a{i}]atrim=start={ss}:duration={dur},asetpts=PTS-STARTPTS,volume=0.8,afade=t=in:d=0.12,afade=t=out:st={dur - 0.35:.3f}:d=0.35[x{i}]")  # 컷에서 대사가 뚝 끊기지 않게 살짝 페이드
-    fc += ';' + ''.join(f'[w{i}][x{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[cv][ca]'
-    total = sum(d for _, d, _, _ in SEGS)
-    fc += f";color=black:s=1080x1920:r=30:d={total}[bg];[bg][cv]overlay=0:{BY0}:eof_action=pass[b0];[b0][1:v]overlay[b1]"
-    inputs = ['-i', SRC, '-i', f'{R}/top.png']; last = 'b1'; t = 0; k = 2
-    for (ss, dur, x, caps) in SEGS:
+        inputs += ['-ss', f'{ss}', '-t', f'{dur}', '-i', SRC]
+        fc += (f";[{i}:v]setpts=PTS-STARTPTS,crop=1620:1080:{x}:0,scale=1080:{BH}:flags=lanczos,setsar=1,format=yuv420p[w{i}]"
+               f";[{i}:a]asetpts=PTS-STARTPTS,volume=0.8,aformat=sample_rates=48000:channel_layouts=stereo[x{i}]")
+    starts = []; t = 0
+    for i, (_, dur, _, _) in enumerate(SEGS):
+        starts.append(t); t += dur - T
+    total = t + T
+    lv, la = 'w0', 'x0'
+    for i in range(1, n):
+        off = starts[i]
+        fc += f";[{lv}][w{i}]xfade=transition=fade:duration={T}:offset={off:.3f}[xv{i}];[{la}][x{i}]acrossfade=d={T}[xa{i}]"
+        lv, la = f'xv{i}', f'xa{i}'
+    fc = fc[1:]
+    fc += f";color=black:s=1080x1920:r={FR}:d={total:.3f}[bg];[bg][{lv}]overlay=0:{BY0}:eof_action=pass[b0];[b0][{n}:v]overlay[b1]"
+    inputs += ['-i', f'{R}/top.png']; last = 'b1'; k = n + 1
+    for st, (ss, dur, x, caps) in zip(starts, SEGS):
         for (t0, t1, sm, b1, b2) in caps:
+            a0 = st + t0 + (T / 2 if t0 == 0 and st > 0 else 0); a1 = st + t1 - (T / 2 if abs(t1 - dur) < 1e-6 and st != starts[-1] else 0)  # 디졸브 가운데에서 자막 바꿈
             cap(ci, sm, b1, b2); inputs += ['-i', f'{R}/cap{ci}.png']
-            fc += f";[{last}][{k}:v]overlay=enable='gte(t,{t + t0:.3f})*lt(t,{t + t1:.3f})'[c{ci}]"; last = f'c{ci}'; ci += 1; k += 1
-        t += dur
-    fc += f";[ca]loudnorm=I=-18:TP=-2[ao]"
+            fc += f";[{last}][{k}:v]overlay=enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[c{ci}]"; last = f'c{ci}'; ci += 1; k += 1
+    fc += f";[{la}]loudnorm=I=-18:TP=-2[ao]"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc + f";[{last}]format=yuv420p[vo]",
-                    '-map', '[vo]', '-map', '[ao]', '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+                    '-map', '[vo]', '-map', '[ao]', '-t', f'{total:.3f}', '-r', FR, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
                     '-c:a', 'aac', '-ar', '48000', '-b:a', '160k', '-movflags', '+faststart', f'{D}/reel.mp4'], check=True)
     # 커버: 손가락 튕기는 장면(원본 88.6초), 검은 첫 프레임 피하려고 출력 시각 기준으로 뽑음
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', SRC, '-i', f'{R}/top.png', '-filter_complex',
