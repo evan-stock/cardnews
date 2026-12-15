@@ -25,17 +25,16 @@ n = Image.open(D / "video/img1.webp").convert("RGB")             # 더 네이션
 n.crop((150, 125, 760, 731)).save(C / "gown.jpg", quality=95)
 t3 = Image.open(D / "video/img2.jpg").convert("RGB")             # GrandTV 결승, 로고 잘라냄
 t3.crop((330, 150, 1330, 890)).save(C / "top3.jpg", quality=95)
-COVER = os.environ.get("COVER", "''외모 논란' 국제미인대회 참가자\n가발 벗자 받은 점수").replace("''", "'")
+COVER = os.environ.get("COVER", "'외모 논란' 태국 참가자\n세계미인대회 3등 한 이유")
 CTA = os.environ.get("CTA", "드레스 3점, 민낯 10점\n점수를 바꾼 건 '자신감'")
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": CTA, "b": "미인대회 기준, 어디까지 바뀔까요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
-Image.open(files[1]).convert("RGB").save(D / "07.jpg", quality=94)
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-subprocess.run([sys.executable, "scripts/graphic_cards.py", str(D / "graphics.json")], check=True)
-ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 8)]
-sheet = Image.new("RGB", (4 * 360, 2 * 450), (30, 30, 30))
-for i, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((i % 4) * 360, (i // 4) * 450))
+subprocess.run([sys.executable, str(D / "custom_cards.py")], check=True)  # 3·6장: 소재 맞춤 그래픽(12.15 사용자 요청)
+ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 7)]
+sheet = Image.new("RGB", (3 * 360, 2 * 450), (30, 30, 30))
+for i, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((i % 3) * 360, (i // 3) * 450))
 sheet.save(D / "all.jpg", quality=88)
