@@ -63,7 +63,7 @@ src = Image.open(grab("d", float(os.environ.get("CT", 81)), "1280:720:0:0", "cov
 src = src.crop((100, 0, 1180, 720))  # 인물 중심
 ZM = float(os.environ.get("ZM", 1.15)); kw = round(W * 1.6 * ZM); per = src.resize((kw, round(src.height * kw / src.width)), Image.LANCZOS)
 bg = src.crop((0, 0, src.width, 40)).resize((W, H)).filter(ImageFilter.GaussianBlur(30))
-kx = W - per.width + int(os.environ.get("KX", 820)); ky = H - per.height + int(os.environ.get("KY", 0))
+kx = W - per.width + int(os.environ.get("KX", 620)); ky = H - per.height + int(os.environ.get("KY", 0))
 base = bg.copy(); base.paste(per, (kx, ky))
 mk = C / "per_mask.png"
 if not mk.exists() or os.environ.get("REMASK"):
@@ -78,13 +78,13 @@ cw = int(os.environ.get("CW", 560)); card = card.resize((cw, round(card.height *
 cx0, cy0 = int(os.environ.get("CX0", 20)), int(os.environ.get("CTOP", 330))
 cm = Image.new("L", card.size, 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, card.width - 1, card.height - 1), radius=22, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + card.width, cy0 + card.height + 14), radius=22, fill=150)
-cover.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
-cover.paste(card, (cx0, cy0), cm)
+if os.environ.get("CARD"): cover.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+if os.environ.get("CARD"): cover.paste(card, (cx0, cy0), cm)  # 2026-12-15 사용자: 표지 카드 빼기
 shp = pm.point(lambda v: int(v * .6)); s2 = Image.new("L", (W, H), 0); s2.paste(shp, (18, 14))
 cover.paste(Image.new("RGB", (W, H)), (0, 0), s2.filter(ImageFilter.GaussianBlur(22)))
 cover.paste(base, (0, 0), pm)
 cover.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "수능 만점자도 흔들렸다\n\"부정행위자 때문에 '못 가면'\"")
+COVER = os.environ.get("COVER", "두 번째 얼굴 공개 수능 만점자\n\"부정행위자 때문에 '못 가면'\"")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.5)), "shade_top": 0.6},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94); os.remove(files[0]); Path(files[1]).unlink(); (D / "_r").rmdir()
