@@ -25,3 +25,17 @@ drwxr-xr-x 3 runner runner   4096 Dec 15 02:48 ..
 -rw-r--r-- 1 runner runner 213263 Dec 15 02:48 v3.png
 -rw-r--r-- 1 runner runner 276826 Dec 15 02:48 v4.jpg
 -rw-r--r-- 1 runner runner    589 Dec 15 02:48 x5.json
+total 5416
+drwxr-xr-x 2 runner runner    4096 Dec 15 02:51 .
+drwxr-xr-x 3 runner runner    4096 Dec 15 02:50 ..
+-rw-r--r-- 1 runner runner 3339143 Dec 15 02:51 img1.jpg
+-rw-r--r-- 1 runner runner    1471 Dec 15 02:50 log.txt
+-rw-r--r-- 1 runner runner  287351 Dec 15 02:50 p5_1.jpg
+-rw-r--r-- 1 runner runner  306247 Dec 15 02:50 p5_2.jpg
+-rw-r--r-- 1 runner runner  213263 Dec 15 02:50 p5_3.jpg
+-rw-r--r-- 1 runner runner  276826 Dec 15 02:50 p5_4.jpg
+-rw-r--r-- 1 runner runner  287351 Dec 15 02:50 v1.jpg
+-rw-r--r-- 1 runner runner  306247 Dec 15 02:50 v2.png
+-rw-r--r-- 1 runner runner  213263 Dec 15 02:50 v3.png
+-rw-r--r-- 1 runner runner  276826 Dec 15 02:50 v4.jpg
+-rw-r--r-- 1 runner runner     589 Dec 15 02:50 x5.json
