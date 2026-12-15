@@ -13,6 +13,8 @@ D = Path("media/20261215-missgrand"); C = D / "cand"; W, H = 1080, 1350
 # 재료
 cape = Image.open(C / "cape_src.png").convert("RGB")          # GrandTV 방송 1080x1080
 z = cape.crop((70, 20, 1010, 960)).resize((W, W), Image.LANCZOS)
+if (C / "gemini_up.png").exists():  # 제미나이 웹 화질 개선본(얼굴·별 표시 자리는 원본으로 되돌림)
+    z = Image.open(C / "gemini_up.png").convert("RGB").resize((W, W), Image.LANCZOS)
 bg = Image.new("RGB", (W, H), (0, 0, 0)); bg.paste(z, (0, 0))
 a = np.asarray(bg).astype(np.float32)
 f0 = W - 260
