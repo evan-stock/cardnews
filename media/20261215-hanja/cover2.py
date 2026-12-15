@@ -40,7 +40,7 @@ else:  # 안내판 4장 모자이크
     for i, im in enumerate(t):
         bg.paste(ImageOps.fit(im, (W // 2, H // 2)), ((i % 2) * (W // 2), (i // 2) * (H // 2)))
 bg.save(C / f"cover2_{BGV}_bg.jpg", quality=95)
-T = os.environ.get("COVER", "한국인들은 한자를 버리지 않았다\n한자를 버린건 '일본'이다")
+T = os.environ.get("COVER", "한국은 한자를 버리지 않았다\n한자를 버린건 '일본'이다")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / f"cover2_{BGV}_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / f"cover2_{BGV}_bg.jpg")}], str(D / "_r"))
 out = Image.open(files[0]).convert("RGB")
