@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw
 from cardnews.render import render
 D = Path("media/20261215-moduai"); C = D / "cand"; W, H = 1080, 1350
 E = lambda k, d: float(os.environ.get(k, d))
-src = Image.open(C / "bae_launch.jpg").convert("RGB")
+src = Image.open(C / os.environ.get("SRC", "bae_launch.jpg")).convert("RGB")
 x0, x1, y0 = int(E("X0", 520)), int(E("X1", 4120)), int(E("Y0", 300))
 top = src.crop((x0, y0, x1, src.height)); top = top.resize((W, round(top.height * W / top.width)), Image.LANCZOS)
 bg = Image.new("RGB", (W, H)); oy = int(E("OY", 40)); bg.paste(top, (0, oy))
