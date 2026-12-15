@@ -35,40 +35,6 @@
   ]
  },
  {
-  "id": "20261207-2027change",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-2027change/01.jpg",
-   "media/20261207-2027change/02.jpg",
-   "media/20261207-2027change/03.jpg",
-   "media/20261207-2027change/04.jpg",
-   "media/20261207-2027change/05.jpg",
-   "media/20261207-2027change/06.jpg",
-   "media/20261207-2027change/07.jpg",
-   "media/20261207-2027change/08.jpg",
-   "media/20261207-2027change/09.jpg"
-  ]
- },
- {
-  "id": "20261207-altman-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-altman-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261207-hemsworth",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-hemsworth/01.jpg",
-   "media/20261207-hemsworth/02.jpg",
-   "media/20261207-hemsworth/03.jpg",
-   "media/20261207-hemsworth/04.jpg",
-   "media/20261207-hemsworth/05.jpg",
-   "media/20261207-hemsworth/all.jpg"
-  ]
- },
- {
   "id": "20261207-jsh3pump",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -80,28 +46,6 @@
    "media/20261207-jsh3pump/06.jpg",
    "media/20261207-jsh3pump/07.jpg",
    "media/20261207-jsh3pump/all.jpg"
-  ]
- },
- {
-  "id": "20261207-osakasky-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-osakasky-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261207-speed199",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-speed199/01.jpg",
-   "media/20261207-speed199/02.jpg",
-   "media/20261207-speed199/03.jpg",
-   "media/20261207-speed199/04.jpg",
-   "media/20261207-speed199/05.jpg",
-   "media/20261207-speed199/06.jpg",
-   "media/20261207-speed199/07.jpg",
-   "media/20261207-speed199/08.jpg",
-   "media/20261207-speed199/all.jpg"
   ]
  },
  {
@@ -180,19 +124,6 @@
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261208-nlarm-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261208-perijove",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-perijove/01.jpg",
-   "media/20261208-perijove/02.jpg",
-   "media/20261208-perijove/03.jpg",
-   "media/20261208-perijove/04.jpg",
-   "media/20261208-perijove/05.jpg",
-   "media/20261208-perijove/06.jpg",
-   "media/20261208-perijove/all.jpg"
   ]
  },
  {
@@ -730,6 +661,42 @@
   ]
  },
  {
+  "id": "20261214-charizard-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261214-charizard-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261214-kimeojun",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261214-kimeojun/01.jpg",
+   "media/20261214-kimeojun/02.jpg",
+   "media/20261214-kimeojun/03.jpg",
+   "media/20261214-kimeojun/04.jpg",
+   "media/20261214-kimeojun/05.jpg",
+   "media/20261214-kimeojun/06.jpg",
+   "media/20261214-kimeojun/07.jpg",
+   "media/20261214-kimeojun/all.jpg"
+  ]
+ },
+ {
+  "id": "20261214-leeyh",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261214-leeyh/01.jpg",
+   "media/20261214-leeyh/02.jpg",
+   "media/20261214-leeyh/03.jpg",
+   "media/20261214-leeyh/04.jpg",
+   "media/20261214-leeyh/05.jpg",
+   "media/20261214-leeyh/06.jpg",
+   "media/20261214-leeyh/07.jpg",
+   "media/20261214-leeyh/08.jpg",
+   "media/20261214-leeyh/all.jpg"
+  ]
+ },
+ {
   "id": "20261214-metadown",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -756,6 +723,86 @@
    "media/20261214-muskt/05.jpg",
    "media/20261214-muskt/05.mp4",
    "media/20261214-muskt/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-adotall",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-adotall/01.jpg",
+   "media/20261215-adotall/02.jpg",
+   "media/20261215-adotall/03.jpg",
+   "media/20261215-adotall/04.jpg",
+   "media/20261215-adotall/05.jpg",
+   "media/20261215-adotall/06.jpg",
+   "media/20261215-adotall/07.jpg",
+   "media/20261215-adotall/08.jpg",
+   "media/20261215-adotall/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-astra-post",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-astra-post/01.jpg",
+   "media/20261215-astra-post/02.mp4",
+   "media/20261215-astra-post/02_poster.jpg",
+   "media/20261215-astra-post/03.jpg",
+   "media/20261215-astra-post/04.jpg",
+   "media/20261215-astra-post/05.jpg",
+   "media/20261215-astra-post/06.jpg",
+   "media/20261215-astra-post/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-jnu-council",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-jnu-council/01.jpg",
+   "media/20261215-jnu-council/02.jpg",
+   "media/20261215-jnu-council/03.jpg",
+   "media/20261215-jnu-council/04.jpg",
+   "media/20261215-jnu-council/05.jpg",
+   "media/20261215-jnu-council/06.jpg",
+   "media/20261215-jnu-council/07.jpg",
+   "media/20261215-jnu-council/08.jpg",
+   "media/20261215-jnu-council/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-kuwreath",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-kuwreath/01.jpg",
+   "media/20261215-kuwreath/02.jpg",
+   "media/20261215-kuwreath/03.jpg",
+   "media/20261215-kuwreath/04.jpg",
+   "media/20261215-kuwreath/05.jpg",
+   "media/20261215-kuwreath/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-moduai",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-moduai/01.jpg",
+   "media/20261215-moduai/02.jpg",
+   "media/20261215-moduai/03.jpg",
+   "media/20261215-moduai/04.jpg",
+   "media/20261215-moduai/05.jpg",
+   "media/20261215-moduai/06.jpg",
+   "media/20261215-moduai/07.jpg",
+   "media/20261215-moduai/08.jpg",
+   "media/20261215-moduai/09.jpg",
+   "media/20261215-moduai/10.jpg",
+   "media/20261215-moduai/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-openai-jarvis-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-openai-jarvis-reel/reel.mp4"
   ]
  }
 ]
