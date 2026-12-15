@@ -38,7 +38,9 @@ jobs:
               open(b+'.srt','w').write('\n'.join(srt))
               print(f, len(out))
           PY
-      - run: |
+      - run: for f in $(git ls-files -o --exclude-standard media | grep '\.srt$'); do echo "== $f"; cat "$f"; done
+      - timeout-minutes: 4
+        run: |
           git config user.name cardnews-bot; git config user.email cardnews-bot@users.noreply.github.com
           git add -A media state/tts_test
           git diff --cached --quiet || { git commit -m "transcribe"; for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((i*7)); done; }
