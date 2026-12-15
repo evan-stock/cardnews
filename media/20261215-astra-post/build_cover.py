@@ -1,4 +1,4 @@
-"""표지: 경복궁 입체도감(클리앙 이용자가 GPT-6.3 아스트라로 만든 웹앱) 광화문 앞거리 화면 꽉 + lay one. 저장소 루트에서 실행."""
+"""표지: 펨코 원글 실험의 실제 종이(위) + 펜 든 손 영상 장면(아래) + lay one. 저장소 루트에서 실행."""
 import os, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; os.chdir(R); sys.path.insert(0, str(R))
