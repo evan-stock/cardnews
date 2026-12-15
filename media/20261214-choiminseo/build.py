@@ -88,8 +88,18 @@ COVER = os.environ.get("COVER", "두 번째 얼굴 공개 수능 만점자\n\"�
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.5)), "shade_top": 0.6},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94); os.remove(files[0]); Path(files[1]).unlink(); (D / "_r").rmdir()
-ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 10)]
-sheet = Image.new("RGB", (5 * 405, 2 * 506), "white")
+react = [{"out": str(D / "10.jpg"), "sub": "잇올 인터뷰 영상 유튜브 댓글 반응",
+          "items": ["연애하면서 수능 만점이 가능하구나",
+                    "투투 만점자는 진짜 위대하다",
+                    "언매를 8~10분 안에 푸는 게 가능하네 ㄷㄷ",
+                    "정당하게 노력해서 쟁취한 사람들의 노력을\n'부정행위 아님?' 한마디로 의심하는 것도\n누군가의 노력을 폄하하는 거임",
+                    "자랑스럽다 아들아"],
+          "title": "노력한 만점자에겐 의심보다 '축하' 먼저",
+          "note": "출처: 유튜브 '잇올' 영상 댓글(12.15), 표현 일부 줄임"}]
+(D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 11)]
+sheet = Image.new("RGB", (5 * 405, 2 * 506), "white")  # 10장
 for k, im in enumerate(ims): sheet.paste(im.resize((405, 506)), ((k % 5) * 405, (k // 5) * 506))
 sheet.save(D / "all.jpg", quality=85)
 print("ok")
