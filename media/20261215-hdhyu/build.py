@@ -26,7 +26,7 @@ COVER = os.environ.get("COVER", "'폭행 당해 쓰러져' 속보 뜬 한동훈\
 slides = [
     {"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
     {"sub": "그래서 뭐에 맞았나", "t": "'핫팩'? '가방'?\n보도마다 다르다",
-     "b": "언론은 '핫팩 추정 물체', 경찰은 영상상 '가방'으로 추정했습니다. 본인은 \"딱딱한 물체\"에 눈 쪽을 맞았다고 했고, 온라인에선 \"머플러에 맞은 것\"이라는 말까지 나왔습니다.",
+     "b": "영상엔 옷 같은 천 뭉치가 보입니다. 언론은 '핫팩 추정 물체', 경찰은 '가방'으로 추정했고, 본인은 \"딱딱한 물체\"에 눈 쪽을 맞았다고 했습니다.",
      "image": str(C / "arrive_crop.jpg")},
     {"sub": "던진 사람은", "t": "70대 여성\n경찰 조사서 혐의 인정",
      "b": "경찰은 오후 7시 30분쯤 A씨를 임의동행했고, A씨는 혐의를 인정했습니다. 경찰은 폭행·특수폭행 혐의 적용을 검토하고 있습니다.",
@@ -46,7 +46,7 @@ spec = [
      "frames": [{"img": f"{C}/f_2.0.png", "crop": [430, 120, 1830, 995],
                  "sub": "15일 오후 6시쯤 경산 영남대역 앞\n'대법원장 탄핵 반대' 대학생 집회"},
                 {"img": f"{C}/f_7.76.png", "crop": [430, 120, 1830, 995],
-                 "sub": "\"배신자\" 고성 속\n날아든 '알록달록한 천 뭉치'"}]},
+                 "sub": "\"배신자\" 고성 속\n날아든 '옷 같은 천 뭉치'"}]},
     {"kind": "stack", "out": f"{D}/04.jpg", "src": "영상: 유튜브 '우파사령부' / 연합뉴스TV(12.15)",
      "frames": [{"img": f"{C}/f_8.23.png", "crop": [430, 120, 1830, 995],
                  "sub": "얼굴 감싸 쥐고\n그대로 주저앉아"},
@@ -55,7 +55,9 @@ spec = [
 ]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 8)]
+(D / "03.jpg").unlink(missing_ok=True)  # 3장은 영상 장(03.mp4, 12.15 사용자 "맞는 장면 동영상으로")
+subprocess.run(["ffmpeg","-v","error","-y","-ss","5.4","-i",str(D/"03.mp4"),"-frames:v","1",str(C/"03_still.jpg")],check=True)
+ims = [Image.open(D / f"{i:02d}.jpg" if i != 3 else C / "03_still.jpg").resize((360, 450)) for i in range(1, 8)]
 a = Image.new("RGB", (360 * 4, 900), (30, 30, 30))
 for i, im in enumerate(ims): a.paste(im, ((i % 4) * 360, (i // 4) * 450))
 a.save(D / "all.jpg", quality=88)
