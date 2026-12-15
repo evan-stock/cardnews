@@ -1,14 +1,8 @@
-get 20261215-moduai https://news.nateimg.co.kr/orgImg/cz/2026/12/14/cz_1797238204439_361703_0.jpg bae_launch.jpg
-get 20261215-moduai https://news.nateimg.co.kr/orgImg/hr/2026/12/14/rcv.YNA.20261214.PYH2026121416850001300_P1.jpg yna_launch.jpg
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215140348_bfuR0dbHX6.png pp_carwash.png
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215142115_923OOACMun.png pp_carwash_gpt.png
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215133620_Y7Hc1QFtyy.jpg pp_tried.jpg
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215124059_XuLKdkM3HT.jpg pp_simsimi.jpg
-get 20261215-moduai https://cdn3.ppomppu.co.kr/zboard/data3/2026/1215/20261215151722_ZKAt2uvBrH.png pp_sudoku.png
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215115000_q7fuj3uOX6.png pp_bench.png
-get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215145544_WWZwB3LQhH.jpg pp_90.jpg
-shot 20261215-moduai https://m.news.nate.com/view/20261214n28934 nate_cz desk clean noimg
-shot 20261215-moduai https://www.aitimes.com/news/articleView.html?idxno=217986 ait_90 desk clean noimg
-shot 20261215-moduai https://www.aitimes.com/news/articleView.html?idxno=218468 ait_day1 desk clean noimg
-shot 20261215-moduai https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 dh_day1 desk clean noimg
-shot 20261215-moduai https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10225147 pp1
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215143931_jU3HZ8NbIB.jpg pp_kakao1.jpg
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215143722_Pe0SwSaLDT.jpg pp_kakao0.jpg
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215143959_GVu45bYAIB.jpg pp_kakao2.jpg
+get 20261215-moduai https://edgio.clien.net/F01/2026/12/15885263/849f74901d0a8.png?scale=width:740 cl_pizza_skt.png
+get 20261215-moduai https://edgio.clien.net/F01/2026/12/15885265/848eb44ffd437.png?scale=width:740 cl_pizza_kakao.png
+get 20261215-moduai https://edgio.clien.net/F01/2026/12/15885266/84a02ccea3c80.png?scale=width:740 cl_pizza_kt.png
+shot 20261215-moduai https://www.clien.net/service/board/park/19308599 cl_pizza
+shot 20261215-moduai https://www.clien.net/service/board/park/19308626 cl_graph
