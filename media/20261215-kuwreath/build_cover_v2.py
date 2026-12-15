@@ -35,7 +35,7 @@ d.text((cx + 14, cy + card.height + 20), lab, font=f, fill=(12, 12, 14))
 out = os.environ.get("OUT", "cover_v2")
 bg.save(C / f"{out}_bg.jpg", quality=95)
 T = os.environ.get("COVER", "대자보 찢긴 고려대에 근조화환\n\"'일베 이대남'은 각성하라\"")
-files = render([{"t": T, "b": "", "lay": "one", "shade": float(os.environ.get("SHADE", 0.85)), "image": str(C / f"{out}_bg.jpg")},
+files = render([{"t": T, "b": "", "lay": "one", "shade": float(os.environ.get("SHADE", 1.02)), "image": str(C / f"{out}_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / f"{out}_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(C / f"{out}.jpg", quality=94)
 for f_ in files: os.remove(f_)
