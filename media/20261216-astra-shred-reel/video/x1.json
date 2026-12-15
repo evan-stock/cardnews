@@ -1,0 +1,22 @@
+{
+ "src": "fxtwitter",
+ "author": "thijs",
+ "name": "thijs",
+ "date": "Tue Dec 15 19:49:59 +0000 2026",
+ "text": "6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds.\n\ni shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes.\n\nit had no prior context on the documents, or even how many!",
+ "views": 4974705,
+ "likes": 40099,
+ "retweets": 3350,
+ "quote": null,
+ "url": "https://x.com/thijs/status/2132926162313920640",
+ "id": "2132926162313920640",
+ "videos": [
+  {
+   "url": "https://video.twimg.com/amplify_video/2132926060530675712/vid/avc1/1920x1080/2zvm3Hclw9UfoeQ0.mp4?tag=29",
+   "w": 1920,
+   "h": 1080,
+   "dur": 61.524
+  }
+ ],
+ "errors": []
+}
