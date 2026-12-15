@@ -25,7 +25,7 @@ p5.crop((180, 0, 2884, 1300)).save(C / "shops.jpg", quality=95)
 Image.open(V / "p1_1.jpg").convert("RGB").save(C / "floor.jpg", quality=95)
 
 # ---------- 01 표지 + 06 CTA ----------
-COVER = E("COVER", "'한자 버린 한국' 비하에\n일본 작가가 올린 '사진'")
+COVER = E("COVER", "\"한국은 왜 한자 버렸나\"\n일본 작가가 내놓은 '답'")
 CTA = E("CTA", "한자 버린 나라는\n과연 어디일까")
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": CTA, "b": "생각나는 친구에게 보내주세요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
@@ -44,11 +44,11 @@ for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
 
 # ---------- 02 캡처 카드(가게 안내판) ----------
-Image.open(C / "embed_dark.jpg").convert("RGB").crop((0, 0, 860, 1140)).save(C / "post.jpg", quality=95)  # 원글 캡처(게시 시각 줄은 UTC라 잘라냄)
+Image.open(C / "post_ko.png").convert("RGB").crop((0, 0, 900, 852)).save(C / "post.jpg", quality=95)  # 원글 캡처: 로그인 크롬 한글 번역본(12.16 사용자 지시)
 spec = [{"kind": "single", "theme": "dark", "out": str(D / "02.jpg"), "cap": str(C / "post.jpg"),
-         "box_w": 600, "cap_max_h": 800, "src": "우에노 요헤이 게시글(12.15) 화면",
+         "box_w": 880, "cap_max_h": 860, "src": "우에노 요헤이 게시글(12.15) 화면, 한국어 자동 번역",
          "title": "'한국은 왜 한자를 버렸나' 조롱에\n일본 작가가 올린 '반박글'",
-         "body": "\"현대 한국어를 조금만 공부해 보면 재미있는 사실을 알게 된다. 표기는 한글이지만 한자어로 표현하는 경우가 적지 않다.\""},
+         "body": ""},
         {"kind": "single", "theme": "dark", "out": str(D / "03.jpg"), "cap": str(C / "shops.jpg"),
          "box_w": 940, "cap_max_h": 640, "src": "사진: 우에노 요헤이 게시글(12.15)",
          "title": "일본 백화점 안내판\n'한자'는 안 보이고 '가타카나'만",
