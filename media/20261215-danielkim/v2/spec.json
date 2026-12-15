@@ -1,0 +1,121 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/02.jpg",
+  "cap": "media/20261215-danielkim/cand/f2.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 760,
+  "cap_max_h": 1010,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "'로스트' 그 배우\n꽈찌쭈형 '대니얼 대 킴'",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/03.jpg",
+  "cap": "media/20261215-danielkim/cand/f3.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 690,
+  "cap_max_h": 900,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "재키 량 사건 터지자\n'인스타 성명'을 올렸다",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/04.jpg",
+  "cap": "media/20261215-danielkim/cand/f4.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 760,
+  "cap_max_h": 1010,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "\"이 사건은 'murder'다\"\n'명백한 살해'라고 못 박아",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/05.jpg",
+  "cap": "media/20261215-danielkim/cand/f6.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 690,
+  "cap_max_h": 900,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "아시안이 매일 겪는\n'일상화된 공포'까지 꺼냈다",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/06.jpg",
+  "cap": "media/20261215-danielkim/cand/f7.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 760,
+  "cap_max_h": 1010,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "그리고 뉴욕시장\n'맘다니'를 직접 저격",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/07.jpg",
+  "cap": "media/20261215-danielkim/cand/f8.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 690,
+  "cap_max_h": 900,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "\"비겁하게 피할 건지\n'지금 결정해라'\"",
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-danielkim/08.jpg",
+  "cap": "media/20261215-danielkim/cand/f9.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 760,
+  "cap_max_h": 1010,
+  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
+  "title": "이 글이 '미국인들 마음' 울렸고\n시민들이 거리로 나왔다",
+  "title_size": 58
+ }
+]
