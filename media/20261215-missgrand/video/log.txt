@@ -5,3 +5,9 @@ total 12
 drwxr-xr-x 2 runner runner 4096 Dec 15 11:27 .
 drwxr-xr-x 4 runner runner 4096 Dec 15 11:27 ..
 -rw-r--r-- 1 runner runner  600 Dec 15 11:27 log.txt
+total 448
+drwxr-xr-x 2 runner runner   4096 Dec 15 11:30 .
+drwxr-xr-x 3 runner runner   4096 Dec 15 11:29 ..
+-rw-r--r-- 1 runner runner 138318 Dec 15 11:30 img1.webp
+-rw-r--r-- 1 runner runner 303431 Dec 15 11:30 img2.jpg
+-rw-r--r-- 1 runner runner    757 Dec 15 11:29 log.txt
