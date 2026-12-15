@@ -9,7 +9,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from PIL import Image
 from cardnews.render import render
 D = Path("media/20261216-astra-dice"); C = D / "cand"
-T = os.environ.get("COVER", "미래를 볼 수도 있다는\n'GPT 신모델' 근황")
+T = os.environ.get("COVER", "미래를 예측한다는\n'GPT 6.3 아스트라' 근황")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)

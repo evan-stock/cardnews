@@ -5,19 +5,19 @@
   "fit": "contain",
   "box_w": 1000,
   "title_size": 60,
-  "out": "media/20261216-astra-dice/02.mp4",
-  "cap": "media/20261216-astra-dice/cand/v1_0.3.png",
   "rect": [
    0,
    0,
    1280,
    720
   ],
-  "vsrc": "media/20261216-astra-dice/video/v1.mp4",
+  "vsrc": "media/20261216-astra-dice/video/v1_ko.mp4",
+  "src": "중국 온라인 확산 영상(원 게시자 미상), 한국어 편집",
+  "out": "media/20261216-astra-dice/02.mp4",
+  "cap": "media/20261216-astra-dice/cand/ko_0.3.png",
   "ss": 0.3,
-  "t": 10.2,
-  "sub": "중국에서 화제 된 실험 영상",
-  "src": "중국 온라인 확산 영상(원 게시자 미상)",
+  "t": 10.05,
+  "sub": "GPT 6.3 아스트라 실험 영상",
   "title": "컵 흔드는 영상만 주고\n'마지막에 몇 점?'"
  },
  {
@@ -26,20 +26,20 @@
   "fit": "contain",
   "box_w": 1000,
   "title_size": 60,
-  "out": "media/20261216-astra-dice/03.mp4",
-  "cap": "media/20261216-astra-dice/cand/v1_15.2.png",
   "rect": [
    0,
    0,
    1280,
    720
   ],
-  "vsrc": "media/20261216-astra-dice/video/v1.mp4",
-  "ss": 15.2,
-  "t": 20.3,
+  "vsrc": "media/20261216-astra-dice/video/v1_ko.mp4",
+  "src": "중국 온라인 확산 영상(원 게시자 미상), 한국어 편집",
+  "out": "media/20261216-astra-dice/03.mp4",
+  "cap": "media/20261216-astra-dice/cand/ko_10.6.png",
+  "ss": 10.65,
+  "t": 13.0,
   "sub": "영상 속 GPT의 분석 과정",
-  "src": "중국 온라인 확산 영상(원 게시자 미상)",
-  "title": "부딪히는 소리 '5번' 듣고\n1,800번 굴려 봤다"
+  "title": "1,800번 굴려 보고\n'충돌 소리'와 맞춰 봤다"
  },
  {
   "kind": "single",
@@ -47,19 +47,40 @@
   "fit": "contain",
   "box_w": 1000,
   "title_size": 60,
-  "out": "media/20261216-astra-dice/04.mp4",
-  "cap": "media/20261216-astra-dice/cand/v1_36.3.png",
   "rect": [
    0,
    0,
    1280,
    720
   ],
-  "vsrc": "media/20261216-astra-dice/video/v1.mp4",
-  "ss": 36.3,
-  "t": 11.4,
+  "vsrc": "media/20261216-astra-dice/video/v1_ko.mp4",
+  "src": "중국 온라인 확산 영상(원 게시자 미상), 한국어 편집",
+  "out": "media/20261216-astra-dice/04.mp4",
+  "cap": "media/20261216-astra-dice/cand/ko_23.9.png",
+  "ss": 23.95,
+  "t": 11.7,
+  "sub": "보이지 않는 컵 속 추론",
+  "title": "컵 안은 안 보이는데\n'궤적'까지 그려 냈다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 60,
+  "rect": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "vsrc": "media/20261216-astra-dice/video/v1_ko.mp4",
+  "src": "중국 온라인 확산 영상(원 게시자 미상), 한국어 편집",
+  "out": "media/20261216-astra-dice/05.mp4",
+  "cap": "media/20261216-astra-dice/cand/ko_35.9.png",
+  "ss": 35.95,
+  "t": 12.0,
   "sub": "컵을 열어 보니",
-  "src": "중국 온라인 확산 영상(원 게시자 미상)",
-  "title": "예측한 숫자는 '3'\n결과도 3이었다"
+  "title": "예측한 숫자는 '3'\n열어 보니 진짜 3"
  }
 ]
