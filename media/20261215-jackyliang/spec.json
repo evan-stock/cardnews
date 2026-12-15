@@ -1,14 +1,42 @@
 [
- {"kind":"single","theme":"dark","out":"media/20261215-jackyliang/03.jpg","cap":"media/20261215-jackyliang/cand/img2.jpg","box_w":960,"cap_max_h":760,
-  "src":"사진: amNewYork / Dean Moses(12.14)",
-  "title":"검사장 \"17세가 '주동자'\"\n\"의식 잃은 듯한 피해자를 때렸다\""},
- {"kind":"single","theme":"dark","out":"media/20261215-jackyliang/04.jpg","cap":"media/20261215-jackyliang/cand/img3.jpg","box_w":680,"cap_max_h":820,
-  "src":"사진: amNewYork / Dean Moses(12.14)",
-  "title":"그런데 재판 끝나고 나온 가해자 측 일행\n'양손 가운뎃손가락'"},
- {"kind":"single","theme":"dark","out":"media/20261215-jackyliang/05.jpg","cap":"media/20261215-jackyliang/cand/img4.jpg","box_w":960,"cap_max_h":760,
-  "src":"사진: amNewYork / Dean Moses(12.14)",
-  "title":"이를 본 량 지지자가 소리치자\n법원 경찰이 '곧바로 연행'"},
- {"kind":"single","theme":"dark","out":"media/20261215-jackyliang/06.jpg","cap":"media/20261215-jackyliang/cand/img6.jpg","box_w":960,"cap_max_h":760,
-  "src":"사진: amNewYork / Dean Moses(12.14)",
-  "title":"유족 측 \"'편 가르기'는 원치 않는다\"\n\"청소년 폭력에 경각심 가져야\""}
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-jackyliang/02.jpg",
+  "cap": "media/20261215-jackyliang/cand/img2.jpg",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "사진: amNewYork / Dean Moses(12.14)",
+  "title": "17세 주범은 성인 재판 확정\n검사장 \"'의식 잃은' 피해자를 때렸다\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-jackyliang/03.jpg",
+  "cap": "media/20261215-jackyliang/cand/img3.jpg",
+  "box_w": 680,
+  "cap_max_h": 820,
+  "src": "사진: amNewYork / Dean Moses(12.14)",
+  "title": "그런데 재판 끝나고 나온 가해자 측 일행\n'양손 가운뎃손가락'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-jackyliang/04.jpg",
+  "cap": "media/20261215-jackyliang/cand/img4.jpg",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "사진: amNewYork / Dean Moses(12.14)",
+  "title": "이를 본 량 지지자가 소리치자\n법원 경찰이 '곧바로 연행'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-jackyliang/05.jpg",
+  "cap": "media/20261215-jackyliang/cand/img6.jpg",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "사진: amNewYork / Dean Moses(12.14)",
+  "title": "유족 측 \"'편 가르기'는 원치 않는다\"\n\"청소년 폭력에 경각심 가져야\""
+ }
 ]
