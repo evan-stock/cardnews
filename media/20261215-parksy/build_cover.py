@@ -44,6 +44,6 @@ bg.save(C / "cover_bg.jpg", quality=95)
 T = os.environ.get("COVER", "이 대통령 수사한 검사 '면직'\n\"진실을 징계할 수는 없다\"")
 files = render([{"t": T, "b": "", "lay": "one", "shade": float(os.environ.get("SHADE", 1.02)), "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
+Image.open(files[0]).convert("RGB").save(D / os.environ.get("OUTF","01.jpg"), quality=94)
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()

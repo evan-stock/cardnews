@@ -10,7 +10,7 @@ from PIL import Image
 from cardnews.render import render
 D = "media/20261215-parksy"
 files = render([{"t": "x", "b": "", "lay": "one", "shade": 1.02, "image": f"{D}/cand/cover_bg.jpg"},
-                {"t": os.environ.get("CTA", "대통령 수사한 검사는 면직\n'재판'은 멈췄다"), "b": "다음엔 공수처·특검 수사 소식 이어서 올립니다", "image": f"{D}/cand/cover_bg.jpg"}], f"{D}/_r")
-Image.open(files[1]).convert("RGB").save(f"{D}/12.jpg", quality=94)
+                {"t": os.environ.get("CTA", "대통령 수사한 검사는 면직\n'재판'은 멈췄다"), "b": os.environ.get("CTAB","다음엔 공수처·특검 수사 소식 이어서 올립니다"), "image": f"{D}/cand/cover_bg.jpg"}], f"{D}/_r")
+Image.open(files[1]).convert("RGB").save(f"{D}/"+os.environ.get("OUTF","12.jpg"), quality=94)
 for f in files: os.remove(f)
 os.rmdir(f"{D}/_r")
