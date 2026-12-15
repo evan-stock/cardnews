@@ -3,6 +3,17 @@
   "kind": "single",
   "theme": "dark",
   "out": "media/20261215-hanja/02.jpg",
+  "cap": "media/20261215-hanja/cand/post.jpg",
+  "box_w": 600,
+  "cap_max_h": 800,
+  "src": "우에노 요헤이 게시글(12.15) 화면",
+  "title": "'한국은 왜 한자를 버렸나' 조롱에\n일본 작가가 올린 '반박글'",
+  "body": "\"현대 한국어를 조금만 공부해 보면 재미있는 사실을 알게 된다. 표기는 한글이지만 한자어로 표현하는 경우가 적지 않다.\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261215-hanja/03.jpg",
   "cap": "media/20261215-hanja/cand/shops.jpg",
   "box_w": 940,
   "cap_max_h": 640,

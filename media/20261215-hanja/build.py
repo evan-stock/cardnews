@@ -39,12 +39,17 @@ fr = Image.new("RGB", (CW + 12, card.height + 12), (255, 255, 255))
 m = Image.new("L", fr.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, fr.width - 1, fr.height - 1), radius=22, fill=255)
 fr.paste(card, (6, 6)); bg.paste(fr, (cx - 6, cy - 6), m)
 bg.save(D / "01.jpg", quality=94)
-Image.open(files[1]).convert("RGB").save(D / "06.jpg", quality=94)
+Image.open(files[1]).convert("RGB").save(D / "07.jpg", quality=94)
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
 
 # ---------- 02 캡처 카드(가게 안내판) ----------
-spec = [{"kind": "single", "theme": "dark", "out": str(D / "02.jpg"), "cap": str(C / "shops.jpg"),
+Image.open(C / "embed_dark.jpg").convert("RGB").crop((0, 0, 860, 1140)).save(C / "post.jpg", quality=95)  # 원글 캡처(게시 시각 줄은 UTC라 잘라냄)
+spec = [{"kind": "single", "theme": "dark", "out": str(D / "02.jpg"), "cap": str(C / "post.jpg"),
+         "box_w": 600, "cap_max_h": 800, "src": "우에노 요헤이 게시글(12.15) 화면",
+         "title": "'한국은 왜 한자를 버렸나' 조롱에\n일본 작가가 올린 '반박글'",
+         "body": "\"현대 한국어를 조금만 공부해 보면 재미있는 사실을 알게 된다. 표기는 한글이지만 한자어로 표현하는 경우가 적지 않다.\""},
+        {"kind": "single", "theme": "dark", "out": str(D / "03.jpg"), "cap": str(C / "shops.jpg"),
          "box_w": 940, "cap_max_h": 640, "src": "사진: 우에노 요헤이 게시글(12.15)",
          "title": "일본 백화점 안내판\n'한자'는 안 보이고 '가타카나'만",
          "body": "\"스테이셔너리·커틀러리, 뜻 아는 일본인이 몇이나 될까. 슈즈를 '구쓰'라고 쓰면 혼나나?\" 일본 논픽션 작가 우에노 요헤이가 15일 올린 글입니다."}]
@@ -93,7 +98,7 @@ for i, (j, jr, k, kc) in enumerate(rows):
     y += rh
 note(d, y + 30, "우에노 요헤이 게시글(12.15)에 든 예시 8개 · 한자는 원글 표기(일본 신자체)")
 logo(im, 0, H - 78, 40, center=True)
-im.save(D / "03.jpg", quality=94)
+im.save(D / "04.jpg", quality=94)
 
 # ---------- 04 핵심 문장 인용 ----------
 im = bgimg(C / "floor.jpg", dark=0.86); d = ImageDraw.Draw(im)
@@ -108,7 +113,7 @@ for ln in ["한자를 버린 한국인은 한자어를 만들고,", "한자를 �
     d.text((CX - d.textlength(ln, font=fB) / 2, yy), ln, font=fB, fill=(225, 226, 230)); yy += 58
 note(d, yy + 40, "출처: 우에노 요헤이 게시글(12.15, 일본어 원문 번역)")
 logo(im, 0, H - 78, 40, center=True)
-im.save(D / "04.jpg", quality=94)
+im.save(D / "05.jpg", quality=94)
 
 # ---------- 05 반응(일본 / 한국) ----------
 im = bgimg(C / "shops.jpg", dark=0.84); d = ImageDraw.Draw(im)
@@ -138,10 +143,10 @@ for t in ["한자어를 안 버린\n거지, 한자는 버린 지\n너무 오래�
     yr = bubble(W - 56, yr, t, YE, (12, 12, 14), "r")
 note(d, max(y, yr) + 6, "일본: 원글 인용·답글(12.15, 번역) / 한국: 디시인사이드 싱글벙글지구촌 갤러리 댓글(12.15)")
 logo(im, 0, H - 78, 40, center=True)
-im.save(D / "05.jpg", quality=94)
+im.save(D / "06.jpg", quality=94)
 
-ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 7)]
-sheet = Image.new("RGB", (3 * 360, 2 * 450), (30, 30, 30))
-for i, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((i % 3) * 360, (i // 3) * 450))
+ims = [Image.open(D / f"{i:02d}.jpg") for i in range(1, 8)]
+sheet = Image.new("RGB", (4 * 360, 2 * 450), (30, 30, 30))
+for i, im in enumerate(ims): sheet.paste(im.resize((360, 450)), ((i % 4) * 360, (i // 4) * 450))
 sheet.save(D / "all.jpg", quality=88)
 print("ok")
