@@ -50,16 +50,18 @@ MODE = {
     'eye': "crop=1300:963:590:96,scale=1080:800:flags=lanczos",
 }
 SEGS = []
-def seg(src, ss, dur, mode, caps):
-    SEGS.append((src, ss, dur, mode, caps))
+def seg(src, ss, dur, mode, caps, hold=0):
+    SEGS.append((src, ss, dur, mode + (f'|{hold}' if hold else ''), caps))
 
 
 def render():
     T = 0.3
     inputs = []; fc = ''
     for i, (src, ss, dur, mode, _) in enumerate(SEGS):
-        inputs += ['-ss', f'{ss}', '-t', f'{dur}', '-i', f'{V}/{src}.mp4']
-        fc += f";[{i}:v]{NORM},{MODE[mode]},setsar=1,format=yuv420p[w{i}]"
+        m, _, hold = mode.partition('|')
+        inputs += ['-ss', f'{ss}', '-t', f'{dur - float(hold or 0)}', '-i', f'{V}/{src}.mp4']
+        tp = f',tpad=stop_mode=clone:stop_duration={hold}' if hold else ''  # 원본 끝 장면을 멈춰 더 보여줌
+        fc += f";[{i}:v]{NORM},{MODE[m]}{tp},setsar=1,format=yuv420p[w{i}]"
     starts = []; t = 0
     for (_, _, dur, _, _) in SEGS:
         starts.append(t); t += dur - T
@@ -91,8 +93,9 @@ top()
 seg('v1', 0, 4.8, 'stack', [(0, 2.4, '종이도 펜 끝도 안 보이는 영상', '손 움직임만 보고', 'AI가 받아쓴 글씨'),
                             (2.4, 4.8, '12월 11일 공개, 오픈AI GPT-6.3 아스트라', '펜이 움직이는 모양을', '프레임마다 따라가 추측')])
 # 2) 공책 공개: 실제 글자와 비교
-seg('v1', 4.8, 4.95, 'full', [(0, 2.6, '영상을 올린 개발자의 실험', '공책은 한 번도', '안 보여줬는데'),
-                              (2.6, 4.95, '실제로 쓴 글자', "'TOP SECRET'", '그대로 맞힘')])
+# 공책이 카메라 쪽으로 펼쳐지는 건 원본 8.6초쯤 → 그때 자막 바꾸고, 원본 끝(9.75초) 장면을 1.3초 멈춰 보여줌
+seg('v1', 4.8, 6.25, 'full', [(0, 3.8, '영상을 올린 개발자의 실험', '공책은 한 번도', '안 보여줬는데'),
+                              (3.8, 6.25, '실제로 쓴 글자', "'TOP SECRET'", '그대로 맞힘')], hold=1.3)
 # 3) 2019년 메건 마클 영상
 seg('v2', 0.5, 6.0, 'full', [(0, 6.0, '2019년에 찍힌 옛날 영상', '메건 마클이 조문록 쓰는 모습', '이것도 해봤더니')])
 # 4) 재현된 문장 완성
