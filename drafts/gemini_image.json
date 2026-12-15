@@ -1,14 +1,13 @@
 {
- "_for": "오늘의쓸모 20261215-missgrand 표지: GrandTV 민낯 심사 망토 장면 화질 개선",
+ "_for": "오늘의쓸모 20261216-yonsei-ai 표지: 기말시험 마지막 문제 E=mc2, AI 의심",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "missgrand_cape_up",
-   "aspect": "1:1",
+   "name": "yonsei_ai_cover",
+   "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_missgrand_cape.jpg"],
-   "prompt": "Upscale and restore this exact live broadcast video still. Keep the composition, framing, the bald woman's face, expression, pose, outstretched arms, white draped gown, silver choker and earrings, the white cape with the printed text 'A FACE WITHOUT MAKE UP IS STILL MY FACE' exactly as it is, and the blue starry stage with the 'MGI ALL STARS' LED sign exactly the same. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture, do not smooth or beautify, do not change any facial feature or proportions. Do not add any new text, logos or watermark. Square 1:1."
+   "prompt": "Photorealistic candid photo, Korean university large lecture hall during a final exam in December, warm overhead lights. Foreground close-up from slightly above: a Korean male freshman student in a dark padded jacket at a wooden desk, gripping his pen, looking nervously up toward the front. On the desk, an A4 exam answer sheet, the last page, with a handwritten physics/chemistry calculation 'E = mc²' and long numbers like '9.1094 × 10⁻³¹', partly blurred. In the background, out of focus, a stern middle-aged Korean professor standing at the front holding a stack of exam papers and looking toward the student. Rows of other students writing. Natural film grain, realistic skin texture, shallow depth of field, documentary news photo style. Keep the lower third of the image calm and dark (desk surface) for text. No logos, no watermark, no readable university name, no extra text except the formula."
   }
  ]
 }
