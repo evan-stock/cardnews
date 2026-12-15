@@ -16,32 +16,41 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           python3 - <<'PY'
-          import json, os, time, urllib.request
+          import json, os, time, urllib.request, urllib.error
           cfg = json.load(open('drafts/video_review.json'))
-          key = os.environ.get('K1') or os.environ.get('K2')
           B = 'https://generativelanguage.googleapis.com'
-          def req(url, data=None, headers={}, method=None):
-              r = urllib.request.Request(url, data=data, headers={'x-goog-api-key': key, **headers}, method=method)
-              with urllib.request.urlopen(r, timeout=600) as f: return f.headers, f.read()
-          _, ms = req(f'{B}/v1beta/models?pageSize=200')
-          names = [m['name'] for m in json.loads(ms)['models'] if 'generateContent' in m.get('supportedGenerationMethods', [])]
-          pro = [n for n in names if 'pro' in n and 'tts' not in n and 'image' not in n and 'preview' not in n] or [n for n in names if 'pro' in n]
-          model = cfg.get('model') or sorted(pro)[-1]
-          print('model', model)
-          data = open(cfg['file'], 'rb').read()
-          h, _ = req(f'{B}/upload/v1beta/files', json.dumps({'file': {'display_name': 'reel'}}).encode(),
-                     {'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start', 'X-Goog-Upload-Header-Content-Length': str(len(data)),
-                      'X-Goog-Upload-Header-Content-Type': 'video/mp4', 'Content-Type': 'application/json'}, 'POST')
-          up = h['X-Goog-Upload-URL']
-          _, b = req(up, data, {'X-Goog-Upload-Offset': '0', 'X-Goog-Upload-Command': 'upload, finalize'}, 'POST')
-          f = json.loads(b)['file']
-          while f['state'] == 'PROCESSING':
-              time.sleep(5); _, b = req(f"{B}/v1beta/{f['name']}"); f = json.loads(b)
-          print('file', f['state'])
-          body = {'contents': [{'parts': [{'file_data': {'mime_type': 'video/mp4', 'file_uri': f['uri']}}, {'text': cfg['prompt']}]}]}
-          _, b = req(f'{B}/v1beta/{model}:generateContent', json.dumps(body).encode(), {'Content-Type': 'application/json'}, 'POST')
-          r = json.loads(b)
-          print('===REVIEW===')
-          print(''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts']))
-          print('===END===')
+          def run(key, model_pref):
+              def req(url, data=None, headers={}, method=None):
+                  r = urllib.request.Request(url, data=data, headers={'x-goog-api-key': key, **headers}, method=method)
+                  with urllib.request.urlopen(r, timeout=600) as f: return f.headers, f.read()
+              _, ms = req(f'{B}/v1beta/models?pageSize=200')
+              names = [m['name'] for m in json.loads(ms)['models'] if 'generateContent' in m.get('supportedGenerationMethods', [])]
+              cand = [n for n in names if model_pref in n and not any(x in n for x in ('tts', 'image', 'lite', 'live', 'audio'))]
+              model = 'models/gemini-' + model_pref + '-latest' if 'models/gemini-' + model_pref + '-latest' in names else sorted(cand)[-1]
+              print('model', model)
+              data = open(cfg['file'], 'rb').read()
+              h, _ = req(f'{B}/upload/v1beta/files', json.dumps({'file': {'display_name': 'reel'}}).encode(),
+                         {'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start', 'X-Goog-Upload-Header-Content-Length': str(len(data)),
+                          'X-Goog-Upload-Header-Content-Type': 'video/mp4', 'Content-Type': 'application/json'}, 'POST')
+              _, b = req(h['X-Goog-Upload-URL'], data, {'X-Goog-Upload-Offset': '0', 'X-Goog-Upload-Command': 'upload, finalize'}, 'POST')
+              f = json.loads(b)['file']
+              while f['state'] == 'PROCESSING':
+                  time.sleep(5); _, b = req(f"{B}/v1beta/{f['name']}"); f = json.loads(b)
+              print('file', f['state'])
+              body = {'contents': [{'parts': [{'file_data': {'mime_type': 'video/mp4', 'file_uri': f['uri']}}, {'text': cfg['prompt']}]}]}
+              _, b = req(f'{B}/v1beta/{model}:generateContent', json.dumps(body).encode(), {'Content-Type': 'application/json'}, 'POST')
+              r = json.loads(b)
+              print('===REVIEW===')
+              print(''.join(p.get('text', '') for p in r['candidates'][0]['content']['parts']))
+              print('===END===')
+          done = False
+          for kn in ('K1', 'K2'):
+              for mp in ('pro', 'flash'):
+                  k = os.environ.get(kn)
+                  if not k or done: continue
+                  try:
+                      run(k, mp); done = True
+                  except urllib.error.HTTPError as e:
+                      print(kn, mp, 'HTTP', e.code, e.read()[:300])
+          if not done: raise SystemExit('all failed')
           PY
