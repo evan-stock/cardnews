@@ -18,57 +18,46 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-moduai/03.jpg",
-  "cap": "media/20261215-moduai/cand/nate_cap.png",
+  "cap": "media/20261215-moduai/cand/cl_chey.png",
   "fit": "contain",
   "box_bg": [
    255,
    255,
    255
   ],
-  "src": "조선비즈(12.14)",
-  "title": "그런데 정작 만든 3사는\n'챗GPT 무료판'의 90%"
+  "box_w": 720,
+  "cap_max_h": 760,
+  "title_size": 60,
+  "sub": "SKT 에이닷올 · 15일 오전",
+  "src": "클리앙 이용자 게시물(12.15 오전 9:29 화면)",
+  "title": "이재용 소송은 술술 답하고\n'최태원 소송'은 막혔다",
+  "cap_crop": [
+   0,
+   0,
+   840,
+   690
+  ]
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-moduai/04.jpg",
-  "cap": "media/20261215-moduai/cand/ait_cap.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "AI타임스(12.15)",
-  "title": "15일 오전 10시 문 열자\n'3사 웹 전부 백지·오류창'"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-moduai/05.jpg",
-  "cap": "media/20261215-moduai/cand/pp_carwash.png",
-  "cap_crop": [
-   0,
-   0,
-   900,
-   1320
-  ],
+  "cap": "media/20261215-moduai/cand/carwash_vs.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 560,
-  "cap_max_h": 830,
-  "title_size": 60,
-  "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
-  "title": "\"세차장 100m, 걸어갈까?\"\n'걸어가도 전혀 문제없다'"
+  "sub": "차를 두고 세차장에 걸어가도 되냐는 AI 성능 테스트 질문",
+  "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사, 챗GPT 화면",
+  "title": "'세차 테스트'에 톡톡박사\n'걸어가도 전혀 문제없다'",
+  "cap_max_h": 760
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/06.jpg",
+  "out": "media/20261215-moduai/05.jpg",
   "cap": "media/20261215-moduai/cand/pp_simsimi.jpg",
   "cap_crop": [
    0,
@@ -87,33 +76,5 @@
   "title_size": 60,
   "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
   "title": "\"사과 이미지 만들어줘\" 하자\n'아스키 아트'로 그렸다"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-moduai/07.jpg",
-  "cap": "media/20261215-moduai/cand/dh_15.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "대한데일리(12.15) · 뉴시스 자체 테스트",
-  "title": "SKT 에이닷올은 전화 한 통\n걸어주는 데 '15분'"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-moduai/08.jpg",
-  "cap": "media/20261215-moduai/cand/dh_budget.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "src": "대한데일리(12.15)",
-  "title": "이 서비스에 들어갈 내년 예산\n'2500억 원'"
  }
 ]
