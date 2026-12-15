@@ -20,6 +20,16 @@ for y in range(H):
     if y >= th - fade: dm.line((0, y, W, y), fill=255 if y >= th else int(255 * ((y - (th - fade)) / fade) ** 1.3))
     if y < oy: dm.line((0, y, W, y), fill=255)
 bg.paste(Image.new("RGB", (W, H)), (0, 0), m)
+from PIL import ImageFilter
+if os.environ.get("CARD"):
+    cs = Image.open(C / os.environ.get("CARDSRC", "pp_carwash.png")).convert("RGB"); card = cs.crop((0, int(E("CT", 0)), cs.width, int(E("CH", 690))))
+    CW = int(E("CW", 470)); card = card.resize((CW, round(card.height * CW / card.width)), Image.LANCZOS)
+    cx, cy = int(E("CX", 50)), int(E("CY", 420))
+    sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx + 10, cy + 16, cx + CW + 10, cy + card.height + 16), radius=20, fill=170)
+    bg.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
+    mm = Image.new("L", card.size, 0); ImageDraw.Draw(mm).rounded_rectangle((0, 0, card.width - 1, card.height - 1), radius=20, fill=255)
+    bg.paste(card, (cx, cy), mm)
+    ImageDraw.Draw(bg).rounded_rectangle((cx, cy, cx + CW - 1, cy + card.height - 1), radius=20, outline=(120, 120, 128), width=2)
 out = os.environ.get("OUT", "cover_v1"); bg.save(C / f"{out}_bg.jpg", quality=95)
 T = os.environ.get("COVER", "\"해외 유료 AI 90%\"라더니\n출시 첫날 벌어진 일")
 files = render([{"t": T, "b": "", "lay": "one", "shade": float(os.environ.get("SHADE", 1.02)), "image": str(C / f"{out}_bg.jpg")},
