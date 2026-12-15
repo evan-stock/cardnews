@@ -52,7 +52,6 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/05.jpg",
   "cap": "media/20261215-moduai/cand/lee_trial.png",
   "fit": "contain",
   "box_bg": [
@@ -64,7 +63,8 @@
   "title_size": 60,
   "sub": "같은 날 다른 이용자 질문",
   "src": "온라인 커뮤니티 이용자 게시물(12.15)",
-  "title": "대통령 재판을 묻자\n'대화를 이어가기 어렵다'"
+  "title": "대통령 재판을 묻자\n'대화를 이어가기 어렵다'",
+  "out": "media/20261215-moduai/05.jpg"
  },
  {
   "kind": "single",
@@ -129,5 +129,22 @@
   "title_size": 60,
   "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
   "title": "그림을 그려 달라고 하자\n'아스키 아트'로 답했다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-moduai/09.jpg",
+  "cap": "media/20261215-moduai/cand/pres_post.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 900,
+  "title_size": 60,
+  "sub": "출시 행사 뒤 이재명 대통령 SNS",
+  "src": "이재명 대통령 SNS 게시물",
+  "title": "대통령은 \"조금 부족해도\n'엄빠의 마음'으로 키우자\""
  }
 ]
