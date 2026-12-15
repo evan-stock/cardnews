@@ -1,0 +1,14 @@
+[
+ {"kind":"single","theme":"light","out":"media/20261215-kbonus/02.jpg","cap":"media/20261215-kbonus/cand/kim_cap.jpg",
+  "src":"JTBC 보도 화면(12.14 민주당 최고위원회의)",
+  "title":"반도체 초과세수로\n'국민배당' 또 꺼낸 민주당"},
+ {"kind":"single","theme":"light","out":"media/20261215-kbonus/03.jpg","cap":"media/20261215-kbonus/cand/asiae.png","fit":"contain","box_bg":[255,255,255],
+  "src":"아시아경제(12.13)",
+  "title":"정부는 상품권 예산 '3.5조'\n설 명절에 맞춰 조기 집행"},
+ {"kind":"single","theme":"light","out":"media/20261215-kbonus/04.jpg","cap":"media/20261215-kbonus/cand/newdaily.png","fit":"contain","box_bg":[255,255,255],
+  "src":"뉴데일리(12.15) · 기획예산처 월간 재정동향",
+  "title":"세금 101조 더 걷혔지만\n나랏빚은 '1380조'"},
+ {"kind":"single","theme":"light","out":"media/20261215-kbonus/05.jpg","cap":"media/20261215-kbonus/cand/jang_cap.jpg",
+  "src":"JTBC 보도 화면 · 장동혁 대표 페이스북(12.14)",
+  "title":"장동혁 \"'망나니 삼촌'이\n명절 밥상에 숟가락부터\""}
+]
