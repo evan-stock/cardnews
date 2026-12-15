@@ -1,0 +1,14 @@
+total 16
+drwxr-xr-x 2 runner runner 4096 Dec 15 22:04 .
+drwxr-xr-x 4 runner runner 4096 Dec 15 22:04 ..
+-rw-r--r-- 1 runner runner  433 Dec 15 22:04 api1.json
+-rw-r--r-- 1 runner runner  433 Dec 15 22:04 api2.json
+-rw-r--r-- 1 runner runner    0 Dec 15 22:04 log.txt
+total 1228
+drwxr-xr-x 2 runner runner   4096 Dec 15 22:09 .
+drwxr-xr-x 4 runner runner   4096 Dec 15 22:09 ..
+-rw-r--r-- 1 runner runner    433 Dec 15 22:09 api1.json
+-rw-r--r-- 1 runner runner    433 Dec 15 22:09 api2.json
+-rw-r--r-- 1 runner runner 550420 Dec 15 22:09 img1.jpg
+-rw-r--r-- 1 runner runner 681784 Dec 15 22:09 img2.jpg
+-rw-r--r-- 1 runner runner    267 Dec 15 22:09 log.txt
