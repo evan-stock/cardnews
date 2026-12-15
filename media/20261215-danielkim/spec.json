@@ -3,14 +3,14 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-danielkim/02.jpg",
-  "cap": "media/20261215-danielkim/cand/g02.png",
+  "cap": "media/20261215-danielkim/cand/h2.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 637,
+  "box_w": 745,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
   "title": "'로스트' 그 배우\n꽈찌쭈형 '대니얼 대 킴'",
@@ -20,116 +20,65 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-danielkim/03.jpg",
-  "cap": "media/20261215-danielkim/cand/g03.png",
+  "cap": "media/20261215-danielkim/cand/h3.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 620,
-  "cap_max_h": 900,
+  "box_w": 900,
+  "cap_max_h": 820,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "재키 량 사건 터지자\n'인스타 성명'을 올렸다",
+  "title": "재키 량 사건 터지자 성명\n\"이 사건은 'murder'다\"",
   "title_size": 56
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-danielkim/04.jpg",
-  "cap": "media/20261215-danielkim/cand/g04.png",
+  "cap": "media/20261215-danielkim/cand/h4.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 743,
+  "box_w": 900,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "그가 쓴 첫마디\n\"이 사건은 'murder'다\"",
+  "title": "'철없는 비행'이라는 보도에\n대니얼 형이 '폭발'했다",
   "title_size": 56
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-danielkim/05.jpg",
-  "cap": "media/20261215-danielkim/cand/g05.png",
+  "cap": "media/20261215-danielkim/cand/h5.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 900,
+  "box_w": 813,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "그 전까지 이 사건은\n'철없는 비행' 취급",
+  "title": "실제 영상은 '얼굴을 짓밟는'\n장면이었기 때문",
   "title_size": 56
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-danielkim/06.jpg",
-  "cap": "media/20261215-danielkim/cand/g06.png",
+  "cap": "media/20261215-danielkim/cand/h6.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 659,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "살인 의도 없었다는 식의 보도에\n대니얼 형이 '폭발'했다",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/07.jpg",
-  "cap": "media/20261215-danielkim/cand/g07.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 900,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "그런데 실제 영상은\n'얼굴을 짓밟는' 장면",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/08.jpg",
-  "cap": "media/20261215-danielkim/cand/g08.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 739,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "이게 살인이 아니라면\n뭐가 '살해'냐는 것",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/09.jpg",
-  "cap": "media/20261215-danielkim/cand/g09.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 659,
+  "box_w": 835,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
   "title": "그리고 아시안이 매일 겪는\n'일상화된 공포'를 꺼냈다",
@@ -138,66 +87,32 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-danielkim/10.jpg",
-  "cap": "media/20261215-danielkim/cand/g10.png",
+  "out": "media/20261215-danielkim/07.jpg",
+  "cap": "media/20261215-danielkim/cand/h7.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 900,
+  "box_w": 663,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "뉴욕에선 플랫폼 끝 피하고\nLA에선 '눈도 안 마주친다'",
+  "title": "언제든 '내가 피해자'라며\n뉴욕시장 '맘다니' 저격",
   "title_size": 56
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-danielkim/11.jpg",
-  "cap": "media/20261215-danielkim/cand/g11.png",
+  "out": "media/20261215-danielkim/08.jpg",
+  "cap": "media/20261215-danielkim/cand/h8.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 658,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "언제든 '내가 피해자'가\n될 수 있다는 걸 알기에",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/12.jpg",
-  "cap": "media/20261215-danielkim/cand/g12.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 741,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "그리고 뉴욕시장\n'맘다니'를 직접 저격",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/13.jpg",
-  "cap": "media/20261215-danielkim/cand/g13.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 620,
+  "box_w": 690,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
   "title": "\"비겁하게 피할 건지\n'지금 결정해라'\"",
@@ -206,86 +121,18 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-danielkim/14.jpg",
-  "cap": "media/20261215-danielkim/cand/g14.png",
+  "out": "media/20261215-danielkim/09.jpg",
+  "cap": "media/20261215-danielkim/cand/h9.png",
   "fit": "contain",
   "box_bg": [
    0,
    0,
    0
   ],
-  "box_w": 620,
+  "box_w": 583,
   "cap_max_h": 900,
   "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "\"이전 정치인들은 늘\n'아시안 헤이트 아니다'라 했다\"",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/15.jpg",
-  "cap": "media/20261215-danielkim/cand/g15.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 900,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "\"당선 때 변화 약속해 놓고\n'너도 똑같을 거냐'\"",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/16.jpg",
-  "cap": "media/20261215-danielkim/cand/g16.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 660,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "평소 조용하던 그의 '센 말'이\n미국인들 마음을 울렸고",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/17.jpg",
-  "cap": "media/20261215-danielkim/cand/g17.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 900,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "덕분에 거리로 나온\n'아시아계 시민들'",
-  "title_size": 56
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-danielkim/18.jpg",
-  "cap": "media/20261215-danielkim/cand/g18.png",
-  "fit": "contain",
-  "box_bg": [
-   0,
-   0,
-   0
-  ],
-  "box_w": 803,
-  "cap_max_h": 900,
-  "src": "유튜브 '국제부 용자씨' 화면 · 에펨코리아 게시글(12.15) 캡처",
-  "title": "\"STOP ASIAN HATE\"\n'시위'로 번졌다",
+  "title": "그의 '센 말'이 미국인을 울렸고\n시민들이 거리로 나왔다",
   "title_size": 56
  }
 ]
