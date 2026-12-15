@@ -1,0 +1,27 @@
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [generic] URL could be a direct video link, returning it as such.
+ERROR: [twitter] 2132632429039161409: No video could be found in this tweet
+사진 받음 p5_1.jpg
+사진 받음 p5_2.jpg
+사진 받음 p5_3.jpg
+사진 받음 p5_4.jpg
+영상 없는 글(사진만): https://x.com/64bitcoinkr/status/2132632429039161409
+total 2152
+drwxr-xr-x 2 runner runner   4096 Dec 15 02:48 .
+drwxr-xr-x 3 runner runner   4096 Dec 15 02:48 ..
+-rw-r--r-- 1 runner runner    811 Dec 15 02:48 log.txt
+-rw-r--r-- 1 runner runner 287351 Dec 15 02:48 p5_1.jpg
+-rw-r--r-- 1 runner runner 306247 Dec 15 02:48 p5_2.jpg
+-rw-r--r-- 1 runner runner 213263 Dec 15 02:48 p5_3.jpg
+-rw-r--r-- 1 runner runner 276826 Dec 15 02:48 p5_4.jpg
+-rw-r--r-- 1 runner runner 287351 Dec 15 02:48 v1.jpg
+-rw-r--r-- 1 runner runner 306247 Dec 15 02:48 v2.png
+-rw-r--r-- 1 runner runner 213263 Dec 15 02:48 v3.png
+-rw-r--r-- 1 runner runner 276826 Dec 15 02:48 v4.jpg
+-rw-r--r-- 1 runner runner    589 Dec 15 02:48 x5.json
