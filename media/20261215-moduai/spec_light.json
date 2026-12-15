@@ -53,6 +53,23 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-moduai/05.jpg",
+  "cap": "media/20261215-moduai/cand/lee_trial.png",
+  "fit": "contain",
+  "box_bg": [
+   17,
+   17,
+   19
+  ],
+  "box_w": 900,
+  "title_size": 60,
+  "sub": "같은 날 다른 이용자 질문",
+  "src": "온라인 커뮤니티 이용자 게시물(12.15)",
+  "title": "대통령 재판을 묻자\n'대화를 이어가기 어렵다'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-moduai/06.jpg",
   "cap": "media/20261215-moduai/cand/cl_chey.png",
   "fit": "contain",
   "box_bg": [
@@ -76,7 +93,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/06.jpg",
+  "out": "media/20261215-moduai/07.jpg",
   "cap": "media/20261215-moduai/cand/carwash_vs.png",
   "fit": "contain",
   "box_bg": [
@@ -93,7 +110,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/07.jpg",
+  "out": "media/20261215-moduai/08.jpg",
   "cap": "media/20261215-moduai/cand/pp_simsimi.jpg",
   "cap_crop": [
    0,
