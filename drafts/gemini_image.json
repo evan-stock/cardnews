@@ -1,14 +1,17 @@
 {
- "_for": "오늘의쓸모 20261215-missgrand 표지: GrandTV 민낯 심사 망토 장면 화질 개선",
+ "_for": "ㅋㅋ상회 피드 1215: 반도체 주식 물린 30대 남자 얼굴 특 + 주식 계좌 4분할",
  "model": "gemini-3.1-flash-image",
- "style": "",
+ "style": "Photorealistic, ordinary Korean people (not celebrities). No text, no letters, no numbers, no logos, no watermark.",
  "prompts": [
   {
-   "name": "missgrand_cape_up",
+   "name": "kk_stock_men30",
    "aspect": "1:1",
-   "size": "2K",
-   "refs": ["state/gemini_image/ref_missgrand_cape.jpg"],
-   "prompt": "Upscale and restore this exact live broadcast video still. Keep the composition, framing, the bald woman's face, expression, pose, outstretched arms, white draped gown, silver choker and earrings, the white cape with the printed text 'A FACE WITHOUT MAKE UP IS STILL MY FACE' exactly as it is, and the blue starry stage with the 'MGI ALL STARS' LED sign exactly the same. Only increase resolution and sharpness, remove video compression blur. Keep natural skin texture, do not smooth or beautify, do not change any facial feature or proportions. Do not add any new text, logos or watermark. Square 1:1."
+   "prompt": "A group photo of six ordinary Korean men in their mid-30s standing shoulder to shoulder in one row on a Yeouido office street at dusk, blurred office buildings and crowd behind, framed from the knees up so faces are large. They look like members of the same group: same type of tired office-worker face, short two-block haircuts, some with rimless glasses, black or navy padded jackets over shirts, company lanyards, one holding a convenience store soju-free can coffee, one holding a smartphone tilted toward the camera with a screen full of blue down charts. But each man has a clearly different face, not the same person repeated. Each has a different expression facing the camera: blank thousand-yard stare, forced smile with dead eyes, rubbing his forehead, biting lips, sighing with eyes closed, half laughing in disbelief. Bright, clean, polished photo look, funny relatable meme vibe."
+  },
+  {
+   "name": "kk_stock_grid",
+   "aspect": "1:1",
+   "prompt": "A 2x2 grid of four photos of the SAME ordinary Korean man in his early 30s sitting at the same desk at night holding his smartphone, same clothes (grey hoodie), same room, lit by the phone screen. The four panels show his reaction getting progressively worse, reading left to right, top to bottom: panel 1 slightly worried frown; panel 2 hand on forehead, shocked; panel 3 slumped back in the chair staring at the ceiling, empty eyes; panel 4 lying face down on the desk with the phone, completely defeated, a cup of instant ramen next to him. Thin white gaps between panels. Funny relatable meme vibe."
   }
  ]
 }
