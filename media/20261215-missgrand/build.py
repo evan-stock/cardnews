@@ -25,7 +25,7 @@ n = Image.open(D / "video/img1.webp").convert("RGB")             # 더 네이션
 n.crop((150, 125, 760, 731)).save(C / "gown.jpg", quality=95)
 t3 = Image.open(D / "video/img2.jpg").convert("RGB")             # GrandTV 결승, 로고 잘라냄
 t3.crop((330, 150, 1330, 890)).save(C / "top3.jpg", quality=95)
-COVER = os.environ.get("COVER", "'외모 논란' 태국 참가자\n세계미인대회 3등 한 이유")
+COVER = os.environ.get("COVER", "외모 논란 태국 참가자\n세계미인대회 '3등' 한 이유")
 CTA = os.environ.get("CTA", "드레스 3점, 민낯 10점\n점수를 바꾼 건 '자신감'")
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": CTA, "b": "미인대회 기준, 어디까지 바뀔까요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
