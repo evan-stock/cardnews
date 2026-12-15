@@ -51,7 +51,7 @@ def render():
     fc = f"[0:v]split={n}" + ''.join(f'[v{i}]' for i in range(n)) + f";[0:a]asplit={n}" + ''.join(f'[a{i}]' for i in range(n))
     for i, (ss, dur, x, _) in enumerate(SEGS):
         fc += (f";[v{i}]trim=start={ss}:duration={dur},setpts=PTS-STARTPTS,crop=1620:1080:{x}:0,scale=1080:{BH}:flags=lanczos,setsar=1,fps=30[w{i}]"
-               f";[a{i}]atrim=start={ss}:duration={dur},asetpts=PTS-STARTPTS,volume=0.8[x{i}]")
+               f";[a{i}]atrim=start={ss}:duration={dur},asetpts=PTS-STARTPTS,volume=0.8,afade=t=in:d=0.12,afade=t=out:st={dur - 0.35:.3f}:d=0.35[x{i}]")  # 컷에서 대사가 뚝 끊기지 않게 살짝 페이드
     fc += ';' + ''.join(f'[w{i}][x{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[cv][ca]'
     total = sum(d for _, d, _, _ in SEGS)
     fc += f";color=black:s=1080x1920:r=30:d={total}[bg];[bg][cv]overlay=0:{BY0}:eof_action=pass[b0];[b0][1:v]overlay[b1]"
