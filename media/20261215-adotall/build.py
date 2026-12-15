@@ -49,16 +49,18 @@ spec = [
          "'최태원 이혼' 물으니 \"부적절한 표현\"\n이부진 이혼은 '재산분할액'까지 답했다", "출처: 에이닷올 이용자 화면(12.15 오전 10:17)", box_w=740, mh=920, bg=(19, 19, 21)),
     card(4, stack(("x1_nosoyoung.jpg", (25, 40, 857, 625)), ("x2_kimhy.jpg", (25, 40, 857, 400)), "s04.png", w=832, bg=(32, 32, 32)),
          "최태원 노소영엔 소송 얘기까지\n최태원 김희영엔 \"'답변할 수 없는 내용'\"", S_SNS, box_w=760, mh=900, bg=(32, 32, 32)),
-    card(5, crop("c1_1025.jpg", (0, 190, 756, 885), "s05.png"),
+    card(5, crop("x3_bullyun.jpg", (25, 423, 857, 948), "s05.png"),
+         "'최태원 불륜'엔 \"저는 불법적인 주제에\n대해 '대화할 수 없습니다'\"", S_SNS, box_w=1000, bg=(32, 32, 32)),
+    card(6, crop("c1_1025.jpg", (0, 190, 756, 885), "s06.png"),
          "\"'언급하지 않도록' 학습되었습니다\"\n\"다른 AI는 말해주던데\" 따지자 그제야", S_CL + " 댓글 · 오전 10:25 화면", box_w=880, mh=800),
-    card(6, stack(("c2_1027.jpg", (0, 0, 964, 368)), ("c3_1036.jpg", (0, 250, 756, 582)), "s06.png"),
+    card(7, stack(("c2_1027.jpg", (0, 0, 964, 368)), ("c3_1036.jpg", (0, 250, 756, 582)), "s07.png"),
          "10시 27분까지도 막혔는데\n10시 36분엔 '정상 답변'", S_CL + " 댓글 · 위 10:27 / 아래 10:36 화면", box_w=1000, mh=870),
 ]
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 
 subprocess.run([sys.executable, str(D / "cover2.py")], check=True)  # 12.15 사용자: 투샷 표지로 교체
-react = [{"out": str(D / "07.jpg"), "sub": "커뮤니티·SNS 반응",
+react = [{"out": str(D / "08.jpg"), "sub": "커뮤니티·SNS 반응",
           "items": ["이게 무슨 모두의 AI예요 ㅋㅋㅋㅋ",
                     "엄청 똑똑하네...",
                     "긁으면 됩니다",
@@ -68,7 +70,7 @@ react = [{"out": str(D / "07.jpg"), "sub": "커뮤니티·SNS 반응",
           "note": "출처: 클리앙 댓글·SNS 이용자 반응(12.14~15), 표현 일부 줄임"}]
 (D / "react.json").write_text(json.dumps(react, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
-N = 7
+N = 8
 ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, N + 1)]
 sheet = Image.new("RGB", (4 * 405, 2 * 506), "white")
 for k, im in enumerate(ims): sheet.paste(im.resize((405, 506)), ((k % 4) * 405, (k // 4) * 506))

@@ -12,11 +12,11 @@ from PIL import Image, ImageDraw, ImageFilter
 from cardnews.render import render
 D = Path("media/20261215-adotall"); C = D / "cand"; W, H = 1080, 1350
 bg = Image.open(C / "twoshot_gemini.jpg").convert("RGB").resize((W, H))
-mk = C / "twoshot_mask.png"
+mk = C / "twoshot_mask_final.png"  # 12.15 제미나이 초록 배경판에서 뽑은 매트(경계 깔끔)
 if not mk.exists():
     from rembg import remove, new_session
     remove(bg, session=new_session("u2net_human_seg"), only_mask=True).save(mk)
-pm = Image.open(mk).convert("L").filter(ImageFilter.GaussianBlur(1.2))
+pm = Image.open(mk).convert("L")
 card = Image.open(C / "x2_kimhy.jpg").convert("RGB").crop((25, 40, 857, 395))
 cw = int(os.environ.get("CW", 560)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS)
 cx0 = int(os.environ.get("CX0", (W - cw) // 2)); cy0 = int(os.environ.get("CTOP", 40))
@@ -29,7 +29,7 @@ s2 = Image.new("L", (W, H), 0); s2.paste(pm.point(lambda v: int(v * .45)), (16, 
 cover.paste(Image.new("RGB", (W, H)), (0, 0), s2.filter(ImageFilter.GaussianBlur(22)))
 cover.paste(bg, (0, 0), pm)
 cover.save(C / "cover2_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "SK가 만든 '모두의AI'에 이 두 사람 물으니\n'\"답변할 수 없는 내용\"'")
+COVER = os.environ.get("COVER", "\"해당 내용은 언급하지 않도록\"\nSK AI가 '학습한' 것")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover2_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.5)), "shade_top": 0.6},
                 {"t": "x", "b": "", "image": str(C / "cover2_bg.jpg")}], str(D / "_r"))
 out = os.environ.get("OUT", str(D / "01.jpg"))

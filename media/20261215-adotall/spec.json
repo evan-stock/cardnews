@@ -63,6 +63,25 @@
   "cap": "media/20261215-adotall/cand/s05.png",
   "fit": "contain",
   "box_bg": [
+   32,
+   32,
+   32
+  ],
+  "pad": 0,
+  "src": "출처: SNS 이용자 게시물(12.14 오후 6:31 화면)",
+  "title": "'최태원 불륜'엔 \"저는 불법적인 주제에\n대해 '대화할 수 없습니다'\"",
+  "sub": "",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/06.jpg",
+  "cap": "media/20261215-adotall/cand/s06.png",
+  "fit": "contain",
+  "box_bg": [
    255,
    255,
    255
@@ -78,8 +97,8 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-adotall/06.jpg",
-  "cap": "media/20261215-adotall/cand/s06.png",
+  "out": "media/20261215-adotall/07.jpg",
+  "cap": "media/20261215-adotall/cand/s07.png",
   "fit": "contain",
   "box_bg": [
    255,
