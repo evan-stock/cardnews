@@ -39,23 +39,37 @@ def cap(i, small, b1, b2):
 
 
 ci = 0
-segs = []
+SEGS = []  # (ss, dur, x, caps)
 def seg(k, ss, dur, caps, x=150, vol=0.8):
-    """원본 ss초부터 dur초, 1920x1080에서 x부터 1620x1080(3:2)을 잘라 1080x720 띠로."""
+    SEGS.append((ss, dur, x, caps))
+
+
+def render():
+    """장면별로 따로 만들어 이어 붙이면 장면마다 첫 프레임이 검게 깜박임(사용자 12.15 지적) → 원본 하나를 trim으로 잘라 한 번에 이어 붙인다."""
     global ci
-    inputs = ['-ss', str(ss), '-t', str(dur), '-i', SRC, '-i', f'{R}/top.png']
-    fc = (f"[0:v]crop=1620:1080:{x}:0,scale=1080:{BH}:flags=lanczos,setsar=1[fg];color=black:s=1080x1920:d={dur}[bg];"
-          f"[bg][fg]overlay=0:{BY0}:shortest=1[b0];[b0][1:v]overlay[b1]")
-    last = 'b1'
-    for j, (t0, t1, s, b1, b2) in enumerate(caps):
-        cap(ci, s, b1, b2); inputs += ['-i', f'{R}/cap{ci}.png']
-        fc += f";[{last}][{2 + j}:v]overlay=enable='gte(t,{t0})*lt(t,{t1})'[c{ci}]"; last = f'c{ci}'; ci += 1
-    fc += f";[0:a]volume={vol}[ao]"
-    out = f'{R}/s{k}.mp4'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc + f";[{last}]setsar=1,fps=30[vo]",
-                    '-map', '[vo]', '-map', '[ao]', '-t', str(dur), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
-                    '-c:a', 'aac', '-ar', '48000', '-ac', '2', '-b:a', '160k', out], check=True)
-    segs.append(out)
+    n = len(SEGS)
+    fc = f"[0:v]split={n}" + ''.join(f'[v{i}]' for i in range(n)) + f";[0:a]asplit={n}" + ''.join(f'[a{i}]' for i in range(n))
+    for i, (ss, dur, x, _) in enumerate(SEGS):
+        fc += (f";[v{i}]trim=start={ss}:duration={dur},setpts=PTS-STARTPTS,crop=1620:1080:{x}:0,scale=1080:{BH}:flags=lanczos,setsar=1,fps=30[w{i}]"
+               f";[a{i}]atrim=start={ss}:duration={dur},asetpts=PTS-STARTPTS,volume=0.8[x{i}]")
+    fc += ';' + ''.join(f'[w{i}][x{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[cv][ca]'
+    total = sum(d for _, d, _, _ in SEGS)
+    fc += f";color=black:s=1080x1920:r=30:d={total}[bg];[bg][cv]overlay=0:{BY0}:eof_action=pass[b0];[b0][1:v]overlay[b1]"
+    inputs = ['-i', SRC, '-i', f'{R}/top.png']; last = 'b1'; t = 0; k = 2
+    for (ss, dur, x, caps) in SEGS:
+        for (t0, t1, sm, b1, b2) in caps:
+            cap(ci, sm, b1, b2); inputs += ['-i', f'{R}/cap{ci}.png']
+            fc += f";[{last}][{k}:v]overlay=enable='gte(t,{t + t0:.3f})*lt(t,{t + t1:.3f})'[c{ci}]"; last = f'c{ci}'; ci += 1; k += 1
+        t += dur
+    fc += f";[ca]loudnorm=I=-18:TP=-2[ao]"
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc + f";[{last}]format=yuv420p[vo]",
+                    '-map', '[vo]', '-map', '[ao]', '-t', f'{total:.3f}', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
+                    '-c:a', 'aac', '-ar', '48000', '-b:a', '160k', '-movflags', '+faststart', f'{D}/reel.mp4'], check=True)
+    # 커버: 손가락 튕기는 장면(원본 88.6초), 검은 첫 프레임 피하려고 출력 시각 기준으로 뽑음
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', SRC, '-i', f'{R}/top.png', '-filter_complex',
+                    f"[0:v]trim=start=88.6:duration=0.2,setpts=PTS-STARTPTS,crop=1620:1080:200:0,scale=1080:720:flags=lanczos[fg];"
+                    f"color=black:s=1080x1920:d=0.2[bg];[bg][fg]overlay=0:{BY0}[b];[b][1:v]overlay",
+                    '-ss', '0.1', '-frames:v', '1', '-q:v', '2', f'{D}/reel_cover.jpg'], check=True)
 
 
 top()
@@ -80,9 +94,5 @@ seg(7, 108.5, 5.0, [(0, 2.4, Q, '"구 4개로', '2x2 배치해줘"'),
 # 8) 마지막: 오픈AI 로고 넣어줘 → 로고 등장 (2:08.7~2:14.8)
 seg(8, 128.7, 6.1, [(0, 2.9, Q, '"이제 오픈AI 로고', '넣어줘"'),
                     (2.9, 6.1, '맥용 챗GPT 앱 Pro 이용자부터', '한국도 오늘부터', '순차 적용')])
-open(f'{R}/list.txt', 'w').write(''.join(f"file '{os.path.abspath(x)}'\n" for x in segs))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{R}/list.txt',
-                '-vf', 'setpts=PTS-STARTPTS', '-af', 'asetpts=PTS-STARTPTS,loudnorm=I=-18:TP=-2',
-                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
-                '-c:a', 'aac', '-ar', '48000', '-b:a', '160k', '-movflags', '+faststart', f'{D}/reel.mp4'], check=True)
+render()
 print('done')
