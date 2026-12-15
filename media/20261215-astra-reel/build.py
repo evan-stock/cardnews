@@ -11,7 +11,7 @@ FB = 'assets/fonts/Pretendard-Black.otf'; FM = 'assets/fonts/Pretendard-Medium.o
 Y = (255, 216, 77); BY0, BH = 640, 800
 BGM, BGM_SS = 'assets/bgm/worthy/conspiracy_theory.mp3', 10.5
 TAG = '보안 비상'
-L = ['AI가 보안 무력화', '손짓·눈동자까지 노린다', '비밀번호 큰일났다']  # 12.15 사용자 '호들갑 제목' 요청
+L = ['AI가 보안 무력화', '손짓·눈동자까지 노린다', '이제 숨길 곳이 없다']  # 12.15 사용자 '호들갑 제목' 요청
 
 
 def fit(d, text, font_path, size, maxw=940):
