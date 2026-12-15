@@ -1,0 +1,58 @@
+{
+ "id": "20261215-maeya",
+ "finished_at": "2026-12-15T20:07:14+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/shorts/NUs8aWKdGtU",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261215-maeya/video/y1.mp4",
+   "mb": 10.5,
+   "view_count": 33768,
+   "title": "MGI All Stars Thailand 2026 Maeya Sunsun bare face performance"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/shorts/lvhsEO0oioY",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261215-maeya/video/y2.mp4",
+   "mb": 4.3,
+   "view_count": 67942,
+   "title": "Maeya Sunsun MGI All Stars 2nd edition 2nd runner-up"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/shorts/WiDQUWVJ_KM",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261215-maeya/video/y3.mp4",
+   "mb": 8.2,
+   "view_count": 215783,
+   "title": "Maeya Sunsun Went From 3 to 10 | MGI All Stars"
+  },
+  {
+   "n": 4,
+   "url": "https://www.youtube.com/shorts/BEsH6L3dhcA",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261215-maeya/video/y4.mp4",
+   "mb": 37.9,
+   "view_count": 7214,
+   "title": "Maeya Sunsun made a bold statement during the barefaced challenge at MGI All Stars. 🇹🇭👑✨️"
+  },
+  {
+   "n": 5,
+   "url": "https://www.youtube.com/shorts/7Pfmnvu_43A",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
