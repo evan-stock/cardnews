@@ -29,7 +29,7 @@ s2 = Image.new("L", (W, H), 0); s2.paste(pm.point(lambda v: int(v * .45)), (16, 
 cover.paste(Image.new("RGB", (W, H)), (0, 0), s2.filter(ImageFilter.GaussianBlur(22)))
 cover.paste(bg, (0, 0), pm)
 cover.save(C / "cover2_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "\"해당 내용은 언급하지 않도록\"\nSK AI가 '학습한' 것")
+COVER = os.environ.get("COVER", "정부 AI에 최태원 소송 묻자\n'\"언급하지 않도록 학습되었습니다\"'")  # 12.15 제목 스레드 1순위(이혼→소송: 그 답은 '최태원 소송' 질문에 나옴)
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover2_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.5)), "shade_top": 0.6},
                 {"t": "x", "b": "", "image": str(C / "cover2_bg.jpg")}], str(D / "_r"))
 out = os.environ.get("OUT", str(D / "01.jpg"))
