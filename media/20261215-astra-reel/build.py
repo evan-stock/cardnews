@@ -1,6 +1,6 @@
 """GPT-6.3 아스트라 '손 움직임만 보고 글씨 읽기' 엑스 영상 3개 → 띠형 릴스 한 편(사용자 12.15 '하나의 영상으로').
 원본: v1 개발자 펜 실험(2160x1920), v2 2019년 메건 마클 조문록 영상 재현(1080x960), v3 눈동자 반사 글자 실험(1920x1080).
-대사 없음(v1 무음, v2 소리 없음, v3 배경음) → 자막은 화면 글자·게시 글 번역 기준. 배경음악 conspiracy_theory(유튜브 라이선스).
+대사 없음(v1 무음, v2 소리 없음, v3 배경음) → 자막은 화면 글자·게시 글 번역 기준. 소리 없음(사용자가 앱에서 음원 넣음).
 장면 전환: 깜박임·검은 프레임 없이 0.3초 디졸브(xfade), 모든 장면 30fps·같은 시간축으로 맞춘 뒤 한 번에 인코딩.
 저장소 루트에서: python3 media/20261215-astra-reel/build.py
 """
@@ -10,8 +10,8 @@ D = 'media/20261215-astra-reel'; V = f'{D}/video'; R = f'{D}/work'; os.makedirs(
 FB = 'assets/fonts/Pretendard-Black.otf'; FM = 'assets/fonts/Pretendard-Medium.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'
 Y = (255, 216, 77); BY0, BH = 640, 800
 BGM, BGM_SS = 'assets/bgm/worthy/conspiracy_theory.mp3', 10.5
-TAG = 'GPT-6.3 아스트라'
-L = ['펜 끝 안 보여도', '손놀림만 보고 맞힘', '눈동자 비밀번호는?']
+TAG = '보안 비상'
+L = ['AI가 보안 무력화', '손만 찍혀도 다 읽힘', '비밀번호 큰일났다']  # 12.15 사용자 '호들갑 제목' 요청
 
 
 def fit(d, text, font_path, size, maxw=940):
@@ -31,8 +31,11 @@ def top():
     im.save(f'{R}/top.png')
 
 
-def cap(i, small, b1, b2):
+def cap(i, small, b1, b2, labels=()):
     im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    fl = ImageFont.truetype(FX, 34)
+    for (x, y, t) in labels:  # 띠 위 작은 꼬리표(노란 채운 박스)
+        tw = d.textlength(t, font=fl); d.rounded_rectangle((x, y, x + tw + 32, y + 52), radius=8, fill=Y); d.text((x + 16, y + 26), t, font=fl, fill=(0, 0, 0), anchor='lm')
     d.text((70, 1500), small, font=fit(d, small, FM, 38), fill=(225, 225, 225), anchor='ls')
     d.text((70, 1590), b1, font=fit(d, b1, FB, 68), fill=(255, 255, 255), anchor='ls')
     d.text((70, 1675), b2, font=fit(d, b2, FB, 68), fill=Y, anchor='ls')
@@ -46,6 +49,8 @@ MODE = {
     'stack': "split[a][b];[a]crop=1080:400:1080:520[t];[b]crop=1080:400:1080:1240[u];[t][u]vstack",
     # 영상 전체(가로:세로 1.125)를 900x800으로, 양옆 검정
     'full': "scale=900:800:flags=lanczos,pad=1080:800:90:0:black",
+    # v1 끝 장면 확대: 실제 공책(왼쪽)과 AI 글씨(오른쪽)를 나란히, 2160x1600 → 1080x800
+    'reveal': "crop=2160:1600:0:320,scale=1080:800:flags=lanczos",
     # v3: 영어 제목·왼쪽 원본 칸 빼고 눈 확대 + 글자 추측 칸만
     'eye': "crop=1300:963:590:96,scale=1080:800:flags=lanczos",
 }
@@ -74,14 +79,15 @@ def render():
     fc += f";color=black:s=1080x1920:r=30:d={total:.3f}[bg];[bg][{lv}]overlay=0:{BY0}:eof_action=pass[b0];[b0][{n}:v]overlay[b1]"
     inputs += ['-i', f'{R}/top.png']; last = 'b1'; k = n + 1; ci = 0
     for st, (_, _, dur, _, caps) in zip(starts, SEGS):
-        for (t0, t1, sm, b1, b2) in caps:
+        for (t0, t1, sm, b1, b2, *lb) in caps:
             a0 = st + t0 + (T / 2 if t0 == 0 and st > 0 else 0)
             a1 = st + t1 - (T / 2 if abs(t1 - dur) < 1e-6 and st != starts[-1] else 0)
             if st == starts[-1] and abs(t1 - dur) < 1e-6: a1 = total + 1
-            cap(ci, sm, b1, b2); inputs += ['-i', f'{R}/cap{ci}.png']
+            cap(ci, sm, b1, b2, lb); inputs += ['-i', f'{R}/cap{ci}.png']
             fc += f";[{last}][{k}:v]overlay=enable='gte(t,{a0:.3f})*lt(t,{a1:.3f})'[c{ci}]"; last = f'c{ci}'; ci += 1; k += 1
-    inputs += ['-ss', f'{BGM_SS}', '-i', BGM]
-    fc += f";[{k}:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st={total - 1.5:.3f}:d=1.5,loudnorm=I=-16:TP=-2,aformat=sample_rates=48000:channel_layouts=stereo[ao]"
+    # 소리 없음(사용자 12.15: 음원은 직접 넣음) → 무음 트랙만
+    inputs += ['-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'anullsrc=r=48000:cl=stereo']
+    fc += f";[{k}:a]asetpts=PTS-STARTPTS[ao]"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', fc + f";[{last}]format=yuv420p[vo]",
                     '-map', '[vo]', '-map', '[ao]', '-t', f'{total:.3f}', '-r', '30', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18',
                     '-c:a', 'aac', '-ar', '48000', '-b:a', '160k', '-movflags', '+faststart', '-use_editlist', '0', f'{D}/reel.mp4'], check=True)
@@ -89,13 +95,12 @@ def render():
 
 
 top()
-# 1) 후킹: 손 클로즈업 + AI가 그려 나가는 글씨
-seg('v1', 0, 4.8, 'stack', [(0, 2.4, '종이도 펜 끝도 안 보이는 영상', '손 움직임만 보고', 'AI가 받아쓴 글씨'),
-                            (2.4, 4.8, '12월 11일 공개, 오픈AI GPT-6.3 아스트라', '펜이 움직이는 모양을', '프레임마다 따라가 추측')])
-# 2) 공책 공개: 실제 글자와 비교
-# 공책이 카메라 쪽으로 펼쳐지는 건 원본 8.6초쯤 → 그때 자막 바꾸고, 원본 끝(9.75초) 장면을 1.3초 멈춰 보여줌
-seg('v1', 4.8, 6.25, 'full', [(0, 3.8, '영상을 올린 개발자의 실험', '공책은 한 번도', '안 보여줬는데'),
-                              (3.8, 6.25, '실제로 쓴 글자', "'TOP SECRET'", '그대로 맞힘')], hold=1.3)
+# 0) 후킹(사용자 12.15 '초반 후킹 약함'): 정답 공개 비교 컷부터. 원본 끝(공책 펼친 장면)을 멈춰 2.5초
+seg('v1', 8.95, 2.5, 'reveal', [(0, 2.5, '종이도 펜 끝도 한 번도 안 찍혔는데', '손 움직임만 보고', "AI가 'TOP SECRET' 맞힘",
+                                 (30, 660, '실제 공책'), (570, 980, 'AI가 받아 적은 글씨'))], hold=1.7)
+# 1) 어떻게: 손 클로즈업 + AI가 그려 나가는 글씨
+seg('v1', 0, 4.8, 'stack', [(0, 2.4, '찍힌 건 손과 펜 윗부분뿐', '펜이 움직이는 모양을', '프레임마다 따라가 받아씀'),
+                            (2.4, 4.8, '12월 11일 공개, 오픈AI GPT-6.3 아스트라', '영상을 직접 보고', '이해하는 새 AI 모델')])
 # 3) 2019년 메건 마클 영상
 seg('v2', 0.5, 6.0, 'full', [(0, 6.0, '2019년에 찍힌 옛날 영상', '메건 마클이 조문록 쓰는 모습', '이것도 해봤더니')])
 # 4) 재현된 문장 완성

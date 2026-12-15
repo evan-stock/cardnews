@@ -13,7 +13,7 @@ for y in range(ph - 200, ph):  # 아래 검정으로 옅게 넘어가기(진하�
     d.line([(0, y), (W, y)], fill=(0, 0, 0, int(255 * ((y - (ph - 200)) / 200) ** 1.6)))
 c = Image.alpha_composite(c.convert('RGBA'), ov); d = ImageDraw.Draw(c)
 lg = Image.open('brand/logo_typo_A.png').convert('RGBA'); h = 46; lg = lg.resize((int(lg.width * h / lg.height), h)); c.alpha_composite(lg, (70, 1205))
-L = ['펜 끝도 안 보고', '손놀림만으로', '글씨 맞힌 AI']
+L = ['보안 무력화', '손만 찍혀도', 'AI가 다 읽음']
 f = ImageFont.truetype(FB, 118)
 for i, l in enumerate(L):
     assert d.textlength(l, font=f) <= 940, l
