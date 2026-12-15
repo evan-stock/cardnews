@@ -23,9 +23,6 @@ bg.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20
 fr = Image.new("RGB", (CW + 12, card.height + 12), (255, 255, 255))
 m = Image.new("L", fr.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, fr.width - 1, fr.height - 1), radius=22, fill=255)
 fr.paste(card, (6, 6)); bg.paste(fr, (cx - 6, cy - 6), m)
-d = ImageDraw.Draw(bg); f = ImageFont.truetype("assets/fonts/Pretendard-Black.otf", 30)
-tw = d.textlength(lab, font=f); ly = cy + card.height + 14
-d.rounded_rectangle((cx, ly, cx + tw + 28, ly + 48), 8, fill=(255, 216, 77)); d.text((cx + 14, ly + 6), lab, font=f, fill=(12, 12, 14))
 out = f"cover_{VAR}"; bg.save(C / f"{out}_bg.jpg", quality=95)
 T = os.environ.get("COVER", "외모 논란 태국 참가자\n세계미인대회 '3등' 한 이유")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / f"{out}_bg.jpg")},
