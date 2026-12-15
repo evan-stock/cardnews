@@ -1,0 +1,66 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-astra-post/02.jpg",
+  "cap": "media/20261215-astra-post/cand/oa_tennis.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 1000,
+  "sub": "오픈AI 12일 공개 'GPT-6.3 아스트라'",
+  "src": "오픈AI 공식 소개 페이지(테니스 랠리 재구성 시연)",
+  "title_size": 60,
+  "title": "오픈AI가 12일 내놓은 새 모델\n'소리'만 듣고 공 궤적 복원"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-astra-post/03.jpg",
+  "cap": "media/20261215-astra-post/cand/gbg_street.jpg",
+  "fit": "contain",
+  "box_w": 1000,
+  "sub": "14일 클리앙에 올라온 국내 이용자 실험",
+  "src": "클리앙 이용자가 만든 '경복궁 입체도감' 화면(12.14)",
+  "title_size": 60,
+  "title": "이걸 국내 이용자가 써 보니\n'광화문 앞거리'가 통째로"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-astra-post/04.jpg",
+  "cap": "media/20261215-astra-post/cand/cl_combo.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 1000,
+  "sub": "만든 사람이 직접 올린 글과 댓글",
+  "src": "클리앙 모두의공원 댓글(12.14)",
+  "title_size": 60,
+  "title": "지나가는 행인까지 움직이는데\n든 비용은 '요금제의 2%'",
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-astra-post/05.jpg",
+  "cap": "media/20261215-astra-post/cand/fj_video.png",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "box_w": 1000,
+  "sub": "'검은신화: 오공' 게임사이언스 펑지 대표",
+  "src": "펑지 웨이보(12.12), 에펨코리아 번역 게시물",
+  "title_size": 60,
+  "title": "AI가 53분 만에 만든 영상 보고\n\"'평정심' 유지하기 어려웠다\""
+ }
+]
