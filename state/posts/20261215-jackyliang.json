@@ -2,7 +2,7 @@
  "id": "20261215-jackyliang",
  "slot": "night",
  "slot_label": "밤",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-16T00:22:25+09:00",
  "topic": "뉴욕 지하철 아시안(중국계 셰프 재키 량) 폭행 사망 17세 첫 재판(12.14), 법원 복도 가해자 측 손가락 욕·량 지지자 연행",
  "category": "해외",
@@ -64,5 +64,8 @@
  ],
  "publish_at": "2026-12-16T00:22:25+09:00",
  "note": "사용자 '올려줘'(12.16 00:20 KST). 펨코 유머 글 소재, 표지 반반.",
- "claimed_at": "2026-12-16T00:24:23.215864+09:00"
+ "claimed_at": "2026-12-16T00:24:23.215864+09:00",
+ "ig_media_id": "18112226303260819",
+ "permalink": "https://www.instagram.com/p/Dg-WCxJm2aP/",
+ "published_at": "2026-12-16T00:25:09.139693+09:00"
 }
