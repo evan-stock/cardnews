@@ -14,6 +14,24 @@ if BGV == "a":
     bg = Image.open(C / "cover_bg.jpg").convert("RGB")
 elif BGV == "b":
     bg = ImageOps.fit(Image.open(V / "p1_3.jpg").convert("RGB"), (W, H), centering=(0.5, 0.3))
+elif BGV == "d":  # 타이포 배경: 가타카나 외래어 vs 한국 한자어
+    from PIL import ImageFont
+    NJ = lambda w, z, i=0: ImageFont.truetype(f"assets/fonts/noto/NotoSansCJK-{w}.ttc", z, index=i)
+    bg = Image.new("RGB", (W, H), (14, 14, 16)); d = ImageDraw.Draw(bg)
+    kata = ["セクハラ", "アイデンティティ", "ステーショナリー", "カトラリー", "ホームソリューション", "サブスクリプション", "ヘイトスピーチ", "シューズ", "リアルタイム", "セキュリティ"]
+    kor = ["性戯弄", "正体性", "嫌悪表現", "実時間", "保安", "伴侶動物", "購読経済", "映像通話"]
+    import random; random.seed(7)
+    y = -30
+    for i in range(14):
+        w = kata[i % len(kata)]; z = random.choice([96, 120, 140, 170])
+        f = NJ("Black", z); x = random.randint(-200, 120)
+        col = (235, 236, 240) if i % 3 else (90, 92, 98)
+        d.text((x, y), w + "  " + kata[(i + 3) % len(kata)], font=f, fill=col)
+        y += int(z * 0.95)
+    # 노란 한자어 몇 개를 덮어 대비
+    for j, (w, xy) in enumerate(zip(kor[:4], [(620, 140), (80, 430), (560, 760), (150, 1040)])):
+        f = NJ("Black", 150); bx = d.textbbox(xy, w, font=f)
+        d.rectangle((bx[0] - 18, bx[1] - 14, bx[2] + 18, bx[3] + 14), fill=(14, 14, 16)); d.text(xy, w, font=f, fill=(255, 216, 77))
 else:  # 안내판 4장 모자이크
     t = [Image.open(V / f).convert("RGB") for f in ("p1_1.jpg", "p1_2.jpg", "p1_4.jpg", "p1_5.jpg")]
     bg = Image.new("RGB", (W, H))

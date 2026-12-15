@@ -44,7 +44,11 @@ for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
 
 # ---------- 02 캡처 카드(가게 안내판) ----------
-Image.open(C / "post_ko.png").convert("RGB").crop((0, 0, 900, 852)).save(C / "post.jpg", quality=95)  # 원글 캡처: 로그인 크롬 한글 번역본(12.16 사용자 지시)
+_pk = Image.open(C / "post_ko.png").convert("RGB")  # 12.16 사용자: 번역 때문에 예시가 '한국어→한국어'라 와닿지 않음 → 예시 목록은 빼고 4장 비교표로
+_a, _b = _pk.crop((0, 0, 900, 250)), _pk.crop((0, 668, 900, 852))
+_post = Image.new("RGB", (900, 250 + 40 + 184), (0, 0, 0)); _post.paste(_a, (0, 0)); _post.paste(_b, (0, 290))
+ImageDraw.Draw(_post).text((24, 252), "(중략)", font=F("Medium", 24), fill=(110, 114, 122))
+_post.save(C / "post.jpg", quality=95)  # 원글 캡처: 로그인 크롬 한글 번역본(12.16 사용자 지시)
 spec = [{"kind": "single", "theme": "dark", "out": str(D / "02.jpg"), "cap": str(C / "post.jpg"),
          "box_w": 880, "cap_max_h": 860, "src": "우에노 요헤이 게시글(12.15) 화면, 한국어 자동 번역",
          "title": "'한국은 왜 한자를 버렸나' 조롱에\n일본 작가가 올린 '반박글'",
