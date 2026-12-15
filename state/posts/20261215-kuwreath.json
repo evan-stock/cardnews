@@ -2,7 +2,7 @@
  "id": "20261215-kuwreath",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-15T14:13:28+09:00",
  "topic": "고려대 정문 근조화환('일베 이대남은 각성하라', 12.14 커뮤니티 확산)",
  "category": "정치",
@@ -58,5 +58,6 @@
   "media/20261215-kuwreath/05.jpg"
  ],
  "publish_at": "2026-12-15T14:13:28+09:00",
- "note": "사용자 '올려'(12.15 14:13 KST). 참고 1minute_kr 인스타 게시물, 13일 kudaejabo 후속편."
+ "note": "사용자 '올려'(12.15 14:13 KST). 참고 1minute_kr 인스타 게시물, 13일 kudaejabo 후속편.",
+ "claimed_at": "2026-12-15T14:15:13.291596+09:00"
 }
