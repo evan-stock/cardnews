@@ -40,10 +40,7 @@ bg.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20
 fr = Image.new("RGB", (CW + 12, card.height + 12), (255, 255, 255))
 mm = Image.new("L", fr.size, 0); ImageDraw.Draw(mm).rounded_rectangle((0, 0, fr.width - 1, fr.height - 1), radius=20, fill=255)
 fr.paste(card, (6, 6)); bg.paste(fr, (cx - 6, cy - 6), mm)
-d = ImageDraw.Draw(bg); f = ImageFont.truetype("assets/fonts/Pretendard-Black.otf", 28)
-lab = "장동혁 국민의힘 대표 페이스북"; tw = d.textlength(lab, font=f)
-d.rounded_rectangle((cx, cy + card.height + 14, cx + tw + 28, cy + card.height + 60), 8, fill=(255, 216, 77))
-d.text((cx + 14, cy + card.height + 19), lab, font=f, fill=(12, 12, 14))
+# (12.15 사용자: 노란 꼬리표 빼기)
 # 인물 그림자 + 인물 앞으로
 a = pers.split()[3]
 shadow = a.filter(ImageFilter.GaussianBlur(18)).point(lambda v: int(v * 0.55))
