@@ -13,7 +13,7 @@ from video_cap_card import subtitle, shade
 D = Path("media/20261214-choiminseo"); C = D / "cand"; C.mkdir(exist_ok=True)
 V = {k: f"media/20261214-choiminseo-{k}/video/y1.mp4" for k in "abcd"}
 W, H = 1080, 1350
-S = "영상: 유튜브 '잇올'(12.12 공개 인터뷰)"
+S = "영상: 유튜브 '잇올'(12.12 학원 인터뷰)"
 TOP = "940:530:250:0"  # 원본 자막(아래)·채널 딱지(왼쪽 위) 잘라냄
 
 
@@ -24,33 +24,36 @@ def grab(k, t, crop, name):
 
 
 # (장, 구간, 초, 말자막(실제 말, 받아쓰기 기준), 굵은 두 줄)
-CARDS = [
-    (2, "b", 14, "2027학년도 수능 만점자\n최민서라고 합니다",
-     "박준혁 군에 이어 얼굴 알려진\n수능 만점자 '최민서(20)' 씨"),
+CARDS = [  # 2026-12-15 사용자 소재팩 각도: 최민서의 불안 -> 교육부 공식 확인 4건 -> 추가 적발 가능성
+    (2, "a", 43, "2027학년도 수능 만점자\n최민서라고 합니다",
+     "세 번째 수능 끝에 '만점'\n2027 수능 만점자 최민서(20) 씨"),
     (3, "b", 19, "탐구를 좀 심하게\n말아 먹었습니다",
-     "작년 수능은 탐구에서 무너졌다\n화학Ⅱ 3등급·생명과학Ⅱ '4등급'"),
-    (4, "c", 13, "수능만을 위해서\n3년을 준비한 거잖아요",
-     "그렇게 다시 버틴 수능 D-3\n'AI 커닝' 사태가 터졌다"),
-    (5, "c", 17, "그 시간들이 부정행위자에게\n뜯길 수도 있다",
-     "가장 먼저 든 생각은\n\"3년이 '뜯길 수도' 있다\""),
-    (6, "c", 21, "결국에 달라지는 건\n아무것도 없구나",
-     "그래도 마음을 다잡은 한마디\n\"'최선의 공부'를 하자\""),
-    (8, "d", 99, "고생하지 말고 원래 다니던\n학교로 돌아갈까?",
-     "포기하고 싶을 때마다 쓴 말\n\"'안주하지 말고' 버티자\""),
-    (9, "a", 36, "가족들 전체가 다 같이\n많이 울었던 기억이 나요",
-     "만점을 확인한 날\n\"가족 전체가 '다 같이' 울었다\""),
+     "작년엔 화학Ⅱ 3등급·생명과학Ⅱ 4등급\n그래도 '같은 과목'을 다시 골랐다"),
+    (4, "c", 13, "그 시간들이 부정행위자에게\n뜯길 수도 있다",
+     "그런데 수능 직전 AI 커닝 논란\n\"'노력한 건' 뭐가 되지\""),
+    (5, "c", 19, "결국에 달라지는 건\n아무것도 없구나",
+     "그래도 마음을 다잡은 한마디\n\"남은 기간 '후회 없게만'\""),
+    (9, "d", 99, "내가 선택한 거\n그냥 끝까지 밀고 가보자",
+     "수시 합격 발표는 '12월 18일'까지\n만점자가 꼽은 한 단어는 \"버팀\""),
 ]
 spec = []
 for n, k, t, sub, title in CARDS:
     cap = grab(k, t, TOP, f"s{n:02d}.png")
     im = shade(Image.open(cap).convert("RGB"), alpha=120); subtitle(im, sub, im.height - 30, size=40); im.save(cap)
     spec.append({"kind": "single", "theme": "light", "out": str(D / f"{n:02d}.jpg"), "cap": cap, "fit": "contain",
-                 "box_bg": [255, 255, 255], "pad": 0, "src": S, "title": title, "box_w": 1000, "cap_max_h": 760, "title_size": 60})
-# 7장: 같은 날 교육부 발표 + 연합뉴스 사진(워터마크 잘라냄)
-g = Image.open(C / "url01.jpg").convert("RGB").crop((150, 0, 1050, 560)); g.save(C / "s07.png")
-spec.append({"kind": "single", "theme": "light", "out": str(D / "07.jpg"), "cap": str(C / "s07.png"), "fit": "contain",
-             "box_bg": [255, 255, 255], "pad": 0, "src": "사진: 연합뉴스(11.18 감독관 부정행위 대응 교육)",
-             "title": "그리고 오늘(12.14) 교육부 발표\n논술장에서도 'AI 커닝' 4건", "box_w": 1000, "cap_max_h": 760, "title_size": 60})
+                 "box_bg": [255, 255, 255], "pad": 0, "src": S, "title": title, "box_w": 1000, "cap_max_h": 760, "title_size": 58})
+PH = [  # (장, 사진, crop, 출처, 굵은 두 줄)
+    (6, C / "url01.jpg", (150, 0, 1050, 560), "사진: 연합뉴스(11.18 감독관 부정행위 대응 교육)",
+     "그 불안은 현실이었다\n논술장 'AI 커닝' 4건 공식 확인"),
+    (7, C / "url02.jpg", (0, 60, 1200, 660), "사진: 연합뉴스(11.29 한양대 논술고사)",
+     "서울시립대 2·연세대 1·한양대 1\n'스마트안경' 3건·초소형카메라 1건"),
+    (8, C / "hy_escort.png", (0, 180, 1080, 780), "사진: 뉴스핌(12.1 영장실질심사 출석)",
+     "한양대 적발자는 '다른 대학도' 진술\n수사 중이라 이번 4건엔 빠졌다"),
+]
+for n, f, box, src_, title in PH:
+    Image.open(f).convert("RGB").crop(box).save(C / f"s{n:02d}.png")
+    spec.append({"kind": "single", "theme": "light", "out": str(D / f"{n:02d}.jpg"), "cap": str(C / f"s{n:02d}.png"), "fit": "contain",
+                 "box_bg": [255, 255, 255], "pad": 0, "src": src_, "title": title, "box_w": 1000, "cap_max_h": 760, "title_size": 58})
 spec.sort(key=lambda s: s["out"])
 (D / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
@@ -60,7 +63,7 @@ src = Image.open(grab("d", float(os.environ.get("CT", 81)), "1280:720:0:0", "cov
 src = src.crop((100, 0, 1180, 720))  # 인물 중심
 ZM = float(os.environ.get("ZM", 1.15)); kw = round(W * 1.6 * ZM); per = src.resize((kw, round(src.height * kw / src.width)), Image.LANCZOS)
 bg = src.crop((0, 0, src.width, 40)).resize((W, H)).filter(ImageFilter.GaussianBlur(30))
-kx = W - per.width + int(os.environ.get("KX", 700)); ky = H - per.height + int(os.environ.get("KY", 0))
+kx = W - per.width + int(os.environ.get("KX", 820)); ky = H - per.height + int(os.environ.get("KY", 0))
 base = bg.copy(); base.paste(per, (kx, ky))
 mk = C / "per_mask.png"
 if not mk.exists() or os.environ.get("REMASK"):
@@ -70,9 +73,9 @@ pm = Image.new("L", (W, H), 0); pm.paste(Image.open(mk).convert("L").resize(per.
 pm.save(C / "pm_full.png")
 pm = pm.filter(ImageFilter.GaussianBlur(1.2))
 cover = bg.copy()
-card = Image.open(grab("c", 15, "880:600:320:50", "card.png")).convert("RGB")
-cw = int(os.environ.get("CW", 470)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS)
-cx0, cy0 = int(os.environ.get("CX0", 30)), int(os.environ.get("CTOP", 470))
+card = Image.open(grab("c", 7, "1000:440:130:210", "card.png")).convert("RGB")
+cw = int(os.environ.get("CW", 560)); card = card.resize((cw, round(card.height * cw / card.width)), Image.LANCZOS)
+cx0, cy0 = int(os.environ.get("CX0", 20)), int(os.environ.get("CTOP", 330))
 cm = Image.new("L", card.size, 0); ImageDraw.Draw(cm).rounded_rectangle((0, 0, card.width - 1, card.height - 1), radius=22, fill=255)
 sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((cx0, cy0 + 14, cx0 + card.width, cy0 + card.height + 14), radius=22, fill=150)
 cover.paste(Image.new("RGB", (W, H)), (0, 0), sh.filter(ImageFilter.GaussianBlur(20)))
@@ -81,7 +84,7 @@ shp = pm.point(lambda v: int(v * .6)); s2 = Image.new("L", (W, H), 0); s2.paste(
 cover.paste(Image.new("RGB", (W, H)), (0, 0), s2.filter(ImageFilter.GaussianBlur(22)))
 cover.paste(base, (0, 0), pm)
 cover.save(C / "cover_bg.jpg", quality=95)
-COVER = os.environ.get("COVER", "AI 커닝 터진 수능의 만점자\n\"부정행위자에게 '뜯길 수도'\"")
+COVER = os.environ.get("COVER", "수능 만점자도 흔들렸다\n\"부정행위자 때문에 '못 가면'\"")
 files = render([{"t": COVER, "b": "", "lay": "one", "image": str(C / "cover_bg.jpg"), "shade": float(os.environ.get("SHADE", 0.5)), "shade_top": 0.6},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94); os.remove(files[0]); Path(files[1]).unlink(); (D / "_r").rmdir()
