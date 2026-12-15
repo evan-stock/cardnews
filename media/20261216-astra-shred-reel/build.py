@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont
 D = 'media/20261216-astra-shred-reel'; V = f'{D}/video'; R = f'{D}/work'; os.makedirs(R, exist_ok=True)
 FB = 'assets/fonts/Pretendard-Black.otf'; FM = 'assets/fonts/Pretendard-Medium.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'
 Y = (255, 216, 77); BY0 = 690
-TAG = 'AI 보안 실험'
+TAG = 'GPT-6.3 아스트라'
 L = ['파쇄기도 소용없다', 'AI가 다 복원한다']
 
 
