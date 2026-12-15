@@ -1,0 +1,211 @@
+주요서비스 바로가기
+본문 바로가기
+매체정보 바로가기
+로그인 바로가기
+기사검색 바로가기
+로그인
+회원가입
+모바일웹
+기사검색
+이전 기사보기
+다음 기사보기
+답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+스크롤 이동 상태바
+ICT
+답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+기본적인 질문에도 답변 지연·오류 발생
+장승호 기자
+입력 2026.12.15 13:36
+댓글 0
+
+<대한데일리=장승호 기자> 정부가 국민들의 인공지능(AI) 접근성을 높이기 위해 추진한 대국민 AI 서비스 '모두의 AI'가 출시 첫날부터 이용자들의 혹평에 시달리고 있다. 기본적인 질문에 제대로 답변하지 못하는 것은 물론 특정 인물에 관한 정보 제공을 제한하는 사례까지 등장했다. 챗GPT와 제미나이 등 글로벌 AI 서비스에 익숙해진 이용자들의 눈높이를 충족하기 위해서는 상당한 수준의 서비스 개선이 이뤄져야 한다는 비판이 나온다. 
+
+15일 과학기술정보통신부에 따르면 이날 오전 10시부터 SK텔레콤의 에이닷올, KT의 이음큐브, 카카오의 톡톡박사 등 모두의 AI 서비스 3종이 정식 출시됐다.
+
+모두의 AI는 국산 AI 모델을 기반으로 민간기업이 서비스를 개발하고 정부가 이를 지원하는 사업이다. 전화와 문자메시지, 카카오톡, TV 등 국민에게 익숙한 수단으로 AI를 이용할 수 있도록 한 것이 특징이다. 단순한 정보 검색을 넘어 열차 승차권 예매와 공공시설 예약, 증명서 발급 등 일상생활에 필요한 업무까지 지원한다.
+
+그러나 출시 직후 클리앙과 루리웹, 더쿠, 보배드림 등 국내 주요 인터넷 커뮤니티에는 서비스 이용 과정에서 겪은 불편과 기존 AI 서비스와의 성능 차이를 지적하는 게시물이 잇따라 올라왔다.
+
+서비스 이용 방법 물었더니 답변조차 못해
+
+한 인터넷 커뮤니티 이용자는 KT의 이음큐브에 어떠한 기능을 제공하는지 질문했지만 제대로 된 답변을 받지 못했다는 후기를 남겼다. 해당 AI가 수행할 수 있는 업무를 파악하기 위한 기본적인 질문에서부터 문제가 발생한 것이다.
+
+에이닷올을 사용한 또 다른 이용자는 두 차례가량 대화를 나눈 뒤 수분간 서비스가 정상적으로 작동하지 않았다고 밝혔다. AI 서비스 3종의 비교 영상을 제작하려던 한 이용자는 애국가 가사를 알려달라는 요청에서도 정상적인 답변을 받지 못해 평가를 중단했다고 전했다.
+
+AI의 답변을 기다리는 시간이 지나치게 길어 기존에 사용하던 해외 AI 서비스를 계속 이용하겠다는 반응도 나왔다.
+
+실제 서비스 운영 과정에서도 문제가 확인됐다. 이음큐브와 톡톡박사는 출시 직후 각각 답변 생성 오류와 검색 기능 제한 현상을 빚었다. 에이닷올에서도 오전 11시를 전후로 접속 오류와 답변 지연 현상이 발생했다.
+
+각 사업자는 출시 직후 이용자가 몰리면서 일시적인 과부하가 발생했다는 입장이다. KT와 카카오는 서비스 정상화 조치를 완료했다고 밝혔다.
+
+자사 경영진 관련 질문에 답변 제한…정보 중립성 논란
+
+온라인 커뮤니티에서 특히 논란이 된 것은 AI의 정보 제공 기준이다.
+
+복수의 인터넷 커뮤니티에는 에이닷올에 최태원 SK그룹 회장의 이혼 소송과 관련한 내용을 질문한 이용자들의 후기가 잇따라 게재됐다. 언론 보도 등을 통해 공개된 사안임에도 AI가 답변을 제한했다는 것이다.
+
+한 이용자는 최 회장 대신 이재용 삼성전자 회장에 관한 유사한 질문을 입력하자 답변이 정상적으로 제공됐다고 지적했다. 해당 이용자의 테스트에서는 동일한 유형의 질문임에도 대상 인물에 따라 답변 여부가 달라졌다.
+
+질문 방식을 바꾸거나 답변을 제공하지 않는 이유를 재차 묻자 관련 정보를 제공했다는 이용 후기도 등장했다. SK텔레콤은 이후 서비스 개선을 통해 앞서 제한됐던 내용에 대해서도 답변을 제공하기 시작했다고 밝혔다.
+
+이용자들의 비판은 AI의 기술적 성능을 넘어 정보 제공의 중립성 문제로 이어지고 있다. 정부의 지원을 받아 운영되는 대국민 AI 서비스인 만큼 특정 기업의 이해관계에 따라 정보 제공 여부가 달라져서는 안 된다는 지적이다.
+
+IT업계 관계자는 "개인정보 침해와 허위정보 확산 등을 방지하기 위한 답변 제한 장치는 필요하다"며 "다만 공개된 정보까지 제한할 경우 이용자들이 AI가 제공하는 다른 정보의 객관성에도 의문을 품을 수 있다"고 전했다. 
+
+기존 무료 AI 서비스와 차별화도 과제
+
+모두의 AI가 기존 인터넷 검색이나 해외 AI 서비스보다 편리한지에 대한 의문도 제기됐다.
+
+한 이용자는 톡톡박사에 방문할 만한 전시장과 인근 음식점을 추천해 달라고 요청했지만 기존 지도 서비스의 검색 결과를 제공하는 수준에 그쳤다고 평가했다. 에이닷올의 차별화 기능으로 소개된 전화 업무 대행 역시 제대로 작동하지 않았다는 후기가 있었다.
+
+언론사의 자체 서비스 테스트에서도 비슷한 문제가 확인됐다. 뉴시스가 에이닷올을 통해 지인에게 전화를 걸도록 요청한 결과 실제 통화가 이뤄지기까지 약 15분이 소요됐다. 이 과정에서 AI가 이용자에게 직접 문자메시지를 보내도록 권유하기도 했다.
+
+모두의 AI에 대한 부정적인 평가는 사업의 실효성에 대한 논란으로도 이어지고 있다. 글로벌 빅테크들이 범용 AI 서비스를 무료로 제공하고 있는 상황에서 정부가 재정을 투입해 개발한 서비스가 어떠한 경쟁력을 확보할 수 있을지에 대한 의문이다.
+
+내년도 모두의 AI 사업에 편성된 정부 예산은 2500억원이다. 이 가운데 1700억원은 그래픽처리장치(GPU) 등 인프라 지원에 활용된다. 정부는 이용자 수와 만족도, 보안 등을 평가해 사업자별 인프라 지원 규모를 차등화할 계획이다.
+
+모두의 AI는 기존 서비스에 비해 AI 접근성을 높였다는 점에서 의미가 있다. 스마트폰 애플리케이션 사용에 익숙하지 않은 고령층도 전화나 문자메시지를 통해 AI를 활용할 수 있기 때문이다.
+
+IT업계 관계자는 "현재 서비스 수준으로는 디지털 기기 활용에 어려움을 겪는 이용자들이 잘못된 정보를 제공하더라도 이를 직접 검증하거나 다른 서비스를 통해 재확인하기 어려울 수 있다"며 "AI 소외계층의 정보 접근성을 높이기 위해 추진하는 사업인 만큼 서비스 이용의 편의성 못지않게 정보의 정확성과 신뢰성을 확보하는 것이 중요하다"고 말했다.
+
+장승호 기자
+jsh@dhdaily.co.kr
+다른기사 보기
+#모두의AI
+#인공지능
+#SK텔레콤
+#에이닷올
+저작권자 © 대한데일리 무단전재 및 재배포, AI학습 및 활용 금지
+0개의 댓글
+작성자
+비밀번호
+댓글 내용입력
+0 / 400
+등록
+댓글 정렬
+최신순 추천순 답글순
+ BEST댓글
+많이 본 뉴스
+1
+실손보험 갈아타기 안내문 받았다면…가입자가 따져볼 세 가지
+2
+고령화에 커지는 연금 부담…韓·獨 노후소득 보장체계 재편
+3
+크리스마스 마켓에 홈파티 할인…유통업계 연말 고객 쟁탈전
+4
+롯데, 통합경영 틀 깬다…유통·식품 독립경영 속도
+5
+'모두의 AI' 오는 15일 출범…국산 AI 생태계 득실은
+포토뉴스
+연말 만료 앞둔 토허제…서울 전역 '1년 더' 지정 촉각
+답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+기업 3곳 중 1곳 "번 돈으로는 부족"…고금리가 발목 잡아
+주식 투자수익에 돌봄비용 연계한 일본…한국도 부과 형평성 과제
+현대해상, 오너 3세 경영 본격화…정경선·이석현 나란히 사장 승진
+1 / 5
+최신뉴스
+연말 만료 앞둔 토허제…서울 전역 '1년 더' 지정 촉각
+답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+기업 3곳 중 1곳 "번 돈으로는 부족"…고금리가 발목 잡아
+주식 투자수익에 돌봄비용 연계한 일본…한국도 부과 형평성 과제
+현대해상, 오너 3세 경영 본격화…정경선·이석현 나란히 사장 승진
+장승호 기자의 다른기사
+오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제
+K바이오, 글로벌 학회서 잇단 성과…기존 항암치료 한계 넘을까
+저평가 지주사 노리는 사모펀드…유수홀딩스도 공개매수
+中, 실버경제로 내수 돌파구 찾는다…2035년 30조위안 시장 전망
+코스트코, 분기 매출 757억달러…저가·회원제 전략 통했다
+고장 나면 교체 대신 수리…제조업에 부는 ‘에코디자인’ 바람
+현대약품 임신중지약 국내 첫 허가…입법 공백 속 논란 여전
+디앤디파마텍, 멧세라에 기술이전 계약 해지 통지
+연말 배당주 옥석 가리기…배당 5% 이상 기대되는 종목은
+美 대한국 상품수지 적자 급증…관세·투자 압박에 韓 산업계 부담
+매체소개
+기사제보
+광고문의
+이용약관
+개인정보처리방침
+청소년보호정책
+저작권보호정책
+이메일무단수집거부
+주소: 서울특별시 마포구 신촌로10길 9, B동 302호(더라움빌딩)
+대표전화: 02-834-2019
+팩스: 02-844-2019
+청소년보호책임자: 염희선
+법인명: 대한데일리
+제호: 대한데일리
+등록번호: 서울 아 52165
+등록일: 2019-02-18
+최초발행일: 2019-02-18
+발행·편집인: 장승호
+「열린보도원칙」당 매체는 독자와 취재원 등 뉴스이용자의 권리 보장을 위해 반론이나 정정 보도, 추후보도를 요청할 수 있는 창구를 열어두고 있음을 알려드립니다.
+고충처리인 염희선 02-834-2019 sun@dhdaily.co.kr
+대한데일리 모든 콘텐츠(영상,기사, 사진)는 저작권법의 보호를 받는 바, 무단 전재와 복사, 배포 등을 금합니다.
+Copyright by 대한데일리 All rights reserved. mail to sun@dhdaily.co.kr
+
+[링크]
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345#user-menu 주요서비스 바로가기
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345#user-container 본문 바로가기
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345#user-footer 매체정보 바로가기
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345#userLogin 로그인 바로가기
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345#userSearch 기사검색 바로가기
+https://www.dhdaily.co.kr/member/login.html 로그인
+https://www.dhdaily.co.kr/member/index.html 회원가입
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 모바일웹
+https://www.dhdaily.co.kr/ 
+https://www.dhdaily.co.kr/ 
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=I&sc_word=jsh&view_type=sm 장승호 기자
+mailto:jsh@dhdaily.co.kr jsh@dhdaily.co.kr
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=I&sc_word=jsh&view_type=sm 다른기사 보기
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=K&sc_word=%EB%AA%A8%EB%91%90%EC%9D%98AI&view_type=sm #모두의AI
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=K&sc_word=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5&view_type=sm #인공지능
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=K&sc_word=SK%ED%85%94%EB%A0%88%EC%BD%A4&view_type=sm #SK텔레콤
+https://www.dhdaily.co.kr/news/articleList.html?sc_area=K&sc_word=%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC&view_type=sm #에이닷올
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30305 실손보험 갈아타기 안내문 받았다면…가입자가 따져볼 세 가지
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30305 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30183 고령화에 커지는 연금 부담…韓·獨 노후소득 보장체계 재편
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30183 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30217 크리스마스 마켓에 홈파티 할인…유통업계 연말 고객 쟁탈전
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30217 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30278 롯데, 통합경영 틀 깬다…유통·식품 독립경영 속도
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30278 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30205 '모두의 AI' 오는 15일 출범…국산 AI 생태계 득실은
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30205 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30346 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30346 연말 만료 앞둔 토허제…서울 전역 '1년 더' 지정 촉각
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30344 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30344 기업 3곳 중 1곳 "번 돈으로는 부족"…고금리가 발목 잡아
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30343 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30343 주식 투자수익에 돌봄비용 연계한 일본…한국도 부과 형평성 과제
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30340 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30340 현대해상, 오너 3세 경영 본격화…정경선·이석현 나란히 사장 승진
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30346 연말 만료 앞둔 토허제…서울 전역 '1년 더' 지정 촉각
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 답변 오류에 정보 통제…첫날부터 혹평 쏟아진 '모두의 AI'
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30344 기업 3곳 중 1곳 "번 돈으로는 부족"…고금리가 발목 잡아
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30343 주식 투자수익에 돌봄비용 연계한 일본…한국도 부과 형평성 과제
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30340 현대해상, 오너 3세 경영 본격화…정경선·이석현 나란히 사장 승진
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30336 오라클, AI 인프라 타고 매출 38% 급증…투자금 회수는 과제
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30332 K바이오, 글로벌 학회서 잇단 성과…기존 항암치료 한계 넘을까
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30324 저평가 지주사 노리는 사모펀드…유수홀딩스도 공개매수
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30299 中, 실버경제로 내수 돌파구 찾는다…2035년 30조위안 시장 전망
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30298 코스트코, 분기 매출 757억달러…저가·회원제 전략 통했다
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30288 고장 나면 교체 대신 수리…제조업에 부는 ‘에코디자인’ 바람
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30285 현대약품 임신중지약 국내 첫 허가…입법 공백 속 논란 여전
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30276 디앤디파마텍, 멧세라에 기술이전 계약 해지 통지
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30275 연말 배당주 옥석 가리기…배당 5% 이상 기대되는 종목은
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30261 美 대한국 상품수지 적자 급증…관세·투자 압박에 韓 산업계 부담
+https://www.dhdaily.co.kr/com/com-1.html 매체소개
+https://www.dhdaily.co.kr/com/jb.html 기사제보
+https://www.dhdaily.co.kr/com/ad.html 광고문의
+https://www.dhdaily.co.kr/com/service.html 이용약관
+https://www.dhdaily.co.kr/com/privacy.html 개인정보처리방침
+https://www.dhdaily.co.kr/com/youthpolicy.html 청소년보호정책
+https://www.dhdaily.co.kr/com/copyright.html 저작권보호정책
+https://www.dhdaily.co.kr/com/emailno.html 이메일무단수집거부
+https://www.dhdaily.co.kr/admin/adminLoginForm.html o
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 All
+mailto:sun@dhdaily.co.kr sun@dhdaily.co.kr
+https://www.ndsoft.co.kr/ 
+https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 모바일버전
