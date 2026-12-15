@@ -14,10 +14,10 @@ CTA = os.environ.get("CTA", "대자보엔 대자보로\n'근조화환'은 답이
 files = render([{"t": T, "b": "", "lay": "one", "shade": 0.6, "image": str(C / "cover_bg.jpg")},
                 {"t": CTA, "b": "고려대 대자보 논란, 다음에도 이어서 전해드릴게요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
-Image.open(files[-1]).convert("RGB").save(D / "07.jpg", quality=94)
+pass  # 12.15 사용자: CTA 빼기
 for f in files: os.remove(f)
 (D / "_r").rmdir()
-ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 8)]
+ims = [Image.open(D / f"{k:02d}.jpg") for k in range(1, 7)]
 s = Image.new("RGB", (4 * 405, 2 * 506), "white")
 for k, im in enumerate(ims): s.paste(im.resize((405, 506)), ((k % 4) * 405, (k // 4) * 506))
 s.save(D / "all.jpg", quality=85)
