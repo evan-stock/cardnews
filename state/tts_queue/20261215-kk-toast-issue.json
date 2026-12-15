@@ -1,0 +1,110 @@
+{
+ "id": "20261215-kk-toast-issue",
+ "render": false,
+ "items": [
+  {
+   "key": "m00",
+   "text": "2천만 뷰 토스트 알바생 깎아내린 김어준 발언",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m01",
+   "text": "이삭토스트에서 4년째 일하는 알바생이 찍은 1인칭 영상이 화제였는데요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m02",
+   "text": "조회수 2천만 회를 넘기자 본사는 포상금 500만 원까지 줬는데요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m03",
+   "text": "그런데 이 영상이 뉴스공장에서 다뤄졌는데, 김어준은 영상을 안 봤다면서",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m04",
+   "text": "알바를 좀 길게 했네, 그 정도라고 했는데요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m05",
+   "text": "장인들 영상과 비교하더니, 저건 아무것도 아니잖아요, 라고 했고요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m06",
+   "text": "영상이 뜬 이유는, 노동을 안 해본 세대여서 그런 거 아니냐고 했다는데요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m07",
+   "text": "영상도 안 보고 알바생과 요즘 세대를 깎아내렸다는 비판이 쏟아졌는데요",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "m08",
+   "text": "누리꾼들 반응은",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "f08",
+   "text": "알바들 다 노동인데? 걍 모르면 모른다고 하세요",
+   "voice": {
+    "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+    "tempo": 1.15
+   }
+  },
+  {
+   "key": "m09",
+   "text": "알바 해본 사람들은 오히려",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  },
+  {
+   "key": "f09",
+   "text": "알바 가면 꼭 있는 손 빠른 에이스 생각나서 본 건데",
+   "voice": {
+    "voice_id": "tc_6aa23da1f9559d89ed550d7e",
+    "tempo": 1.15
+   }
+  },
+  {
+   "key": "m10",
+   "text": "여러분은 어때요? 이 영상, 대단하다 vs 별거 아니다",
+   "voice": {
+    "voice_id": "tc_68257f68bc6e3c161ab5078d",
+    "tempo": 1.25
+   }
+  }
+ ]
+}
