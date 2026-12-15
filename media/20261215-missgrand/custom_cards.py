@@ -47,10 +47,10 @@ paste_card(im, g, x1, y1)
 y2 = y1 + g.height + 36; x2 = W - 56 - b.width
 paste_card(im, b, x2, y2, border=YE)
 d = ImageDraw.Draw(im)
+tagc(d, y1 + 16, "드레스 심사", fill=(30, 31, 35), fg=WHITE, size=28, cx=x1 + 110)
+tagc(d, y2 + 16, "민낯 심사", size=28, cx=x2 + 96)
 big_num(d, x1 + g.width + 50, y1 + g.height // 2 - 120, "3", "점", WHITE)
-fS = F("SemiBold", 30); d.text((x1 + g.width + 56, y1 + g.height // 2 - 160), "드레스 심사", font=fS, fill=GRAY)
 big_num(d, 60, y2 + b.height // 2 - 110, "10", "점", YE)
-d.text((66, y2 + b.height // 2 - 150), "민낯 심사", font=fS, fill=GRAY)
 ax = x1 + g.width + 120; ay0 = y1 + g.height // 2 + 64
 d.line((ax, ay0, ax, y2 - 22), fill=YE, width=7); d.polygon([(ax - 17, y2 - 36), (ax + 17, y2 - 36), (ax, y2 - 12)], fill=YE)
 fN = F("Medium", 22)
@@ -61,9 +61,10 @@ im.save(D / "03.jpg", quality=94)
 
 # ---------- 06: 반응 둘로 갈림 (마지막 장) ----------
 im = bgimg(C / "face_src.png", centering=(0.5, 0.25), dark=0.80, blur=6); d = ImageDraw.Draw(im)
+tagc(d, 96, "국내 커뮤니티 반응")
 fH = F("Black", 64)
-draw_rich_center(d, CX, 130, "'세계미인대회 3등'에", fH)
-draw_rich_center(d, CX, 214, "국내 반응은 둘로 갈렸다", fH)
+draw_rich_center(d, CX, 178, "'세계미인대회 3등'에", fH)
+draw_rich_center(d, CX, 262, "반응은 둘로 갈렸다", fH)
 fL = F("Black", 34)
 def bubble(x, y, w, text, fill, fg, tail):
     lines = text.split("\n"); lh = 52; h = 34 * 2 + lh * len(lines) - 10
