@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from cardnews.render import render
 D = Path("media/20261215-missgrand"); C = D / "cand"; W, H = 1080, 1350
 E = lambda k, d: float(os.environ.get(k, d))
-VAR = os.environ.get("VAR", "wig")
+VAR = os.environ.get("VAR", "wig")  # 최종: BG=cover_v480_bg.jpg CW=300 CX=40 CY=640 (y4 37.3초 세로 원본 프레임, 얼굴이 더 크고 선명)
 bg = Image.open(C / os.environ.get("BG", "cover_bg.jpg")).convert("RGB")
 if VAR == "wig":
     card = Image.open(C / "gown.jpg").convert("RGB"); card = card.crop((60, 0, 560, 520)); lab = "가발 썼을 때"
