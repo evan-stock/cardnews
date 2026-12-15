@@ -9,7 +9,7 @@ x0 = 150
 top = src.crop((x0, 0, x0 + cw, 1080)).resize((W, PH), Image.LANCZOS)
 c = Image.new('RGBA', (W, H), (0, 0, 0, 255)); c.paste(top, (0, 0)); d = ImageDraw.Draw(c)
 lg = Image.open('brand/logo_typo_A.png').convert('RGBA'); h = 46; lg = lg.resize((int(lg.width * h / lg.height), h)); c.alpha_composite(lg, (70, 1250))
-L = ['보안 파쇄기로', '갈아버린 서류', 'AI한테 줬더니']
+L = ['파쇄기도 소용없다', '수백 조각 서류', 'AI가 다 복원한다']
 f = ImageFont.truetype(FB, 118)
 for i, l in enumerate(L):
     assert d.textlength(l, font=f) <= 940, l

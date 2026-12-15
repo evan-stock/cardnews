@@ -9,7 +9,7 @@ D = 'media/20261216-astra-shred-reel'; V = f'{D}/video'; R = f'{D}/work'; os.mak
 FB = 'assets/fonts/Pretendard-Black.otf'; FM = 'assets/fonts/Pretendard-Medium.otf'; FX = 'assets/fonts/Pretendard-ExtraBold.otf'
 Y = (255, 216, 77); BY0 = 690
 TAG = 'AI 보안 실험'
-L = ['보안 파쇄기로 간 서류', 'AI한테 보여줬더니']
+L = ['파쇄기도 소용없다', 'AI가 다 복원한다']
 
 
 def fit(d, text, font_path, size, maxw=940):
