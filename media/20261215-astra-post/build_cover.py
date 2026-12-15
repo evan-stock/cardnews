@@ -1,4 +1,4 @@
-"""표지: 펨코 원글 실험의 실제 종이(위) + 펜 든 손 영상 장면(아래) + lay one. 저장소 루트에서 실행."""
+"""표지: 특갤 원글 실험의 실제 종이(위) + 펜 든 손 영상 장면(아래) + lay one. 저장소 루트에서 실행."""
 import os, sys
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; os.chdir(R); sys.path.insert(0, str(R))
