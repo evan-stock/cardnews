@@ -7,3 +7,11 @@ drwxr-xr-x 3 runner runner  4096 Dec 15 11:48 ..
 -rw-r--r-- 1 runner runner   180 Dec 15 11:48 log.txt
 -rw-r--r-- 1 runner runner 80564 Dec 15 11:48 p1_1.jpg
 -rw-r--r-- 1 runner runner   410 Dec 15 11:48 x1.json
+total 832
+drwxr-xr-x 2 runner runner   4096 Dec 15 12:34 .
+drwxr-xr-x 3 runner runner   4096 Dec 15 12:34 ..
+-rw-r--r-- 1 runner runner    449 Dec 15 12:34 log.txt
+-rw-r--r-- 1 runner runner  80564 Dec 15 12:34 p1_1.jpg
+-rw-r--r-- 1 runner runner 376090 Dec 15 12:34 page1.html
+-rw-r--r-- 1 runner runner 375890 Dec 15 12:34 page2.html
+-rw-r--r-- 1 runner runner    410 Dec 15 12:34 x1.json
