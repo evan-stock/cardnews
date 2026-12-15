@@ -1,0 +1,97 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/02.jpg",
+  "cap": "media/20261215-adotall/cand/s02.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "출처: 클리앙 이용자 게시물(12.15 오전) · 오전 9:29 화면",
+  "title": "'최태원 소송' 물으니 \"부적절한 표현\"\n이재용 소송은 '술술' 답했다",
+  "sub": "12.15 문 연 정부 '모두의AI' · SKT 에이닷올",
+  "box_w": 760,
+  "cap_max_h": 880,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/03.jpg",
+  "cap": "media/20261215-adotall/cand/s03.png",
+  "fit": "contain",
+  "box_bg": [
+   32,
+   32,
+   32
+  ],
+  "pad": 0,
+  "src": "출처: SNS 이용자 게시물(12.14 오후 6:31 화면)",
+  "title": "최태원 노소영엔 소송 얘기까지\n최태원 김희영엔 \"'답변할 수 없는 내용'\"",
+  "sub": "",
+  "box_w": 760,
+  "cap_max_h": 900,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/04.jpg",
+  "cap": "media/20261215-adotall/cand/s04.png",
+  "fit": "contain",
+  "box_bg": [
+   32,
+   32,
+   32
+  ],
+  "pad": 0,
+  "src": "출처: SNS 이용자 게시물(12.14 오후 6:31 화면)",
+  "title": "'최태원 불륜'엔 \"저는 불법적인 주제에\n대해 '대화할 수 없습니다'\"",
+  "sub": "",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/05.jpg",
+  "cap": "media/20261215-adotall/cand/s05.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "출처: 클리앙 이용자 게시물(12.15 오전) 댓글 · 오전 10:25 화면",
+  "title": "\"'언급하지 않도록' 학습되었습니다\"\n\"다른 AI는 말해주던데\" 따지자 그제야",
+  "sub": "",
+  "box_w": 880,
+  "cap_max_h": 800,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-adotall/06.jpg",
+  "cap": "media/20261215-adotall/cand/s06.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "출처: 클리앙 이용자 게시물(12.15 오전) 댓글 · 위 10:27 / 아래 10:36 화면",
+  "title": "10시 27분까지도 막혔는데\n10시 36분엔 '정상 답변'",
+  "sub": "",
+  "box_w": 1000,
+  "cap_max_h": 870,
+  "title_size": 58
+ }
+]
