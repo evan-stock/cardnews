@@ -1,0 +1,19 @@
+total 2084
+drwxr-xr-x 2 runner runner   4096 Dec 15 09:17 .
+drwxr-xr-x 3 runner runner   4096 Dec 15 09:17 ..
+-rw-r--r-- 1 runner runner 210772 Dec 15 09:17 img1.jpeg
+-rw-r--r-- 1 runner runner  76902 Dec 15 09:17 img2.jpg
+-rw-r--r-- 1 runner runner 243480 Dec 15 09:17 img3.jpg
+-rw-r--r-- 1 runner runner      0 Dec 15 09:17 log.txt
+-rw-r--r-- 1 runner runner 125884 Dec 15 09:17 page10.html
+-rw-r--r-- 1 runner runner 107635 Dec 15 09:17 page11.html
+-rw-r--r-- 1 runner runner 109060 Dec 15 09:17 page12.html
+-rw-r--r-- 1 runner runner 154083 Dec 15 09:17 page13.html
+-rw-r--r-- 1 runner runner 179174 Dec 15 09:17 page14.html
+-rw-r--r-- 1 runner runner 164027 Dec 15 09:17 page15.html
+-rw-r--r-- 1 runner runner 137775 Dec 15 09:17 page4.html
+-rw-r--r-- 1 runner runner 141680 Dec 15 09:17 page5.html
+-rw-r--r-- 1 runner runner 102848 Dec 15 09:17 page6.html
+-rw-r--r-- 1 runner runner 120579 Dec 15 09:17 page7.html
+-rw-r--r-- 1 runner runner 156245 Dec 15 09:17 page8.html
+-rw-r--r-- 1 runner runner  61666 Dec 15 09:17 page9.html
