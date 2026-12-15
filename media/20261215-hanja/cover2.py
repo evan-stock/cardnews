@@ -10,7 +10,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from cardnews.render import render
 D = Path("media/20261215-hanja"); V = D / "video"; C = D / "cand"; W, H = 1080, 1350
 BGV = os.environ.get("BGV", "a")
-if BGV == "a":
+if BGV == "ai":  # 12.16 사용자 '표지 AI로': 제미나이 웹(규리 계정) 생성, 별 표시 지움
+    bg = Image.open(C / "cover_ai_bg.jpg").convert("RGB")
+elif BGV == "a":
     bg = Image.open(C / "cover_bg.jpg").convert("RGB")
 elif BGV == "b":
     bg = ImageOps.fit(Image.open(V / "p1_3.jpg").convert("RGB"), (W, H), centering=(0.5, 0.3))
@@ -44,6 +46,7 @@ files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / 
 out = Image.open(files[0]).convert("RGB")
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
+out.save(C / f"cover2_{BGV}_nocard.jpg", quality=94)
 # 카드: 원글 머리(작성자) + 마지막 두 문단(크롬 한글 번역)
 p = Image.open(C / "post_ko.png").convert("RGB")
 head, body = p.crop((0, 0, 900, 92)), p.crop((0, 1000, 900, 1162))
@@ -59,4 +62,5 @@ m = Image.new("L", card.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, CW 
 out.paste(card, (cx, cy), m)
 ImageDraw.Draw(out).rounded_rectangle((cx, cy, cx + CW - 1, cy + card.height - 1), 24, outline=(80, 84, 92), width=2)
 out.save(C / f"cover2_{BGV}.jpg", quality=94)
+if os.environ.get("NOCARD"): pass
 print(C / f"cover2_{BGV}.jpg")
