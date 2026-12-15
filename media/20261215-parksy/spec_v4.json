@@ -1,0 +1,69 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261215-parksy/v4/02.jpg",
+  "src": "사진: 연합뉴스 / 데일리안",
+  "frames": [
+   {
+    "img": "media/20261215-parksy/cand/s02.jpg",
+    "fy": 0.3,
+    "sub": "쌍방울 대북송금 사건을\n수사한 박상용 검사"
+   },
+   {
+    "img": "media/20261215-parksy/cand/s03.jpg",
+    "fy": 0.3,
+    "sub": "이 수사로 이화영 전 부지사는\n'징역 7년 8개월' 확정"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261215-parksy/v4/03.jpg",
+  "src": "사진: 뉴시스 / 시사저널",
+  "frames": [
+   {
+    "img": "media/20261215-parksy/cand/s04.jpg",
+    "fy": 0.35,
+    "sub": "그런데 올해 4월\n박 검사가 '직무 정지'"
+   },
+   {
+    "img": "media/20261215-parksy/cand/s05.jpg",
+    "fy": 0.3,
+    "sub": "대검이 청구한 징계는 '정직 2개월'\n이 전 부지사 측에 '자백 요구' 등이 사유"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261215-parksy/v4/04.jpg",
+  "src": "박상용 검사 공개 징계의결서(12.15) / 사진: 주간조선",
+  "frames": [
+   {
+    "img": "media/20261215-parksy/cand/doc169.png",
+    "sub": "그런데 10일 징계위 결론은\n그보다 무거운 '면직'"
+   },
+   {
+    "img": "media/20261215-parksy/cand/s07.jpg",
+    "fy": 0.3,
+    "sub": "검사직을 잃고\n2년간 '변호사 개업'도 못 한다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261215-parksy/v4/05.jpg",
+  "src": "사진: 아주경제(12.10) / 아시아투데이",
+  "frames": [
+   {
+    "img": "media/20261215-parksy/cand/s09.jpg",
+    "fy": 0.3,
+    "sub": "박 검사 \"법무부가 '쉬쉬하다'\n5일 지나서야 의결서 보냈다\""
+   },
+   {
+    "img": "media/20261215-parksy/cand/s11.jpg",
+    "fy": 0.3,
+    "sub": "\"저를 징계할 수는 있어도\n'진실을 징계할 수는 없다'\""
+   }
+  ]
+ }
+]
