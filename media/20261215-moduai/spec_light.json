@@ -12,12 +12,29 @@
   ],
   "sub": "12.1 국무회의 · 배경훈 부총리",
   "src": "MBC 뉴스투데이 화면(12.1 국무회의 발언)",
-  "title": "\"해외 AI 유료 버전의\n'90% 이상' 도달했다\""
+  "title": "부총리는 \"해외 AI 유료 버전의\n'90% 이상' 도달했다\"",
+  "title_size": 60
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261215-moduai/03.jpg",
+  "cap": "media/20261215-moduai/cand/nate_cap.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "출시 하루 전 14일 기자간담회",
+  "src": "조선비즈(12.14)",
+  "title_size": 60,
+  "title": "그런데 정작 만든 3사는\n'챗GPT 무료판'의 90%"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261215-moduai/04.jpg",
   "cap": "media/20261215-moduai/cand/fm_judge_full.png",
   "fit": "contain",
   "box_bg": [
@@ -30,12 +47,12 @@
   "title_size": 60,
   "sub": "15일 오전 10시 41분 화면",
   "src": "에펨코리아 이용자 게시물(12.15)",
-  "title": "'대법원장 탄핵 잘못된 점' 물으니\n'부적절한 용어와 표현'"
+  "title": "그렇게 15일 문을 열자\n'대법원장 탄핵' 질문은 막혔다"
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/04.jpg",
+  "out": "media/20261215-moduai/05.jpg",
   "cap": "media/20261215-moduai/cand/cl_chey.png",
   "fit": "contain",
   "box_bg": [
@@ -48,7 +65,7 @@
   "title_size": 60,
   "sub": "SKT 에이닷올 · 15일 오전",
   "src": "클리앙 이용자 게시물(12.15 오전 9:29 화면)",
-  "title": "이재용 소송은 술술 답하고\n'최태원 소송'은 막혔다",
+  "title": "'최태원 소송'도 막혔는데\n이재용 소송은 술술 답했다",
   "cap_crop": [
    0,
    0,
@@ -59,7 +76,7 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/05.jpg",
+  "out": "media/20261215-moduai/06.jpg",
   "cap": "media/20261215-moduai/cand/carwash_vs.png",
   "fit": "contain",
   "box_bg": [
@@ -69,13 +86,14 @@
   ],
   "sub": "차를 두고 세차장에 걸어가도 되냐는 AI 성능 테스트 질문",
   "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사, 챗GPT 화면",
-  "title": "'세차 테스트'에 톡톡박사\n'걸어가도 전혀 문제없다'",
-  "cap_max_h": 760
+  "title": "성능은 '세차 테스트'에서\n'걸어가도 문제없다'",
+  "cap_max_h": 760,
+  "title_size": 60
  },
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261215-moduai/06.jpg",
+  "out": "media/20261215-moduai/07.jpg",
   "cap": "media/20261215-moduai/cand/pp_simsimi.jpg",
   "cap_crop": [
    0,
@@ -93,24 +111,6 @@
   "cap_max_h": 830,
   "title_size": 60,
   "src": "뽐뿌 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
-  "title": "\"사과 이미지 만들어줘\" 하자\n'아스키 아트'로 그렸다"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "out": "media/20261215-moduai/07.jpg",
-  "cap": "media/20261215-moduai/cand/cl_pizza_kakao.png",
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "box_w": 700,
-  "cap_max_h": 760,
-  "title_size": 60,
-  "sub": "\"양천향교역 인근 화덕피자집\" 질문",
-  "src": "클리앙 이용자 게시물(12.15) · 카카오 톡톡박사 화면",
-  "title": "맛집 물어봤더니 톡톡박사는\n'로그인 화면'부터"
+  "title": "그림을 그려 달라고 하자\n'아스키 아트'로 답했다"
  }
 ]
