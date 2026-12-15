@@ -2,7 +2,7 @@
  "id": "20261216-yonsei-ai",
  "slot": "morning",
  "slot_label": "아침",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-16T07:28:00+09:00",
  "topic": "연세대 1학년 공학화학 기말 마지막 문제 'AI 거르는 함정' 에타 글(전자 질량 미제공·유효숫자 5자리)",
  "category": "사회",
@@ -70,5 +70,6 @@
  ],
  "publish_at": "2026-12-16T08:00:00+09:00",
  "note": "사용자 '8시에올려쥬ㅓ'(12.16 07:27 KST).",
- "caption": ""
+ "caption": "",
+ "claimed_at": "2026-12-16T08:00:23.356689+09:00"
 }
