@@ -1,2 +1,14 @@
-shot 20261214-kimeojun https://www.instiz.net/pt/7935946 iz1
-shot 20261214-kimeojun https://www.dogdrip.net/dogdrip/739609770?sort_index=popular&page=1 dd1
+get 20261215-moduai https://news.nateimg.co.kr/orgImg/cz/2026/12/14/cz_1797238204439_361703_0.jpg bae_launch.jpg
+get 20261215-moduai https://news.nateimg.co.kr/orgImg/hr/2026/12/14/rcv.YNA.20261214.PYH2026121416850001300_P1.jpg yna_launch.jpg
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215140348_bfuR0dbHX6.png pp_carwash.png
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215142115_923OOACMun.png pp_carwash_gpt.png
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215133620_Y7Hc1QFtyy.jpg pp_tried.jpg
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215124059_XuLKdkM3HT.jpg pp_simsimi.jpg
+get 20261215-moduai https://cdn3.ppomppu.co.kr/zboard/data3/2026/1215/20261215151722_ZKAt2uvBrH.png pp_sudoku.png
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215115000_q7fuj3uOX6.png pp_bench.png
+get 20261215-moduai https://cdn4.ppomppu.co.kr/zboard/data3/2026/1215/900w_20261215145544_WWZwB3LQhH.jpg pp_90.jpg
+shot 20261215-moduai https://m.news.nate.com/view/20261214n28934 nate_cz desk clean noimg
+shot 20261215-moduai https://www.aitimes.com/news/articleView.html?idxno=217986 ait_90 desk clean noimg
+shot 20261215-moduai https://www.aitimes.com/news/articleView.html?idxno=218468 ait_day1 desk clean noimg
+shot 20261215-moduai https://www.dhdaily.co.kr/news/articleView.html?idxno=30345 dh_day1 desk clean noimg
+shot 20261215-moduai https://www.ppomppu.co.kr/zboard/view.php?id=freeboard&no=10225147 pp1
