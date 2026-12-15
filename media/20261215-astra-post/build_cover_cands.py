@@ -36,7 +36,8 @@ def card(bg, img, cw, cx, cy):
 
 q = Image.open(C / "fm_prompt.png").convert("RGB").crop((0, 0, 745, 500))
 t = Image.open(D / "raw/fm_chat2.png").convert("RGB").crop((20, 320, 722, 478))
-outs = {"A": card(base(), q, 500, 50, 280), "B": card(base(), t, 600, 50, 400)}
+t2 = Image.open(D / "raw/fm_chat2.png").convert("RGB").crop((20, 320, 530, 625))
+outs = {"A": card(base(), q, 500, 50, 280), "B": card(base(), t, 600, 50, 400), "E": card(base(), t2, 940, 70, 110)}
 for k, im in outs.items():
     im.save(C / f"cover_{k}_bg.jpg", quality=95)
     files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / f"cover_{k}_bg.jpg")},
@@ -44,7 +45,7 @@ for k, im in outs.items():
     Image.open(files[0]).convert("RGB").save(C / f"cover_{k}.jpg", quality=94)
     for f_ in files: os.remove(f_)
     (D / "_r").rmdir()
-cmp = Image.new("RGB", (3 * 540 + 40, 675), "white")
-for i, p in enumerate([C / "cover_A.jpg", C / "cover_B.jpg", D / "01.jpg"]):
+cmp = Image.new("RGB", (2 * 540 + 20, 675), "white")
+for i, p in enumerate([C / "cover_E.jpg", C / "cover_A.jpg"]):
     cmp.paste(Image.open(p).resize((540, 675)), (i * 560, 0))
-cmp.save(C / "cover_compare.jpg", quality=90)
+cmp.save(C / "cover_compare2.jpg", quality=90)
