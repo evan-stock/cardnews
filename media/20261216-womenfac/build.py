@@ -10,7 +10,7 @@ from PIL import Image, ImageFilter
 from cardnews.render import render
 D = Path("media/20261216-womenfac"); C = D / "cand"
 CT = float(os.environ.get("CT", 2)); X0 = int(os.environ.get("CX", 164))
-src = os.environ.get("CBG")
+src = os.environ.get("CBG", str(C / "cover_gemini.jpg"))
 if src:
     bg = Image.open(src).convert("RGB")
 else:
@@ -19,7 +19,7 @@ else:
     bg = Image.open(C / "cover_raw.png").convert("RGB")
 bg = bg if bg.size == (1080, 1350) else bg.resize((1080, 1350), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
 bg.save(C / "cover_bg.jpg", quality=95)
-T = os.environ.get("COVER", "여성 전용 시설에서도 불법 촬영\n\"'혼자 버티게' 두지 마세요\"")
+T = os.environ.get("COVER", "여성 전용 시설 몰카 공론화\n\"'야동 사이트' 순위권에\"")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
