@@ -32,6 +32,16 @@
  {
   "kind": "single",
   "theme": "dark",
+  "out": "media/20261216-tjay/05.jpg",
+  "cap": "media/20261216-tjay/cand/f040_cap.jpg",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "영상: 뮤비에 삽입된 ABC7 뉴스 화면(12.14) / 브루클린 검찰 발표",
+  "title": "사람을 숨지게 했는데\n이 가해자가 받는 벌 '최대 18개월'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
   "out": "media/20261216-tjay/06.jpg",
   "cap": "media/20261216-tjay/cand/ig_crop.jpg",
   "box_w": 900,
