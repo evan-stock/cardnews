@@ -30,7 +30,11 @@ blend = la[:, 540:760] * (1 - t[None, :, None]) + ra[:, 0:220] * t[None, :, None
 a[:, 430:650] = blend
 a[:, 650:1080] = ra[:, 220:650]
 Image.fromarray(a.clip(0, 255).astype(np.uint8)).save(C / "half_raw.jpg", quality=95)
-if os.environ.get("GEM"): Image.open(C / "gemini_up.jpg").save(C / "half_raw.jpg", quality=95)  # 크롬 제미나이(규리) 화질 개선본
+if os.environ.get("GEM"):  # 크롬 제미나이(규리) 화질 개선본: 오른쪽 소년은 반반 개선본, 왼쪽 재키 량은 단독 복원본(liang_gemini.png)
+    g = np.asarray(Image.open(C / "gemini_up.jpg").convert("RGB"), np.float32)
+    out = g.copy(); out[:, 0:430] = la[:, 110:540]
+    out[:, 430:650] = la[:, 540:760] * (1 - t[None, :, None]) + g[:, 430:650] * t[None, :, None]
+    Image.fromarray(out.clip(0, 255).astype(np.uint8)).save(C / "half_raw.jpg", quality=95)
 T = os.environ.get("COVER", "뉴욕 아시안 혐오 범죄 가해자\n'옹호 뮤비' 낸 美 래퍼")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "half_raw.jpg")},
                 {"t": "x", "b": "", "image": str(C / "half_raw.jpg")}], str(D / "_r"))
