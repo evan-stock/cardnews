@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v6/02.jpg",
+  "cap": "media/20261216-sigookface/cand/beanie_mosaic.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "사진: 뉴스1(중앙일보 12.16 보도) · 모자이크",
+  "title": "14일 서울대, 15일 고려대\n'같은 비니·같은 안경'",
+  "box_w": 760,
+  "cap_max_h": 720,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v6/03.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_jo.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "중앙일보(12.16) 기사 화면",
+  "title": "현장 영상 비교해 보니\n'같은 차림'으로 또 참여",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v6/04.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "14일 서울대, 15일 고려대\n16일엔 '시립대'까지",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v6/05.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "'서울대 시국선언'인데\n'79학번 졸업생'까지",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v6/06.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_newsis.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "뉴시스(12.16) 기사 화면",
+  "title": "인원이 부족하면\n'다른 학교 회원'이 합류",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 64
+ }
+]
