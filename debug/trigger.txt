@@ -1,3 +1,18 @@
-shot 20261216-gptlawsuit https://www.wikitree.co.kr/articles/1183594 cap_wikitree desk clean noimg
-shot 20261216-gptlawsuit https://www.insight.co.kr/news/586375 cap_insight desk clean noimg
-shot 20261216-gptlawsuit https://news.jkn.co.kr/post/1169013 cap_jkn desk clean noimg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/d95f0a50c227548647994b1261eff44f.jpg kr_d95f0a.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/d95f0a50c227548647994b1261eff44f_THUMB_3.jpg kr_d95f0a_t.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/81fbdc7c354dff0671c7e537efb8b64f.jpg kr_81fbdc.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/81fbdc7c354dff0671c7e537efb8b64f_THUMB_3.jpg kr_81fbdc_t.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/2bad77b8914a68d5a28bdaf3124e5ce1.jpg kr_2bad77.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/2bad77b8914a68d5a28bdaf3124e5ce1_THUMB_3.jpg kr_2bad77_t.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/a0d86480a18c5c550b883f81b3a27878.jpg kr_a0d864.jpg
+get 20261216-hkbracelet https://www.korea.kr/admin2011/upload/photo/2026/12/15/a0d86480a18c5c550b883f81b3a27878_THUMB_3.jpg kr_a0d864_t.jpg
+get 20261216-hkbracelet https://www.newsis.com/view/NISX20261215_0003910443 newsis.html
+get 20261216-hkbracelet https://www.imaeil.com/page/view/2026121604422323100 imaeil.html
+get 20261216-hkbracelet https://www.hani.co.kr/arti/politics/bluehouse/1292201.html hani.html
+get 20261216-hkbracelet https://www.fnnews.com/news/202612160133435060 fnnews.html
+get 20261216-hkbracelet https://www.donga.com/news/Politics/article/all/20261215/135200773/1 donga.html
+get 20261216-hkbracelet https://weekly.khan.co.kr/article/202612161135001 khan.html
+get 20261216-hkbracelet https://img.khan.co.kr/weekly/2026/12/16/news-p.v1.20261216.92bb648ea36e458598ed03fadfe290c3_P1.jpg khan_viral.jpg
+get 20261216-hkbracelet https://img.khan.co.kr/weekly/2026/12/16/news-p.v1.20261216.d835c2e0cfdd4a21a2b4d3dc92774ab1_P1.jpg khan_x.jpg
+shot 20261216-hkbracelet https://weekly.khan.co.kr/article/202612161135001 cap_khan desk clean
+shot 20261216-hkbracelet https://imnews.imbc.com/news/2026/politics/article/10000843_36911.html cap_mbc desk clean noimg
