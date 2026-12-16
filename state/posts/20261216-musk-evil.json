@@ -2,7 +2,7 @@
  "id": "20261216-musk-evil",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2026-12-16T19:39:19+09:00",
  "topic": "프랑스 연극 'Carte noire nommée Désir' 백인 아기 인형 장면 재확산 + 머스크 답글",
  "category": "해외",
@@ -72,5 +72,6 @@
   "media/20261216-musk-evil/07.jpg"
  ],
  "publish_at": "2026-12-16T19:39:19+09:00",
- "note": "사용자 '올려'(12.16). 펨코 best2/10661397359 + 엑스 basilthegreat 글 기반."
+ "note": "사용자 '올려'(12.16). 펨코 best2/10661397359 + 엑스 basilthegreat 글 기반.",
+ "claimed_at": "2026-12-16T19:39:39.308365+09:00"
 }
