@@ -17,7 +17,7 @@ import numpy as np
 py0 = int(E("PY", 250)); bot = py0 + p.height; a = np.array(bg).astype(np.float32)
 g = np.clip((bot - np.arange(H)) / 180, 0, 1)[:, None, None]; bg = Image.fromarray((a * g).astype(np.uint8))  # 사진 아래 끝 경계 없애기
 bg.save(C / "cover2_bg.jpg", quality=95)
-T = os.environ.get("T", "백인 아기 인형 꼬챙이에 꿴 프랑스 연극\n5년 만에 '불붙은' 이유")
+T = os.environ.get("T", "'백인 혐오' 논란 터진 프랑스 연극\n\"인종 바뀌었으면 '체포감'\"")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover2_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover2_bg.jpg")}], str(D / "_r"))
 out = Image.open(files[0]).convert("RGB")
