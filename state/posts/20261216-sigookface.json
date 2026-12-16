@@ -2,7 +2,7 @@
  "id": "20261216-sigookface",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-16T21:02:55+09:00",
  "topic": "조희대 탄핵 찬성 대학 시국선언 '같은 얼굴' 논란(12.14~16)",
  "category": "정치",
@@ -80,5 +80,8 @@
  ],
  "publish_at": "2026-12-16T21:02:55+09:00",
  "note": "사용자 '이거 지금 올렸죠. Right now.'(12.16 21:01 KST) 게시 지시.",
- "claimed_at": "2026-12-16T21:03:02.906688+09:00"
+ "claimed_at": "2026-12-16T21:03:02.906688+09:00",
+ "ig_media_id": "18174630415484252",
+ "permalink": "https://www.instagram.com/p/DhAjzu6FjAV/",
+ "published_at": "2026-12-16T21:04:23.946966+09:00"
 }
