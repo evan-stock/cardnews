@@ -1,14 +1,23 @@
 [
  {
-  "id": "20261214-choiminseo",
+  "id": "20261216-samsung300",
   "slot": "evening",
   "mode": "collect",
-  "topic": "수능 만점자 최민서 + 대학별고사 AI 커닝 사진",
-  "image_urls": [
-   "https://img3.yna.co.kr/photo/yna/YH/2026/11/18/PYH2026111820430006300_P4.jpg",
-   "https://img8.yna.co.kr/photo/yna/YH/2026/11/29/PYH2026112903510001300_P4.jpg",
-   "https://img2.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214150400530_01_i_P4.jpg"
+  "topic": "삼성 6개 계열사 기본급 300% 한계돌파 격려금 사진 후보",
+  "image_pages": [
+   "https://www.fnnews.com/news/202612151839123141",
+   "https://www.segye.com/newsView/20261215518690",
+   "https://www.sisajournal.com/news/articleView.html?idxno=397644",
+   "https://www.m-i.kr/news/articleView.html?idxno=2031479",
+   "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550309.html",
+   "https://www.newsinside.kr/news/articleView.html?idxno=5072237",
+   "https://news.tf.co.kr/read/economy/2380601.htm",
+   "https://www.dailian.co.kr/news/view/1589596",
+   "https://www.etoday.co.kr/news/view/2535706",
+   "https://ceoscoredaily.com/page/view/2026102613400029595",
+   "https://nocutnews.co.kr/news/6597403",
+   "https://www.inews24.com/view/1988713"
   ],
-  "referer": "https://www.yna.co.kr/"
+  "slides": [{"t": "x"}]
  }
 ]
