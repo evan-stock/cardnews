@@ -33,6 +33,16 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261216-daegublossom/05.jpg",
+  "cap": "media/20261216-daegublossom/cand/ytn_elnino.png",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "src": "YTN(12.07) 기사 화면",
+  "title": "원인은 '관측 사상 최강' 엘니뇨\n정점은 '아직' 오지도 않았다"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-daegublossom/06.jpg",
   "cap": "media/20261216-daegublossom/cand/khan_hk.png",
   "box_w": 1000,
   "cap_max_h": 700,
