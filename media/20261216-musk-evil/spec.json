@@ -1,14 +1,62 @@
 [
- {"kind":"single","theme":"light","out":"media/20261216-musk-evil/02.jpg","cap":"media/20261216-musk-evil/cand/play2_hi.png","box_w":1000,"title_size":64,"cap_max_h":720,
-  "src":"프랑스 연극 'Carte noire nommée Désir' 공연 장면(온라인 확산 사진)",
-  "title":"2021년 11월 프랑스 무대에 오른 연극\n'백인 아기 인형' 꿰어 메고 등장"},
- {"kind":"single","theme":"light","out":"media/20261216-musk-evil/03.jpg","cap":"media/20261216-musk-evil/cand/play1.png","box_w":1000,"title_size":64,"cap_max_h":720,
-  "src":"같은 공연 장면(온라인 확산 사진)",
-  "title":"연출가 레베카 샤용이\n'식민주의·인종차별' 다룬다며 만든 공연"},
- {"kind":"single","theme":"light","out":"media/20261216-musk-evil/04.jpg","cap":"media/20261216-musk-evil/cand/cap_wtf2.png","box_w":1000,"title_size":64,"cap_max_h":760,
-  "src":"일론 머스크 답글(12.16 오전 2:28, 한국시간)",
-  "title":"그런데 5년 지나 사진이 퍼지자\n머스크까지 \"이 '흉물' 누가 돈 대냐\""},
- {"kind":"single","theme":"light","out":"media/20261216-musk-evil/05.jpg","cap":"media/20261216-musk-evil/cand/an_funding_c.png","box_w":1000,"title_size":64,"cap_max_h":760,"box_bg":[255,255,255],
-  "src":"프랑스 하원 서면질의 문화부 답변(2023.11.7) 화면",
-  "title":"돈 댄 건 프랑스 세금\n확인된 것만 '9만 4천 유로'"}
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-musk-evil/02.jpg",
+  "cap": "media/20261216-musk-evil/cand/play2_hi.png",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 720,
+  "src": "프랑스 연극 'Carte noire nommée Désir' 공연 장면(온라인 확산 사진)",
+  "title": "2021년 11월 프랑스 무대에 오른 연극\n'백인 아기 인형' 꿰어 메고 등장"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-musk-evil/03.jpg",
+  "cap": "media/20261216-musk-evil/cand/play1.png",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 720,
+  "src": "같은 공연 장면(온라인 확산 사진)",
+  "title": "연출가 레베카 샤용이\n'식민주의·인종차별' 다룬다며 만든 공연"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-musk-evil/04.jpg",
+  "cap": "media/20261216-musk-evil/cand/cap_basil.png",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 900,
+  "src": "해외 SNS 게시물(12.15)",
+  "title": "5년 지나 이 사진이 퍼지며\n\"인종 바꿨으면 '체포됐을 것'\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-musk-evil/05.jpg",
+  "cap": "media/20261216-musk-evil/cand/cap_wtf2.png",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 760,
+  "src": "일론 머스크 답글(12.16 오전 2:28, 한국시간)",
+  "title": "머스크까지 나서\n\"이 '흉물' 누가 돈 대냐\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-musk-evil/06.jpg",
+  "cap": "media/20261216-musk-evil/cand/an_funding_c.png",
+  "box_w": 1000,
+  "title_size": 64,
+  "cap_max_h": 760,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "프랑스 하원 서면질의 문화부 답변(2023.11.7) 화면",
+  "title": "돈 댄 건 프랑스 세금 '9만 4천 유로'\n우리 돈 약 '1억 3천만 원'"
+ }
 ]
