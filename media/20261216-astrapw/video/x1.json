@@ -1,0 +1,22 @@
+{
+ "src": "fxtwitter",
+ "author": "Intelligence_ai",
+ "name": "Intelligence (DesignArena)",
+ "date": "Wed Dec 16 00:24:48 +0000 2026",
+ "text": "GPT-6.3 Astra can guess your phone password from a video.\n\nIn 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries.",
+ "views": 2256695,
+ "likes": 11182,
+ "retweets": 1730,
+ "quote": null,
+ "url": "https://x.com/intelligence_ai/status/2132995321836052915",
+ "id": "2132995321836052915",
+ "videos": [
+  {
+   "url": "https://video.twimg.com/amplify_video/2132995235936628736/vid/avc1/1920x1080/-GvRg4JQXFyGTYfE.mp4?tag=29",
+   "w": 1920,
+   "h": 1080,
+   "dur": 29.7
+  }
+ ],
+ "errors": []
+}
