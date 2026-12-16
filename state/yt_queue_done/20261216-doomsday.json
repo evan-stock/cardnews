@@ -1,0 +1,40 @@
+{
+ "id": "20261216-doomsday",
+ "finished_at": "2026-12-16T15:23:44+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=Oae1ZnQ15gQ",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261216-doomsday/video/y1.mp4",
+   "mb": 40.3,
+   "error": "재시도 실패",
+   "view_count": 8654370,
+   "title": "[어벤져스: 둠스데이] 메인 예고편"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=mw0y2yOx6Jc",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261216-doomsday/video/y2.mp4",
+   "mb": 23.2,
+   "view_count": 1787939,
+   "title": "[어벤져스: 둠스데이] 코리아 스페셜 예고편"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=DrNM5QhAr_M",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261216-doomsday/video/y3.mp4",
+   "mb": 32.7,
+   "view_count": 4646621,
+   "title": "[호프] 인터내셔널 메인 예고편"
+  }
+ ]
+}
