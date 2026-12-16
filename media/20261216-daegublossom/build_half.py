@@ -1,4 +1,4 @@
-"""반반 표지(12.16 사용자 요청): 왼쪽 AI 기후위기(가뭄·태양, 크롬 제미나이) + 오른쪽 대구 벚꽃 영상 장면, 가운데 220px smoothstep 페이드. 저장소 루트에서 실행."""
+"""반반 표지(12.16 사용자 요청): 왼쪽 AI 12월 크리스마스 트리 눈 광장(크롬 제미나이, v3) + 오른쪽 대구 벚꽃 영상 장면, 가운데 220px smoothstep 페이드. 저장소 루트에서 실행."""
 import os
 from pathlib import Path
 import numpy as np
@@ -8,7 +8,7 @@ D = Path("media/20261216-daegublossom"); C = D / "cand"
 a, b = Image.open(C / "ai_top.png").convert("RGB"), Image.open(C / "ai_bot.png").convert("RGB")
 k = a.width / 756; off = round((873 - 471) * k)
 ai = Image.new("RGB", (a.width, a.height + b.height - off)); ai.paste(a, (0, 0)); ai.paste(b.crop((0, off, b.width, b.height)), (0, a.height))
-ai.save(C / "ai_climate.jpg", quality=95)
+ai.save(C / "ai_winter.jpg", quality=95)
 E = lambda n, d: float(os.environ.get(n, d))
 # 왼쪽: 해·나무가 보이게
 y0, y1 = int(E("AY0", 100)), int(E("AY1", 1700)); s = 1350 / (y1 - y0)
