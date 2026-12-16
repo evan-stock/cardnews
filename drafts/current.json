@@ -1,23 +1,24 @@
 [
  {
-  "id": "20261216-samsung300",
+  "id": "20261216-gptlawsuit",
   "slot": "evening",
   "mode": "collect",
-  "topic": "삼성 6개 계열사 기본급 300% 한계돌파 격려금 사진 후보",
+  "topic": "챗GPT로 소송 준비해 보험사 상대 1심 승소 사진 후보",
   "image_pages": [
-   "https://www.fnnews.com/news/202612151839123141",
-   "https://www.segye.com/newsView/20261215518690",
-   "https://www.sisajournal.com/news/articleView.html?idxno=397644",
-   "https://www.m-i.kr/news/articleView.html?idxno=2031479",
-   "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550309.html",
-   "https://www.newsinside.kr/news/articleView.html?idxno=5072237",
-   "https://news.tf.co.kr/read/economy/2380601.htm",
-   "https://www.dailian.co.kr/news/view/1589596",
-   "https://www.etoday.co.kr/news/view/2535706",
-   "https://ceoscoredaily.com/page/view/2026102613400029595",
-   "https://nocutnews.co.kr/news/6597403",
-   "https://www.inews24.com/view/1988713"
+   "https://www.wikitree.co.kr/articles/1183594",
+   "https://www.insight.co.kr/news/586375",
+   "https://news.jkn.co.kr/post/1169013",
+   "https://supple.kr/news/cmxpdvws8s520vrxhgo3kixmn",
+   "https://www.mt.co.kr/society/2026/05/03/2026042409094434361",
+   "https://www.mt.co.kr/society/2026/05/09/2026050312434079576",
+   "https://www.lawtimes.co.kr/news/articleView.html?idxno=212408",
+   "https://www.ytn.co.kr/_ln/0103_202605201432205445",
+   "https://www.fnnews.com/news/202605180833456577"
   ],
-  "slides": [{"t": "x"}]
+  "slides": [
+   {
+    "t": "x"
+   }
+  ]
  }
 ]
