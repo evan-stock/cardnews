@@ -35,116 +35,6 @@
   ]
  },
  {
-  "id": "20261207-jsh3pump",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261207-jsh3pump/01.jpg",
-   "media/20261207-jsh3pump/02.jpg",
-   "media/20261207-jsh3pump/03.jpg",
-   "media/20261207-jsh3pump/04.jpg",
-   "media/20261207-jsh3pump/05.jpg",
-   "media/20261207-jsh3pump/06.jpg",
-   "media/20261207-jsh3pump/07.jpg",
-   "media/20261207-jsh3pump/all.jpg"
-  ]
- },
- {
-  "id": "20261208-aicall",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-aicall/01.jpg",
-   "media/20261208-aicall/02.jpg",
-   "media/20261208-aicall/03.jpg",
-   "media/20261208-aicall/04.jpg",
-   "media/20261208-aicall/05.jpg",
-   "media/20261208-aicall/06.jpg",
-   "media/20261208-aicall/07.jpg"
-  ]
- },
- {
-  "id": "20261208-djrobbery",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-djrobbery/01.jpg",
-   "media/20261208-djrobbery/02.jpg",
-   "media/20261208-djrobbery/03.jpg",
-   "media/20261208-djrobbery/04.jpg",
-   "media/20261208-djrobbery/05.jpg",
-   "media/20261208-djrobbery/06.jpg",
-   "media/20261208-djrobbery/07.jpg",
-   "media/20261208-djrobbery/all.jpg"
-  ]
- },
- {
-  "id": "20261208-dongbuk",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-dongbuk/01.jpg",
-   "media/20261208-dongbuk/02.jpg",
-   "media/20261208-dongbuk/03.jpg",
-   "media/20261208-dongbuk/04.jpg",
-   "media/20261208-dongbuk/05.jpg",
-   "media/20261208-dongbuk/06.jpg",
-   "media/20261208-dongbuk/07.jpg",
-   "media/20261208-dongbuk/08.jpg",
-   "media/20261208-dongbuk/all.jpg"
-  ]
- },
- {
-  "id": "20261208-lunasoular",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-lunasoular/01.jpg",
-   "media/20261208-lunasoular/02.jpg",
-   "media/20261208-lunasoular/02.mp4",
-   "media/20261208-lunasoular/03.jpg",
-   "media/20261208-lunasoular/03.mp4",
-   "media/20261208-lunasoular/04.jpg",
-   "media/20261208-lunasoular/05.jpg",
-   "media/20261208-lunasoular/all.jpg"
-  ]
- },
- {
-  "id": "20261208-nimol",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-nimol/01.jpg",
-   "media/20261208-nimol/02.jpg",
-   "media/20261208-nimol/03.jpg",
-   "media/20261208-nimol/04.jpg",
-   "media/20261208-nimol/05.jpg",
-   "media/20261208-nimol/06.jpg",
-   "media/20261208-nimol/07.jpg",
-   "media/20261208-nimol/08.jpg",
-   "media/20261208-nimol/all.jpg"
-  ]
- },
- {
-  "id": "20261208-nlarm-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-nlarm-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261208-tosun7",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261208-tosun7/01.jpg",
-   "media/20261208-tosun7/02.jpg",
-   "media/20261208-tosun7/02.mp4",
-   "media/20261208-tosun7/03.jpg",
-   "media/20261208-tosun7/03.mp4",
-   "media/20261208-tosun7/04.jpg",
-   "media/20261208-tosun7/04.mp4",
-   "media/20261208-tosun7/05.jpg",
-   "media/20261208-tosun7/05.mp4",
-   "media/20261208-tosun7/06.jpg",
-   "media/20261208-tosun7/07.jpg",
-   "media/20261208-tosun7/all.jpg"
-  ]
- },
- {
   "id": "20261209-ningning",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -755,6 +645,33 @@
   ]
  },
  {
+  "id": "20261215-hanja",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-hanja/01.jpg",
+   "media/20261215-hanja/02.jpg",
+   "media/20261215-hanja/03.jpg",
+   "media/20261215-hanja/04.jpg",
+   "media/20261215-hanja/05.jpg",
+   "media/20261215-hanja/06.jpg",
+   "media/20261215-hanja/07.jpg",
+   "media/20261215-hanja/all.jpg"
+  ]
+ },
+ {
+  "id": "20261215-jackyliang",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261215-jackyliang/01.jpg",
+   "media/20261215-jackyliang/02.jpg",
+   "media/20261215-jackyliang/03.jpg",
+   "media/20261215-jackyliang/04.jpg",
+   "media/20261215-jackyliang/05.jpg",
+   "media/20261215-jackyliang/06.jpg",
+   "media/20261215-jackyliang/all.jpg"
+  ]
+ },
+ {
   "id": "20261215-jnu-council",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -803,6 +720,69 @@
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261215-openai-jarvis-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261216-astra-dice",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-astra-dice/01.jpg",
+   "media/20261216-astra-dice/02.mp4",
+   "media/20261216-astra-dice/02_poster.jpg",
+   "media/20261216-astra-dice/03.mp4",
+   "media/20261216-astra-dice/03_poster.jpg",
+   "media/20261216-astra-dice/04.mp4",
+   "media/20261216-astra-dice/04_poster.jpg",
+   "media/20261216-astra-dice/05.mp4",
+   "media/20261216-astra-dice/05_poster.jpg",
+   "media/20261216-astra-dice/06.jpg",
+   "media/20261216-astra-dice/all.jpg"
+  ]
+ },
+ {
+  "id": "20261216-astrapw",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-astrapw/01.jpg",
+   "media/20261216-astrapw/02.mp4",
+   "media/20261216-astrapw/02_poster.jpg",
+   "media/20261216-astrapw/03.mp4",
+   "media/20261216-astrapw/03_poster.jpg",
+   "media/20261216-astrapw/04.mp4",
+   "media/20261216-astrapw/04_poster.jpg",
+   "media/20261216-astrapw/05.mp4",
+   "media/20261216-astrapw/05_poster.jpg",
+   "media/20261216-astrapw/06.jpg",
+   "media/20261216-astrapw/all.jpg"
+  ]
+ },
+ {
+  "id": "20261216-samsung300",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-samsung300/01.jpg",
+   "media/20261216-samsung300/02.jpg",
+   "media/20261216-samsung300/03.jpg",
+   "media/20261216-samsung300/04.jpg",
+   "media/20261216-samsung300/05.jpg",
+   "media/20261216-samsung300/06.jpg",
+   "media/20261216-samsung300/07.jpg",
+   "media/20261216-samsung300/08.jpg",
+   "media/20261216-samsung300/all.jpg"
+  ]
+ },
+ {
+  "id": "20261216-yonsei-ai",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-yonsei-ai/01.jpg",
+   "media/20261216-yonsei-ai/02.jpg",
+   "media/20261216-yonsei-ai/03.jpg",
+   "media/20261216-yonsei-ai/04.jpg",
+   "media/20261216-yonsei-ai/05.jpg",
+   "media/20261216-yonsei-ai/06.jpg",
+   "media/20261216-yonsei-ai/07.jpg",
+   "media/20261216-yonsei-ai/all.jpg"
   ]
  }
 ]
