@@ -17,9 +17,9 @@ else:
     subprocess.run(["ffmpeg", "-v", "error", "-ss", str(CT), "-i", str(D / "video/v1.mp4"), "-frames:v", "1",
                     "-vf", f"crop=432:540:{X0}:370", str(C / "cover_raw.png"), "-y"], check=True)
     bg = Image.open(C / "cover_raw.png").convert("RGB")
-bg = bg.resize((1080, 1350), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+bg = bg if bg.size == (1080, 1350) else bg.resize((1080, 1350), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
 bg.save(C / "cover_bg.jpg", quality=95)
-T = os.environ.get("COVER", "\"여성 전용 시설 몰카가\n'야동 사이트' 순위권에\"")
+T = os.environ.get("COVER", "여성 전용 시설에서도 불법 촬영\n\"'혼자 버티게' 두지 마세요\"")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
