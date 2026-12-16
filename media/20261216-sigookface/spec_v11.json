@@ -1,0 +1,110 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/02.jpg",
+  "cap": "media/20261216-sigookface/cand/compare_light.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인 커뮤니티 확산 비교 이미지(12.16)",
+  "title": "나흘간 4개 대학 시국선언\n그런데 '어디서 본 얼굴'들이…",
+  "box_w": 820,
+  "cap_max_h": 800,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/03.jpg",
+  "cap": "media/20261216-sigookface/cand/beanie_press.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "사진: 뉴스1(중앙일보 12.16 보도)",
+  "title": "회색 비니 그 사람\n시국선언 3곳 '개근'",
+  "box_w": 720,
+  "cap_max_h": 700,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/04.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun1_u.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "알고 보니 세 곳 모두\n'대진연 회원들'이 진행",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/05.jpg",
+  "cap": "media/20261216-sigookface/cand/snu_yonhap_m.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "사진: 연합뉴스(조선일보 12.16 보도)",
+  "title": "서울대 사진 설명에도\n'대진연 회원과 졸업생 등'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/06.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun2_u.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "무대엔 '79학번 졸업생'\n재학생은 지나가다 깜짝",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v11/07.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_newsis_u.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "뉴시스(12.16) 기사 화면",
+  "title": "모자라면 '타 대학 회원'이…\n그럼 그 학교 학생은 어디에?",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 60
+ }
+]
