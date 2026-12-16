@@ -9,7 +9,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from PIL import Image
 from cardnews.render import render
 D = Path("media/20261216-daegublossom"); C = D / "cand"
-COVER = os.environ.get("COVER", "한겨울 12월 대구 근황\n'벚꽃'이 피어버렸다")
+COVER = os.environ.get("COVER", "12월에 벚꽃 폈다는\n한겨울 '대구 근황'")
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / os.environ.get("BG", "cover_half.jpg"))},
                 {"t": "봄꽃이 겨울에 피는 나라", "b": "올겨울 날씨 소식, 계속 전해 드릴게요", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
