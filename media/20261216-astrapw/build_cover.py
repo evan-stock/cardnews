@@ -12,6 +12,12 @@ D = Path("media/20261216-astrapw"); C = D / "cand"
 T = os.environ.get("COVER", "폰 비밀번호까지 맞힌다는\n'GPT 6.3 아스트라' 근황")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-Image.open(files[0]).convert("RGB").save(D / os.environ.get("OUT", "01.jpg"), quality=94)
+out = Image.open(files[0]).convert("RGB")
+# 숫자 칸 4개는 그라데이션에 묻히지 않게 원래 밝기로, 제목과 겹치지 않게 조금 위로 얹는다(원래 자리는 cover_bg에서 지움)
+for i, x0 in enumerate([142, 342, 540, 740]):
+    b = Image.open(C / f"box{i}.png").convert("RGB")
+    b = b.resize((round(b.width * 0.6286), round(b.height * 0.6429)), Image.LANCZOS)
+    out.paste(b, (round((x0 - 50) * 0.6286), int(os.environ.get("BOXY", 835))))
+out.save(D / os.environ.get("OUT", "01.jpg"), quality=94)
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
