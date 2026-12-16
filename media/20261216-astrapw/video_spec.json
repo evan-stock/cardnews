@@ -1,0 +1,86 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 60,
+  "rect": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "vsrc": "media/20261216-astrapw/video/v1_ko.mp4",
+  "src": "Intelligence(DesignArena) 실험 영상, 한국어 편집",
+  "out": "media/20261216-astrapw/02.mp4",
+  "cap": "media/20261216-astrapw/cand/cap_2.6.png",
+  "ss": 0.0,
+  "t": 5.5,
+  "sub": "실험 영상 1",
+  "title": "화면은 가리고 손만 찍어\n'비밀번호 맞혀 봐'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 60,
+  "rect": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "vsrc": "media/20261216-astrapw/video/v1_ko.mp4",
+  "src": "Intelligence(DesignArena) 실험 영상, 한국어 편집",
+  "out": "media/20261216-astrapw/03.mp4",
+  "cap": "media/20261216-astrapw/cand/cap_9.8.png",
+  "ss": 5.5,
+  "t": 5.5,
+  "sub": "실험 영상 2",
+  "title": "손가락 움직임만 보고\n3번째 추측에 '정답'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 60,
+  "rect": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "vsrc": "media/20261216-astrapw/video/v1_ko.mp4",
+  "src": "Intelligence(DesignArena) 실험 영상, 한국어 편집",
+  "out": "media/20261216-astrapw/04.mp4",
+  "cap": "media/20261216-astrapw/cand/cap_15.6.png",
+  "ss": 11.0,
+  "t": 11.0,
+  "sub": "실험 영상 3·4",
+  "title": "8번째에 맞히고\n한 번은 '실패'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "title_size": 60,
+  "rect": [
+   0,
+   0,
+   1920,
+   1080
+  ],
+  "vsrc": "media/20261216-astrapw/video/v1_ko.mp4",
+  "src": "Intelligence(DesignArena) 실험 영상, 한국어 편집",
+  "out": "media/20261216-astrapw/05.mp4",
+  "cap": "media/20261216-astrapw/cand/cap_28.6.png",
+  "ss": 22.0,
+  "t": 7.75,
+  "sub": "실험 영상 5 · 최종 결과",
+  "title": "영상 5개 중 4개\n'10번 안에' 맞혔다"
+ }
+]
