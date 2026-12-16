@@ -19,8 +19,8 @@ else:
     bg = Image.open(C / "cover_raw.png").convert("RGB")
 bg = bg if bg.size == (1080, 1350) else bg.resize((1080, 1350), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
 bg.save(C / "cover_bg.jpg", quality=95)
-T = os.environ.get("COVER", "여성 전용 시설 몰카 공론화\n\"'야동 사이트' 순위권에\"")
-files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
+T = os.environ.get("COVER", "공론화 나선 여성\n\"여성 전용 시설 몰카가\n'야동 사이트' 순위권에\"")
+files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "thin": int(os.environ.get("THIN", 1)), "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
 for f_ in files: os.remove(f_)
