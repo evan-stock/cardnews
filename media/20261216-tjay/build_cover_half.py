@@ -30,6 +30,7 @@ blend = la[:, 540:760] * (1 - t[None, :, None]) + ra[:, 0:220] * t[None, :, None
 a[:, 430:650] = blend
 a[:, 650:1080] = ra[:, 220:650]
 Image.fromarray(a.clip(0, 255).astype(np.uint8)).save(C / "half_raw.jpg", quality=95)
+if os.environ.get("GEM"): Image.open(C / "gemini_up.jpg").save(C / "half_raw.jpg", quality=95)  # 크롬 제미나이(규리) 화질 개선본
 T = os.environ.get("COVER", "뉴욕 아시안 혐오 범죄 가해자\n'옹호 뮤비' 낸 美 래퍼")
 files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "half_raw.jpg")},
                 {"t": "x", "b": "", "image": str(C / "half_raw.jpg")}], str(D / "_r"))
