@@ -1,0 +1,40 @@
+"""표지 반반: 왼쪽 숨진 셰프 재키 량(CNN, 가족 제공 사진) / 오른쪽 뮤비 속 우는 빨간 후드 소년, 가운데 220px smoothstep 페이드 + lay one shade 1.02. 저장소 루트에서 실행."""
+import os, sys
+from pathlib import Path
+R = Path(__file__).resolve().parents[2]; os.chdir(R); sys.path.insert(0, str(R))
+if os.path.exists("/opt/pw-browsers/chromium"):
+    from playwright.sync_api._generated import BrowserType
+    _o = BrowserType.launch
+    BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
+import numpy as np
+from PIL import Image
+from cardnews.render import render
+D = Path("media/20261216-tjay"); C = D / "cand"
+W, H = 1080, 1350
+PH = int(os.environ.get("PH", 940))
+def panel(path, fx):
+    im = Image.open(path).convert("RGB")
+    s = PH / im.height; im = im.resize((round(im.width * s), PH), Image.LANCZOS)
+    cx = round(fx * s); x0 = max(0, min(im.width - 760, cx - 380))
+    out = Image.new("RGB", (760, H), (0, 0, 0)); out.paste(im.crop((x0, 0, x0 + 760, PH)), (0, 0))
+    return out
+L = panel(C / "liang_cnn.png", float(os.environ.get("LFX", 690)))
+Rt = panel(C / "f205_cry.jpg", float(os.environ.get("RFX", 590)))
+a = np.zeros((H, W, 3), np.float32)
+la = np.asarray(L, np.float32); ra = np.asarray(Rt, np.float32)
+# 왼쪽 패널은 x -110..650, 오른쪽은 430..1190
+a[:, 0:650] = la[:, 110:760]
+t = (np.arange(220) / 219.0); t = t * t * (3 - 2 * t)
+blend = la[:, 540:760] * (1 - t[None, :, None]) + ra[:, 0:220] * t[None, :, None]
+a[:, 430:650] = blend
+a[:, 650:1080] = ra[:, 220:650]
+v = np.ones(H, np.float32); f0 = PH - 260
+tt = np.clip((np.arange(H) - f0) / 260.0, 0, 1); v = 1 - tt * tt * (3 - 2 * tt)
+a = a * v[:, None, None]
+Image.fromarray(a.clip(0, 255).astype(np.uint8)).save(C / "half_raw.jpg", quality=95)
+T = os.environ.get("COVER", "뉴욕 아시안 혐오 범죄 가해자\n'옹호 뮤비' 낸 美 래퍼")
+files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "half_raw.jpg")},
+                {"t": "x", "b": "", "image": str(C / "half_raw.jpg")}], str(D / "_r"))
+Image.open(files[0]).convert("RGB").save(D / os.environ.get("OUT", "01.jpg"), quality=94)
+for f_ in files: os.remove(f_)
+(D / "_r").rmdir()
