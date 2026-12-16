@@ -25,22 +25,22 @@
   "kind": "single",
   "theme": "light",
   "out": "media/20261216-musk-evil/04.jpg",
-  "cap": "media/20261216-musk-evil/cand/cap_basil.png",
+  "cap": "media/20261216-musk-evil/cand/cap_basil_ko.png",
   "box_w": 1000,
   "title_size": 64,
   "cap_max_h": 900,
-  "src": "해외 SNS 게시물(12.15)",
+  "src": "해외 SNS 게시물(12.15), 자동 번역 화면",
   "title": "5년 지나 이 사진이 퍼지며\n\"인종 바꿨으면 '체포됐을 것'\""
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261216-musk-evil/05.jpg",
-  "cap": "media/20261216-musk-evil/cand/cap_wtf2.png",
-  "box_w": 1000,
+  "cap": "media/20261216-musk-evil/cand/cap_wtf_ko.png",
+  "box_w": 900,
   "title_size": 64,
   "cap_max_h": 760,
-  "src": "일론 머스크 답글(12.16 오전 2:28, 한국시간)",
+  "src": "일론 머스크 답글(12.16 오전 2:28, 한국시간), 자동 번역 화면",
   "title": "머스크까지 나서\n\"이 '흉물' 누가 돈 대냐\""
  },
  {
