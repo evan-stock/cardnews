@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261216-womenfac/02.jpg",
+  "src": "영상: 118snn 인스타그램(12.16)",
+  "frames": [
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 20.6,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "불법 촬영은 후미진 곳에서만\n이뤄지는 게 아니었습니다"
+   },
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 24.5,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "제 또래 여성들이 주로 이용하는\n'여성 전용 시설'에서도 발생했습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261216-womenfac/03.jpg",
+  "src": "영상: 118snn 인스타그램(12.16)",
+  "frames": [
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 28.2,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "여성 전용이라고 하면\n더 안전하다고 느끼잖아요"
+   },
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 32.2,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "그 문구가 '안전을 보장'해 주진\n않는다는 걸 깨달았습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261216-womenfac/04.jpg",
+  "src": "영상: 118snn 인스타그램(12.16)",
+  "frames": [
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 36.0,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "한 사이트에 올라오면\n다른 사이트로 복제돼 퍼져 나갑니다"
+   },
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 41.0,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "이미 퍼진 영상까지 지우는 건\n'거의 불가능'합니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261216-womenfac/05.jpg",
+  "src": "영상: 118snn 인스타그램(12.16)",
+  "frames": [
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 65.0,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "수능 부정행위로 떠들썩했던 것도\n결국 '초소형 카메라' 문제였는데"
+   },
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 70.5,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "왜 이런 사건엔\n관심이 쏠리지 않는 걸까요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261216-womenfac/06.jpg",
+  "src": "영상: 118snn 인스타그램(12.16)",
+  "frames": [
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 87.0,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "피해자 보호를 위해\n어떤 곳인지는 밝히지 않았습니다"
+   },
+   {
+    "video": "media/20261216-womenfac/video/v1.mp4",
+    "t": 93.8,
+    "crop": [
+     0,
+     372,
+     720,
+     822
+    ],
+    "sub": "피해자를 보호해 주시고\n'혼자 버티게' 두지 말아 주세요"
+   }
+  ]
+ }
+]
