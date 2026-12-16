@@ -16,7 +16,8 @@ Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
 for f in files: os.remove(f)
 (D / "_r").rmdir()
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
-ims = [Image.open(D / f"{i:02d}.jpg").resize((540, 675)) for i in range(1, 5)]
-al = Image.new("RGB", (540 * 4, 675), (0, 0, 0))
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
+ims = [Image.open(D / f"{i:02d}.jpg").resize((540, 675)) for i in range(1, 7)]
+al = Image.new("RGB", (540 * 6, 675), (0, 0, 0))
 for i, im in enumerate(ims): al.paste(im, (540 * i, 0))
 al.save(D / "all.jpg", quality=88)
