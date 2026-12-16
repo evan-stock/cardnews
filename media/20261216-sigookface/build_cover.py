@@ -9,7 +9,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from PIL import Image
 from cardnews.render import render
 D = Path("media/20261216-sigookface"); C = D / "cand"; W, H = 1080, 1350
-g = Image.open(C / "compare_mosaic.png").convert("RGB")
+g = Image.open(C / "compare_light.png").convert("RGB")
 g = g.crop((0, 0, g.width, 1124))
 X0 = int(os.environ.get("X0", 0)); g = g.crop((X0, 0, g.width, g.height))
 g = g.resize((W, round(g.height * W / g.width)), Image.LANCZOS)
