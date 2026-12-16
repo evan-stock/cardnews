@@ -1,15 +1,111 @@
 [
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/02.jpg","cap":"media/20261216-hkbracelet/cand/s02.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"사진: 청와대(12.14 미국 마이애미 G20 배우자 오찬)","title":"G20 배우자 오찬 사진이 공개되자\n'2억 명품 착장' 논란이 터졌다","box_w":1000,"cap_max_h":720,"title_size":58},
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/03.jpg","cap":"media/20261216-hkbracelet/cand/s03.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"사진: 뉴스1(공동취재)","title":"사람들이 사진을 확대해\n'시계·팔찌·반지'를 찾아냈다","box_w":900,"cap_max_h":720,"title_size":58},
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/04.jpg","cap":"media/20261216-hkbracelet/cand/khan_viral.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"온라인에서 퍼진 게시물(주간경향 갈무리)","title":"반지·시계·팔찌·구두 합쳐\n'최대 2억 4,753만 원' 가격표까지","box_w":560,"cap_max_h":790,"title_size":58},
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/05.jpg","cap":"media/20261216-hkbracelet/cand/s05.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"까르띠에 공식 홈페이지 화면","title":"특히 시계는 까르띠에 베누아\n'7,300만 원'짜리라는 주장","box_w":860,"cap_max_h":720,"title_size":58},
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/06.jpg","cap":"media/20261216-hkbracelet/cand/s06.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"SSG닷컴 판매 화면(12.16)","title":"그런데 청와대 설명은 국산 로이드\n'10만 원대' 시계","box_w":1000,"cap_max_h":720,"title_size":58,
-  "body":"반지는 큐빅 박힌 시장 제품, 구두는 성수동 5만 원대 수제화"},
- {"kind":"single","theme":"light","out":"media/20261216-hkbracelet/07.jpg","cap":"media/20261216-hkbracelet/cand/s07.jpg","fit":"contain","box_bg":[255,255,255],"pad":0,
-  "src":"이재명 대통령 X(12.16 오전 5:33)","title":"억대라던 팔찌는 대통령이 직접\n'남대문시장 만 몇천 원'","box_w":1000,"cap_max_h":720,"title_size":58}
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/02.jpg",
+  "cap": "media/20261216-hkbracelet/cand/s02.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "사진: 청와대(12.14 미국 마이애미 G20 배우자 오찬)",
+  "title": "G20 배우자 오찬 사진이 공개되자\n'2억 명품 착장' 논란이 터졌다",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/03.jpg",
+  "cap": "media/20261216-hkbracelet/cand/s03.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "사진: 뉴스1(공동취재)",
+  "title": "사람들이 사진을 확대해\n'시계·팔찌·반지'를 찾아냈다",
+  "box_w": 900,
+  "cap_max_h": 720,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/04.jpg",
+  "cap": "media/20261216-hkbracelet/cand/khan_viral.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인에서 퍼진 게시물(주간경향 갈무리)",
+  "title": "반지·시계·팔찌·구두 합쳐\n'최대 2억 4,753만 원' 가격표까지",
+  "box_w": 560,
+  "cap_max_h": 790,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/05.jpg",
+  "cap": "media/20261216-hkbracelet/cand/s05.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "까르띠에 공식 홈페이지 화면",
+  "title": "특히 시계는 까르띠에 베누아\n'7,300만 원'짜리라는 주장",
+  "box_w": 860,
+  "cap_max_h": 720,
+  "title_size": 58
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/06.jpg",
+  "cap": "media/20261216-hkbracelet/cand/factcard.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인에 퍼진 반박 이미지(뉴시스 보도·청와대 설명 인용)",
+  "title": "그런데 청와대 설명은\n'국내 브랜드·시장 제품'",
+  "box_w": 740,
+  "cap_max_h": 760,
+  "title_size": 58,
+  "body": "시계는 10만 원대 로이드, 구두는 성수동 5만 원대 수제화"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-hkbracelet/07.jpg",
+  "cap": "media/20261216-hkbracelet/cand/s07.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "이재명 대통령 X(12.16 오전 5:33)",
+  "title": "억대라던 팔찌는 대통령이 직접\n'남대문시장 만 몇천 원'",
+  "box_w": 1000,
+  "cap_max_h": 720,
+  "title_size": 58
+ }
 ]
