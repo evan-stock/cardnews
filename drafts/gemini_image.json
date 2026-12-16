@@ -1,14 +1,21 @@
 {
- "_for": "오늘의쓸모 20261216-samsung300 표지: 이재용 회장 보도사진 화질 개선",
+ "_for": "오늘의쓸모 20261216-astrapw 표지: 영상 장면 4:5 꽉 차게 넓히고 화질 개선",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "jaeyong13_up",
+   "name": "astrapw_cover1",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_jaeyong13.jpg"],
-   "prompt": "Upscale and restore this exact press photo of a man in a dark suit speaking at a microphone. Keep his face, glasses, hair, expression, gaze, suit, tie and the microphone exactly as they are, same identity, same proportions. Extend the canvas to a 4:5 portrait by continuing his shoulders, suit jacket and chest naturally downward and keeping the same plain background and the Korean flag on the right. Only increase resolution and sharpness and remove compression blur. Keep natural skin texture, do not smooth or beautify, do not change any facial feature. Do not add any text, logos or watermark."
+   "refs": ["state/gemini_image/ref_astrapw.jpg"],
+   "prompt": "Upscale and restore this exact video frame: a hand holding an orange smartphone (back side with three cameras facing the viewer) in front of a cream shirt. Keep the phone, its color, camera layout, the hand, the cyan tracking line with dots, the yellow line with dots, and the four digit boxes at the bottom (dark box with '8', green box with '4', two empty dark boxes) exactly as they are, same position and proportions. Extend the canvas to a 4:5 portrait by continuing the scene naturally: more of the cream shirt and the top of the phone above, more of the hand, fingers and shirt below. Do not add any new text, logos or objects. Only increase resolution and sharpness, remove compression blur and video noise. Photorealistic, natural lighting, natural skin texture, do not smooth."
+  },
+  {
+   "name": "astrapw_cover2",
+   "aspect": "4:5",
+   "size": "2K",
+   "refs": ["state/gemini_image/ref_astrapw.jpg"],
+   "prompt": "High-resolution photorealistic remake of this exact frame as a 4:5 vertical photo filled edge to edge: a man's hand typing on an orange smartphone held up, seen from behind the phone (three rear cameras visible), cream t-shirt background. Keep the composition, phone shape, color and camera layout identical, and keep the cyan finger-tracking line with small dots, the thin yellow line with dots, and the four square digit boxes near the bottom (first box '8' dark, second box '4' green, two empty). Extend the image upward and downward so the frame is fully filled with natural continuation of the scene. Sharp, clean, no blur, no new text, no watermark."
   }
  ]
 }
