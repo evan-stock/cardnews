@@ -1,0 +1,28 @@
+{
+ "id": "20261216-asiana2",
+ "finished_at": "2026-12-16T22:31:46+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=J8VwjgE_Ki0",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261216-asiana2/video/y1.mp4",
+   "mb": 13.3,
+   "view_count": 1919589,
+   "title": "[현장영상] 아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” / KBS 2026.12.16."
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=1at89qD4qzM",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261216-asiana2/video/y2.mp4",
+   "mb": 19.0,
+   "view_count": 28488,
+   "title": "38년 여정의 끝, 아시아나의 마지막 비행 관제탑과 주고받은 교신, 직접 들어보니"
+  }
+ ]
+}
