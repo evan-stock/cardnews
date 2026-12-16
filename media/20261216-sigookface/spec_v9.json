@@ -1,0 +1,128 @@
+[
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/02.jpg",
+  "cap": "media/20261216-sigookface/cand/compare_light.png",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인 커뮤니티 확산 비교 이미지(12.16)",
+  "title": "나흘간 4개 대학 시국선언\n동그라미 친 '같은 얼굴' 7명",
+  "box_w": 820,
+  "cap_max_h": 800,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/03.jpg",
+  "cap": "media/20261216-sigookface/cand/grid_red.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인 커뮤니티 확산 비교 이미지(12.16)",
+  "title": "이 남성은\n'4개 대학 모두' 등장?",
+  "box_w": 780,
+  "cap_max_h": 780,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/04.jpg",
+  "cap": "media/20261216-sigookface/cand/grid_blue.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인 커뮤니티 확산 비교 이미지(12.16)",
+  "title": "하늘색 동그라미도\n'4곳 모두' 지목",
+  "box_w": 780,
+  "cap_max_h": 780,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/05.jpg",
+  "cap": "media/20261216-sigookface/cand/grid_yellow.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "온라인 커뮤니티 확산 비교 이미지(12.16)",
+  "title": "회색 비니 여성도\n'4곳 다' 있었다?",
+  "box_w": 780,
+  "cap_max_h": 780,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/06.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_jo.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "중앙일보(12.16) 기사 화면",
+  "title": "언론도 다룬 '비니녀' 논란\n\"어젠 서울대생, 오늘은 고대생?\"",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/07.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun1.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "서울대·고려대·시립대\n진행한 건 '대진연 회원들'",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261216-sigookface/v9/08.jpg",
+  "cap": "media/20261216-sigookface/cand/cap_chosun2.jpg",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 0,
+  "src": "조선일보(12.16) 기사 화면",
+  "title": "'서울대 시국선언'에\n'79학번 졸업생'까지",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "title_size": 64
+ }
+]
