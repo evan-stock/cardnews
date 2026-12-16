@@ -1,0 +1,42 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261216-musk-evil/02.jpg",
+  "cap": "media/20261216-musk-evil/cand/play1.png",
+  "box_w": 980,
+  "cap_max_h": 760,
+  "src": "프랑스 연극 'Carte noire nommée Désir' 공연 장면(온라인 확산 사진)",
+  "title": "프랑스 연극 무대에 등장한\n꼬챙이에 꿴 '백인 아기 인형들'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261216-musk-evil/03.jpg",
+  "cap": "media/20261216-musk-evil/cand/play2.png",
+  "box_w": 980,
+  "cap_max_h": 760,
+  "src": "같은 공연 장면(온라인 확산 사진)",
+  "title": "흑인 '보모' 역 배우가\n인형들을 꿰어 메고 무대를 돈다"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261216-musk-evil/04.jpg",
+  "cap": "media/20261216-musk-evil/cand/cap_wtf2.png",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "일론 머스크 답글(12.16 오전 2:28, 한국시간)",
+  "title": "사진을 본 머스크 첫 반응\n\"이 '흉물', 누가 돈 대는 거야?\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261216-musk-evil/05.jpg",
+  "cap": "media/20261216-musk-evil/cand/cap_pe.png",
+  "box_w": 860,
+  "cap_max_h": 760,
+  "src": "일론 머스크 답글(12.16 오전 8:00, 한국시간)",
+  "title": "작가 사진까지 퍼지자\n두 단어로 끝냈다 \"'순수한 악'\""
+ }
+]
