@@ -1,24 +1,25 @@
 [
  {
-  "id": "20261216-gptlawsuit",
+  "id": "20261218-kuassembly",
   "slot": "evening",
   "mode": "collect",
-  "topic": "챗GPT로 소송 준비해 보험사 상대 1심 승소 사진 후보",
+  "topic": "고려대 학생총회 조희대 탄핵 규탄 가결(12.18 새벽) 사진 후보",
   "image_pages": [
-   "https://www.wikitree.co.kr/articles/1183594",
-   "https://www.insight.co.kr/news/586375",
-   "https://news.jkn.co.kr/post/1169013",
-   "https://supple.kr/news/cmxpdvws8s520vrxhgo3kixmn",
-   "https://www.mt.co.kr/society/2026/05/03/2026042409094434361",
-   "https://www.mt.co.kr/society/2026/05/09/2026050312434079576",
-   "https://www.lawtimes.co.kr/news/articleView.html?idxno=212408",
-   "https://www.ytn.co.kr/_ln/0103_202605201432205445",
-   "https://www.fnnews.com/news/202605180833456577"
+   "https://view.asiae.co.kr/article/2026121807480591002",
+   "https://view.asiae.co.kr/article/2026121807122617426",
+   "https://www.segye.com/newsView/20261218500710",
+   "https://www.fnnews.com/news/202612171848531690",
+   "https://www.fnnews.com/news/202612180721516142",
+   "https://m.sedaily.com/article/20128249",
+   "https://supple.kr/news/cmxrrmawzyba6sz9ui07lv74i",
+   "https://www.specialtimes.co.kr/news/articleView.html?idxno=499753",
+   "https://view.asiae.co.kr/article/2026121018220395650"
   ],
-  "slides": [
-   {
-    "t": "x"
-   }
-  ]
+  "read_pages": [
+   "https://m.sedaily.com/article/20128249",
+   "https://www.specialtimes.co.kr/news/articleView.html?idxno=499753"
+  ],
+  "limit": 30,
+  "slides": [{"t": "x"}]
  }
 ]
