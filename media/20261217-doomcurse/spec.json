@@ -1,0 +1,28 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-doomcurse/02.jpg",
+  "cap": "media/20261217-doomcurse/cand/rt_combo.jpg",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "box_w": 1000,
+  "src": "사진: 마블코리아 예고편 / 점수: 로튼토마토(12.17 기준, 평론 182개)",
+  "title": "한국서 전 세계 최초 개봉한 '둠스데이'\n평론가 점수 '44%' 찍었다",
+  "cap_max_h": 900
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-doomcurse/04.jpg",
+  "cap": "media/20261217-doomcurse/cand/collage3.jpg",
+  "box_w": 900,
+  "cap_max_h": 900,
+  "src": "사진: 각 영화 장면·예고편 / 점수: 로튼토마토",
+  "top": 120,
+  "title": "그런데 펨코가 찾아낸 공통점\n'닥터 둠'만 나오면 썩었다"
+ }
+]
