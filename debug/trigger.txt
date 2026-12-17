@@ -1,8 +1,3 @@
-get 20261216-hkbracelet https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135200898.1.jpg donga898.jpg
-get 20261216-hkbracelet https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135200899.1.jpg donga899.jpg
-get 20261216-hkbracelet https://img1.newsis.com/2026/12/15/NISI20261215_0002320218_web.jpg nis218.jpg
-get 20261216-hkbracelet https://img1.newsis.com/2026/12/15/NISI20261215_0002320238_web.jpg nis238.jpg
-get 20261216-hkbracelet https://img1.newsis.com/2026/12/15/NISI20261215_0021568375_web.jpg nis375.jpg
-get 20261216-hkbracelet https://img.hani.co.kr/imgdb/original/2026/1216/20261216500251.jpg hani251.jpg
-get 20261216-hkbracelet https://www.imaeil.com/photos/2026/12/15/2026121521553074392_l.png imaeil_hands.png
-get 20261216-hkbracelet https://www.newsis.com/photo/graview/?id=NISI20261215_0002320218&cid=photo nis_graview.html
+get 20261217-spy8y https://img.hankyung.com/photo/202612/ZA.46768207.1.jpg cxmt.jpg
+get 20261217-spy8y https://image.ajunews.com/content/image/2026/12/17/20261217164609292276.jpg mfa.jpg
+shot 20261217-spy8y https://www.chinanews.com.cn/gn/2026/12-17/10750359.shtml chinanews desk clean noimg narrow
