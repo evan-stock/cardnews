@@ -52,11 +52,19 @@ im = Image.alpha_composite(im, shadow.filter(ImageFilter.GaussianBlur(12)))
 im = Image.alpha_composite(im, layer)
 # 킬포인트 상자
 if kill:
-    fk = F("ExtraBold", 50); dd = ImageDraw.Draw(im); tw = dd.textlength(kill, font=fk)
-    bw, bh = int(tw + 80), 96; bx = (W - bw) // 2
+    import os
     ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
-    od.rounded_rectangle((bx, ky, bx + bw, ky + bh), 18, fill=(0, 0, 0, 165), outline=(226, 32, 32, 255), width=6)
-    od.text((bx + 40, ky + 18), kill, font=fk, fill=(255, 255, 255, 255))
+    if os.environ.get("KSTYLE", "white") == "white":  # 2026.12.17 사용자 확정: 흰 상자 + 굵은 빨간 테두리 + 검정 글씨, 인물 옆 말풍선처럼(참고 media/ref-coverquote)
+        fk = F("Medium", 46); tw = od.textlength(kill, font=fk)
+        bw, bh = int(tw + 56), 88
+        bx = int(os.environ.get("KX", W - 40 - bw))  # 기본: 오른쪽 정렬
+        od.rectangle((bx, ky, bx + bw, ky + bh), fill=(255, 255, 255, 255), outline=(226, 32, 32, 255), width=7)
+        od.text((bx + 28, ky + 17), kill, font=fk, fill=(17, 17, 17, 255))
+    else:  # 예전 검은 반투명 상자(20261217-dawnban·spy8y 게시본)
+        fk = F("ExtraBold", 50); tw = od.textlength(kill, font=fk)
+        bw, bh = int(tw + 80), 96; bx = (W - bw) // 2
+        od.rounded_rectangle((bx, ky, bx + bw, ky + bh), 18, fill=(0, 0, 0, 165), outline=(226, 32, 32, 255), width=6)
+        od.text((bx + 40, ky + 18), kill, font=fk, fill=(255, 255, 255, 255))
     im = Image.alpha_composite(im, ov)
 # 로고
 lg = Image.open("brand/logo_typo_A.png").convert("RGBA")
