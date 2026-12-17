@@ -21,11 +21,11 @@ for s in json.load(open(sys.argv[1], encoding="utf-8")):
     Image.fromarray((m[Y:Y + Hd, X:X + Wd] * 255).astype("uint8")).save(tmp / "mask.png")
     vf = (s.get("vcrop", "") + "," if s.get("vcrop") else "") + f"scale={Wd}:{Hd}:flags=lanczos,format=rgba"
     a = ["-ss", str(s.get("ss", 0))] + (["-t", str(s["t"])] if s.get("t") else []) + ["-i", s["vsrc"]]
-    fc = f"[1:v]{vf}[v];[2:v]format=gray[m];[v][m]alphamerge[va];[0:v][va]overlay={X}:{Y}:shortest=1,format=yuv420p[o]"
+    fc = f"[1:v]{vf}[v];[2:v]format=gray[m];[v][m]alphamerge[va];[0:v][va]overlay={X}:{Y}:shortest=1,format=yuv420p[o]" + (";[1:a]loudnorm=I=-16:TP=-1.5,aresample=48000[a]" if s.get("audio") else "")
     dur = s.get("t") or float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",s["vsrc"]]).decode()) - float(s.get("ss",0))
     cmd = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", str(dur), "-i", str(tmp / "card.png"), *a, "-loop", "1", "-t", str(dur), "-i", str(tmp / "mask.png"),
            "-filter_complex", fc, "-map", "[o]", "-t", f"{dur:.3f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
-           *(["-map", "1:a?", "-c:a", "aac", "-b:a", "160k", "-ar", "48000"] if s.get("audio") else ["-an"]), "-movflags", "+faststart", s["out"]]
+           *(["-map", "[a]", "-c:a", "aac", "-b:a", "160k", "-ar", "48000"] if s.get("audio") else ["-an"]), "-movflags", "+faststart", s["out"]]
     subprocess.run(cmd, check=True)
     card.convert("RGB").save(s["out"].replace(".mp4", "_poster.jpg"), quality=92)
     print(s["out"], (X, Y, Wd, Hd))
