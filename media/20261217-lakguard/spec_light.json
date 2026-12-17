@@ -1,0 +1,46 @@
+[
+ {
+  "theme": "light",
+  "out": "media/20261217-lakguard/02.jpg",
+  "cap": "media/20261217-lakguard/cand/kd_title.jpg",
+  "box_w": 1000,
+  "src": "미주중앙일보(2026.12.16) 기사 화면",
+  "sub": "11월 28일 LA 한인타운 상가",
+  "title": "소란 피우던 27세 남성 말리던\n85세 경비원 '끝내 숨졌다'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-lakguard/03.jpg",
+  "cap": "media/20261217-lakguard/cand/kd_lapd_u.jpg",
+  "box_w": 1000,
+  "src": "미주중앙일보(2026.12.16) 기사 화면, LAPD 발표 인용",
+  "title": "얼굴에 주먹 한 방, 쓰러진 뒤에도\n'뒷머리'를 또 내리쳤다"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-lakguard/04.jpg",
+  "cap": "media/20261217-lakguard/cand/kd_photo.jpg",
+  "box_w": 1000,
+  "src": "사진: 미주중앙일보 이정범 기자",
+  "title": "민씨가 폭행당한 상가 앞,\n2주를 버티다 '13일 숨졌다'",
+  "cap_max_h": 900
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-lakguard/05.jpg",
+  "cap": "media/20261217-lakguard/cand/kd_report_u.jpg",
+  "box_w": 1000,
+  "src": "미주중앙일보(2026.12.16) 기사 화면",
+  "sub": "오후 3시 2분 신고 → 6시 55분 폭행",
+  "title": "그런데 4시간 전,\n'민씨가 직접' 경찰에 신고했었다"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-lakguard/06.jpg",
+  "cap": "media/20261217-lakguard/cand/kd_hate_u.jpg",
+  "box_w": 1000,
+  "src": "미주중앙일보(2026.12.16) 기사 화면",
+  "title": "경찰은 \"증오범죄 아니다\"\n출동 시간은 '답변 거부'",
+  "sub": "뉴욕 재키 량 사건에 이어"
+ }
+]
