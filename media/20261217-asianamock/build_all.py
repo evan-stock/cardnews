@@ -11,11 +11,7 @@ from cardnews.render import render
 D = Path("media/20261217-asianamock"); C = D / "cand"
 T = os.environ.get("COVER", "아시아나 마지막 날 대한항공 블라인드\n'\"망시놈들\"' 조롱 터졌다")
 bg = str(C / "cover_half_bg.jpg")
-files = render([{"t": "x", "b": "", "lay": "one", "image": bg},
-                {"t": "38년 배웅한 사람들까지 조롱\n'이게 통합 첫날입니까'", "b": "생각나는 친구에게 보내주세요", "image": bg}], str(D / "_r"))
-Image.open(files[1]).convert("RGB").save(D / "10.jpg", quality=94)
-for f in files: os.remove(f)
-(D / "_r").rmdir()
+subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)  # CTA 대신 누리꾼 반응 장(12.17 사용자 요청)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec.json")], check=True)
 ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 11)]
 a = Image.new("RGB", (360 * 5, 450 * 2))
