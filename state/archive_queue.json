@@ -35,86 +35,6 @@
   ]
  },
  {
-  "id": "20261209-ningning",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-ningning/01.jpg",
-   "media/20261209-ningning/02.jpg",
-   "media/20261209-ningning/03.jpg",
-   "media/20261209-ningning/04.jpg",
-   "media/20261209-ningning/05.jpg",
-   "media/20261209-ningning/all.jpg"
-  ]
- },
- {
-  "id": "20261209-ningning2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-ningning2/01.jpg",
-   "media/20261209-ningning2/02.jpg",
-   "media/20261209-ningning2/03.jpg",
-   "media/20261209-ningning2/04.jpg",
-   "media/20261209-ningning2/05.jpg"
-  ]
- },
- {
-  "id": "20261209-nokorean",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-nokorean/01.jpg",
-   "media/20261209-nokorean/02.jpg",
-   "media/20261209-nokorean/03.jpg",
-   "media/20261209-nokorean/04.jpg",
-   "media/20261209-nokorean/05.jpg",
-   "media/20261209-nokorean/06.jpg",
-   "media/20261209-nokorean/07.jpg",
-   "media/20261209-nokorean/08.jpg",
-   "media/20261209-nokorean/all.jpg"
-  ]
- },
- {
-  "id": "20261209-rooftop",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-rooftop/01.jpg",
-   "media/20261209-rooftop/02.jpg",
-   "media/20261209-rooftop/02.mp4",
-   "media/20261209-rooftop/03.jpg",
-   "media/20261209-rooftop/04.jpg",
-   "media/20261209-rooftop/05.jpg",
-   "media/20261209-rooftop/05.mp4",
-   "media/20261209-rooftop/06.jpg",
-   "media/20261209-rooftop/07.jpg",
-   "media/20261209-rooftop/all.jpg"
-  ]
- },
- {
-  "id": "20261209-sejongkim",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-sejongkim/01.jpg",
-   "media/20261209-sejongkim/01_v1.jpg",
-   "media/20261209-sejongkim/01_v2.jpg",
-   "media/20261209-sejongkim/02.jpg",
-   "media/20261209-sejongkim/02.mp4",
-   "media/20261209-sejongkim/03.jpg",
-   "media/20261209-sejongkim/04.jpg",
-   "media/20261209-sejongkim/05.jpg",
-   "media/20261209-sejongkim/06.jpg",
-   "media/20261209-sejongkim/07.jpg",
-   "media/20261209-sejongkim/all.jpg"
-  ]
- },
- {
-  "id": "20261209-signal2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261209-signal2/01.jpg",
-   "media/20261209-signal2/02.jpg",
-   "media/20261209-signal2/03.jpg"
-  ]
- },
- {
   "id": "20261210-chiikawa",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -757,6 +677,20 @@
   ]
  },
  {
+  "id": "20261216-musk-evil",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-musk-evil/01.jpg",
+   "media/20261216-musk-evil/02.jpg",
+   "media/20261216-musk-evil/03.jpg",
+   "media/20261216-musk-evil/04.jpg",
+   "media/20261216-musk-evil/05.jpg",
+   "media/20261216-musk-evil/06.jpg",
+   "media/20261216-musk-evil/07.jpg",
+   "media/20261216-musk-evil/all.jpg"
+  ]
+ },
+ {
   "id": "20261216-samsung300",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -769,6 +703,36 @@
    "media/20261216-samsung300/07.jpg",
    "media/20261216-samsung300/08.jpg",
    "media/20261216-samsung300/all.jpg"
+  ]
+ },
+ {
+  "id": "20261216-sigookface",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-sigookface/01.jpg",
+   "media/20261216-sigookface/02.jpg",
+   "media/20261216-sigookface/03.jpg",
+   "media/20261216-sigookface/04.jpg",
+   "media/20261216-sigookface/05.jpg",
+   "media/20261216-sigookface/06.jpg",
+   "media/20261216-sigookface/07.jpg",
+   "media/20261216-sigookface/08.jpg"
+  ]
+ },
+ {
+  "id": "20261216-tjay",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261216-tjay/01.jpg",
+   "media/20261216-tjay/01_alt.jpg",
+   "media/20261216-tjay/02.jpg",
+   "media/20261216-tjay/03.jpg",
+   "media/20261216-tjay/04.jpg",
+   "media/20261216-tjay/05.jpg",
+   "media/20261216-tjay/06.jpg",
+   "media/20261216-tjay/07.jpg",
+   "media/20261216-tjay/08.jpg",
+   "media/20261216-tjay/all.jpg"
   ]
  },
  {
