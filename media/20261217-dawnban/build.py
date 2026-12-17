@@ -40,7 +40,18 @@ for n, (x, y) in {"ai_hall": (1110, 795), "ai_load": (1110, 795)}.items():
 from cardnews.render import render
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
-Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
+cv = Image.open(files[0]).convert("RGBA")
+# 표지 킬포 박스(12.17 사용자: 네모 박스에 넣어 제목 위). 검은 반투명 박스 + 흰 굵은 글씨
+from PIL import ImageFont
+KP = os.environ.get("KILL", "“제한이 아니라 제한입니다”")
+fk = ImageFont.truetype("assets/fonts/Pretendard-ExtraBold.otf", 50)
+dd = ImageDraw.Draw(cv); tw = dd.textlength(KP, font=fk)
+bw, bh = int(tw + 80), 96; bx = (W - bw) // 2; by = int(os.environ.get("KY", 880))
+ov = Image.new("RGBA", cv.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+od.rounded_rectangle((bx, by, bx + bw, by + bh), 18, fill=(0, 0, 0, 165))
+od.text((bx + 40, by + 18), KP, font=fk, fill=(255, 255, 255, 255))
+cv = Image.alpha_composite(cv, ov)
+cv.convert("RGB").save(D / "01.jpg", quality=94)
 for f_ in files: os.remove(f_)
 (D / "_r").rmdir()
 
