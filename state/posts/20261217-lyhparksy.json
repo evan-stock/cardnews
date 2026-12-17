@@ -2,7 +2,7 @@
  "id": "20261217-lyhparksy",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-18T01:16:00+09:00",
  "topic": "박상용 검사 면직에 검사 출신 이영훈 변호사 '정치 보복, 저도 보복해 주세요'",
  "category": "정치",
@@ -84,5 +84,8 @@
  ],
  "publish_at": "2026-12-18T07:00:00+09:00",
  "note": "사용자 '7시 예약' '아침'(12.18 01:10 KST), 표지 v5.",
- "claimed_at": "2026-12-18T07:00:40.711347+09:00"
+ "claimed_at": "2026-12-18T07:00:40.711347+09:00",
+ "ig_media_id": "18656950480009919",
+ "permalink": "https://www.instagram.com/p/DhENAx8oEP0/",
+ "published_at": "2026-12-18T07:02:11.311099+09:00"
 }
