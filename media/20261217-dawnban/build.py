@@ -19,10 +19,7 @@ g.save(C / "cover_bg.jpg", quality=95)
 
 # 2) 캡처에 빨간 밑줄 (x0, x1, 글자 아래 y)
 UL = {
-    "c_edaily_title": [(77, 796, 399), (76, 742, 590)],
-    "c_edaily_plan": [(560, 1186, 172), (272, 800, 276)],
-    "c_mtn_bill": [(500, 911, 232), (652, 1100, 391)],
-    "c_mtn_98": [(505, 1328, 532), (73, 434, 584), (335, 979, 732)],
+    "c_edaily_title": [(318, 742, 590)],
 }
 for n, lines in UL.items():
     im = Image.open(C / f"{n}.png").convert("RGB")
@@ -32,7 +29,14 @@ for n, lines in UL.items():
         d.rectangle((x0, y + 8, x1, y + 15), fill=RED)
     im.save(C / f"{n}_ul.png")
 
-COVER = os.environ.get("COVER", "국토부 “새벽배송 제한 검토 안 해”\n'말장난' 소리 나온 이유")
+COVER = os.environ.get("COVER", "“새벽배송 제한 검토 안 해”\n기사 야간근무는 '제한'")
+
+# 3) 안쪽 사진(AI 생성): 제미나이 별 표시 지우기
+for n, (x, y) in {"ai_hall": (1110, 795), "ai_load": (1110, 795)}.items():
+    if not (C / f"{n}.png").exists(): continue
+    im = Image.open(C / f"{n}.png").convert("RGB")
+    im.paste(im.crop((x - 70, y, x - 20, y + 50)).filter(ImageFilter.GaussianBlur(2)), (x, y))
+    im.save(C / f"{n}_clean.jpg", quality=95)
 from cardnews.render import render
 files = render([{"t": COVER, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_bg.jpg")}], str(D / "_r"))
