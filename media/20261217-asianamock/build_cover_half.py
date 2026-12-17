@@ -32,8 +32,8 @@ for x in range(x0, W):
     t = min(1, (x - x0) / 220); t = t * t * (3 - 2 * t)
     a[:, x] = a[:, x] * (1 - t) + r[:, x - x0] * t if x < 650 else r[:, x - x0]
 Image.fromarray(a.clip(0, 255).astype(np.uint8)).save(C / "cover_half_bg.jpg", quality=95)
-T = os.environ.get("COVER", "합병 전 아시아나 마지막 날\n\"질질 짜고 불쌍한 척\"\n'대한항공 직원'의 조롱")
-files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "thin": 2, "image": str(C / "cover_half_bg.jpg")},
+T = os.environ.get("COVER", "아시아나 마지막 날 \"질질 짜고 불쌍한 척\"\n'대한항공 직원'의 조롱")
+files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(C / "cover_half_bg.jpg")},
                 {"t": "x", "b": "", "image": str(C / "cover_half_bg.jpg")}], str(D / "_r"))
 Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
 for f in files: os.remove(f)
