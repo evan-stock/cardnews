@@ -1,0 +1,12 @@
+total 205796
+drwxr-xr-x 2 runner runner     4096 Dec 17 16:39 .
+drwxr-xr-x 3 runner runner     4096 Dec 17 16:38 ..
+-rw-r--r-- 1 runner runner        0 Dec 17 16:38 log.txt
+-rw-r--r-- 1 runner runner 67023466 Dec 17 16:38 v1.mp4
+-rw-r--r-- 1 runner runner 69821240 Dec 17 16:39 v2.mp4
+-rw-r--r-- 1 runner runner 73864696 Dec 17 16:39 v3.mp4
+-rw-r--r-- 1 runner runner     1036 Dec 17 16:38 x1.json
+-rw-r--r-- 1 runner runner      711 Dec 17 16:39 x2.json
+재압축: media/20261217-ailip2/video/v2.mp4 172.565333초 → 2213k
+재압축: media/20261217-ailip2/video/v3.mp4 128.394933초 → 3030k
+재압축: media/20261217-ailip2/video/v1.mp4 172.565667초 → 2213k
