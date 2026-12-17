@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/02.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c00.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c01.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/03.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c02.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c03.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/04.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c04.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c05.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/05.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c06.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c07.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/06.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c08.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c09.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-staffcrush/07.jpg",
+  "src": "영상: E채널·MBC에브리원 '돌싱N모솔'(12.15)",
+  "frames": [
+   {
+    "img": "media/20261217-staffcrush/raw/c10.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   },
+   {
+    "img": "media/20261217-staffcrush/raw/c11.png",
+    "crop": [
+     64,
+     0,
+     1216,
+     720
+    ],
+    "shade": 60
+   }
+  ]
+ }
+]
