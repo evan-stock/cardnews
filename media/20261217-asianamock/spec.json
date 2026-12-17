@@ -1,0 +1,82 @@
+[
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/02.jpg",
+  "cap": "media/20261217-asianamock/cand/c2_post.jpg",
+  "box_w": 760,
+  "cap_max_h": 800,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "16일 밤 인천공항 배웅 인파를 두고\n'\"이렇게까지 할 일인가ㅋㅋ\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/03.jpg",
+  "cap": "media/20261217-asianamock/cand/c3_mangsinom.jpg",
+  "box_w": 900,
+  "cap_max_h": 700,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "합병 하루 전, 아시아나 직원을 부른 말\n'\"망시놈들\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/04.jpg",
+  "cap": "media/20261217-asianamock/cand/c4_mangsi.jpg",
+  "box_w": 900,
+  "cap_max_h": 760,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "망한 아시아나, 줄여서 '망시'\n수칙까지 올라왔다"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/05.jpg",
+  "cap": "media/20261217-asianamock/cand/c5_ddeol.jpg",
+  "box_w": 960,
+  "cap_max_h": 760,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "배웅 나온 승객·가족에게는\n'\"덜떨어진 사람들\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/06.jpg",
+  "cap": "media/20261217-asianamock/cand/c6_panda.jpg",
+  "box_w": 820,
+  "cap_max_h": 800,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "마지막 비행 배웅을\n'판다 배웅 인파'에 빗대기도"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/07.jpg",
+  "cap": "media/20261217-asianamock/cand/c7_show.jpg",
+  "box_w": 960,
+  "cap_max_h": 700,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "눈물로 작별한 아시아나 사람들에겐\n'\"질질 짜고 불쌍한 척\"'"
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/08.jpg",
+  "cap": "media/20261217-asianamock/cand/c8_last.jpg",
+  "box_w": 900,
+  "cap_max_h": 800,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "대한항공 직원 쪽 하소연도\n\"저희도 '덕분에 힘들어요'\""
+ },
+ {
+  "kind": "single",
+  "theme": "dark",
+  "out": "media/20261217-asianamock/09.jpg",
+  "cap": "media/20261217-asianamock/cand/c9_counter.jpg",
+  "box_w": 960,
+  "cap_max_h": 800,
+  "src": "블라인드 대한항공 회사 게시판(12.16) 화면",
+  "title": "같은 회사 게시판 안에서도\n'\"참 못됐다\"'"
+ }
+]
