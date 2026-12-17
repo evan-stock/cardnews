@@ -1,21 +1,21 @@
 {
- "_for": "오늘의쓸모 20261216-astrapw 표지: 영상 장면 4:5 꽉 차게 넓히고 화질 개선",
+ "_for": "이슈스낵 1217 호날두 릴스 커버: 영상 장면 화질 개선(내용·얼굴 그대로)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "astrapw_cover1",
+   "name": "ronaldo_cover_bg",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_astrapw.jpg"],
-   "prompt": "Upscale and restore this exact video frame: a hand holding an orange smartphone (back side with three cameras facing the viewer) in front of a cream shirt. Keep the phone, its color, camera layout, the hand, the cyan tracking line with dots, the yellow line with dots, and the four digit boxes at the bottom (dark box with '8', green box with '4', two empty dark boxes) exactly as they are, same position and proportions. Extend the canvas to a 4:5 portrait by continuing the scene naturally: more of the cream shirt and the top of the phone above, more of the hand, fingers and shirt below. Do not add any new text, logos or objects. Only increase resolution and sharpness, remove compression blur and video noise. Photorealistic, natural lighting, natural skin texture, do not smooth."
+   "refs": ["drafts/ronaldo_ref/ronaldo_src.png"],
+   "prompt": "Upscale and restore this exact video frame to a sharp high-resolution photo. Keep everything identical: same person, same face, same smile, same pose, same navy track jacket with white stripes and badge, same beige backpack strap, same white metal gate on the left, same framing and crop. Do not change the person's identity or facial features in any way. Only remove compression blur, video noise and softness, and increase fine detail. No new objects, no text, no logos, no watermark. Photorealistic, natural skin texture, do not smooth or beautify."
   },
   {
-   "name": "astrapw_cover2",
-   "aspect": "4:5",
+   "name": "ronaldo_cover_guard",
+   "aspect": "1:1",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_astrapw.jpg"],
-   "prompt": "High-resolution photorealistic remake of this exact frame as a 4:5 vertical photo filled edge to edge: a man's hand typing on an orange smartphone held up, seen from behind the phone (three rear cameras visible), cream t-shirt background. Keep the composition, phone shape, color and camera layout identical, and keep the cyan finger-tracking line with small dots, the thin yellow line with dots, and the four square digit boxes near the bottom (first box '8' dark, second box '4' green, two empty). Extend the image upward and downward so the frame is fully filled with natural continuation of the scene. Sharp, clean, no blur, no new text, no watermark."
+   "refs": ["drafts/ronaldo_ref/guard_src.png"],
+   "prompt": "Upscale and restore this exact video frame of a young man in front of a green wall to a sharp high-resolution photo. Keep his face, expression, curly hair, eyes, skin tone and clothing exactly the same, same framing and crop. Do not change identity or facial features, do not beautify. Only remove compression blur and video noise and increase fine detail. No text, no logos, no watermark. Photorealistic, natural skin texture."
   }
  ]
 }
