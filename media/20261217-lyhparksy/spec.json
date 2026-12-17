@@ -1,0 +1,236 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/02.jpg",
+  "src": "사진: 연합뉴스 / 주간조선",
+  "frames": [
+   {
+    "img": "media/20261217-lyhparksy/cand/s02.jpg",
+    "fy": 0.3,
+    "sub": "쌍방울 대북송금 사건을 수사한\n박상용 검사, 17일 '면직'"
+   },
+   {
+    "img": "media/20261217-lyhparksy/cand/s07.jpg",
+    "fy": 0.3,
+    "sub": "법무부가 든 사유는 '자백 요구',\n외부 음식 반입·접견 편의 제공"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/03.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 3.3,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "구독자 떨어져 나갈까 봐 이런 이슈\n언급하는 거 솔직히 좋지 않습니다"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 8.4,
+    "crop": [
+     0,
+     343,
+     720,
+     793
+    ],
+    "fy": 0.5,
+    "sub": "그래도 이 얘기는 해야 돼요\n이거는 '정치 보복'입니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/04.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 14.6,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "검사할 때 보통 물 한 잔 대접하고\n필요한 경우는 '믹스커피' 타 줍니다"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 23.6,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "검사실 과자가 충분하지 않았어요\n'제 돈으로' 샀어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/05.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 29.1,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "\"너 이렇게 줬으니까\n'거짓말로 해'\""
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 31.5,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "저 그거 요구한 적\n'한 번도 없어요'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/06.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 44.8,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "'연어 술 파티'\n이런 건 없어요"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 46.4,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "그게 있었으면\n그걸로 징계 청구를 했겠죠"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/07.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 50.2,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "대검에서 한 징계는\n'정직 2개월'인데"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 54.1,
+    "crop": [
+     0,
+     343,
+     720,
+     793
+    ],
+    "fy": 0.5,
+    "sub": "훨씬 더 중한 '면직'?\n정치 보복이라고밖에 안 보여요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/08.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 56.7,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "그분한테 징계할 거면\n제 과거 비밀도 다 찾아 주세요"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 60.0,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "저도 '스타벅스 스콘' 사 들고 와서\n교도관님 것까지 같이 줬어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261217-lyhparksy/out/09.jpg",
+  "src": "영상: 이영훈 변호사 인스타그램",
+  "frames": [
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 73.9,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "'저도 보복해 주세요'\n저도 국회의원 수사했습니다"
+   },
+   {
+    "video": "media/20261217-lyhparksy/video/v1.mp4",
+    "t": 75.9,
+    "crop": [
+     0,
+     375,
+     720,
+     825
+    ],
+    "fy": 0.5,
+    "sub": "변호사 못 하게 하세요\n'당당히 받겠습니다, 저도 벌을'"
+   }
+  ]
+ }
+]
