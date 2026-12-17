@@ -47,8 +47,8 @@ for f_ in files: os.remove(f_)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec_light.json")], check=True)
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 
-ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 7)]
-sheet = Image.new("RGB", (360 * 3 + 40, 450 * 2 + 30), (30, 30, 30))
+ims = [Image.open(D / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 8)]
+sheet = Image.new("RGB", (360 * 4 + 50, 450 * 2 + 30), (30, 30, 30))
 for i, im in enumerate(ims):
-    sheet.paste(im, (10 + (i % 3) * 370, 10 + (i // 3) * 460))
+    sheet.paste(im, (10 + (i % 4) * 370, 10 + (i // 4) * 460))
 sheet.save(D / "all.jpg", quality=88)
