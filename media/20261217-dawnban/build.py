@@ -29,7 +29,7 @@ for n, lines in UL.items():
         d.rectangle((x0, y + 8, x1, y + 15), fill=RED)
     im.save(C / f"{n}_ul.png")
 
-COVER = os.environ.get("COVER", "“새벽배송 제한 검토 안 해”\n기사 야간근무는 '제한'")
+COVER = os.environ.get("COVER", "새벽배송은 제한 안 하지만\n기사 야간근무는 '제한'?")
 
 # 3) 안쪽 사진(AI 생성): 제미나이 별 표시 지우기
 for n, (x, y) in {"ai_hall": (1110, 795), "ai_load": (1110, 795)}.items():
