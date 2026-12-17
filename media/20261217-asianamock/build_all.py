@@ -10,10 +10,9 @@ from PIL import Image
 from cardnews.render import render
 D = Path("media/20261217-asianamock"); C = D / "cand"
 T = os.environ.get("COVER", "아시아나 마지막 날 대한항공 블라인드\n'\"망시놈들\"' 조롱 터졌다")
-bg = str(C / "coverB_bg.jpg")
-files = render([{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": bg},
+bg = str(C / "cover_half_bg.jpg")
+files = render([{"t": "x", "b": "", "lay": "one", "image": bg},
                 {"t": "38년 배웅한 사람들까지 조롱\n'이게 통합 첫날입니까'", "b": "생각나는 친구에게 보내주세요", "image": bg}], str(D / "_r"))
-Image.open(files[0]).convert("RGB").save(D / "01.jpg", quality=94)
 Image.open(files[1]).convert("RGB").save(D / "10.jpg", quality=94)
 for f in files: os.remove(f)
 (D / "_r").rmdir()
