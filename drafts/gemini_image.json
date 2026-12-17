@@ -1,21 +1,21 @@
 {
- "_for": "오늘의쓸모 20261216-astrapw 표지: 영상 장면 4:5 꽉 차게 넓히고 화질 개선",
+ "_for": "오늘의쓸모 20261217-spy8y 표지(반간첩법 징역 8년, 6번 다시 만들기): 참고 이미지(AI 생성)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "astrapw_cover1",
+   "name": "spy8y_cover1",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_astrapw.jpg"],
-   "prompt": "Upscale and restore this exact video frame: a hand holding an orange smartphone (back side with three cameras facing the viewer) in front of a cream shirt. Keep the phone, its color, camera layout, the hand, the cyan tracking line with dots, the yellow line with dots, and the four digit boxes at the bottom (dark box with '8', green box with '4', two empty dark boxes) exactly as they are, same position and proportions. Extend the canvas to a 4:5 portrait by continuing the scene naturally: more of the cream shirt and the top of the phone above, more of the hand, fingers and shirt below. Do not add any new text, logos or objects. Only increase resolution and sharpness, remove compression blur and video noise. Photorealistic, natural lighting, natural skin texture, do not smooth."
+   "refs": [],
+   "prompt": "Photorealistic news-photo style, 4:5 vertical. Inside a stern Chinese courtroom: a middle-aged East Asian man in his 50s with short graying hair, wearing an orange detention vest over a gray shirt, stands at the defendant's dock seen from behind and slightly to the side (face not visible), head lowered, hands cuffed in front. Two uniformed Chinese court bailiffs stand on either side of him. In the background, an elevated judges' bench with three judges in black robes, deep red wall, a large gold emblem shape on the wall softly out of focus (not legible). Cold harsh overhead light, heavy shadows, tense somber mood, muted colors with deep reds. Keep the lower third of the image darker and less busy for text. No text, no letters, no logos, no watermark. Natural skin texture, do not smooth."
   },
   {
-   "name": "astrapw_cover2",
+   "name": "spy8y_cover2",
    "aspect": "4:5",
    "size": "2K",
-   "refs": ["state/gemini_image/ref_astrapw.jpg"],
-   "prompt": "High-resolution photorealistic remake of this exact frame as a 4:5 vertical photo filled edge to edge: a man's hand typing on an orange smartphone held up, seen from behind the phone (three rear cameras visible), cream t-shirt background. Keep the composition, phone shape, color and camera layout identical, and keep the cyan finger-tracking line with small dots, the thin yellow line with dots, and the four square digit boxes near the bottom (first box '8' dark, second box '4' green, two empty). Extend the image upward and downward so the frame is fully filled with natural continuation of the scene. Sharp, clean, no blur, no new text, no watermark."
+   "refs": [],
+   "prompt": "Photorealistic documentary photo, 4:5 vertical, night. A middle-aged East Asian man in his 50s in a dark winter jacket, seen from behind, being led away by two plainclothes Chinese state security officers in black coats, one gripping his arm, out of an apartment building entrance toward a black van with its door open. Cold blue streetlight, light snow, breath visible, tense secretive mood, shallow depth of field. Faces not visible. Keep the lower third darker for text overlay. No text, no letters, no logos, no license plates, no watermark. Natural skin texture."
   }
  ]
 }
