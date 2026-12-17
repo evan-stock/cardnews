@@ -1,0 +1,17 @@
+[
+ {"theme":"light","out":"media/20261217-lakguard/v2/02.jpg","cap":"media/20261217-lakguard/cand/kd_title.jpg","box_w":1000,
+  "src":"미주중앙일보(2026.12.16) 기사 화면","sub":"11월 28일 LA 한인타운 상가",
+  "title":"경비원으로 일하던 85세 한인이\n27세 남성에게 맞아 '끝내 숨졌다'"},
+ {"theme":"light","out":"media/20261217-lakguard/v2/03.jpg","cap":"media/20261217-lakguard/cand/kd_lapd_u.jpg","box_w":1000,
+  "src":"미주중앙일보(2026.12.16) 기사 화면, LAPD 발표 인용",
+  "title":"얼굴에 주먹 한 방, 쓰러진 뒤에도\n'뒷머리'를 또 내리쳤다"},
+ {"theme":"light","out":"media/20261217-lakguard/v2/04.jpg","cap":"media/20261217-lakguard/cand/lal_jail_u.jpg","box_w":1000,
+  "src":"LA로컬(2026.12.16) 기사 화면","sub":"용의자 앤서니 채프먼(27) 수감 기록",
+  "title":"혐의는 '살인'으로 바뀌었고\n보석금은 '10만5천 달러'"},
+ {"theme":"light","out":"media/20261217-lakguard/v2/05.jpg","cap":"media/20261217-lakguard/cand/kd_report_u.jpg","box_w":1000,
+  "src":"미주중앙일보(2026.12.16) 기사 화면","sub":"오후 3시 2분 신고 → 6시 55분 폭행",
+  "title":"그런데 4시간 전,\n'민씨가 직접' 경찰에 신고했었다"},
+ {"theme":"light","out":"media/20261217-lakguard/v2/06.jpg","cap":"media/20261217-lakguard/cand/nbc_quote_c.jpg","box_w":1000,
+  "src":"NBC LA 방송 화면, 유족 측 변호인 케네스 유","sub":"유족 측 \"가해자에게 최고형을\"",
+  "title":"\"집에만 있기보다 남을 돕고 싶어\n'경비 일'을 시작하셨다\""}
+]
