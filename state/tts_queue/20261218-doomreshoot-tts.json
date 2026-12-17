@@ -1,9 +1,0 @@
-{
- "id": "20261218-doomreshoot-tts",
- "render": false,
- "channel": "kk",
- "items": [
-  {"key": "b00", "text": "개봉한 영화를 재촬영한다고요?", "voice": {"voice_id": "tc_632293f759d649937b97f323", "tempo": 1.2}},
-  {"key": "b09", "text": "둠스데이 재촬영, 진짜 할까요? 그냥 밈으로 끝날까요?", "voice": {"voice_id": "tc_632293f759d649937b97f323", "tempo": 1.2}}
- ]
-}
