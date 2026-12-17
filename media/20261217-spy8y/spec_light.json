@@ -1,0 +1,62 @@
+[
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/02.jpg",
+  "cap": "media/20261217-spy8y/cand/timeline.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "로이터·연합뉴스·사이드뷰(2026.12.16~17) 보도 정리",
+  "sub": "무슨 일이냐면",
+  "title": "국정원에 제보한 대가\n중국 감옥 '8년'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/03.jpg",
+  "cap": "media/20261217-spy8y/cand/versus.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "로이터·연합뉴스(2026.12.16) 보도",
+  "sub": "중국 법원이 본 '간첩 행위'",
+  "title": "판결이 꼽은 건\n'조직도·직원 명단'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/04.jpg",
+  "cap": "media/20261217-spy8y/cand/sahul.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "사이드뷰(2026.12.17) 보도",
+  "sub": "그래서 '보복' 아니냐는 말이",
+  "title": "한국이 유출범 잡자\n'사흘 뒤' 연행"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/05.jpg",
+  "cap": "media/20261217-spy8y/cand/numbers.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "로이터·사이드뷰·하이유스코리아(2026.12.16~17) 보도",
+  "sub": "갇혀 있는 사이",
+  "title": "아내가 세상을 떠났지만\n장례식에도 '못 갔다'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/06.jpg",
+  "cap": "media/20261217-spy8y/cand/c_chinanews_crop.png",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "src": "중국신문망(2026.12.17) 기사 화면",
+  "sub": "중국 외교부 대변인 정례브리핑",
+  "title": "\"법에 따라 처리한다\"\n그 말이 '전부'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261217-spy8y/07.jpg",
+  "cap": "media/20261217-spy8y/cand/quote.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "나경원 의원 SNS(2026.12.17)",
+  "sub": "그럼 우리 정부는",
+  "title": "영사 면담 '26번'\n정부는 뭘 했나"
+ }
+]
