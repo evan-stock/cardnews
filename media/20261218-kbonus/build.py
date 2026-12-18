@@ -11,9 +11,11 @@ subprocess.run([sys.executable, str(D / "graphics.py")], check=True)   # 조국 
 subprocess.run([sys.executable, str(D / "prep2.py")], check=True, env=env)
 subprocess.run([sys.executable, str(D / "table.py")], check=True)
 env2 = dict(os.environ, KSTYLE="white")
-subprocess.run([sys.executable, str(D / "cover_quote.py"), str(D / "cand/cho_photo.jpg"), str(D / "01.jpg"),
+# v3 표지(12.18 사용자 요청): 김민석 대표 사진 + 조국 원형 자료화면 + 김민석 누끼(hemsworth식)
+subprocess.run([sys.executable, str(D / "cover_v3_bg.py"), str(D / "cand/cover_bg_v3.png")], check=True)
+subprocess.run([sys.executable, str(D / "cover_quote.py"), str(D / "cand/cover_bg_v3.png"), str(D / "01.jpg"),
                 "반도체 초과세수 '국민배당'", "조국·친명까지 '반대한 이유'", "“집권 민주당, 안이하다”",
-                os.environ.get("KY", "640"), "0"], check=True, env=env2)
+                os.environ.get("KY", "690"), "0"], check=True, env=env2)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec_v2.json")], check=True)
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
 n = 10
