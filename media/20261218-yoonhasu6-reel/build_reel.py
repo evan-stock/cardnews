@@ -5,17 +5,17 @@ import subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 O = 'media/20261218-yoonhasu6-reel'; V = 'media/20261218-yoonhasu6/video/'; R = f'{O}/work'; os.makedirs(R, exist_ok=True)
 FB, FM, FX = [f'assets/fonts/Pretendard-{w}.otf' for w in ('Black', 'Medium', 'ExtraBold')]
-Y = (255, 216, 77); BY0, BH = 660, 720; A0, DUR = 111.6, 27.9  # 사용자 12.18 22:42 '공수처 나오는 부분 전에는 잘라'
+Y = (255, 216, 77); BY0, BH = 660, 720; A0, DUR = 114.0, 25.5  # 사용자 12.18 23:07 '정권의 하수인이고~부터만 나오게'
 YC = '830:553:450:0'; YS = '윤석열 유튜브 채널 · 2022.02.08 대선 후보 시절'
-SH = [('yoon.mp4', 111.6, 3.5, YC, YS),
+SH = [('yoon.mp4', 114.0, 3.5, YC, YS),
       ('cha_hearing.mp4', 66, 3, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
-      ('yoon.mp4', 118.1, 3.5, YC, YS),
+      ('yoon.mp4', 120.5, 3, YC, YS),
       ('sbs_mw1205.mp4', 28, 3, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 전)'),
-      ('yoon.mp4', 124.6, 3, YC, YS),
+      ('yoon.mp4', 126.5, 3, YC, YS),
       ('sbs_mw1205.mp4', 64, 3, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 후)'),
-      ('yoon.mp4', 130.6, 3, YC, YS),
-      ('yna1214.mp4', 2, 3, '1280:720:0:0', '연합뉴스TV · 12.14 보고서 채택 당일 임명 재가'),
-      ('yoon.mp4', 136.6, 2.9, YC, YS)]
+      ('yoon.mp4', 132.5, 2, YC, YS),
+      ('yna1214.mp4', 2, 2, '1280:720:0:0', '연합뉴스TV · 12.14 보고서 채택 당일 임명 재가'),
+      ('yoon.mp4', 136.5, 3, YC, YS)]
 t = 0
 for s in SH:
     assert s[0] != 'yoon.mp4' or abs(s[1] - (A0 + t)) < 0.01, s  # 윤석열 장면 = 같은 시각 음성(입 모양)
