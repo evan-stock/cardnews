@@ -1,0 +1,28 @@
+{
+ "id": "20261218-yoonhasu6",
+ "finished_at": "2026-12-18T19:15:57+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=55m6Xg4Upo0",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-yoonhasu6/video/y1.mp4",
+   "mb": 21.8,
+   "view_count": 5439,
+   "title": "이재명 “‘언론인 사상 검열 흑역사’ 이동관 임명은 국민 향한 선전포고!”"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=kQfwqwTv6oE",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-yoonhasu6/video/y2.mp4",
+   "mb": 9.0,
+   "view_count": 1616,
+   "title": "이재명 \"이동관, 방송 탄압 상징...폭력적 지배\" / YTN"
+  }
+ ]
+}
