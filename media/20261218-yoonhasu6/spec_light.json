@@ -1,0 +1,74 @@
+[
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/02.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/yoon_stack.jpg",
+  "box_w": 760,
+  "cap_max_h": 1040,
+  "src": "유튜브 '윤석열' 채널(2022.02.08) 영상 화면",
+  "sub": "2022년 2월, 대선 후보 시절 영상",
+  "title": "\"실력 없는 놈들 출세시켜\n갖다 놓으면 '100% 충성'\""
+ },
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/03.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/quote_flow.png",
+  "box_w": 1000,
+  "cap_max_h": 980,
+  "src": "「오로지 정의만이 사회를 지탱한다」 영상 자막 그대로",
+  "sub": "그때 한 말, 앞뒤까지 옮기면",
+  "title": "당시 겨냥한 건\n문재인 정부 '공수처'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/04.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/n1_2.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1280,
+   700
+  ],
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "SBS 모닝와이드(2026.12.05) 보도 화면",
+  "sub": "그리고 4년 뒤",
+  "title": "행안부 장관 후보자 한준호\n'학력' 논란"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/05.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/versus.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "세계일보(12.04)·SBS(12.05) 보도",
+  "sub": "무엇이 문제였냐면",
+  "title": "청문요청안에서\n'전문대'가 빠졌다"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/06.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/parties.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "SBS Biz·KNN(2026.12.09~14) 보도",
+  "sub": "반대한 쪽은",
+  "title": "국민의힘만이 아니었다\n'범여권'까지 반대"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261218-yoonhasu6/07.jpg",
+  "cap": "media/20261218-yoonhasu6/cand/n2_2.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1280,
+   700
+  ],
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "연합뉴스TV(2026.12.14) 보도 화면",
+  "sub": "그런데 12월 14일",
+  "title": "청문보고서 채택\n'당일' 임명 재가"
+ }
+]
