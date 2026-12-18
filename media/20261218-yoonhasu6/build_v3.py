@@ -37,14 +37,14 @@ spec = [
  {"kind": "single", "out": f"{O}/02.jpg", "video": N, "t": 2.0, "src": "출처: 연합뉴스TV(12.14)",
   "title": "학력 누락 논란 한준호\n'보고서 채택 당일' 임명 재가"},
  {"kind": "stack", "out": f"{O}/03.jpg", "src": YS, "frames": [
-  {"video": Y, "t": 131, "crop": YC, "sub": "하수인 만들 때는 아주\n'실력 없는 놈들' 출세시켜서"},
+  {"video": Y, "t": 131, "crop": YC, "sub": "그래서 하수인으로 만들 때는 아주\n'실력 없는 놈들' 출세시켜서 갖다 놓으면"},
   {"video": Y, "t": 115.5, "crop": YC, "sub": "정권의 '하수인'이고\n비윤리적인 저런 것은"}]},
  {"kind": "stack", "out": f"{O}/04.jpg", "src": YS, "frames": [
   {"video": Y, "t": 119.5, "crop": YC, "sub": "'실력이 없기 때문에'\n나오는 것이지"},
-  {"video": Y, "t": 122.5, "crop": YC, "sub": "대한민국 최고의\n전문가들이 있으면"}]},
+  {"video": Y, "t": 122.5, "crop": YC, "sub": "저기에 대한민국 최고의\n전문가들이 있으면"}]},
  {"kind": "stack", "out": f"{O}/05.jpg", "src": YS, "frames": [
-  {"video": Y, "t": 125.5, "crop": YC, "sub": "자기들의 자부심과\n기본적인 '윤리'가 있어요"},
-  {"video": Y, "t": 136, "crop": YC, "sub": "완전히 100% 충성하는\n'비윤리적인 하수인'이 되는 거죠"}]},
+  {"video": Y, "t": 125.5, "crop": YC, "sub": "자기들의 자부심과 기본적인\n기초적인 '윤리'가 있어요"},
+  {"video": Y, "t": 136, "crop": YC, "sub": "완전히 100% 충성하는 그런 아주\n'비윤리적인 하수인'이 되는 거죠"}]},
 ]
 json.dump(spec, open(O / "spec.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(O / "spec.json")], check=True)
