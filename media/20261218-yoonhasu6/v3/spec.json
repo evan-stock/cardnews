@@ -72,6 +72,35 @@
   "frames": [
    {
     "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 123,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "저기에 대한민국\n'최고의 전문가'들이 있으면"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 127.3,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "자기들의 자부심과 기본적인\n기초적인 '윤리'가 있어요"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/v3/06.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
     "t": 131,
     "crop": [
      450,

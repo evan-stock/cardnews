@@ -43,18 +43,21 @@ spec = [
   {"video": Y, "t": 112, "crop": YC, "sub": "지금 뭐 공수처 하는 거 보세요"},
   {"video": Y, "t": 117, "crop": YC, "sub": "정권의 '하수인'이고 비윤리적인 저런 것은\n실력이 없기 때문에 나오는 것이지"}]},
  {"kind": "stack", "out": f"{O}/05.jpg", "src": YS, "frames": [
+  {"video": Y, "t": 123, "crop": YC, "sub": "저기에 대한민국\n'최고의 전문가'들이 있으면"},
+  {"video": Y, "t": 127.3, "crop": YC, "sub": "자기들의 자부심과 기본적인\n기초적인 '윤리'가 있어요"}]},
+ {"kind": "stack", "out": f"{O}/06.jpg", "src": YS, "frames": [
   {"video": Y, "t": 131, "crop": YC, "sub": "하수인으로 만들 때는 아주\n'실력 없는 놈들' 출세시켜서 갖다 놓으면"},
   {"video": Y, "t": 137, "crop": YC, "sub": "완전히 100% 충성하는\n'비윤리적인 하수인'이 되는 거죠"}]},
 ]
 json.dump(spec, open(O / "spec.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(O / "spec.json")], check=True)
-react = [{"kind": "reactions", "out": f"{O}/06.jpg", "bg": str(C / "cover_v3_bg.jpg"), "sub": "누리꾼 반응",
+react = [{"kind": "reactions", "out": f"{O}/07.jpg", "bg": str(C / "cover_v3_bg.jpg"), "sub": "누리꾼 반응",
           "items": ["말씀 그대로네요", "맞는말씀",
                     "진짜 ,,,,예언자 수준이시네요. 어디까지 내다보신겁니까??? 퍼즐이 그냥 하나하나 정확하게 맞아들어가네"],
           "title": "4년 전 발언에 '예언' 소리까지", "note": "유튜브 쇼츠 영상 댓글(2026.12.17)"}]
 json.dump(react, open(O / "react.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/graphic_cards.py", str(O / "react.json")], check=True)
-ims = [Image.open(O / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 7)]
-al = Image.new("RGB", (360 * 3, 450 * 2))
-for i, im in enumerate(ims): al.paste(im, ((i % 3) * 360, (i // 3) * 450))
+ims = [Image.open(O / f"{i:02d}.jpg").resize((360, 450)) for i in range(1, 8)]
+al = Image.new("RGB", (360 * 4, 450 * 2))
+for i, im in enumerate(ims): al.paste(im, ((i % 4) * 360, (i // 4) * 450))
 al.save(O / "all.jpg", quality=90)
