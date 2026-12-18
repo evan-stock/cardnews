@@ -5,21 +5,17 @@ import subprocess, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 O = 'media/20261218-yoonhasu6-reel'; V = 'media/20261218-yoonhasu6/video/'; R = f'{O}/work'; os.makedirs(R, exist_ok=True)
 FB, FM, FX = [f'assets/fonts/Pretendard-{w}.otf' for w in ('Black', 'Medium', 'ExtraBold')]
-Y = (255, 216, 77); BY0, BH = 660, 720; A0, DUR = 95.0, 44.5
+Y = (255, 216, 77); BY0, BH = 660, 720; A0, DUR = 111.6, 27.9  # 사용자 12.18 22:42 '공수처 나오는 부분 전에는 잘라'
 YC = '830:553:450:0'; YS = '윤석열 유튜브 채널 · 2022.02.08 대선 후보 시절'
-SH = [('yoon.mp4', 95, 3.5, YC, YS),
-      ('cha_hearing.mp4', 66, 3.5, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
-      ('yoon.mp4', 102, 3, YC, YS),
+SH = [('yoon.mp4', 111.6, 3.5, YC, YS),
+      ('cha_hearing.mp4', 66, 3, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
+      ('yoon.mp4', 118.1, 3.5, YC, YS),
       ('sbs_mw1205.mp4', 28, 3, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 전)'),
-      ('yoon.mp4', 108, 3, YC, YS),
-      ('cha_hearing.mp4', 57, 3, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
-      ('yoon.mp4', 114, 3.5, YC, YS),
-      ('sbs_mw1205.mp4', 64, 3.5, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 후)'),
-      ('yoon.mp4', 121, 3.5, YC, YS),
-      ('sbs_mw1205.mp4', 37, 3.5, '1280:720:0:0', 'SBS · 한준호 유튜브 채널(올해 3월)'),
-      ('yoon.mp4', 128, 3, YC, YS),
+      ('yoon.mp4', 124.6, 3, YC, YS),
+      ('sbs_mw1205.mp4', 64, 3, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 후)'),
+      ('yoon.mp4', 130.6, 3, YC, YS),
       ('yna1214.mp4', 2, 3, '1280:720:0:0', '연합뉴스TV · 12.14 보고서 채택 당일 임명 재가'),
-      ('yoon.mp4', 134, 5.5, YC, YS)]
+      ('yoon.mp4', 136.6, 2.9, YC, YS)]
 t = 0
 for s in SH:
     assert s[0] != 'yoon.mp4' or abs(s[1] - (A0 + t)) < 0.01, s  # 윤석열 장면 = 같은 시각 음성(입 모양)
@@ -37,6 +33,7 @@ SEG = [(0.0, 3.2, [("그래서 시스템적으로", "문제가 있다고 보고 
        (33.16, 37.74, [("그래서 하수인으로", "만들 때는 아주"), ("실력 없는 놈들", "출세시켜서")]),
        (38.26, 40.94, [("갖다 놓으면", "완전히 100% 충성하는")]),
        (41.58, 44.24, [("그런 아주", "비윤리적인 하수인이 되는 거죠")])]
+SEG = [(a - (A0 - 95), b - (A0 - 95), p) for a, b, p in SEG if a >= A0 - 95]  # 받아쓰기 시각은 95초 기준
 CH = []
 for a, b, parts in SEG:
     n = [len((p + q).replace(' ', '')) for p, q in parts]; x = a
