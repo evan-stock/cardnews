@@ -1,0 +1,18 @@
+{
+ "id": "20261218-yoonhasuin",
+ "finished_at": "2026-12-18T11:41:27+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=iWsbTr4MamI",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-yoonhasuin/video/y1.mp4",
+   "mb": 50.6,
+   "error": "재시도 실패",
+   "view_count": 23650,
+   "title": "\"오로지 정의만이 사회를 지탱한다\" [윤석열의 생각 : 검사 윤석열 3]"
+  }
+ ]
+}
