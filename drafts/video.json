@@ -1,1 +1,1 @@
-{"id":"20261218-kuassembly-v","urls":["https://www.youtube.com/watch?v=Z9zHqYkyPcM","https://www.youtube.com/watch?v=juMYQhVAWw0","https://www.youtube.com/watch?v=O2EArKV5LMs"],"frames":0}
+{"id": "20261218-kutvsubs", "urls": ["https://www.youtube.com/watch?v=y66tYxay3q0"], "args": "--skip-download --write-subs --write-auto-subs --sub-langs ko.*,ko --sub-format vtt/srv1/best --write-info-json"}
