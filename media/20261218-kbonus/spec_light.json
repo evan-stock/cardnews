@@ -1,0 +1,78 @@
+[
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/kms.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "더불어민주당 최고위원회의 모두발언(2026.12.14)",
+  "sub": "시작은 김민석 당대표",
+  "title": "반도체로 더 걷힌 세금\n'국민에게 배당'하자",
+  "out": "media/20261218-kbonus/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/money.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "재정경제부 국세수입 재추계(9월)·머니투데이(11.30) 계산, 대만 사례는 뉴시스(12.18)",
+  "sub": "얼마나 더 걷혔길래",
+  "title": "올해 예상보다 더 걷힐 세금\n'88조'",
+  "out": "media/20261218-kbonus/03.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/timeline.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "SBS Biz(12.3)·서플(12.9)·한국경제(12.18) 보도",
+  "sub": "정부는 선 그었지만",
+  "title": "'검토한 바 없다'는데\n다시 꺼낸 민주당",
+  "out": "media/20261218-kbonus/04.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/nam.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "한국경제·데일리안(2026.12.18) 보도",
+  "sub": "그런데 당 안에서도",
+  "title": "친명 김남국도\n'“돈 받고 욕하는 게 현실”'",
+  "out": "media/20261218-kbonus/05.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/fb_power_card.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "pad": 20,
+  "src": "조국 혁신정책연구원장 페이스북(2026.12.18), 대구MBC 보도 갈무리",
+  "sub": "범여권 조국은 더 세게",
+  "title": "힘·돈 다 쥔 민주당\n'안이하다'",
+  "out": "media/20261218-kbonus/06.jpg",
+  "box_bg": [
+   255,
+   255,
+   255
+  ]
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/evidence.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "조국 혁신정책연구원장 페이스북(2026.12.18)에 인용된 수치",
+  "sub": "조국이 든 근거",
+  "title": "대만은 40만원 줬지만\n새로 쓴 사람 '36%'",
+  "out": "media/20261218-kbonus/07.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/ondol.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "조국 혁신정책연구원장 페이스북(12.17·12.18), 프레시안 보도",
+  "sub": "조국의 대안",
+  "title": "쿠폰·배당은 '손난로'\n온돌 같은 복지 하자",
+  "out": "media/20261218-kbonus/08.jpg"
+ }
+]
