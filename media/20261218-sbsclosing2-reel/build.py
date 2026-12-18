@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D='media/20261218-sbsclosing2-reel'; W=f'{D}/work'; os.makedirs(W,exist_ok=True)
 FB='assets/fonts/Pretendard-Black.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); VY=660; VH=608; END=14.75
-TAG='SBS 8뉴스 클로징'; L=['고대생 2천 명 보고','SBS 앵커가 남긴 말']
+TAG='SBS 8뉴스 클로징'; L=["'탄핵 규탄' 고대생 보고","'방송사 GOAT' 소리 나온",'SBS 앵커 한마디']
 SUBS=[(0.0,3.95,'오늘 대학생들이 던진 질문은','좌우의 문제가 아니라'),
       (3.95,7.85,'우리가 올바른 방향으로 가고','있느냐는 것이었습니다'),
       (7.85,12.7,'시험 기간 추위를 견디며','새벽까지 광장을 지킨'),
@@ -35,7 +35,7 @@ fr=f'{W}/cover_src.jpg'; subprocess.run(['ffmpeg','-v','error','-y','-ss','2.2',
 src=Image.open(fr).convert('RGB')
 bg=src.crop((240,0,240+608,1080)).resize((1080,1920)).filter(ImageFilter.GaussianBlur(40)); bg=Image.blend(bg,Image.new('RGB',bg.size,(0,0,0)),0.55)
 band=src.crop((150,0,150+1620,1080)).resize((1080,720),Image.LANCZOS); bg.paste(band,(0,330))
-cv=bg.convert('RGBA'); d=ImageDraw.Draw(cv); f=ImageFont.truetype(FB,118); CL=['고대생 2천 명','SBS 앵커가','남긴 한마디']
+cv=bg.convert('RGBA'); d=ImageDraw.Draw(cv); f=ImageFont.truetype(FB,118); CL=['방송사 GOAT','소리 나온','SBS 클로징']
 y=1675-(len(CL)-1)*140; logo(cv,y-118-30-44,44)
 for i,l in enumerate(CL): d.text((70,y+i*140),l,font=f,fill=Y if i==len(CL)-1 else (255,255,255),anchor='ls')
 cv.convert('RGB').save(f'{D}/reel_cover.jpg',quality=93)
