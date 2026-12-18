@@ -1,0 +1,28 @@
+{
+ "id": "20261218-sbsclosing2-reel",
+ "finished_at": "2026-12-18T23:12:31+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=vl40zpejufI",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-sbsclosing2-reel/video/y1.mp4",
+   "mb": 5.2,
+   "view_count": 1923,
+   "title": "[클로징] 대학생들의 질문은 좌우의 문제가 아니라 올바른 방향으로 가고 있느냐는 것"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/shorts/BVk2xxk2Z7M",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-sbsclosing2-reel/video/y2.mp4",
+   "mb": 20.2,
+   "view_count": 282,
+   "title": "고대생 2천명 모여 \"탄핵 규탄\" #shorts"
+  }
+ ]
+}
