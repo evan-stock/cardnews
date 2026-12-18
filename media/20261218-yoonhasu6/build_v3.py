@@ -34,21 +34,21 @@ Y, N = str(V / "yoon.mp4"), str(V / "yna1214.mp4")
 YC = [450, 0, 1280, 519]
 YS = "영상: 윤석열 유튜브 채널(2022.02.08)"
 spec = [
- {"kind": "single", "out": f"{O}/02.jpg", "video": N, "t": 2.0, "src": "출처: 연합뉴스TV(12.14)",
+ {"kind": "single", "out": f"{O}/06.jpg", "video": N, "t": 2.0, "src": "출처: 연합뉴스TV(12.14)",
   "title": "학력 누락 논란 한준호\n'보고서 채택 당일' 임명 재가"},
- {"kind": "stack", "out": f"{O}/03.jpg", "src": YS, "frames": [
+ {"kind": "stack", "out": f"{O}/02.jpg", "src": YS, "frames": [
   {"video": Y, "t": 131, "crop": YC, "sub": "그래서 하수인으로 만들 때는 아주\n'실력 없는 놈들' 출세시켜서 갖다 놓으면"},
   {"video": Y, "t": 115.5, "crop": YC, "sub": "정권의 '하수인'이고\n비윤리적인 저런 것은"}]},
- {"kind": "stack", "out": f"{O}/04.jpg", "src": YS, "frames": [
+ {"kind": "stack", "out": f"{O}/03.jpg", "src": YS, "frames": [
   {"video": Y, "t": 119.5, "crop": YC, "sub": "'실력이 없기 때문에'\n나오는 것이지"},
   {"video": Y, "t": 122.5, "crop": YC, "sub": "저기에 대한민국 최고의\n전문가들이 있으면"}]},
- {"kind": "stack", "out": f"{O}/05.jpg", "src": YS, "frames": [
+ {"kind": "stack", "out": f"{O}/04.jpg", "src": YS, "frames": [
   {"video": Y, "t": 125.5, "crop": YC, "sub": "자기들의 자부심과 기본적인\n기초적인 '윤리'가 있어요"},
   {"video": Y, "t": 136, "crop": YC, "sub": "완전히 100% 충성하는 그런 아주\n'비윤리적인 하수인'이 되는 거죠"}]},
 ]
 json.dump(spec, open(O / "spec.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(O / "spec.json")], check=True)
-react = [{"kind": "reactions", "out": f"{O}/06.jpg", "bg": str(C / "cover_v3_bg.jpg"), "sub": "누리꾼 반응",
+react = [{"kind": "reactions", "out": f"{O}/05.jpg", "bg": str(C / "cover_v3_bg.jpg"), "sub": "누리꾼 반응",
           "items": ["말씀 그대로네요", "맞는말씀",
                     "진짜 ,,,,예언자 수준이시네요. 어디까지 내다보신겁니까??? 퍼즐이 그냥 하나하나 정확하게 맞아들어가네"],
           "title": "4년 전 발언에 '예언' 소리까지", "note": "유튜브 쇼츠 영상 댓글(2026.12.17)"}]

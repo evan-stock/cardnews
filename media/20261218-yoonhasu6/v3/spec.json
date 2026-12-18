@@ -1,7 +1,7 @@
 [
  {
   "kind": "single",
-  "out": "media/20261218-yoonhasu6/v3/02.jpg",
+  "out": "media/20261218-yoonhasu6/v3/06.jpg",
   "video": "media/20261218-yoonhasu6/video/yna1214.mp4",
   "t": 2.0,
   "src": "출처: 연합뉴스TV(12.14)",
@@ -9,7 +9,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261218-yoonhasu6/v3/03.jpg",
+  "out": "media/20261218-yoonhasu6/v3/02.jpg",
   "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
   "frames": [
    {
@@ -38,7 +38,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261218-yoonhasu6/v3/04.jpg",
+  "out": "media/20261218-yoonhasu6/v3/03.jpg",
   "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
   "frames": [
    {
@@ -67,7 +67,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261218-yoonhasu6/v3/05.jpg",
+  "out": "media/20261218-yoonhasu6/v3/04.jpg",
   "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
   "frames": [
    {
