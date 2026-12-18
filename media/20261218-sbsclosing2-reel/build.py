@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 D='media/20261218-sbsclosing2-reel'; W=f'{D}/work'; os.makedirs(W,exist_ok=True)
 FB='assets/fonts/Pretendard-Black.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); VY=660; VH=608; END=14.75
-TAG='SBS 8뉴스 클로징'; L=["'탄핵 규탄' 고대생 보고","'방송사 GOAT' 소리 나온",'SBS 앵커 한마디']
+TAG='SBS 8뉴스 클로징'; L=["'탄핵 규탄' 고려대 학생총회 보고","'방송사 GOAT' 소리 나온",'SBS 앵커 한마디']
 SUBS=[(0.0,3.95,'오늘 대학생들이 던진 질문은','좌우의 문제가 아니라'),
       (3.95,7.85,'우리가 올바른 방향으로 가고','있느냐는 것이었습니다'),
       (7.85,12.7,'시험 기간 추위를 견디며','새벽까지 광장을 지킨'),
