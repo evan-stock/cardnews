@@ -29,11 +29,11 @@ for i,(t0,t1,a,b) in enumerate(SUBS):
     sub(i,a,b); inp+=['-i',f'{W}/sub{i}.png']
     fc+=f";[{last}][{i+2}:v]overlay=enable='between(t,{t0},{t1})'[s{i}]"; last=f's{i}'
 fc+=f";[0:a]atrim=0:{END},asetpts=PTS-STARTPTS,afade=t=out:st={END-0.35}:d=0.35,loudnorm=I=-16:TP=-1.5,aresample=48000[a]"
-subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map',f'[{last}]','-map','[a]','-r','30','-c:v','libx264','-preset','medium','-crf','19','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-use_editlist','0','-movflags','+faststart',f'{D}/reel.mp4'],check=True)
+if os.environ.get('COVER_ONLY')!='1': subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc,'-map',f'[{last}]','-map','[a]','-r','30','-c:v','libx264','-preset','medium','-crf','19','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-use_editlist','0','-movflags','+faststart',f'{D}/reel.mp4'],check=True)
 # 커버: 릴스 양식(로고 + 118px 제목, 마지막 줄 기준선 1675), 가로 화면은 흐린 배경 위 띠(y=330), 하단 그라데이션 없음
 fr=f'{W}/cover_src.jpg'; subprocess.run(['ffmpeg','-v','error','-y','-ss','2.2','-i',f'{D}/video/y1.mp4','-frames:v','1',fr],check=True)
 src=Image.open(fr).convert('RGB')
-bg=src.crop((240,0,240+608,1080)).resize((1080,1920)).filter(ImageFilter.GaussianBlur(40)); bg=Image.blend(bg,Image.new('RGB',bg.size,(0,0,0)),0.55)
+bg=Image.new('RGB',(1080,1920),(0,0,0))  # 릴스 탭 통일: 검은 띠(흐린 배경 안 씀, 2026.12.18 엽님)
 band=src.crop((150,0,150+1620,1080)).resize((1080,720),Image.LANCZOS); bg.paste(band,(0,330))
 cv=bg.convert('RGBA'); d=ImageDraw.Draw(cv); f=ImageFont.truetype(FB,118); CL=['방송사 GOAT','소리 나온','SBS 클로징']
 y=1675-(len(CL)-1)*140; logo(cv,y-118-30-44,44)
