@@ -1,14 +1,14 @@
 {
- "_for": "오늘의쓸모 20261217-lyhparksy 표지: 이영훈 변호사 본인 영상 장면 화질 개선(얼굴·표정 그대로)",
+ "_for": "이슈스낵 20261218 고려대 자유발언 릴스 표지: KUTV 중계 장면 화질 개선(얼굴·표정 그대로)",
  "model": "gemini-3.1-flash-image",
  "style": "",
  "prompts": [
   {
-   "name": "lyh_cover_up",
-   "aspect": "4:5",
+   "name": "ku_speech_cover_up",
+   "aspect": "5:4",
    "size": "2K",
-   "refs": ["state/gemini_image/lyh_ref.png"],
-   "prompt": "Upscale and restore this exact video frame to a sharp high-resolution photo. Keep the man's face, glasses, eyes, mouth shape, expression, hairline, head angle, suit, white shirt, tie, car interior and framing exactly the same; do not change identity, pose or composition. Only increase resolution and fine detail, reduce video compression noise, and clean the small blurry smudge on the shirt collar and tie so the tie pattern looks natural. Keep natural skin texture, pores and slight shine; do not smooth or beautify. No text, no letters, no watermark."
+   "refs": ["state/gemini_image/ku_speech_ref.png"],
+   "prompt": "Upscale and restore this exact video frame to a sharp high-resolution photo. Keep the young man's face, round glasses, eyes, mouth shape, expression, hair, head angle, black hoodie and jacket, hand holding the microphone, the wooden wall with the KOREA UNIVERSITY crest, the stone wall and framing exactly the same; do not change identity, pose or composition. Only increase resolution and fine detail and reduce video compression noise. Keep natural skin texture; do not smooth or beautify. Do not add any text, letters or watermark beyond what is already in the frame."
   }
  ]
 }
