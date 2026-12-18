@@ -8,17 +8,17 @@ FB, FM, FX = [f'assets/fonts/Pretendard-{w}.otf' for w in ('Black', 'Medium', 'E
 Y = (255, 216, 77); BY0, BH = 660, 720; A0, DUR = 95.0, 44.5
 YC = '830:553:450:0'; YS = '윤석열 유튜브 채널 · 2022.02.08 대선 후보 시절'
 SH = [('yoon.mp4', 95, 3.5, YC, YS),
-      ('cha_hearing.mp4', 66, 3.5, '555:370:320:95', '채널A · 한준호 행안부 장관 인사청문회'),
+      ('cha_hearing.mp4', 66, 3.5, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
       ('yoon.mp4', 102, 3, YC, YS),
-      ('sbs_mw1205.mp4', 28, 3, '860:573:280:40', 'SBS · 한준호 후보자 학력(수정 전)'),
+      ('sbs_mw1205.mp4', 28, 3, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 전)'),
       ('yoon.mp4', 108, 3, YC, YS),
-      ('cha_hearing.mp4', 57, 3, '570:380:110:100', '채널A · 한준호 행안부 장관 인사청문회'),
+      ('cha_hearing.mp4', 57, 3, '1280:720:0:0', '채널A · 한준호 행안부 장관 인사청문회'),
       ('yoon.mp4', 114, 3.5, YC, YS),
-      ('sbs_mw1205.mp4', 64, 3.5, '860:573:280:40', 'SBS · 한준호 후보자 학력(수정 후)'),
+      ('sbs_mw1205.mp4', 64, 3.5, '1280:720:0:0', 'SBS · 한준호 후보자 학력(수정 후)'),
       ('yoon.mp4', 121, 3.5, YC, YS),
-      ('sbs_mw1205.mp4', 37, 3.5, '780:520:300:0', 'SBS · 한준호 유튜브 채널(올해 3월)'),
+      ('sbs_mw1205.mp4', 37, 3.5, '1280:720:0:0', 'SBS · 한준호 유튜브 채널(올해 3월)'),
       ('yoon.mp4', 128, 3, YC, YS),
-      ('yna1214.mp4', 2, 3, '810:540:200:20', '연합뉴스TV · 12.14 보고서 채택 당일 임명 재가'),
+      ('yna1214.mp4', 2, 3, '1280:720:0:0', '연합뉴스TV · 12.14 보고서 채택 당일 임명 재가'),
       ('yoon.mp4', 134, 5.5, YC, YS)]
 t = 0
 for s in SH:
@@ -75,7 +75,7 @@ top()
 segs = []
 for k, (src, ss, dur, crop, s) in enumerate(SH):
     small(k, s); out = f'{R}/s{k:02d}.mp4'
-    fc = (f"[0:v]crop={crop},scale=1080:{BH},setsar=1,fps=30,pad=1080:1920:0:{BY0}:black[b0];"  # 깜박임 금지: color 바탕 대신 pad
+    fc = (f"[0:v]crop={crop},scale=1080:-2,setsar=1,fps=30,pad=1080:1920:0:{BY0}+(720-ih)/2:black[b0];"  # 자료화면은 원본 16:9 전체(자막띠 포함, 사용자 12.18 22:39 '자막띠 나와도 돼'), 띠 안 세로 가운데  # 깜박임 금지: color 바탕 대신 pad
           f"[b0][1:v]overlay[b1];[b1][2:v]overlay,format=yuv420p,setpts=PTS-STARTPTS[vo]")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ss), '-t', str(dur), '-i', V + src, '-i', f'{R}/top.png', '-i', f'{R}/sm{k}.png',
                     '-filter_complex', fc, '-map', '[vo]', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', out], check=True)
