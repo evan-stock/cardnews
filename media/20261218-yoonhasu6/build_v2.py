@@ -24,27 +24,32 @@ def half(path, fx, top=0, bottom=None, cover_from=None, ph=None):
     return out, round(fx * sc)
 
 
-PW, FD = 470, 130  # 판 너비, 페이드 폭
-panels = [half(C / "y_131.jpg", 840, 0, 720, cover_from=630),   # 윤석열(왼쪽)
-          half(C / "n1_60.jpg", 690, 0, 720, cover_from=585),   # 한준호(가운데)
-          half(C / "l_138.jpg", 530, ph=int(os.environ.get("LPH", 820)))]                           # 이재명(오른쪽)
-cx = [200, 540, 880]
-off = [int(os.environ.get(k, 0)) for k in ("O1", "O2", "O3")]
-bg = Image.new("RGB", (W, H))
-mask = Image.new("L", (PW, H), 255); md = ImageDraw.Draw(mask)
-for x in range(FD):
-    t = x / (FD - 1); md.line((x, 0, x, H), fill=int(t * t * (3 - 2 * t) * 255))
-for i, ((im, fx), c) in enumerate(zip(panels, cx)):
-    x0 = c - PW // 2
-    crop = im.crop((fx - PW // 2 + off[i], 0, fx + PW // 2 + off[i], H))
-    bg.paste(crop, (x0, 0), None if i == 0 else mask)
+# 3중 구도(12.18 19:26 사용자 지적 후): 세 얼굴을 같은 크기(볼 너비 FW)·같은 눈높이(EY)로 맞추고 360px 칸마다 가운데,
+# 칸 경계는 ±FE px 부드럽게 섞는다. 사진 아래 끝은 160px 페이드로 검정.
+FW, EY, FE = int(os.environ.get("FW", 330)), int(os.environ.get("EY", 290)), 60
+faces = [(C / "y_119.jpg", 755, 165, 215, 640), (C / "n1_60.jpg", 655, 250, 230, 585), (C / "l_138.jpg", 500, 270, 300, None)]
+layers = []
+for i, (pth, fx, ey, fw, cut) in enumerate(faces):
+    im = Image.open(pth).convert("RGB")
+    if cut: im = im.crop((0, 0, im.width, cut))   # 원본 자막·하단 띠 잘라냄
+    sc = FW / fw; im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    x0 = round(180 + 360 * i - fx * sc); y0 = min(0, round(EY - ey * sc))  # 위에 빈 띠 안 생기게
+    lay = Image.new("RGB", (W, H)); g = Image.new("L", im.size, 255); gd = ImageDraw.Draw(g)
+    for y in range(160): gd.line((0, im.height - 1 - y, im.width, im.height - 1 - y), fill=int(255 * (y / 159) ** 1.3))
+    lay.paste(im, (x0, y0), g); layers.append(lay)
+bg = layers[0]
+for i in (1, 2):
+    m = Image.new("L", (W, H), 0); md = ImageDraw.Draw(m); bx = 360 * i
+    for x in range(bx - FE, W):
+        t = min(1, (x - (bx - FE)) / (2 * FE)); md.line((x, 0, x, H), fill=int(t * t * (3 - 2 * t) * 255))
+    bg = Image.composite(layers[i], bg, m)
 bg.save(C / "cover3_bg.jpg", quality=95)
-THIN = os.environ.get("THIN", "한준호 임명 강행하자 소환된")
+THIN = os.environ.get("THIN", "한준호 임명 강행에 소환된")
 BOLD = os.environ.get("BOLD", "윤석열·이재명 '그 발언'")
 KILL = os.environ.get("KILL", "“이거는 폭력입니다”")
-env = dict(os.environ, KX=os.environ.get("KX", "40"))
+env = dict(os.environ)  # 인용 상자: 이재명 발언이라 오른쪽(이재명 쪽) 정렬
 subprocess.run([sys.executable, str(D / "cover.py"), str(C / "cover3_bg.jpg"), str(D / "01.jpg"), THIN, BOLD, KILL,
-                os.environ.get("KY", "800"), "0"], check=True, env=env)
+                os.environ.get("KY", "860"), "0"], check=True, env=env)
 
 Y, L, N = str(V / "yoon.mp4"), str(V / "ljm_reel.mp4"), str(V / "yna1214.mp4")
 YC = [420, 0, 1280, 537]          # 윤석열 영상: 챕터 제목·원본 자막 잘라냄 (1000x625)
