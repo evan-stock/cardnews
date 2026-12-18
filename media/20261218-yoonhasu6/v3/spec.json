@@ -1,0 +1,97 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261218-yoonhasu6/v3/02.jpg",
+  "video": "media/20261218-yoonhasu6/video/yna1214.mp4",
+  "t": 2.0,
+  "src": "출처: 연합뉴스TV(12.14)",
+  "title": "학력 누락 논란 한준호\n'보고서 채택 당일' 임명 재가"
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/v3/03.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 105,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "삼류 사류들이 가서 대통령 권력의\n영향하에 놓이게 됐을 때"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 109.5,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "벌어질 수 있는 일이라고 하는 것은\n'정말 끔찍합니다'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/v3/04.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 112,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "지금 뭐 공수처 하는 거 보세요"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 117,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "정권의 '하수인'이고 비윤리적인 저런 것은\n실력이 없기 때문에 나오는 것이지"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/v3/05.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 131,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "하수인으로 만들 때는 아주\n'실력 없는 놈들' 출세시켜서 갖다 놓으면"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 137,
+    "crop": [
+     450,
+     0,
+     1280,
+     519
+    ],
+    "sub": "완전히 100% 충성하는\n'비윤리적인 하수인'이 되는 거죠"
+   }
+  ]
+ }
+]
