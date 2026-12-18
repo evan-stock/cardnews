@@ -1,26 +1,90 @@
 [
- {"theme":"light","cap":"media/20261218-kbonus/cand/jt_kms_speak_c.jpg","box_w":1000,"cap_max_h":900,
-  "src":"JTBC(2026.12.18) 보도 화면","sub":"김민석 대표가 띄운 카드",
-  "title":"반도체로 더 걷힌 세금\n'국민 배당'하자","out":"media/20261218-kbonus/02.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/yna_cap.png","box_w":1000,"cap_max_h":900,"box_bg":[255,255,255],
-  "src":"연합뉴스(2026.12.14) 기사 화면","sub":"14일 최고위원회의에서",
-  "title":"'명칭 상관없이'\n초과세수 풀어 소득 늘리자","out":"media/20261218-kbonus/03.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/jt_nam1_c.jpg","box_w":1000,"cap_max_h":900,
-  "src":"JTBC(2026.12.18) 보도 화면","sub":"그런데 당 안에서도",
-  "title":"친명 김남국마저\n'돈으로 민심' 우려","out":"media/20261218-kbonus/04.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/jt_nam_doc_c.jpg","box_w":1000,"cap_max_h":900,
-  "src":"JTBC(2026.12.18) 보도 화면","sub":"재난지원금·민생지원금·국민배당, 이름만 바뀌었다며",
-  "title":"\u201c돈 받고\n'욕하는 것이 현실'\u201d","out":"media/20261218-kbonus/05.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/fb_power_card.png","box_w":1000,"cap_max_h":900,"box_bg":[255,255,255],"pad":20,
-  "src":"조국 혁신정책연구원장 페이스북(2026.12.18), 대구MBC 보도 갈무리","sub":"범여권 조국은 더 세게",
-  "title":"힘·돈 다 쥔 민주당\n'안이하다'","out":"media/20261218-kbonus/06.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/fb_36_card.png","box_w":1000,"cap_max_h":930,"box_bg":[255,255,255],
-  "src":"조국 혁신정책연구원장 페이스북(2026.12.18), 대구MBC 보도 갈무리","sub":"조국이 든 근거",
-  "title":"대만 40만원 뿌렸더니\n새로 쓴 사람 '36%'","out":"media/20261218-kbonus/07.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/fb_cards_c.jpg","box_w":1000,"cap_max_h":900,
-  "src":"조국 혁신정책연구원장 페이스북(2026.12.18) 게시 이미지","sub":"조국의 대안",
-  "title":"현금 말고\n'민생·복지 메가 프로젝트'","out":"media/20261218-kbonus/08.jpg"},
- {"theme":"light","cap":"media/20261218-kbonus/cand/table.png","box_w":1000,"cap_max_h":900,
-  "src":"재정경제부 9월 재추계 기준","sub":"정리하면",
-  "title":"지급 여부·금액은\n'아직 미정'","out":"media/20261218-kbonus/09.jpg"}
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/jt_kms_speak_c.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "JTBC(2026.12.18) 보도 화면",
+  "title": "민주당 김민석 대표\n'반도체 세금 국민 배당' 제안",
+  "out": "media/20261218-kbonus/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/yna_cap.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "연합뉴스(2026.12.14) 기사 화면",
+  "title": "14일 최고위에서도\n'명칭 상관없이' 풀자",
+  "out": "media/20261218-kbonus/03.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/jt_nam1_c.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "JTBC(2026.12.18) 보도 화면",
+  "title": "그런데 친명 김남국마저\n'돈으로 민심' 얻는 정치 우려",
+  "out": "media/20261218-kbonus/04.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/jt_nam_doc_c.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "JTBC(2026.12.18) 보도 화면",
+  "title": "김남국 “돈 받고\n'욕하는 것이 현실'”",
+  "out": "media/20261218-kbonus/05.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/fb_power_card.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "pad": 20,
+  "src": "조국 혁신정책연구원장 페이스북(2026.12.18), 대구MBC 보도 갈무리",
+  "title": "범여권 조국도 직격\n'집권 민주당, 안이하다'",
+  "out": "media/20261218-kbonus/06.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/fb_36_card.png",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "조국 혁신정책연구원장 페이스북(2026.12.18), 대구MBC 보도 갈무리",
+  "title": "조국이 든 근거는 대만\n40만원 줬지만 새 소비 '36%'",
+  "out": "media/20261218-kbonus/07.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/fb_cards_c.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "조국 혁신정책연구원장 페이스북(2026.12.18) 게시 이미지",
+  "title": "그러면서 조국이 내민 대안\n'민생·복지 메가 프로젝트'",
+  "out": "media/20261218-kbonus/08.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261218-kbonus/cand/table.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "재정경제부 9월 재추계 기준",
+  "title": "정작 정부는 '검토한 바 없다'\n지급 여부·금액도 미정",
+  "out": "media/20261218-kbonus/09.jpg"
+ }
 ]
