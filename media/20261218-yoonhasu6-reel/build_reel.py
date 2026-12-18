@@ -87,11 +87,9 @@ subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{R}/vid.mp4', '-ss', str(
                 '-filter_complex', fc + f"[{last}]format=yuv420p,setpts=PTS-STARTPTS[vo];[1:a]asetpts=PTS-STARTPTS,loudnorm=I=-16:TP=-1.5,afade=t=out:st={DUR - 0.4}:d=0.4[ao]",
                 '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-c:a', 'aac', '-b:a', '160k', '-ar', '48000',
                 '-use_editlist', '0', '-movflags', '+faststart', '-t', str(DUR), f'{O}/reel.mp4'], check=True)
-# 커버: reel_overlay.py 양식(로고 44 + Black 118, 줄간격 140, 마지막 줄 기준선 1675, 마지막 줄 노랑), 가로 사진 = 흐린 배경 위 띠(1080x720, y=330), 하단 그라데이션 없음
+# 커버: reel_overlay.py 양식(로고 44 + Black 118, 줄간격 140, 마지막 줄 기준선 1675, 마지막 줄 노랑), 가로 사진 = 검정 배경 위 띠(1080x720, y=330), 하단 그라데이션 없음
 fr = Image.open('media/20261218-yoonhasu6/cand/y_119.jpg').convert('RGB').crop((450, 0, 1280, 553))
-bg = fr.resize((round(fr.width * 1920 / fr.height), 1920)).filter(ImageFilter.GaussianBlur(30))
-bg = bg.crop(((bg.width - 1080) // 2, 0, (bg.width - 1080) // 2 + 1080, 1920))
-bg = Image.blend(bg, Image.new('RGB', bg.size), 0.45)
+bg = Image.new('RGB', (1080, 1920))  # 커버 배경 검정 단색(띠형 규칙, 사용자 12.18 23:32 '표지 검은띠')
 bg.paste(fr.resize((1080, BH), Image.LANCZOS), (0, 330)); bg = bg.convert('RGBA')
 d = ImageDraw.Draw(bg); f = ImageFont.truetype(FB, 118)
 CL = os.environ.get('CTITLE', '한준호 임명 강행에|재조명되는|윤석열 발언').split('|')
