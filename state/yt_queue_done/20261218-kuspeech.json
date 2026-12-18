@@ -1,0 +1,103 @@
+{
+ "id": "20261218-kuspeech",
+ "finished_at": "2026-12-18T09:55:33+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=7YhCCeSGn2o",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y1.mp4",
+   "mb": 9.6,
+   "view_count": 1614,
+   "title": "고려대 학생총회 '조희대 탄핵 규탄 결의' 새벽 채택 [자막뉴스] / 채널A"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=juMYQhVAWw0",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y2.mp4",
+   "mb": 34.2,
+   "view_count": 6746,
+   "title": "고려대, 2년 만에 철야 학생총회…98.4% 압도적 찬성으로 '조희대 탄핵 규탄' 가결 [뉴스퍼레이드]"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=O2EArKV5LMs",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y3.mp4",
+   "mb": 12.9,
+   "view_count": 31876,
+   "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의 / YTN"
+  },
+  {
+   "n": 4,
+   "url": "https://www.youtube.com/watch?v=VfT2H3TU5AQ",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y4.mp4",
+   "mb": 12.9,
+   "view_count": 164204,
+   "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의 / YTN"
+  },
+  {
+   "n": 5,
+   "url": "https://www.youtube.com/watch?v=v37jPJ35d0g",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y5.mp4",
+   "mb": 34.7,
+   "view_count": 40224,
+   "title": "2년 만에 학생총회..'탄핵 규탄 결의' 채택 / SBS 모닝와이드"
+  },
+  {
+   "n": 6,
+   "url": "https://www.youtube.com/watch?v=f2OIlfkmCBg",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y6.mp4",
+   "mb": 32.8,
+   "view_count": 13608,
+   "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 '규탄' 결의 / JTBC 아침&"
+  },
+  {
+   "n": 7,
+   "url": "https://www.youtube.com/watch?v=Z9zHqYkyPcM",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y7.mp4",
+   "mb": 51.5,
+   "error": "재시도 실패",
+   "view_count": 44426,
+   "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결 / KBS 2026.12.18."
+  },
+  {
+   "n": 8,
+   "url": "https://www.youtube.com/watch?v=M0xTaRja4p8",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261218-kuspeech/video/y8.mp4",
+   "mb": 30.7,
+   "view_count": 202496,
+   "title": "[현장연결] ‘조희대 탄핵 소추’에 학생총회 소집…이 시각 고려대 [9시 뉴스] / KBS 2026.12.17."
+  },
+  {
+   "n": 9,
+   "url": "https://www.youtube.com/watch?v=Gtla28p2C4Y",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
