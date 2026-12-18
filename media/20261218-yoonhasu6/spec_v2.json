@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "single",
+  "out": "media/20261218-yoonhasu6/02.jpg",
+  "video": "media/20261218-yoonhasu6/video/yna1214.mp4",
+  "t": 2.0,
+  "src": "출처: 연합뉴스TV(12.14)",
+  "title": "학력 누락 논란 한준호\n'보고서 채택 당일' 임명 재가"
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/03.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 131,
+    "crop": [
+     420,
+     0,
+     1280,
+     537
+    ],
+    "sub": "하수인으로 만들 때는 아주\n'실력 없는 놈들' 출세시켜서 갖다 놓으면"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 137,
+    "crop": [
+     420,
+     0,
+     1280,
+     537
+    ],
+    "sub": "완전히 100% 충성하는\n'비윤리적인 하수인'이 되는 거죠"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/04.jpg",
+  "src": "영상: 윤석열 유튜브 채널(2022.02.08)",
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 105,
+    "crop": [
+     420,
+     0,
+     1280,
+     537
+    ],
+    "sub": "삼류 사류들이 가서 대통령 권력의\n영향하에 놓이게 됐을 때"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/yoon.mp4",
+    "t": 109.5,
+    "crop": [
+     420,
+     0,
+     1280,
+     537
+    ],
+    "sub": "벌어질 수 있는 일이라고 하는 것은\n'정말 끔찍합니다'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/05.jpg",
+  "src": "영상: 오마이TV(2023.07.28 민주당 최고위)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 1.5,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "국민 압도적 다수가 반대하는데도\n굳이 '임명을 강행'하는 것은"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 2.7,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "국민을 나라의 주인이 아니라\n'지배 대상'으로 여기는 태도"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/06.jpg",
+  "src": "영상: 오마이TV(2023.07.28 민주당 최고위)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 13.8,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "국민을 대신해서 위임된 권한을\n행사하는 게 아니라"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 15.8,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "'폭력적 지배'입니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261218-yoonhasu6/07.jpg",
+  "src": "영상: 오마이TV(2023.07.28 민주당 최고위)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 16.8,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "국민과 싸우겠다는 것으로 보입니다"
+   },
+   {
+    "video": "media/20261218-yoonhasu6/video/ljm_reel.mp4",
+    "t": 21.8,
+    "crop": [
+     40,
+     631,
+     920,
+     1181
+    ],
+    "sub": "국민과 싸운 정권의 말로가 어땠는지\n과거를 한번 '되돌아보시기를' 권유드립니다"
+   }
+  ]
+ }
+]
