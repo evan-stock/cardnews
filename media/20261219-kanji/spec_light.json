@@ -1,0 +1,84 @@
+[
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t1_quote.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "엑스 게시물(중국어 원문, 엑스 자동 번역)",
+  "sub": "12월 14일 교토 청수사 주지가 쓴 '람(폭풍)' 자",
+  "title": "중국 누리꾼 \"해서도 못 쓰면서\n'예술 글씨'라니\"",
+  "out": "media/20261219-kanji/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t2_breaking.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "엑스 게시물(중국어 원문, 엑스 자동 번역)",
+  "sub": "같은 사람이 글을 또 올렸다",
+  "title": "\"붓 들고 솔로 치듯\n'대가라도 된 줄 안다'\"",
+  "out": "media/20261219-kanji/03.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t3_dadiao.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "엑스 게시물(2026.12.16, 중국어 원문, 엑스 자동 번역)",
+  "sub": "다른 중국 누리꾼은 판을 더 키웠다",
+  "title": "검도·다도·서도까지\n\"'얼토당토않은' 기형\"",
+  "out": "media/20261219-kanji/04.jpg",
+  "cap_crop": [
+   0,
+   165,
+   1072,
+   870
+  ]
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t5_thread.png",
+  "box_w": 1000,
+  "cap_max_h": 770,
+  "src": "엑스 댓글 논쟁(일본어·중국어 원문, 엑스 자동 번역)",
+  "sub": "일본 누리꾼이 \"서도는 표현의 영역\"이라 하자",
+  "title": "\"그럼 서예 말고\n'글씨 그리기'라 불러\"",
+  "out": "media/20261219-kanji/05.jpg",
+  "cap_crop": [
+   0,
+   0,
+   896,
+   600
+  ]
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t6_thread.png",
+  "box_w": 860,
+  "cap_max_h": 770,
+  "src": "엑스 댓글 논쟁(일본어·중국어 원문, 엑스 자동 번역)",
+  "sub": "\"집에서 공책에 한자나 써라\"는 말에",
+  "title": "자기 글씨 사진까지 올리며\n\"내가 평가할 '자격' 있다\"",
+  "out": "media/20261219-kanji/06.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t7_thread.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "엑스 댓글 논쟁(일본어·중국어 원문, 엑스 자동 번역)",
+  "sub": "일본 누리꾼들은 질렸다는 반응",
+  "title": "\"이제는 '승려 글씨'까지\n트집 잡는다\"",
+  "out": "media/20261219-kanji/07.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-kanji/cand/t4_jp_reply.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "엑스 댓글(일본어 원문, 엑스 자동 번역)",
+  "sub": "그리고 나온 한마디",
+  "title": "\"아무도 너희랑\n'경쟁할 생각' 없는데\"",
+  "out": "media/20261219-kanji/08.jpg"
+ }
+]
