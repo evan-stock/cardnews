@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261219-catgpt-reel'; W=f'{D}/work'; os.makedirs(W,exist_ok=True)
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0=660; BH=642
-TAG='고양이 입 모양 분석'; L=['AI로 길냥이들 입 모양','읽어 봤더니','하는 말 ㅋㅋ']
+TAG='고양이 입 모양 번역'; L=['길냥이들 입 모양','AI로 읽어 봤더니','"가까이 오지 마!"']
 NOTE='※ 원본 영상 표기: imagined dialogue (재미로 붙인 대사)'
 C=[ # t0,t1,작은 줄,굵은 줄,노랑?
  (0.00,1.81,'다가오는 맥스웰에게 고등어 냥이','"맥스웰, 좀 떨어져!"',0),
