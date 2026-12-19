@@ -4,65 +4,65 @@
   "cap": "media/20261219-usfk/cand/p_summit.jpg",
   "box_w": 1000,
   "cap_max_h": 900,
+  "sub_pos": "below",
   "src": "18일(현지) 마러라고 한미 정상회담 · 전남일보 게재 사진",
   "sub": "18일 마러라고 정상회담",
   "title": "이 대통령 앞에 두고\n'철수' 꺼낸 트럼프",
-  "out": "media/20261219-usfk/02.jpg",
-  "sub_pos": "below"
+  "out": "media/20261219-usfk/02.jpg"
  },
  {
   "theme": "light",
-  "cap": "media/20261219-usfk/cand/g_quotes.png",
+  "cap": "media/20261219-usfk/cand/press07.jpg",
   "box_w": 1000,
   "cap_max_h": 900,
-  "src": "세계일보·주간경향(2026.12.19) 보도",
+  "sub_pos": "below",
+  "src": "18일(현지) 정상회담 중 발언하는 트럼프 대통령 · MBC 게재 사진",
   "sub": "트럼프가 실제로 한 말",
-  "title": "적자 못 고치면\n'철수해야 할 것'",
-  "out": "media/20261219-usfk/03.jpg",
-  "sub_pos": "below"
+  "title": "\"한국, '공짜 군사 지원' 받고\n막대한 적자 안겨\"",
+  "out": "media/20261219-usfk/03.jpg"
  },
  {
   "theme": "light",
-  "cap": "media/20261219-usfk/cand/g_check.png",
+  "cap": "media/20261219-usfk/cand/c_segye_troop.png",
   "box_w": 1000,
   "cap_max_h": 900,
-  "src": "세계일보·아이뉴스24(2026.12.19) 보도",
+  "sub_pos": "below",
+  "src": "세계일보(2026.12.19) 기사 화면",
   "sub": "숫자부터 따져 보면",
   "title": "주한미군 '4만5천'?\n실제는 2만8,500명",
-  "out": "media/20261219-usfk/04.jpg",
-  "sub_pos": "below"
+  "out": "media/20261219-usfk/04.jpg"
  },
  {
   "theme": "light",
-  "cap": "media/20261219-usfk/cand/g_pay.png",
+  "cap": "media/20261219-usfk/cand/c_segye_pay.png",
   "box_w": 1000,
   "cap_max_h": 900,
-  "src": "세계일보·아시아경제(2026.12.19) 보도",
+  "sub_pos": "below",
+  "src": "세계일보(2026.12.19) 기사 화면",
   "sub": "정말 '공짜'일까",
   "title": "'공짜'라더니\n올해만 '1조5천억'",
-  "out": "media/20261219-usfk/05.jpg",
-  "sub_pos": "below"
+  "out": "media/20261219-usfk/05.jpg"
  },
  {
   "theme": "light",
-  "cap": "media/20261219-usfk/cand/g_sameday.png",
-  "box_w": 1000,
-  "cap_max_h": 900,
-  "src": "아시아경제·아이뉴스24(2026.12.19) 보도",
+  "cap": "media/20261219-usfk/cand/c_asiae_lee.png",
+  "box_w": 880,
+  "cap_max_h": 1000,
+  "sub_pos": "below",
+  "src": "아시아경제(2026.12.19) 기사 화면",
   "sub": "같은 자리에서 나온 말",
   "title": "'위대한 리더십' 치켜세운 날\n돌아온 건 '철수'",
-  "out": "media/20261219-usfk/06.jpg",
-  "sub_pos": "below"
+  "out": "media/20261219-usfk/06.jpg"
  },
  {
   "theme": "light",
-  "cap": "media/20261219-usfk/cand/g_foreign.png",
+  "cap": "media/20261219-usfk/cand/c_ohmy_foreign.png",
   "box_w": 1000,
   "cap_max_h": 900,
-  "src": "오마이뉴스(2026.12.19) 외신 보도 정리",
+  "sub_pos": "below",
+  "src": "오마이뉴스(2026.12.19) 기사 화면",
   "sub": "외신은 이렇게 봤다",
   "title": "\"이번엔 더 노골적\"\n동맹 '흔든' 트럼프",
-  "out": "media/20261219-usfk/07.jpg",
-  "sub_pos": "below"
+  "out": "media/20261219-usfk/07.jpg"
  }
 ]
