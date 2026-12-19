@@ -18,8 +18,6 @@ def check(text):
         bad.append("첫 줄이 [대괄호 제목] 또는 🚨 훅이 아님")
     if "ㄷㄷ" in first:
         bad.append("첫 줄에 'ㄷㄷ'")
-    if "📌" in t:
-        bad.append("📌 사용(규칙에 없음)")
     if "#오늘의쓸모" in t:
         bad.append("#오늘의쓸모 해시태그")
     src = "\n".join(l for l in t.split("\n") if re.match(r"\s*(출처|영상|사진|표지 사진|커버)\s*[:：]", l))

@@ -131,7 +131,7 @@ def build(d, base, send):
     from .render import render
     # 2026.11.27 사용자 지시: 캡션 첫 줄 규칙을 자꾸 어겨서 기계적으로 막는다.
     # 첫 줄은 [대괄호 제목] 또는 🚨 한 줄 훅. 'ㄷㄷ' 금지(더피드 말투). 예외는 원고에 "caption_rule_ok": true.
-    # 2026.12.19: 📌·#오늘의쓸모·출처 줄 엑스 검사 추가(cardnews/caption_check.py).
+    # 2026.12.19: #오늘의쓸모·출처 줄 엑스 검사 추가(cardnews/caption_check.py).
     if d.get("caption") and not d.get("caption_rule_ok"):
         from .caption_check import check
         bad = check(d["caption"])

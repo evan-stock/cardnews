@@ -9,7 +9,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 
 ## 작업 방식: 최근 게시물을 베끼지 않는다 (2026.12.19 사용자 확정)
 - 게시물·릴스 양식은 최근 `media/<id>/` 폴더의 코드가 아니라 이 파일이 지정한 원본 코드에서 시작한다(띠형 → `scripts/landscape_reel/band_build.py`, 세로 릴스 제목 → `scripts/reel_overlay.py`, 4·6번 → `scripts/video_cap_card.py` 등).
-- 이 파일은 전체가 아니라 그 양식의 절만 읽는다. 캡션은 '## 본문(caption)' 절만 읽고 최근 캡션을 따라 쓰지 않는다(📌·불릿 금지). 미리보기 전 `python3 -m cardnews.caption_check <caption.txt>`.
+- 이 파일은 전체가 아니라 그 양식의 절만 읽는다. 캡션은 '## 본문(caption)' 절만 읽고 최근 캡션을 따라 쓰지 않는다. 핵심은 하던 방식을 마음대로 바꾸지 않는 것이다(📌 같은 요소는 금지가 아니라, 필요할 때 쓴다). 미리보기 전 `python3 -m cardnews.caption_check <caption.txt>`.
 - 최근 게시물은 이 파일이 '기준'으로 이름 붙인 것(예: 근조화환 표지, 지성오 표지)만 본다.
 
 ## 최우선 원칙: 정보보다 감정
