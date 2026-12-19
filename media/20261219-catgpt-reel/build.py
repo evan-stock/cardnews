@@ -4,10 +4,10 @@ from PIL import Image, ImageDraw, ImageFont
 D='media/20261219-catgpt-reel'; W=f'{D}/work'; os.makedirs(W,exist_ok=True)
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
 Y=(255,216,77); BY0=660; BH=642
-TAG='고양이 시점 카메라'; L=['고양이 목에 카메라 달고','동네 한 바퀴 돌았더니','다들 이 반응']
-NOTE='※ 대사는 원본 영상이 입 모양에 붙인 상상 대사'
+TAG='고양이 입 모양 분석'; L=['AI로 길냥이들 입 모양','읽어 봤더니','하는 말 ㅋㅋ']
+NOTE='※ 원본 영상 표기: imagined dialogue (재미로 붙인 대사)'
 C=[ # t0,t1,작은 줄,굵은 줄,노랑?
- (0.00,1.81,'카메라를 단 고양이 이름은 맥스웰','"맥스웰, 좀 떨어져!"',0),
+ (0.00,1.81,'다가오는 맥스웰에게 고등어 냥이','"맥스웰, 좀 떨어져!"',0),
  (1.81,3.98,'길에서 마주친 고등어 냥이','"그냥 가던 길 가."',0),
  (3.98,5.38,'옆 골목 흰 냥이도','"가라고 했잖아!"',0),
  (5.38,7.41,'치즈 냥이는 정색','"물러서."',0),
@@ -48,7 +48,7 @@ subprocess.run(['ffmpeg','-v','error','-y',*ins,'-filter_complex',fc+f";[{last}]
 subprocess.run(['ffmpeg','-v','error','-y','-ss','1.0','-i',f'{D}/video/v1.mp4','-frames:v','1','-vf','crop=735:490:0:150,scale=1080:720',f'{W}/cv.png'],check=True)
 cv=Image.new('RGBA',(1080,1920),(0,0,0,255)); cv.paste(Image.open(f'{W}/cv.png').convert('RGBA'),(0,330))
 d=ImageDraw.Draw(cv); lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); lh=44; lg=lg.resize((int(lg.width*lh/lg.height),lh))
-T=['고양이 목에','카메라 달았더니']; f=ImageFont.truetype(FB,118); y0=1675-(len(T)-1)*140
+T=['고양이 말','AI로 읽었더니']; f=ImageFont.truetype(FB,118); y0=1675-(len(T)-1)*140
 cv.alpha_composite(lg,(70,y0-118-60))
 for i,t in enumerate(T): d.text((70,y0+i*140),t,font=f,fill=Y if i==len(T)-1 else (255,255,255),anchor='ls')
 cv.convert('RGB').save(f'{D}/reel_cover.jpg',quality=93)
