@@ -1,0 +1,70 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261220-leesedol/v1/02.jpg",
+  "src": "영상: MBC 손석희의 질문들4(26.04.08)",
+  "frames": [
+   {
+    "img": "media/20261220-leesedol/cand/f045_son_ask.png",
+    "sub": "(손석희) 은퇴한 이후에\nAI와 다시 해 본 적 있습니까?"
+   },
+   {
+    "img": "media/20261220-leesedol/cand/f13_lee_smile.png",
+    "sub": "개인적으로\n'해 본 적이 있습니다'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261220-leesedol/v1/03.jpg",
+  "src": "영상: MBC 손석희의 질문들4(26.04.08)",
+  "frames": [
+   {
+    "img": "media/20261220-leesedol/cand/f36_lee_sofa.png",
+    "sub": "얼마나 차이가 나는지 궁금해서\n'두 점'을 깔고 시작했는데"
+   },
+   {
+    "img": "media/20261220-leesedol/cand/f52_lee_serious.png",
+    "sub": "세 판인가 네 판을\n'연달아' 졌습니다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261220-leesedol/v1/04.jpg",
+  "src": "영상: MBC 손석희의 질문들4(26.04.08)",
+  "frames": [
+   {
+    "img": "media/20261220-leesedol/cand/f78_lee_close.png",
+    "sub": "그래서 AI는 20초,\n저는 '시간 무제한'으로 뒀더니"
+   },
+   {
+    "img": "media/20261220-leesedol/cand/f66_son_surprise.png",
+    "sub": "(손석희) 그건 안 공정한 거…\n'AI를 이기셨어요?'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261220-leesedol/v1/05.jpg",
+  "src": "영상: MBC 손석희의 질문들4(26.04.08)",
+  "frames": [
+   {
+    "img": "media/20261220-leesedol/cand/f88_audience.png",
+    "sub": "한 대국을 '한 달 반' 동안,\n머리 복잡하면 다음 날로 미루고"
+   },
+   {
+    "img": "media/20261220-leesedol/cand/f99_lee_faker.png",
+    "sub": "그렇게 사실상\n'두 판'을 이겼습니다"
+   }
+  ]
+ },
+ {
+  "kind": "single",
+  "out": "media/20261220-leesedol/v1/06.jpg",
+  "cap": "media/20261220-leesedol/cand/f126_lee_eyes.png",
+  "src": "영상: MBC 손석희의 질문들4(26.04.08)",
+  "cap_sub": "정말 막막함, '벽' 같은 걸 느꼈어요",
+  "title": "\"평생 둬도 '못 이기겠다'\"\n그 뒤로 바둑을 안 뒀다"
+ }
+]
