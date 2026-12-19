@@ -1,0 +1,72 @@
+[
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/c_post.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "페이스북 게시글(2026.12.17, 작성자 가림)",
+  "sub": "페이스북에 올라온 글",
+  "title": "24년 전 버린 국적\n65세 되자 '회복 신청'",
+  "out": "media/20261219-natreturn/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/c_receipt.png",
+  "box_w": 860,
+  "cap_max_h": 800,
+  "src": "글쓴이가 올린 법무부 접수증(2026.12.16)",
+  "sub": "함께 올린 접수증에는",
+  "title": "만 65세 넘으면\n'복수국적'도 된다",
+  "out": "media/20261219-natreturn/03.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/c_comments.png",
+  "box_w": 740,
+  "cap_max_h": 800,
+  "src": "같은 페이스북 글 댓글(작성자 가림)",
+  "sub": "지인들 댓글도 갈렸다",
+  "title": "\"혜택 많을 거야\" vs\n\"그게 '자랑 거리'가 맞나\"",
+  "out": "media/20261219-natreturn/04.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/g_law.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "국적법 제10조(2011년 시행)",
+  "sub": "제도는 이렇다",
+  "title": "65세 전엔 하나만\n65세 넘으면 '둘 다'",
+  "out": "media/20261219-natreturn/05.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/g_bars.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "법무부 통계(2026.08.12 발표), 미주중앙일보 보도",
+  "sub": "이런 사람, 한둘이 아니다",
+  "title": "국적 되찾겠다는 사람\n4년 새 '66%' 늘었다",
+  "out": "media/20261219-natreturn/06.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/g_numbers.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "법무부 자료, 세계일보(2024.07.27)·미주중앙일보(2026.08.12) 보도",
+  "sub": "누가 돌아오나",
+  "title": "10명 중 9명은\n'60대 이상'",
+  "out": "media/20261219-natreturn/07.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-natreturn/cand/g_pension.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "보건복지부 자료, 미주중앙일보(2024.08.26) 보도",
+  "sub": "돌아와서 받는 것",
+  "title": "복수국적 노인 기초연금\n10년 새 '5.4배'",
+  "out": "media/20261219-natreturn/08.jpg"
+ }
+]
