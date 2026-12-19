@@ -1,0 +1,29 @@
+{
+ "id": "20261219-usfk",
+ "finished_at": "2026-12-19T16:04:00+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/shorts/LQGwCodGXYw",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261219-usfk/video/y1.mp4",
+   "mb": 18.3,
+   "view_count": 14103,
+   "title": "트럼프 한미 정상회담서 '주한미군 철수' 재차 언급- BBC News 코리아"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=vfgoYgwwKEA",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261219-usfk/video/y2.mp4",
+   "mb": 55.2,
+   "error": "재시도 실패",
+   "view_count": 1192136,
+   "title": "[오늘 이 뉴스] \"주한미군 철수도\" 면전 폭탄.. 웃으며 받아친 李 \"대한민국은\" (2026.12.19/MBC뉴스)"
+  }
+ ]
+}
