@@ -252,7 +252,8 @@ def single(s):
     body_h = 40 + 52 * len(bl) if bl else 0
     group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (lg * (len(tl) - 1) + gh if tl else 0) + body_h
     y = s.get("top") or round(675 - group / 2)
-    sub_below = s.get("sub_pos") == "below" and s.get("sub") and tl  # 2026.12.19 사용자 요청: 위 작은 글씨가 눈에 안 들어오니 굵은 제목 바로 위로
+    # 2026.12.19 사용자 확정 규칙: 작은 글씨(sub)는 사진 아래, 굵은 제목 바로 위가 기본. 옛 배치(사진 위)는 "sub_pos":"top"
+    sub_below = s.get("sub_pos", "below") != "top" and s.get("sub") and tl
     if s.get("sub") and not sub_below:
         w = d.textlength(s["sub"], font=fsub)
         d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)
