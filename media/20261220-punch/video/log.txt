@@ -1,0 +1,20 @@
+ERROR: [twitter] 2133545918201012727: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+받음 v1.mp4 1428KB (fxtwitter)
+ERROR: [twitter] 2133392586580824542: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+받음 v2.mp4 284KB (fxtwitter)
+ERROR: [twitter] 2132151099427856799: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+받음 v3.mp4 2807KB (fxtwitter)
+ERROR: [twitter] 2134274602004353077: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+받음 v4.mp4 10140KB (fxtwitter)
+total 14700
+drwxr-xr-x 2 runner runner     4096 Dec 19 18:12 .
+drwxr-xr-x 4 runner runner     4096 Dec 19 18:12 ..
+-rw-r--r-- 1 runner runner      680 Dec 19 18:12 log.txt
+-rw-r--r-- 1 runner runner  1462295 Dec 19 18:12 v1.mp4
+-rw-r--r-- 1 runner runner   291611 Dec 19 18:12 v2.mp4
+-rw-r--r-- 1 runner runner  2874617 Dec 19 18:12 v3.mp4
+-rw-r--r-- 1 runner runner 10383438 Dec 19 18:12 v4.mp4
+-rw-r--r-- 1 runner runner      652 Dec 19 18:12 x1.json
+-rw-r--r-- 1 runner runner      839 Dec 19 18:12 x2.json
+-rw-r--r-- 1 runner runner      855 Dec 19 18:12 x3.json
+-rw-r--r-- 1 runner runner      747 Dec 19 18:12 x4.json
