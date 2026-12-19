@@ -35,65 +35,6 @@
   ]
  },
  {
-  "id": "20261212-hackboom",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261212-hackboom/01.jpg",
-   "media/20261212-hackboom/02.jpg",
-   "media/20261212-hackboom/03.jpg",
-   "media/20261212-hackboom/04.jpg",
-   "media/20261212-hackboom/05.jpg",
-   "media/20261212-hackboom/06.jpg",
-   "media/20261212-hackboom/07.jpg",
-   "media/20261212-hackboom/08.jpg",
-   "media/20261212-hackboom/09.jpg",
-   "media/20261212-hackboom/10.jpg",
-   "media/20261212-hackboom/all.jpg"
-  ]
- },
- {
-  "id": "20261212-hsdecl",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261212-hsdecl/01.jpg",
-   "media/20261212-hsdecl/02.jpg",
-   "media/20261212-hsdecl/03.jpg",
-   "media/20261212-hsdecl/04.jpg",
-   "media/20261212-hsdecl/05.jpg",
-   "media/20261212-hsdecl/06.jpg",
-   "media/20261212-hsdecl/all.jpg"
-  ]
- },
- {
-  "id": "20261212-jigunyang",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261212-jigunyang/01.jpg",
-   "media/20261212-jigunyang/02.jpg",
-   "media/20261212-jigunyang/03.jpg",
-   "media/20261212-jigunyang/04.jpg",
-   "media/20261212-jigunyang/05.jpg",
-   "media/20261212-jigunyang/06.jpg",
-   "media/20261212-jigunyang/07.jpg",
-   "media/20261212-jigunyang/08.jpg",
-   "media/20261212-jigunyang/all.jpg"
-  ]
- },
- {
-  "id": "20261212-snudecl",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261212-snudecl/01.jpg",
-   "media/20261212-snudecl/02.jpg",
-   "media/20261212-snudecl/03.jpg",
-   "media/20261212-snudecl/04.jpg",
-   "media/20261212-snudecl/05.jpg",
-   "media/20261212-snudecl/06.jpg",
-   "media/20261212-snudecl/07.jpg",
-   "media/20261212-snudecl/08.jpg"
-  ]
- },
- {
   "id": "20261213-bitu4050",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -662,6 +603,63 @@
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261218-yoonhasu6-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261219-catgpt-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261219-catgpt-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261219-natreturn",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261219-natreturn/01.jpg",
+   "media/20261219-natreturn/02.jpg",
+   "media/20261219-natreturn/03.jpg",
+   "media/20261219-natreturn/04.jpg",
+   "media/20261219-natreturn/05.jpg",
+   "media/20261219-natreturn/06.jpg",
+   "media/20261219-natreturn/07.jpg",
+   "media/20261219-natreturn/08.jpg",
+   "media/20261219-natreturn/09.jpg",
+   "media/20261219-natreturn/all.jpg"
+  ]
+ },
+ {
+  "id": "20261219-usfk",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261219-usfk/01.jpg",
+   "media/20261219-usfk/02.jpg",
+   "media/20261219-usfk/03.jpg",
+   "media/20261219-usfk/04.jpg",
+   "media/20261219-usfk/05.jpg",
+   "media/20261219-usfk/06.jpg",
+   "media/20261219-usfk/07.jpg",
+   "media/20261219-usfk/08.jpg",
+   "media/20261219-usfk/09.jpg",
+   "media/20261219-usfk/10.jpg",
+   "media/20261219-usfk/all.jpg"
+  ]
+ },
+ {
+  "id": "20261220-punch",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261220-punch/01.jpg",
+   "media/20261220-punch/02.mp4",
+   "media/20261220-punch/03.jpg",
+   "media/20261220-punch/04.jpg",
+   "media/20261220-punch/05.jpg",
+   "media/20261220-punch/06.mp4",
+   "media/20261220-punch/07.jpg",
+   "media/20261220-punch/08.jpg",
+   "media/20261220-punch/09.jpg",
+   "media/20261220-punch/10.jpg",
+   "media/20261220-punch/all.jpg"
   ]
  }
 ]
