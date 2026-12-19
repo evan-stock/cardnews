@@ -1,0 +1,90 @@
+[
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/c_toys.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "한국맥도날드 해피밀 치이카와 토이",
+  "sub": "4,800원 해피밀 사면 하나씩",
+  "title": "이 '장난감' 때문이다",
+  "out": "media/20261219-chiikawa/02.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/c_notice.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "src": "한국맥도날드 공지(2026.12.16)",
+  "sub": "1차 때 새벽 줄·사재기 논란 나자",
+  "title": "맥도날드 결국\n'1인 4세트' 제한",
+  "out": "media/20261219-chiikawa/03.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/dc04.png",
+  "box_w": 900,
+  "cap_max_h": 800,
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "그래도 2차 판매 날 아침 7시",
+  "title": "\"애들까지 데리고\n'새벽부터' 줄\"",
+  "out": "media/20261219-chiikawa/04.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/dc05.png",
+  "box_w": 900,
+  "cap_max_h": 800,
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "새벽 4시 50분에 갔더니",
+  "title": "이미 '선발대'가\n계단에 줄 섰다",
+  "out": "media/20261219-chiikawa/05.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/dc10.png",
+  "box_w": 740,
+  "cap_max_h": 740,
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "번호표 나눠준 매장도 있었다",
+  "title": "받은 대기 번호\n'243번'",
+  "out": "media/20261219-chiikawa/06.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/dc11.png",
+  "box_w": 620,
+  "cap_max_h": 800,
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "줄 대신 우산 놓고 자리 맡기",
+  "title": "직원 답은\n\"'사람이 우선'\"",
+  "out": "media/20261219-chiikawa/07.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/dc12.png",
+  "box_w": 940,
+  "cap_max_h": 720,
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "청주의 한 매장에는",
+  "title": "인형탈 손님까지\n'오픈런'",
+  "out": "media/20261219-chiikawa/08.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261219-chiikawa/cand/g_resale.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "머니투데이(2026.12.16)·재경일보(2026.12.19) 보도",
+  "sub": "그렇게 산 장난감은",
+  "title": "4,800원짜리가\n중고로 '4배 이상'",
+  "out": "media/20261219-chiikawa/09.jpg",
+  "sub_pos": "below"
+ }
+]
