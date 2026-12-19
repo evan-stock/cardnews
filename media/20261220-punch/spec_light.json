@@ -1,0 +1,23 @@
+[
+ {"theme":"light","cap":"media/20261220-punch/cand/press03.jpg","box_w":1000,"cap_max_h":900,
+  "src":"사진: AP통신(2026.12)","sub":"일본 이치카와시 동식물원 앞 추모 공간",
+  "title":"인형 안고 버티던 원숭이 펀치\n16개월 만에 '세상 떠났다'","out":"media/20261220-punch/02.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/timeline.png","box_w":1000,"cap_max_h":900,
+  "src":"이치카와시 동식물원 공식 발표(12.14~19) 정리","sub":"무슨 일이냐면",
+  "title":"설사 시작 '사흘' 만에\n숨을 거뒀다","out":"media/20261220-punch/03.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/claim.png","box_w":1000,"cap_max_h":900,
+  "src":"일본 온라인 게시글(2026.12.19)","sub":"그런데 일본 온라인에서 퍼진 말",
+  "title":"\"펀치 사인은\n'똥'이다\"","out":"media/20261220-punch/04.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/versus.png","box_w":1000,"cap_max_h":900,
+  "src":"미국 질병통제예방센터(CDC)·이치카와시 동식물원","sub":"정말 똥을 먹었을까",
+  "title":"감염 경로는 '똥' 맞지만\n먹이·물로도 옮는다","out":"media/20261220-punch/05.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/numbers.png","box_w":1000,"cap_max_h":900,
+  "src":"이치카와시 동식물원 발표·J-CAST뉴스(12.17)","sub":"그래서 나온 질문",
+  "title":"마지막 밤 곁엔\n'아무도' 없었다","out":"media/20261220-punch/06.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/petition.png","box_w":1000,"cap_max_h":900,
+  "src":"J-CAST뉴스(2026.12.17) 보도","sub":"일본에선 서명운동까지",
+  "title":"'설명하라' vs '지키자'\n여론도 둘로 갈렸다","out":"media/20261220-punch/07.jpg"},
+ {"theme":"light","cap":"media/20261220-punch/cand/press22.jpg","box_w":1000,"cap_max_h":900,
+  "src":"사진: 셀렉트라 재팬(2026.12) 게재","sub":"동물원은 \"병리 결과 반드시 공개\"",
+  "title":"진짜 사인은\n'한 달' 뒤 나온다","out":"media/20261220-punch/08.jpg"}
+]
