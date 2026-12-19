@@ -1,23 +1,17 @@
-[
- {
-  "id": "20261219-usfk",
-  "slot": "evening",
-  "mode": "collect",
-  "topic": "트럼프 한미정상회담 주한미군 철수 거론",
-  "image_pages": [
-   "https://www.segye.com/newsView/20261219504622",
-   "https://www.joongangenews.com/news/articleView.html?idxno=572257",
-   "https://m.news.nate.com/view/20261219n04187",
-   "https://m.news.nate.com/view/20261219n03061",
-   "https://www.jnilbo.com/news/articleView.html?idxno=90000095134",
-   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295704",
-   "https://imnews.imbc.com/news/2026/world/article/10001721_36925.html"
-  ],
-  "limit": 40,
-  "slides": [
-   {
-    "t": "x"
-   }
-  ]
- }
-]
+[{"id":"20261220-punch","slot":"evening","mode":"collect","limit":40,
+"image_pages":[
+"https://www.city.ichikawa.lg.jp/site/zoo/98255.html",
+"https://6abc.com/story/punch-monkey-dies-fans-pray-macaque-japanese-zoo/20152276/",
+"https://www.nbcchicago.com/news/national-international/fans-pray-at-japanese-zoo-after-punch-orphaned-monkey-dies/4028690/",
+"https://www.nationalgeographic.com/animals/article/famous-punch-macaque-monkey-dies",
+"https://www.j-cast.com/2026/12/17519926.html?p=all",
+"https://selectra.jp/telecom/news/ichikawa-zoo-punch-death",
+"https://www.dvm360.com/view/punch-the-macaque-whose-bond-with-a-plush-orangutan-captivated-the-internet-has-died",
+"https://www.ibtimes.co.uk/punch-monkey-dies-japan-zoo-suspected-infection-1838169",
+"https://cnycentral.com/news/nation-world/why-did-punch-the-monkey-die-at-16-months-what-to-know-japanese-macaque-balantidiasis-parasitic-infection-ichikawa-city-zoo-monkey-animal-health",
+"https://hollywoodlife.com/2026/12/11/punch-the-monkey-parasite-what-is-balantidiasis/",
+"https://lady.khan.co.kr/issue/article/202602201526001",
+"https://wgntv.com/news/international/ap-international/ap-punch-the-orphaned-monkey-in-japan-that-moved-many-worldwide-has-died-zoo-officials-say/amp/"
+],
+"read_pages":["https://news.livedoor.com/article/detail/33085226/","https://news.yahoo.co.jp/articles/db5f3c8566b29874d84cb44c0445603cf5ef199f","https://news.yahoo.co.jp/articles/e9dc3a2cf2bff2e3995d3f025002b8da9e6e8a64"]
+}]
