@@ -252,7 +252,8 @@ def single(s):
     body_h = 40 + 52 * len(bl) if bl else 0
     group = sub_h + bh + src_h + (80 - src_h if tl else 0) + (lg * (len(tl) - 1) + gh if tl else 0) + body_h
     y = s.get("top") or round(675 - group / 2)
-    if s.get("sub"):
+    sub_below = s.get("sub_pos") == "below" and s.get("sub") and tl  # 2026.12.19 사용자 요청: 위 작은 글씨가 눈에 안 들어오니 굵은 제목 바로 위로
+    if s.get("sub") and not sub_below:
         w = d.textlength(s["sub"], font=fsub)
         d.text((W / 2 - w / 2, y), s["sub"], font=fsub, fill=(90, 92, 98) if light else YE)
         y += sub_h
@@ -279,6 +280,11 @@ def single(s):
         tw = d.textlength(s["src"], font=fs)
         d.text((bx + bw - 10 - tw, by + 14), s["src"], font=fs, fill=(140, 142, 148) if light else MU)
     y = by + 80
+    if sub_below:
+        fsb = F("SemiBold", 40)
+        w = d.textlength(s["sub"], font=fsb)
+        d.text((W / 2 - w / 2, by + 62), s["sub"], font=fsb, fill=(90, 92, 98) if light else YE)
+        y = by + 62 + 66
     for i, ln in enumerate(tl):
         if light:
             draw_rich_center(d, W / 2, y + i * lg, ln, ft, base=(24, 24, 28), marker=True)
