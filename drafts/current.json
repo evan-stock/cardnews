@@ -1,1 +1,23 @@
-[{"id": "20261218-kuassembly-yt", "slot": "evening", "mode": "collect", "topic": "고려대 학생총회 뉴스 영상 장면", "image_pages": [], "image_urls": ["https://i.ytimg.com/vi/Z9zHqYkyPcM/maxresdefault.jpg", "https://i.ytimg.com/vi/Z9zHqYkyPcM/maxres1.jpg", "https://i.ytimg.com/vi/Z9zHqYkyPcM/maxres2.jpg", "https://i.ytimg.com/vi/Z9zHqYkyPcM/maxres3.jpg", "https://i.ytimg.com/vi/juMYQhVAWw0/maxresdefault.jpg", "https://i.ytimg.com/vi/juMYQhVAWw0/maxres1.jpg", "https://i.ytimg.com/vi/juMYQhVAWw0/maxres2.jpg", "https://i.ytimg.com/vi/juMYQhVAWw0/maxres3.jpg", "https://i.ytimg.com/vi/O2EArKV5LMs/maxresdefault.jpg", "https://i.ytimg.com/vi/O2EArKV5LMs/maxres1.jpg", "https://i.ytimg.com/vi/O2EArKV5LMs/maxres2.jpg", "https://i.ytimg.com/vi/O2EArKV5LMs/maxres3.jpg", "https://i.ytimg.com/vi/7YhCCeSGn2o/maxresdefault.jpg", "https://i.ytimg.com/vi/7YhCCeSGn2o/maxres1.jpg", "https://i.ytimg.com/vi/7YhCCeSGn2o/maxres2.jpg", "https://i.ytimg.com/vi/7YhCCeSGn2o/maxres3.jpg", "https://i.ytimg.com/vi/v37jPJ35d0g/maxresdefault.jpg", "https://i.ytimg.com/vi/v37jPJ35d0g/maxres1.jpg", "https://i.ytimg.com/vi/v37jPJ35d0g/maxres2.jpg", "https://i.ytimg.com/vi/v37jPJ35d0g/maxres3.jpg", "https://i.ytimg.com/vi/f2OIlfkmCBg/maxresdefault.jpg", "https://i.ytimg.com/vi/f2OIlfkmCBg/maxres1.jpg", "https://i.ytimg.com/vi/f2OIlfkmCBg/maxres2.jpg", "https://i.ytimg.com/vi/f2OIlfkmCBg/maxres3.jpg", "https://i.ytimg.com/vi/VfT2H3TU5AQ/maxresdefault.jpg", "https://i.ytimg.com/vi/VfT2H3TU5AQ/maxres1.jpg", "https://i.ytimg.com/vi/VfT2H3TU5AQ/maxres2.jpg", "https://i.ytimg.com/vi/VfT2H3TU5AQ/maxres3.jpg", "https://i.ytimg.com/vi/M0xTaRja4p8/maxresdefault.jpg", "https://i.ytimg.com/vi/M0xTaRja4p8/maxres1.jpg", "https://i.ytimg.com/vi/M0xTaRja4p8/maxres2.jpg", "https://i.ytimg.com/vi/M0xTaRja4p8/maxres3.jpg", "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.d5444cbe40cc4d28b2f697dff009d02d_P1.jpg"], "limit": 40, "slides": [{"t": "x"}]}]
+[
+ {
+  "id": "20261219-usfk",
+  "slot": "evening",
+  "mode": "collect",
+  "topic": "트럼프 한미정상회담 주한미군 철수 거론",
+  "image_pages": [
+   "https://www.segye.com/newsView/20261219504622",
+   "https://www.joongangenews.com/news/articleView.html?idxno=572257",
+   "https://m.news.nate.com/view/20261219n04187",
+   "https://m.news.nate.com/view/20261219n03061",
+   "https://www.jnilbo.com/news/articleView.html?idxno=90000095134",
+   "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295704",
+   "https://imnews.imbc.com/news/2026/world/article/10001721_36925.html"
+  ],
+  "limit": 40,
+  "slides": [
+   {
+    "t": "x"
+   }
+  ]
+ }
+]
