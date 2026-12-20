@@ -9,3 +9,14 @@ drwxr-xr-x 3 runner runner    4096 Dec 20 04:22 ..
 -rw-r--r-- 1 runner runner  284907 Dec 20 04:22 v5.mp4
 -rw-r--r-- 1 runner runner     503 Dec 20 04:22 x1.json
 -rw-r--r-- 1 runner runner     613 Dec 20 04:22 x2.json
+total 8828
+drwxr-xr-x 2 runner runner    4096 Dec 20 04:45 .
+drwxr-xr-x 3 runner runner    4096 Dec 20 04:45 ..
+-rw-r--r-- 1 runner runner     555 Dec 20 04:45 log.txt
+-rw-r--r-- 1 runner runner  438476 Dec 20 04:45 v1.mp4
+-rw-r--r-- 1 runner runner  988231 Dec 20 04:45 v2.mp4
+-rw-r--r-- 1 runner runner 2488261 Dec 20 04:45 v3.mp4
+-rw-r--r-- 1 runner runner 4805675 Dec 20 04:45 v4.mp4
+-rw-r--r-- 1 runner runner  284907 Dec 20 04:45 v5.mp4
+-rw-r--r-- 1 runner runner     503 Dec 20 04:45 x1.json
+-rw-r--r-- 1 runner runner     614 Dec 20 04:45 x2.json
