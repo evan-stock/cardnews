@@ -88,14 +88,10 @@ def build_video(out, t0, t1, sub, title):
     (D / "_bg2.png").unlink(); (D / "_mask2.png").unlink()
 
 def build_rest():
-    s3 = {"kind": "single", "video": str(SRC), "t": 30.8, "crop": list(CROP), "box_w": BW, "box_h": BH,
-          "src": "영상: 치지직 '쩡혁' 방송(12.19)", "sub": "\"죄송합니다\" 연신 사과하자",
-          "title": "에일리는 '괜찮아요'\n오히려 정혁을 다독였다",
-          "body": "두 사람은 모두 올해 1월부터 치지직에서\n방송하는 스트리머입니다"}
-    V.single(s3).save(D / "03.jpg", quality=93)
+    # 사용자 12.21: 영상 뒤 캡처 장(옛 3장)·CTA는 뺌. 3장 = 누리꾼 반응.
     sys.argv = ["g"]
     import graphic_cards as G
-    spec = [{"kind": "reactions", "out": str(D / "04.jpg"), "bg": str(D / "cand/cover_bg.jpg"), "sub": "누리꾼 반응",
+    spec = [{"kind": "reactions", "out": str(D / "03.jpg"), "bg": str(D / "cand/cover_bg.jpg"), "sub": "누리꾼 반응",
              "items": ["상대가 에일리라 두 분 다 돌아가셨을\n거라고는 상상도 못 했을 듯",
                        "와… 머릿속이 새하얘졌을 듯 ㅋㅋㅋ",
                        "하필 생방에, 하필 같은 연예인\n동료한테… 식은땀 났겠다",
@@ -107,7 +103,6 @@ def build_rest():
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
     if what in ("all", "video"):
-        build_video("02.mp4", 0, 17.4, "12월 19일, 에일리와 합동 방송 중", "\"부모님한테 물어보면…\"\n에일리 대답에 '정적'")
-        build_video("03.mp4", 17.4, 34.75, "\"잠깐만…\" 고개 못 든 정혁에게", "에일리는 '괜찮아요'\n오히려 다독였다")
+        build_video("02.mp4", 0, 34.75, "12월 19일, 에일리와 합동 방송 중", "\"부모님한테 물어보면…\"\n에일리 대답에 '정적'")
     if what in ("all", "rest"): build_rest()
     print("ok")
