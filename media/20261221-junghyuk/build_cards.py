@@ -103,6 +103,6 @@ def build_rest():
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
     if what in ("all", "video"):
-        build_video("02.mp4", 0, 34.75, "12월 19일, 에일리와 합동 방송 중", "질문 하나에\n방송이 '그대로 얼어붙었다'")
+        build_video("02.mp4", 0, 34.75, "12월 19일, 에일리와 합동 방송 중", "질문 한 번 잘못했다가\n'영혼 탈출'한 정혁")
     if what in ("all", "rest"): build_rest()
     print("ok")
