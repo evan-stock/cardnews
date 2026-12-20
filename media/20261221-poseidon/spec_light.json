@@ -1,0 +1,30 @@
+[
+ {
+  "theme": "light",
+  "cap": "/home/user/cardnews/media/20261221-poseidon/cand/c_tweet.png",
+  "box_w": 1000,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "src": "noclipepe 엑스 게시물(2026.12.20)",
+  "sub": "볼일 볼 때 튄 물이 엉덩이에 닿는 '포세이돈의 키스'",
+  "title": "해외 개발자가 이걸\nAI한테 '풀어 보라'고 시켰다",
+  "out": "/home/user/cardnews/media/20261221-poseidon/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "/home/user/cardnews/media/20261221-poseidon/cand/c_readme.png",
+  "box_w": 1000,
+  "box_bg": [
+   236,
+   239,
+   244
+  ],
+  "src": "개발자가 올린 연구 노트(깃허브, 2026.12.20)",
+  "sub": "그런데 개발자가 같이 올린 연구 노트를 보면",
+  "title": "'53%'는 120번 중 17번→8번\n실제 변기 실험은 '아직'",
+  "out": "/home/user/cardnews/media/20261221-poseidon/04.jpg"
+ }
+]
