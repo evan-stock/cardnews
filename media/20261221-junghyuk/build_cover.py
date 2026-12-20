@@ -12,7 +12,7 @@ from cardnews.render import render
 D = Path(__file__).resolve().parent
 W, H = 1080, 1350
 CX, CY, DIA = int(os.environ.get("CX", 880)), int(os.environ.get("CY", 390)), int(os.environ.get("DIA", 360))
-T = os.environ.get("T", "방송 중 '탈룰라' 논란 터진\n모델 정혁")  # 사용자 훅(12.21, '어제자'는 사용자 요청으로 뺌)
+T = os.environ.get("T", "방송 중 '탈룰라'\n논란 터진 모델 정혁")  # 사용자 훅(12.21, '어제자'는 사용자 요청으로 뺌)
 base = Image.open(D / "cand/press_up.jpg").convert("RGB")  # 스포츠동아 사진(2023.11.24), 크롬 제미나이 화질 개선
 person = Image.open(D / "cand/person_up.png")  # rembg isnet 누끼
 fr = Image.open(D / "cand/imbc_ailee.jpg").convert("RGB").crop((120, 90, 640, 610)).resize((DIA, DIA), Image.LANCZOS)  # iMBC연예 2025.11.12
