@@ -10,7 +10,7 @@ D = Path(__file__).resolve().parent
 SRC = D / "video/src.mp4"
 W, H = 1080, 1350
 
-COVER = ["인류 난제 '포세이돈의 키스'", "AI가 결국 '해결'해 버렸다", "“우린 설계 결함을 안고 살았다”", "800", "0"]
+COVER = ["똥 쌀 때 튀는 '변기물'", "이것까지 AI가 '해결'", "“우린 설계 결함을 안고 살았다”", "800", "0"]
 
 def cover():
     fr = D / "cand/f_cover.png"
