@@ -14,16 +14,15 @@ SUBS = [(0.0, 2.3, "정혁", "그거 부모님한테 물어보면\n알려주실 
         (2.5, 4.9, "에일리", "'두 분 다 돌아가셨어요'"),
         (5.0, 7.4, "에일리", "'물어볼 수가 없어'"),
         (7.6, 11.9, "", "(그대로 얼어붙은 정혁)"),
-        (12.0, 17.4, "", "(…)"),
+        
         (22.4, 25.5, "정혁", "잠깐만…"),
         (31.9, 33.0, "정혁", "죄송합니다"),
         (33.0, 34.75, "에일리", "'괜찮아요, 괜찮아요'")]
 
-def slide2_bg():
+def slide_bg(sub, title):
     ph = Image.new("RGB", (BW, BH), (255, 0, 255)); ph.save("/tmp/jh_ph.png")
     s = {"kind": "single", "cap": "/tmp/jh_ph.png", "fit": "cover", "box_w": BW, "box_h": BH,
-         "src": "영상: 치지직 '쩡혁' 방송(12.19)", "sub": "12월 19일, 에일리와 합동 방송 중",
-         "title": "\"부모님한테 물어보면…\"\n에일리 대답에 '정적'"}
+         "src": "영상: 치지직 '쩡혁' 방송(12.19)", "sub": sub, "title": title}
     im = V.single(s)
     a = Image.new("L", im.size, 0)
     px = im.load(); m = a.load()
@@ -65,27 +64,26 @@ def sub_png(box, who, text, path):
     im.alpha_composite(txt, (x0, y0))
     im.save(path)
 
-def build_video():
-    bg, box = slide2_bg()
+def build_video(out, t0, t1, sub, title):
+    bg, box = slide_bg(sub, title)
     x0, y0, x1, y1 = box; bw, bh = x1 - x0, y1 - y0
     bg.save(D / "_bg2.png")
     still = None
     mask = Image.new("L", (bw, bh), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, bw - 1, bh - 1), 18, fill=255)
     mask.save(D / "_mask2.png")
-    ins = ["-loop", "1", "-i", str(D / "_bg2.png"), "-i", str(SRC), "-loop", "1", "-i", str(D / "_mask2.png")]
+    ins = ["-loop", "1", "-i", str(D / "_bg2.png"), "-ss", str(t0), "-t", str(t1 - t0), "-i", str(SRC), "-loop", "1", "-i", str(D / "_mask2.png")]
     fc = [f"[1:v]crop={CROP[2]-CROP[0]}:{CROP[3]-CROP[1]}:{CROP[0]}:{CROP[1]},scale={bw}:{bh}:flags=lanczos,unsharp=5:5:0.5,format=rgba[v]",
           "[2:v]format=gray[m]", "[v][m]alphamerge[vm]", f"[0:v][vm]overlay={x0}:{y0}:shortest=1[b0]"]
     last = "b0"
-    for i, (a, b, who, t) in enumerate(SUBS):
+    subs = [(max(a, t0) - t0, min(b, t1) - t0, w, t) for a, b, w, t in SUBS if b > t0 and a < t1]
+    for i, (a, b, who, t) in enumerate(subs):
         p = D / f"_sub{i}.png"; sub_png(box, who, t, p)
         ins += ["-loop", "1", "-i", str(p)]
         fc.append(f"[{last}][{3+i}:v]overlay=0:0:enable='between(t,{a},{b})'[s{i}]"); last = f"s{i}"
     fc.append(f"[{last}]fps=30,format=yuv420p[o]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(fc), "-map", "[o]", "-map", "1:a",
                     "-c:v", "libx264", "-profile:v", "high", "-crf", "19", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
-                    "-t", "34.7", str(D / "02.mp4")], check=True)
-    for k, t in [("02.jpg", 3.5), ("02_b.jpg", 24)]:
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(D / "02.mp4"), "-frames:v", "1", "-q:v", "2", str(D / k)], check=True)
+                    "-t", str(round(t1 - t0 - 0.05, 2)), str(D / out)], check=True)
     for f in D.glob("_sub*.png"): f.unlink()
     (D / "_bg2.png").unlink(); (D / "_mask2.png").unlink()
 
@@ -108,6 +106,8 @@ def build_rest():
 
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else "all"
-    if what in ("all", "video"): build_video()
+    if what in ("all", "video"):
+        build_video("02.mp4", 0, 17.4, "12월 19일, 에일리와 합동 방송 중", "\"부모님한테 물어보면…\"\n에일리 대답에 '정적'")
+        build_video("03.mp4", 17.4, 34.75, "\"잠깐만…\" 고개 못 든 정혁에게", "에일리는 '괜찮아요'\n오히려 다독였다")
     if what in ("all", "rest"): build_rest()
     print("ok")
