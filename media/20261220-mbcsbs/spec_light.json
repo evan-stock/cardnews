@@ -1,31 +1,60 @@
 [
  {
-  "kind": "single", "theme": "light",
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261220-mbcsbs/02.jpg",
   "cap": "media/20261220-mbcsbs/cand/mbc_20250501.png",
-  "cap_crop": [0, 40, 1456, 780],
+  "cap_crop": [
+   0,
+   40,
+   1456,
+   780
+  ],
   "fit": "contain",
-  "box_w": 1000, "cap_max_h": 900,
+  "box_w": 1000,
+  "cap_max_h": 900,
   "src": "MBC 뉴스데스크(2025.05.01) 보도 화면",
   "sub": "지난해 5월, MBC 뉴스데스크",
   "title": "SBS 등 다섯 방송사 걸고\n'이것이 공정한 언론?'"
  },
  {
-  "kind": "single", "theme": "light",
+  "kind": "single",
+  "theme": "light",
   "out": "media/20261220-mbcsbs/03.jpg",
+  "cap": "media/20261220-mbcsbs/cand/sbs_closing_4s.png",
+  "cap_crop": [
+   0,
+   0,
+   1680,
+   1080
+  ],
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "SBS 8뉴스(2026.12.18) 클로징 화면",
+  "sub": "18일 SBS 8뉴스 클로징",
+  "title": "\"좌우의 문제가 아니라\n'올바른 방향'으로 가고 있느냐\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261220-mbcsbs/04.jpg",
   "cap": "media/20261220-mbcsbs/cand/kjh_story.png",
   "fit": "contain",
-  "box_w": 700, "cap_max_h": 820,
+  "box_w": 700,
+  "cap_max_h": 820,
   "src": "김정현 아나운서 인스타그램 스토리(2026.12.19), SBS 뉴스 보도 화면",
   "sub": "그런데 19일, MBC 김정현 아나운서가",
   "title": "SBS 클로징 올리고\n'MBC는 못하나요?'"
  },
  {
-  "kind": "single", "theme": "light",
-  "out": "media/20261220-mbcsbs/04.jpg",
+  "kind": "single",
+  "theme": "light",
+  "out": "media/20261220-mbcsbs/05.jpg",
   "cap": "media/20261220-mbcsbs/cand/sbs_thumb.png",
   "fit": "contain",
-  "box_w": 1000, "cap_max_h": 900,
+  "box_w": 1000,
+  "cap_max_h": 900,
   "src": "SBS 뉴스 유튜브 자막뉴스(2026.12.19) 썸네일",
   "sub": "이 소식, SBS는 바로 영상으로",
   "title": "제목에 박은 한마디\n'우리 MBC는 왜 못하나'"
