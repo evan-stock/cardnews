@@ -2,6 +2,9 @@
  {
   "kind": "single",
   "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
   "out": "media/20261220-mbcsbs/02.jpg",
   "cap": "media/20261220-mbcsbs/cand/mbc_20250501.png",
   "cap_crop": [
@@ -10,9 +13,6 @@
    1456,
    780
   ],
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 900,
   "src": "MBC 뉴스데스크(2025.05.01) 보도 화면",
   "sub": "지난해 5월, MBC 뉴스데스크",
   "title": "SBS 등 다섯 방송사 걸고\n'이것이 공정한 언론?'"
@@ -20,43 +20,93 @@
  {
   "kind": "single",
   "theme": "light",
-  "out": "media/20261220-mbcsbs/03.jpg",
-  "cap": "media/20261220-mbcsbs/cand/sbs_closing_4s.png",
-  "cap_crop": [
-   0,
-   0,
-   1680,
-   1080
-  ],
   "fit": "contain",
   "box_w": 1000,
   "cap_max_h": 900,
-  "src": "SBS 8뉴스(2026.12.18) 클로징 화면",
-  "sub": "18일 SBS 8뉴스 클로징",
-  "title": "\"좌우의 문제가 아니라\n'올바른 방향'으로 가고 있느냐\""
+  "out": "media/20261220-mbcsbs/03.jpg",
+  "cap": "media/20261220-mbcsbs/cand/ku_assembly.png",
+  "src": "SBS 뉴스(2026.12.18) 보도 화면",
+  "sub": "그리고 지난 18일 새벽, 고려대 학생총회",
+  "title": "2201명 중 '2166명' 찬성\n대법원장 탄핵 규탄 결의"
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261220-mbcsbs/04.jpg",
-  "cap": "media/20261220-mbcsbs/cand/kjh_story.png",
-  "fit": "contain",
-  "box_w": 700,
-  "cap_max_h": 820,
-  "src": "김정현 아나운서 인스타그램 스토리(2026.12.19), SBS 뉴스 보도 화면",
-  "sub": "그런데 19일, MBC 김정현 아나운서가",
-  "title": "SBS 클로징 올리고\n'MBC는 못하나요?'"
+  "video": "media/20261218-sbsclosing2-reel/video/y1.mp4",
+  "t": 4,
+  "crop": [
+   120,
+   0,
+   1800,
+   1050
+  ],
+  "box_w": 1000,
+  "box_h": 625,
+  "cap_sub": "오늘 대학생들이 던진 질문은\n'좌우의 문제가 아니라'",
+  "src": "SBS 8뉴스(2026.12.18) 클로징",
+  "sub": "그날 밤, SBS 8뉴스 클로징",
+  "title": "\"우리가 '올바른 방향'으로\n가고 있느냐는 것\""
  },
  {
   "kind": "single",
   "theme": "light",
   "out": "media/20261220-mbcsbs/05.jpg",
-  "cap": "media/20261220-mbcsbs/cand/sbs_thumb.png",
+  "video": "media/20261218-sbsclosing2-reel/video/y1.mp4",
+  "t": 16,
+  "crop": [
+   120,
+   0,
+   1800,
+   1050
+  ],
+  "box_w": 1000,
+  "box_h": 625,
+  "cap_sub": "시험 기간 추위를 견디며\n새벽까지 광장을 지킨 학생들의 목소리가",
+  "src": "SBS 8뉴스(2026.12.18) 클로징",
+  "sub": "이어서 주시은 앵커",
+  "title": "\"'많은 생각'을\n남깁니다\""
+ },
+ {
+  "kind": "single",
+  "theme": "light",
   "fit": "contain",
   "box_w": 1000,
   "cap_max_h": 900,
+  "out": "media/20261220-mbcsbs/06.jpg",
+  "cap": "media/20261220-mbcsbs/cand/mbc_20261218_end.png",
+  "cap_crop": [
+   0,
+   0,
+   1456,
+   800
+  ],
+  "src": "MBC 뉴스데스크(2026.12.18) 마무리 화면",
+  "sub": "같은 날 MBC 뉴스데스크는",
+  "title": "총회 소식은 전했지만\n'멘트 없이' 인사로 끝"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 700,
+  "cap_max_h": 820,
+  "out": "media/20261220-mbcsbs/07.jpg",
+  "cap": "media/20261220-mbcsbs/cand/kjh_story.png",
+  "src": "김정현 아나운서 인스타그램 스토리(2026.12.19), SBS 뉴스 보도 화면",
+  "sub": "다음 날, MBC 김정현 아나운서가",
+  "title": "그 SBS 클로징 올리고\n'MBC는 못하나요?'"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "out": "media/20261220-mbcsbs/08.jpg",
+  "cap": "media/20261220-mbcsbs/cand/sbs_thumb.png",
   "src": "SBS 뉴스 유튜브 자막뉴스(2026.12.19) 썸네일",
-  "sub": "이 소식, SBS는 바로 영상으로",
+  "sub": "SBS는 이 글을 바로 뉴스로",
   "title": "제목에 박은 한마디\n'우리 MBC는 왜 못하나'"
  }
 ]
