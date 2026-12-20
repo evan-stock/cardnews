@@ -1,6 +1,20 @@
 [
  {
   "theme": "light",
+  "cap": "/home/user/cardnews/media/20261221-poseidon/cand/c_kiss.png",
+  "box_w": 1000,
+  "box_bg": [
+   8,
+   14,
+   24
+  ],
+  "src": "영상: noclipepe(2026.12.20)",
+  "sub": "볼일 볼 때 튄 변기물이 엉덩이에 닿는 그 순간",
+  "title": "휴지 깔기 말곤 답 없던\n'포세이돈의 키스'",
+  "out": "/home/user/cardnews/media/20261221-poseidon/02.jpg"
+ },
+ {
+  "theme": "light",
   "cap": "/home/user/cardnews/media/20261221-poseidon/cand/c_tweet.png",
   "box_w": 1000,
   "box_bg": [
@@ -9,9 +23,9 @@
    255
   ],
   "src": "noclipepe 엑스 게시물(2026.12.20)",
-  "sub": "볼일 볼 때 튄 물이 엉덩이에 닿는 '포세이돈의 키스'",
   "title": "해외 개발자가 이걸\nAI한테 '풀어 보라'고 시켰다",
-  "out": "/home/user/cardnews/media/20261221-poseidon/02.jpg"
+  "sub": "그런데 이 오래된 고민을",
+  "out": "/home/user/cardnews/media/20261221-poseidon/03.jpg"
  },
  {
   "theme": "light",
@@ -23,8 +37,8 @@
    244
   ],
   "src": "개발자가 올린 연구 노트(깃허브, 2026.12.20)",
-  "sub": "그런데 개발자가 같이 올린 연구 노트를 보면",
+  "sub": "다만 원조 변기 개발자의 연구 노트를 보면",
   "title": "'53%'는 120번 중 17번→8번\n실제 변기 실험은 '아직'",
-  "out": "/home/user/cardnews/media/20261221-poseidon/04.jpg"
+  "out": "/home/user/cardnews/media/20261221-poseidon/06.jpg"
  }
 ]
