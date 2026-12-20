@@ -1,7 +1,0 @@
-ERROR: [generic] [REDACTED-PAN]: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
-게시물 번호를 못 찾음: https://x.com/aeron_macro/status/[REDACTED-PAN]
-실패: https://x.com/aeron_macro/status/[REDACTED-PAN]
-total 12
-drwxr-xr-x 2 runner runner 4096 Dec 18 10:16 .
-drwxr-xr-x 3 runner runner 4096 Dec 18 10:16 ..
--rw-r--r-- 1 runner runner  262 Dec 18 10:16 log.txt

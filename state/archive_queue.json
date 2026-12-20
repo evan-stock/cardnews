@@ -35,95 +35,6 @@
   ]
  },
  {
-  "id": "20261213-bitu4050",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-bitu4050/01.jpg",
-   "media/20261213-bitu4050/02.jpg",
-   "media/20261213-bitu4050/03.jpg",
-   "media/20261213-bitu4050/04.jpg",
-   "media/20261213-bitu4050/05.jpg",
-   "media/20261213-bitu4050/06.jpg",
-   "media/20261213-bitu4050/07.jpg",
-   "media/20261213-bitu4050/08.jpg",
-   "media/20261213-bitu4050/09.jpg",
-   "media/20261213-bitu4050/10.jpg",
-   "media/20261213-bitu4050/all.jpg"
-  ]
- },
- {
-  "id": "20261213-davichi",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-davichi/01.jpg",
-   "media/20261213-davichi/02.jpg",
-   "media/20261213-davichi/03.jpg",
-   "media/20261213-davichi/04.jpg",
-   "media/20261213-davichi/05.jpg",
-   "media/20261213-davichi/06.jpg",
-   "media/20261213-davichi/07.jpg",
-   "media/20261213-davichi/08.jpg"
-  ]
- },
- {
-  "id": "20261213-davichi2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-davichi2/01.jpg",
-   "media/20261213-davichi2/02.jpg",
-   "media/20261213-davichi2/03.jpg",
-   "media/20261213-davichi2/04.jpg",
-   "media/20261213-davichi2/05.jpg",
-   "media/20261213-davichi2/06.jpg",
-   "media/20261213-davichi2/07.jpg",
-   "media/20261213-davichi2/08.jpg"
-  ]
- },
- {
-  "id": "20261213-iuunknown",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-iuunknown/01.jpg",
-   "media/20261213-iuunknown/02.jpg",
-   "media/20261213-iuunknown/03.jpg",
-   "media/20261213-iuunknown/04.jpg",
-   "media/20261213-iuunknown/05.jpg",
-   "media/20261213-iuunknown/06.jpg",
-   "media/20261213-iuunknown/07.jpg",
-   "media/20261213-iuunknown/08.jpg",
-   "media/20261213-iuunknown/all.jpg"
-  ]
- },
- {
-  "id": "20261213-kudaejabo",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-kudaejabo/01.jpg",
-   "media/20261213-kudaejabo/02.jpg",
-   "media/20261213-kudaejabo/03.jpg",
-   "media/20261213-kudaejabo/04.jpg",
-   "media/20261213-kudaejabo/05.jpg",
-   "media/20261213-kudaejabo/all.jpg"
-  ]
- },
- {
-  "id": "20261213-kwak",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261213-kwak/01.jpg",
-   "media/20261213-kwak/02.jpg",
-   "media/20261213-kwak/03.jpg",
-   "media/20261213-kwak/04.jpg",
-   "media/20261213-kwak/05.jpg",
-   "media/20261213-kwak/06.jpg",
-   "media/20261213-kwak/07.jpg",
-   "media/20261213-kwak/08.jpg",
-   "media/20261213-kwak/09.jpg",
-   "media/20261213-kwak/10.jpg",
-   "media/20261213-kwak/all.jpg"
-  ]
- },
- {
   "id": "20261214-bubryun",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -646,6 +557,21 @@
   ]
  },
  {
+  "id": "20261220-mbcsbs",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261220-mbcsbs/01.jpg",
+   "media/20261220-mbcsbs/02.jpg",
+   "media/20261220-mbcsbs/03.jpg",
+   "media/20261220-mbcsbs/04.jpg",
+   "media/20261220-mbcsbs/05.jpg",
+   "media/20261220-mbcsbs/06.jpg",
+   "media/20261220-mbcsbs/07.jpg",
+   "media/20261220-mbcsbs/08.jpg",
+   "media/20261220-mbcsbs/all.jpg"
+  ]
+ },
+ {
   "id": "20261220-punch",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -660,6 +586,30 @@
    "media/20261220-punch/09.jpg",
    "media/20261220-punch/10.jpg",
    "media/20261220-punch/all.jpg"
+  ]
+ },
+ {
+  "id": "20261220-studentmarch",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261220-studentmarch/01.jpg",
+   "media/20261220-studentmarch/02.jpg",
+   "media/20261220-studentmarch/03.jpg",
+   "media/20261220-studentmarch/04.jpg",
+   "media/20261220-studentmarch/05.jpg",
+   "media/20261220-studentmarch/06.jpg",
+   "media/20261220-studentmarch/07.jpg",
+   "media/20261220-studentmarch/08.jpg",
+   "media/20261220-studentmarch/all.jpg"
+  ]
+ },
+ {
+  "id": "20261221-junghyuk",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261221-junghyuk/01.jpg",
+   "media/20261221-junghyuk/02.mp4",
+   "media/20261221-junghyuk/03.jpg"
   ]
  }
 ]
