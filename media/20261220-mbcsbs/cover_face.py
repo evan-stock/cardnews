@@ -9,12 +9,12 @@ bg = Image.open(C + "sbs_closing_8s.png").convert("RGB")
 sc = H / bg.height; bg = bg.resize((round(bg.width * sc), H), Image.LANCZOS)
 x0 = (bg.width - W) // 2; bg = bg.crop((x0, 0, x0 + W, H)).filter(ImageFilter.GaussianBlur(14))
 bg = ImageEnhance.Brightness(bg).enhance(0.45).convert("RGBA")
-# 인물: SBS 자막뉴스 썸네일의 김정현 아나운서
-th = Image.open(C + "sbs_thumb.png").convert("RGB").crop((1010, 0, 1456, 500))
+# 인물: SBS 자막뉴스 썸네일 속 김정현 아나운서를 제미나이 웹으로 화질 개선한 사진(cand/kjh_gemini.png)
+th = Image.open(C + "kjh_gemini.png").convert("RGB")
 p = remove(th, session=new_session("isnet-general-use"))
-Z = 1.6; p = p.resize((round(p.width * Z), round(p.height * Z)), Image.LANCZOS)
-a = p.split()[3].filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(1.5)); p.putalpha(a)
-px, py = (W - p.width) // 2 + 60, 40
+Z = 1.0; p = p.resize((round(p.width * Z), round(p.height * Z)), Image.LANCZOS)
+a = p.split()[3].filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.2)); p.putalpha(a)
+px, py = (W - p.width) // 2 + 40, 0
 s2 = Image.new("L", (W, H), 0); s2.paste(a.point(lambda v: int(v * .75)), (px + 18, py + 14))
 bg.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), s2.filter(ImageFilter.GaussianBlur(22)))
 bg.alpha_composite(p, (px, py))
