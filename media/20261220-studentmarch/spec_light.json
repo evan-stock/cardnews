@@ -1,0 +1,68 @@
+[
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/p_brief.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "뉴시스(12.20) 사진, 고려대 회의 뒤 백브리핑",
+  "sub": "20일 밤, 고려대에 모인 대학 총학생회들",
+  "title": "20여 개 대학 총학생회\n'23일 총궐기' 예고",
+  "out": "media/20261220-studentmarch/02.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/p_hunjae.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "뉴시스(12.10) 사진, 헌법재판소 탄핵소추의결서 접수",
+  "sub": "발단은 열흘 전인 10일, 국회",
+  "title": "헌정사 첫 대법원장\n'탄핵소추안' 가결",
+  "out": "media/20261220-studentmarch/03.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/g_reasons.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "국회 본회의 표결 결과(12.10), 한국뉴스 등 보도",
+  "sub": "표결 결과와 국회가 든 사유",
+  "title": "찬성 '169표'로 통과\n사유는 6가지",
+  "out": "media/20261220-studentmarch/04.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/p_ku17.jpg",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "뉴시스(12.17) 사진, 고려대 중앙광장",
+  "sub": "그로부터 일주일 뒤인 17일, 고려대에서는",
+  "title": "탄핵소추 규탄 결의안 논의\n'학생총회' 소집",
+  "out": "media/20261220-studentmarch/05.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/g_claim.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "매일경제·파이낸셜뉴스·경향신문(12.20) 보도",
+  "sub": "사흘 뒤인 20일, 공동행동이 밝힌 입장",
+  "title": "\"재판 결과 불복한\n'정치 보복'\" 주장",
+  "out": "media/20261220-studentmarch/06.jpg",
+  "sub_pos": "below"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261220-studentmarch/cand/g_route.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "매일경제·서울경제(12.20) 보도",
+  "sub": "그리고 23일에는",
+  "title": "신촌에서 서강대교 건너\n'국회까지' 행진",
+  "out": "media/20261220-studentmarch/07.jpg",
+  "sub_pos": "below"
+ }
+]
