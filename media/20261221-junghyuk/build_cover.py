@@ -31,4 +31,18 @@ base.save(D / "cand/cover_bg.jpg", quality=95)
 slides = [{"t": T, "b": "", "lay": "one", "shade": 1.02, "image": str(D / "cand/cover_bg.jpg")}]
 f = render(slides, str(D / "_r"))[0]
 Path(f).replace(D / "01.jpg"); (D / "_r").rmdir()
+# 인용 상자(2026.12.17 규칙: 흰 상자 + 굵은 빨간 테두리 + 검정 Medium, 인물 옆 말풍선처럼). 사용자 12.21: 정혁이 한 질문
+from PIL import ImageFont
+Q = os.environ.get("Q", "\"부모님한테 물어보면\n알려주실 것 같은데\"")
+QY = int(os.environ.get("QY", 640))
+fq = ImageFont.truetype(str(R / "assets/fonts/Pretendard-Medium.otf"), 46)
+base = Image.open(D / "01.jpg").convert("RGB")  # 렌더 뒤에 얹어 하단 그라데이션에 어두워지지 않게
+dq = ImageDraw.Draw(base)
+ql = Q.split("\n"); qw = max(dq.textlength(l, font=fq) for l in ql)
+bw, bh = int(qw + 56), 30 + 62 * len(ql) + 6
+bx = W - 40 - bw
+dq.rectangle((bx, QY, bx + bw, QY + bh), fill=(255, 255, 255), outline=(226, 32, 32), width=7)
+for i, l in enumerate(ql):
+    dq.text((bx + 28, QY + 22 + i * 62), l, font=fq, fill=(17, 17, 17))
+base.save(D / "01.jpg", quality=93)
 print("ok")
