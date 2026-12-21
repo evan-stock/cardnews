@@ -1,0 +1,51 @@
+{
+ "id": "20261221-caugm",
+ "finished_at": "2026-12-22T00:21:28+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=QHmEXmK41jU",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-caugm/video/y1.mp4",
+   "mb": 32.2,
+   "view_count": 609632,
+   "title": "중앙대 총회서 터진 '폭탄 발언' 의장, 급히 마이크 막더니.. / KNN"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=jQE-VjvDLks",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-caugm/video/y2.mp4",
+   "mb": 26.5,
+   "view_count": 247213,
+   "title": "[속보] 중앙대 학생총회 2384명 정족수 채워진 순간 [현장영상] / 채널A"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=Tr3i7Sb-rXM",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-caugm/video/y3.mp4",
+   "mb": 17.1,
+   "view_count": 20647,
+   "title": "[속보] 李대통령 모교 중앙대, 학생총회서 조희대 탄핵 규탄 가결 [현장영상] / 채널A"
+  },
+  {
+   "n": 4,
+   "url": "https://www.youtube.com/watch?v=Fef_9TabHDU",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-caugm/video/y4.mp4",
+   "mb": 48.1,
+   "error": "재시도 실패",
+   "view_count": 62843,
+   "title": "[스팟Live] \"조희대 다음은 누구냐!\"...소신발언에 중앙대 '술렁'｜26.12.21 중앙대학교 학생총회"
+  }
+ ]
+}
