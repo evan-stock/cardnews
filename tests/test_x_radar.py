@@ -87,3 +87,20 @@ def test_floors_and_topic(tmp_path):
     sent = []
     xr.run(c, tmp_path, sent.append, now=t0, meter=m, sleep=lambda s: None)
     assert len(sent) == 1 and ids[0] in sent[0] and sent[0].startswith("[오늘의쓸모]")
+
+
+def test_account_cursor_reaches_tail_after_failures(tmp_path):
+    """앞쪽 계정이 계속 막혀도 다음 실행은 멈춘 자리부터 읽어 뒤쪽 계정까지 닿는다(2026.12.21)."""
+    accs = [f"bad{i}" for i in range(8)] + ["tail"]
+    seen = []
+
+    def disc(name):
+        seen.append(name)
+        if name.startswith("bad"):
+            raise RuntimeError("막힘")
+        return []
+
+    c = cfg(accounts=accs, alerts=False)
+    for _ in range(2):
+        xr.run(c, tmp_path, lambda t: None, now=1790000000, discover=disc, meter=fake_meter({}), sleep=lambda s: None)
+    assert "tail" in seen
