@@ -1,0 +1,58 @@
+[
+ {
+  "theme": "light",
+  "out": "media/20261221-muan/02.jpg",
+  "cap": "media/20261221-muan/cand/th_post.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "유가족 스레드 게시물(2026.12.21)",
+  "sub": "무안공항 참사 유가족이 스레드에 올린 글",
+  "title": "\"정부는 '참여조차'\n하지 않는다네요\""
+ },
+ {
+  "theme": "light",
+  "out": "media/20261221-muan/03.jpg",
+  "cap": "media/20261221-muan/cand/th_photo.png",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "cap_crop": [
+   0,
+   140,
+   955,
+   1232
+  ],
+  "src": "유가족 스레드 게시물 사진",
+  "sub": "글과 함께 올린 그날의 무안공항",
+  "title": "179명이 숨진 그 자리\n가족들은 '그날에 멈췄다'"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261221-muan/04.jpg",
+  "cap": "media/20261221-muan/cand/versus.png",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "src": "헤럴드경제·연합뉴스(2026.12.21) 보도",
+  "sub": "그런데 정부 발표와 달리",
+  "title": "'99% 수습'이라더니\n유해 '1,860점' 더 나왔다"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261221-muan/05.jpg",
+  "cap": "media/20261221-muan/cand/nw_wreckage.png",
+  "box_w": 1000,
+  "cap_max_h": 740,
+  "src": "사진: 뉴시스(2026.02.12)",
+  "sub": "1년 넘게 방치된 잔해를 바라보는 유가족",
+  "title": "오래 방치된 탓에\n'266점'은 DNA 감식도 못 해"
+ },
+ {
+  "theme": "light",
+  "out": "media/20261221-muan/06.jpg",
+  "cap": "media/20261221-muan/cand/gw_left.jpg",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "src": "사진: 연합뉴스(2026.12.21)",
+  "sub": "결국 2주기를 8일 앞두고 광화문에서",
+  "title": "\"책임자 단 한 명도\n'처벌 못 했다'\""
+ }
+]
