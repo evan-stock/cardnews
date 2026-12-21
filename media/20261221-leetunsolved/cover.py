@@ -9,7 +9,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
     BrowserType.launch = lambda self, **k: _o(self, executable_path="/opt/pw-browsers/chromium", **k)
 from cardnews.render import render
 W, H = 1080, 1350
-T = os.environ.get("T", "그알 공개 '리트냥이' 블박\n'20만 원' 받아 간 수법")
+T = os.environ.get("T", "그알 공개 '리트냥이' 블박\n20만 원 '자해공갈' 수법")  # 사용자 12.21
 src = Image.open(D / "cand/f13.png").convert("RGB").crop((205, 128, 1389, 868))  # 1184x740
 FX = float(os.environ.get("FX", 0.5))
 base = ImageOps.fit(src, (W, H), Image.LANCZOS, centering=(FX, 0.5))
