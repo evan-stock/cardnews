@@ -36,5 +36,5 @@ react = [{"kind": "reactions", "out": str(D / f"{len(pairs)+2:02d}.jpg"), "bg": 
                     "그냥 용돈 벌이 아님? 오늘 돈 부족하네~\n한 판 뛰고 올까~ 하는 느낌?",
                     "근데 이진우한테 자동차 자해공갈은\n취미활동임????",
                     "11월에 죽었는데 10월까지\n못 멈추고 계속했음"],
-          "title": "리트 만점자가 왜 '20만 원'에", "note": "온라인 커뮤니티 반응(2026.12.20)"}]
+          "title": "리트냥이가 굳이 '20만 원'에", "note": "온라인 커뮤니티 반응(2026.12.20)"}]
 json.dump(react, open(D / "react.json", "w"), ensure_ascii=False, indent=1)
