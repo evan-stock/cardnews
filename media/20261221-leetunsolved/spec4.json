@@ -99,46 +99,7 @@
     "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/17.png"
    },
    {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/21.png"
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "/home/user/cardnews/media/20261221-leetunsolved/10.jpg",
-  "src": "SBS 그것이 알고 싶다(12.19)",
-  "frames": [
-   {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/22.png"
-   },
-   {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/A.png"
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "/home/user/cardnews/media/20261221-leetunsolved/11.jpg",
-  "src": "SBS 그것이 알고 싶다(12.19)",
-  "frames": [
-   {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/B.png"
-   },
-   {
     "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/C.png"
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "/home/user/cardnews/media/20261221-leetunsolved/12.jpg",
-  "src": "SBS 그것이 알고 싶다(12.19)",
-  "frames": [
-   {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/D.png"
-   },
-   {
-    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/11.png"
    }
   ]
  }
