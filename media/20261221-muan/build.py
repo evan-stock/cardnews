@@ -7,9 +7,9 @@ F = lambda w, s: ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf", s)
 INK, GR, YE, RED, LG = (20, 20, 24), (150, 152, 158), (255, 216, 77), (226, 32, 32), (247, 246, 242)
 
 # 1) 표지 배경: 연합 광화문 사진 오른쪽(손팻말+유가족) → 가로 맞춰 위부터, 아래 페이드 검정
-src = Image.open(C / "yh_gwanghwamun.png").convert("RGB")
-ph = src.crop((int(os.environ.get("CX", 300)), 0, src.width, src.height))
-ph = ph.resize((W, round(ph.height * W / ph.width)), Image.LANCZOS)
+src = Image.open(C / "nw_crash.png").convert("RGB")  # 12.21 사용자: 표지는 추락 현장 사진(뉴시스, 무안소방서 제공)
+ph = src.crop((int(os.environ.get("CX", 200)), 0, src.width - 2, src.height - 2))
+ph = ph.resize((W, round(ph.height * W / ph.width)), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
 bg = Image.new("RGB", (W, H), (0, 0, 0)); bg.paste(ph, (0, 0))
 fade = 260; m = Image.new("L", (1, H), 0)
 for y in range(H):
@@ -18,7 +18,7 @@ for y in range(H):
 bg = Image.composite(Image.new("RGB", (W, H), 0), bg, m.resize((W, H)))
 bg.save(C / "cover_bg.jpg", quality=95)
 subprocess.run([sys.executable, str(D / "cover.py"), str(C / "cover_bg.jpg"), str(D / "01.jpg"),
-                os.environ.get("THIN", "무안 참사 2년, 유가족이"), os.environ.get("BOLD", "정부 추모식 '거부'한 이유"),
+                os.environ.get("THIN", "'99% 수습'이라던 정부"), os.environ.get("BOLD", "유해 '1,860점' 또 나왔다"),
                 os.environ.get("KILL", "“저희는 그날부터 제자리걸음입니다”"), os.environ.get("KY", "860"), "0"], check=True)
 
 # 2) 스레드 원글 캡처: 아이디 모자이크, 시간·통계 줄 지우기, 핵심 줄 빨간 밑줄
@@ -53,7 +53,7 @@ im.save(C / "versus.png")
 
 # 4) 6장: 광화문 사진 왼쪽(손팻말 '돌아오지 못한 179분')
 g = Image.open(C / "yh_gwanghwamun.png").convert("RGB")
-g.crop((0, 120, 620, 698)).save(C / "gw_left.jpg", quality=95)
+g.save(C / "gw_left.jpg", quality=95)  # 12.21 사용자: 6장은 옛 표지 사진(광화문 전체)
 
 subprocess.run([sys.executable, "scripts/video_cap_card.py", str(D / "spec_light.json")], check=True)
 subprocess.run([sys.executable, "scripts/react_light.py", str(D / "react.json")], check=True)
