@@ -51,6 +51,21 @@ accounts:
   - SawyerMerritt
   - minchoi
   - rowancheung
+  # 2026.12.21 사용자 지적(@chickensaelo '안원잘부 장기 휴재' 236만 조회 글을 못 잡음): 국내 이슈 큐레이션 계정이 적었다.
+  #   엑스 검색 'lang:ko min_faves:1000' 최근 2일 인기글에 올라온 국내 이슈·정보 계정을 더함.
+  - chickensaelo
+  - gaechinso
+  - pinaka95
+  - Boomcha8
+  - dokgye_o
+  - koreabuldak
+  - zennie17x
+  - ohmahahm
+  - iguma_0_o_
+  - promegaD
+  - WineHunter8282
+  - UMJJU_Hero
+  - summer_in_199X
   # 국내 뉴스
   - yonhaptweet
   - JTBC_news

@@ -40,6 +40,9 @@ DEFAULTS = {
     "video_only": False,      # true 면 영상 있는 글만 알림
     "max_track": 260,         # 한 번에 재는 글 수 상한
     "per_account": 6,         # 계정마다 최근 글 몇 개까지 후보로
+    "board_age_h": 24,        # 순위표에는 올린 지 이 시간 안의 글만(1단계 기준 24시간)
+    "board_ko": 60,           # 순위표 국내 표 줄 수
+    "board_foreign": 20,      # 순위표 해외 표 줄 수
 }
 
 
@@ -237,21 +240,38 @@ def alert_text(kind, tid, post, c):
     return "\n".join(lines)
 
 
+def is_korean(p):
+    """한국어 글인지(언어 표시가 ko 이거나 본문에 한글이 있으면)."""
+    return p.get("lang") == "ko" or bool(re.search(r"[가-힣]", p.get("text") or ""))
+
+
 def board(track, cfg, now):
+    # 2026.12.21 사용자 지적 "이상한 게시글이나 가져오고 핫한 이슈는 안 가져옴": 해외 영상 계정(조회 수십만)이
+    #   표 위쪽을 다 차지해 국내 이슈가 묻혔다 → 국내(한국어) 글 표를 맨 위에 따로 두고, 해외 글은 아래에 줄여서 둔다.
     rows = []
     for tid, p in track.items():
         if not p.get("snaps"):
             continue
         _, c = judge(dict(p, alerted=False), cfg, now)
+        if c["age_h"] > cfg.get("board_age_h", 24):
+            continue
         rows.append((c["vph"], tid, p, c))
     rows.sort(key=lambda r: -r[0])
-    out = [f"# 엑스 급상승 순위표 ({dt.datetime.fromtimestamp(now, KST):%m-%d %H:%M} 기준)", "",
-           "| 시간당 조회 | 조회 | 좋아요 | 게시 | 종류 | 알림 | 글 |", "|---|---|---|---|---|---|---|"]
-    for vph, tid, p, c in rows[:60]:
-        txt = re.sub(r"[\s|]+", " ", p.get("text") or "")[:50]
+    head = ["| 시간당 조회 | 조회 | 좋아요 | 게시 | 종류 | 글 |", "|---|---|---|---|---|---|"]
+
+    def line(tid, p, c, vph):
+        txt = re.sub(r"[\s|]+", " ", p.get("text") or "")[:60]
         kind = "영상" if p.get("video") else "사진" if p.get("photo") else "글"
-        out.append(f"| +{man(vph)} | {man(c['views'])} | {man(c['likes'])} | {age_str(c['age_h'])} | {kind} | "
-                   f"{'보냄' if p.get('alerted') else ''} | [@{p.get('author')}]({link(tid, p)}) {txt} |")
+        return (f"| +{man(vph)} | {man(c['views'])} | {man(c['likes'])} | {age_str(c['age_h'])} | {kind} | "
+                f"[@{p.get('author')}]({link(tid, p)}) {txt} |")
+
+    ko = [r for r in rows if is_korean(r[2])]
+    fo = [r for r in rows if not is_korean(r[2])]
+    out = [f"# 엑스 급상승 순위표 ({dt.datetime.fromtimestamp(now, KST):%m-%d %H:%M} 기준)", "",
+           f"## 국내 (한국어 글, {cfg.get('board_age_h', 24)}시간 이내)", ""] + head
+    out += [line(tid, p, c, vph) for vph, tid, p, c in ko[: cfg.get("board_ko", 60)]]
+    out += ["", "## 해외 (참고용, 한국에서 화제 될 것만 고를 것)", ""] + head
+    out += [line(tid, p, c, vph) for vph, tid, p, c in fo[: cfg.get("board_foreign", 20)]]
     return "\n".join(out) + "\n"
 
 
