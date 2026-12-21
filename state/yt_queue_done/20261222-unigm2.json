@@ -1,0 +1,25 @@
+{
+ "id": "20261222-unigm2",
+ "finished_at": "2026-12-22T02:34:10+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/shorts/8Yf9T9d3wFM",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-unigm2/video/y1.mp4",
+   "mb": 16.5,
+   "view_count": 114,
+   "title": "부산대 학생총회 성사 재학생 3861명 출석 #부산대 #학생총회 #대법원장"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=Va6AKQJ4Mt8",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
