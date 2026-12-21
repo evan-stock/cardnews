@@ -1,14 +1,54 @@
 [
- {"theme":"light","cap":"media/20261221-dune3china/cand/collage.png","box_w":1000,"cap_max_h":700,
-  "src":"사진: 워너브러더스(Niko Tavernise) / 위키미디어 커먼즈",
-  "sub":"의상 디자이너가 직접 밝힌 영감",
-  "title":"티모시 '승려복' 모델은\n'달라이 라마'였다","out":"media/20261221-dune3china/02.jpg"},
- {"theme":"light","cap":"media/20261221-dune3china/cand/c_cancel.png","box_w":1000,"cap_max_h":900,
-  "src":"NBC뉴스(2026.12.19) 기사 화면",
-  "sub":"인터뷰가 나가고 며칠 뒤 중국에서",
-  "title":"베이징 시사회·상영회\n'줄줄이 취소'","out":"media/20261221-dune3china/03.jpg"},
- {"theme":"light","cap":"media/20261221-dune3china/cand/c_legend.png","box_w":1000,"cap_max_h":900,
-  "src":"NBC뉴스(2026.12.19) 기사 화면",
-  "sub":"관영매체는 '분리주의 세력'을 꺼냈고",
-  "title":"배급사는 결국\n'오해'라며 유감 표명","out":"media/20261221-dune3china/04.jpg"}
+ {
+  "theme": "light",
+  "cap": "media/20261221-dune3china/cand/collage.png",
+  "box_w": 1000,
+  "cap_max_h": 700,
+  "src": "사진: 워너브러더스(Niko Tavernise) / 위키미디어 커먼즈",
+  "sub": "의상 디자이너가 직접 밝힌 영감",
+  "title": "티모시 '승려복' 모델은\n'달라이 라마'였다",
+  "out": "media/20261221-dune3china/02.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261221-dune3china/cand/villeneuve.jpg",
+  "box_w": 860,
+  "cap_max_h": 760,
+  "fit": "cover",
+  "box_h": 700,
+  "src": "사진: 위키미디어 커먼즈(드니 빌뇌브 감독)",
+  "sub": "인터뷰가 나가고 며칠 뒤, 중국에서",
+  "title": "감독까지 오려던 베이징 시사회\n'줄줄이 취소'",
+  "out": "media/20261221-dune3china/03.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261221-dune3china/cand/r1.png",
+  "box_w": 1000,
+  "cap_max_h": 800,
+  "src": "해외 누리꾼 반응(2026.12.19, 한글 번역 화면)",
+  "sub": "소식이 퍼지자 해외 누리꾼들은",
+  "title": "\"누더기 입었다고\n영화를 '금지'해???\"",
+  "out": "media/20261221-dune3china/04.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261221-dune3china/cand/r2.png",
+  "box_w": 700,
+  "cap_max_h": 760,
+  "src": "해외 누리꾼 반응(2026.12.19, 한글 번역 화면)",
+  "sub": "두 달 전 '마오 독재자' 음바페까지 소환",
+  "title": "\"음바페 밈 이어\n이번엔 '듄'까지\"",
+  "out": "media/20261221-dune3china/05.jpg"
+ },
+ {
+  "theme": "light",
+  "cap": "media/20261221-dune3china/cand/r3.png",
+  "box_w": 1000,
+  "cap_max_h": 800,
+  "src": "해외 누리꾼 반응(2026.12.19, 한글 번역 화면)",
+  "sub": "결국 웃음거리가 된 건",
+  "title": "\"강한 정부는\n'법복'에 겁먹지 않는다\"",
+  "out": "media/20261221-dune3china/06.jpg"
+ }
 ]
