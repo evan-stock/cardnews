@@ -40,6 +40,7 @@ DEFAULTS = {
     "video_only": False,      # true 면 영상 있는 글만 알림
     "max_track": 260,         # 한 번에 재는 글 수 상한
     "per_account": 6,         # 계정마다 최근 글 몇 개까지 후보로
+    "per_run": 30,            # 한 번 실행에 읽는 계정 수 상한(지난번 멈춘 자리부터 이어 읽음)
     "board_age_h": 24,        # 순위표에는 올린 지 이 시간 안의 글만(1단계 기준 24시간)
     "board_ko": 60,           # 순위표 국내 표 줄 수
     "board_foreign": 20,      # 순위표 해외 표 줄 수
@@ -313,13 +314,19 @@ def run(cfg, state_dir, send, now=None, discover=discover_account, meter=measure
         saved = [k for k in json.loads(sf.read_text()) if k in SOURCES]
         SOURCE_STATE["order"] = saved + [k for k in SOURCES if k not in saved]
     misses = 0
-    # 계정이 많아져(2026.11.16) 한 번에 절반씩 번갈아 읽는다 → 계정마다 20분에 한 번
-    half = int(now // 600) % 2
-    turn = [a for i, a in enumerate(cfg["accounts"]) if len(cfg["accounts"]) <= 30 or i % 2 == half]
+    # 2026.12.21: 읽기 경로가 자주 막혀(fx 404·500, synd 429) '8번 연속 실패'로 목록 앞쪽에서 멈추는 일이 3번 중 2번꼴.
+    #   예전엔 매번 목록 처음부터 읽어 뒤쪽 계정(새로 넣은 국내 계정)은 한 번도 못 읽었다(@chickensaelo 글 놓침).
+    #   → 지난번에 멈춘 자리(cursor.json)부터 이어 읽는다. 한 번에 최대 per_run 개, 모든 계정이 돌아가며 읽힌다.
+    accs = cfg["accounts"]
+    cf = state_dir / "cursor.json"
+    start = (json.loads(cf.read_text()).get("i", 0) if cf.exists() else 0) % max(len(accs), 1)
+    turn = (accs[start:] + accs[:start])[: cfg["per_run"]]
+    tried = 0
     for acc in turn:
         if misses >= 8:
-            log.append("계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀")
+            log.append("계정 읽기 8번 연속 실패 → 이번 실행은 계정 읽기 건너뜀(다음엔 이어서)")
             break
+        tried += 1
         try:
             found = discover(acc)
             for tid, _ in sorted(found, key=lambda x: -int(x[0]))[: cfg["per_account"]]:
@@ -330,6 +337,8 @@ def run(cfg, state_dir, send, now=None, discover=discover_account, meter=measure
             log.append(f"계정 @{acc} 읽기 실패: {e}")
             misses += 1
         sleep(1.5)
+    if accs:
+        cf.write_text(json.dumps({"i": (start + tried) % len(accs)}))
 
     for tid in [t for t, p in track.items() if (now - p["created"]) / 3600 > cfg["drop_age_h"]]:
         del track[tid]

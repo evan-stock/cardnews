@@ -7,6 +7,22 @@ alerts: false
 
 # 지켜볼 계정(@ 없이). 소재가 자주 나오는 계정을 넣는다. 계정의 최근 글이 자동으로 후보가 된다.
 accounts:
+  # (목록 맨 앞으로 옮김: 읽기가 막히면 앞쪽부터 읽히므로)
+  # 2026.12.21 사용자 지적(@chickensaelo '안원잘부 장기 휴재' 236만 조회 글을 못 잡음): 국내 이슈 큐레이션 계정이 적었다.
+  #   엑스 검색 'lang:ko min_faves:1000' 최근 2일 인기글에 올라온 국내 이슈·정보 계정을 더함.
+  - chickensaelo
+  - gaechinso
+  - pinaka95
+  - Boomcha8
+  - dokgye_o
+  - koreabuldak
+  - zennie17x
+  - ohmahahm
+  - iguma_0_o_
+  - promegaD
+  - WineHunter8282
+  - UMJJU_Hero
+  - summer_in_199X
   # 2026.11.16 사용자 지시 "한국에서 관심 없는 내용을 올리는 채널은 빼"(언어가 아니라 내용 기준).
   #   뺀 것: 일본·미국·유럽 현지 뉴스와 정치(YahooNewsTopics·livedoornews·CollinRugg·AutismCapital·emmarincon·LucAuffret), 미국 연예·인터넷 문화(PopBase·PopCrave·FearedBuck·DudespostingWs·crazyclipsonly),
   #   전쟁·지정학 속보(visegrad24·sentdefender·nexta_tv·clashreport·spectatorindex·BNONews), 음모론(disclosetv·tQuietEngineer), 서양 명언·역사 잡학(historyinmemes·fasc1nate·PhysInHistory),
@@ -51,21 +67,6 @@ accounts:
   - SawyerMerritt
   - minchoi
   - rowancheung
-  # 2026.12.21 사용자 지적(@chickensaelo '안원잘부 장기 휴재' 236만 조회 글을 못 잡음): 국내 이슈 큐레이션 계정이 적었다.
-  #   엑스 검색 'lang:ko min_faves:1000' 최근 2일 인기글에 올라온 국내 이슈·정보 계정을 더함.
-  - chickensaelo
-  - gaechinso
-  - pinaka95
-  - Boomcha8
-  - dokgye_o
-  - koreabuldak
-  - zennie17x
-  - ohmahahm
-  - iguma_0_o_
-  - promegaD
-  - WineHunter8282
-  - UMJJU_Hero
-  - summer_in_199X
   # 국내 뉴스
   - yonhaptweet
   - JTBC_news
