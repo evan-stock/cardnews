@@ -1,0 +1,37 @@
+{
+ "id": "20261221-kusnack",
+ "finished_at": "2026-12-21T20:06:08+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=leD15twip1s",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-kusnack/video/y1.mp4",
+   "mb": 42.0,
+   "error": "재시도 실패",
+   "view_count": 435224,
+   "title": "무산되나 했더니 하나둘씩..고대생 2천 명 \"탄핵 규탄\" / SBS 8뉴스"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=CAmmBkDOXQQ",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261221-kusnack/video/y2.mp4",
+   "mb": 27.0,
+   "view_count": 13625,
+   "title": "'대법원장 탄핵 규탄' 가결한 고대...'극적 성사' 현장서 치열한 공방까지"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/watch?v=YC6TZW614HM",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 90MB"
+  }
+ ]
+}
