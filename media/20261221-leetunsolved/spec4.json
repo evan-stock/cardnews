@@ -1,0 +1,145 @@
+[
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/02.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/00.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/01.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/03.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/02.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/03.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/04.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/06.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/07.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/05.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/09.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/10.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/06.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/12.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/14.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/07.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/15.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/19.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/08.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/16.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/18.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/09.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/17.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/21.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/10.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/22.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/A.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/11.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/B.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/C.png"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "/home/user/cardnews/media/20261221-leetunsolved/12.jpg",
+  "src": "SBS 그것이 알고 싶다(12.19)",
+  "frames": [
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/D.png"
+   },
+   {
+    "img": "/home/user/cardnews/media/20261221-leetunsolved/cand/prep/11.png"
+   }
+  ]
+ }
+]
