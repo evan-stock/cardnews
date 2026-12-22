@@ -1,0 +1,14 @@
+{
+ "id": "20261222-yjs2016",
+ "finished_at": "2026-12-22T23:39:26+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=gUXwXUanI9I",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
