@@ -19,7 +19,7 @@ R = 190; k = 4; circ = Image.new("L", (R * k, R * k), 0); ImageDraw.Draw(circ).e
 disc = Image.new("RGB", (R * k, R * k), (255, 255, 255)); mw = int(R * k * .60)
 mk = mk.resize((mw, round(mw * mk.height / mk.width)), Image.LANCZOS)
 disc.paste(mk, ((R * k - mk.width) // 2, (R * k - mk.height) // 2))
-bg.paste(disc.resize((R, R), Image.LANCZOS), (70, 60), circ.resize((R, R), Image.LANCZOS))
+disc.putalpha(circ); disc.resize((R, R), Image.LANCZOS).save(C + "badge.png")  # cover.py가 제목 위에 붙인다
 bg.save(C + "cover_bg.png")
 
 # 2장: 성명 두 장(제목 캡처)

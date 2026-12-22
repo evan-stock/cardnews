@@ -66,6 +66,9 @@ if kill:
         od.rounded_rectangle((bx, ky, bx + bw, ky + bh), 18, fill=(0, 0, 0, 165), outline=(226, 32, 32, 255), width=6)
         od.text((bx + 40, ky + 18), kill, font=fk, fill=(255, 255, 255, 255))
     im = Image.alpha_composite(im, ov)
+# 전남대 마크: 제목 바로 위 왼쪽(그라데이션 뒤에 붙여 어두워지지 않게)
+bd = Image.open("media/20261223-jnu518/cand/badge.png").convert("RGBA")
+im.alpha_composite(bd, (80, 780))
 # 로고
 lg = Image.open("brand/logo_typo_A.png").convert("RGBA")
 lh = 54; lg = lg.resize((round(lg.width * lh / lg.height), lh), Image.LANCZOS)
