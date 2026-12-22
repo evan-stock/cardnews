@@ -18,8 +18,8 @@ def single(**s):
     return V.single({"kind": "single", "box_w": BW, "title_size": 60, **s})
 def video():
     ph = TMP / "ph.png"; Image.new("RGB", (BW, BH), (255, 0, 255)).save(ph)
-    bg = single(cap=str(ph), fit="cover", box_h=BH, src="영상: 유튜브 '언발란스 식당'(11.05)",
-                sub="허경환 결혼 발표 46일 전, 무속인 설화와의 식사 자리", title="\"새신랑 기운\" 한마디에\n'귀까지 빨개진' 허경환")
+    bg = single(cap=str(ph), fit="cover", box_h=BH, src="영상: 유튜브 '언발란스 식당'(2026.11)",
+                sub="허경환 결혼 발표 한 달 전, 무속인 설화와의 식사 자리", title="\"새신랑 기운\" 한마디에\n'귀까지 빨개진' 허경환")
     import numpy as np
     a = np.asarray(bg).astype(int); ys, xs = np.where((a[..., 0] > 200) & (a[..., 1] < 60) & (a[..., 2] > 200))
     x0, y0, x1, y1 = xs.min(), ys.min(), xs.max() + 1, ys.max() + 1; w, h = (x1 - x0) // 2 * 2, (y1 - y0) // 2 * 2
@@ -45,7 +45,7 @@ def letter():
     for a, b, c, e in ((180, 470, 800, 473), (650, 636, 1300, 641)): d.line((a, b, c, e), fill=(226, 32, 32), width=8)
     im.crop((120, 50, 1325, 655)).save(TMP / "l.png")
     single(cap=str(TMP / "l.png"), pad=14, box_bg=[255, 255, 255], src="허경환 인스타그램(12.21)",
-           sub="그로부터 46일 뒤, 허경환이 직접 올린 자필 편지", title="진짜로 '결혼 발표'에\n'새 생명' 소식까지 나왔다").save(D / "03.jpg", quality=92)
+           sub="그로부터 한 달여 뒤, 허경환이 직접 올린 자필 편지", title="진짜로 '결혼 발표'에\n'새 생명' 소식까지 나왔다").save(D / "03.jpg", quality=92)
 def react():
     s = [{"kind": "reactions", "out": str(D / "04.jpg"), "bg": str(D / "cand/cover_bg.jpg"), "sub": "누리꾼 반응",
           "items": ["저번에 시청했던 거 기억나서\n성지순례 왔습니다", "ㅋㅋㅋㅋㅋ 해야죠 할 때\n뭔가 뜨끔한 거 같음",
