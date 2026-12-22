@@ -1,0 +1,24 @@
+name: tmp-pnulee
+on:
+  push:
+    branches: ["claude/project-thread-4tp3bi"]
+    paths: ["debug/pnulee_fetch.py"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            debug
+            scripts
+            media/20261222-pnulee
+      - run: bash scripts/ffmpeg_fast.sh; pip install -q -U yt-dlp playwright faster-whisper
+      - run: python3 debug/pnulee_fetch.py
+      - if: always()
+        run: |
+          git config user.name cardnews-bot; git config user.email cardnews-bot@users.noreply.github.com
+          git add --sparse media/20261222-pnulee && git commit -m "pnulee: fetch" && git push origin "HEAD:$GITHUB_REF_NAME"
