@@ -20,9 +20,12 @@ def put(im, cx, cy, tx, ty):
     for blur, op, col in ((34, 0.95, (0, 0, 0)), (9, 0.32, (255, 255, 255))):   # 뒤 그림자 + 얇은 역광
         g = a.filter(ImageFilter.GaussianBlur(blur)).point(lambda v: int(v * op)); c.paste(col, (0, 0), g)
     c.paste(lay, (0, 0), lay)
-sL, sR = 1.72, 1.0
-put(cut("media/20261222-pnujun/cand/cover_bg.png", 1020, sR, 1.25), 555 * sR, 440 * sR, 785, 400)
-put(cut("media/20261222-pnulee/cand/cover_bg.png", 676, sL, 1.2), 375 * sL, 300 * sL, 300, 440)
+# 사용자가 화질 개선해 준 사진(2026-12-22). 좌표는 가로 2012·2156 기준
+def hq(p, base, podium, cx, cy, tx, ty, s, bright):
+    k = Image.open(p).width / base
+    put(cut(p, round(podium * k), s / k, bright), cx * s, cy * s, tx, ty)
+hq(f"{D}/cand/leejh_hq.jpg", 2156, 1240, 1075, 560, 790, 400, 0.84, 1.12)
+hq(f"{D}/cand/leesh_hq.jpg", 2012, 1392, 1055, 650, 300, 440, 0.82, 1.08)
 m = Image.new("L", (1, H), 0)
 for y in range(H): m.putpixel((0, y), max(0, min(255, int((y - 850) * 2.2))))
 c.paste((8, 9, 14), (0, 0), m.resize((W, H))); c.save(f"{D}/cand/cover_bg2.png")
