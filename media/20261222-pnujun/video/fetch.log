@@ -1,21 +1,18 @@
-IG 1 ase report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
-ERROR: [Instagram] DhOycvFvugE: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+embed 481697
+imgs 13
+0 200 900 https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp
+1 200 1834 https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp
+2 200 2730 https://static.cdninstagram.com/rsrc.php/yL/r/mMvhX4currF.webp
+3 200 4380 https://static.cdninstagram.com/rsrc.php/yY/r/5OCV_xUyQ5h.webp
+4 200 5098 https://static.cdninstagram.com/rsrc.php/y9/r/MptwNl-B2pS.webp
+5 200 5038 https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp
+6 200 34864 https://static.cdninstagram.com/rsrc.php/yS/r/_l8HAvITbom.webp
+7 200 107628 https://static.cdninstagram.com/rsrc.php/y6/r/GKblPHWBBK_.webp
+8 200 422 https://static.cdninstagram.com/rsrc.php/yk/r/OtVU1oeWI3H.webp
+9 200 3370 https://static.cdninstagram.com/rsrc.php/yL/r/avQDnJ1wuet.webp
+10 200 5994 https://static.cdninstagram.com/rsrc.php/yL/r/rULIXUVt8H2.webp
+11 200 7550 https://static.cdninstagram.com/rsrc.php/yD/r/9TAuf3e3l84.webp
+12 200 13204 https://static.cdninstagram.com/rsrc.php/yh/r/8nZSTSpZ_fd.webp
+gd 4  [instagram][error] HttpError: '401 Unauthorized' for 'https://www.instagram.com/api/v1/media/4057402399072956174/info/'
 
-media/20261222-pnujun/video/ig00001.info.json {'description': '“우리는 극우가 아닙니다”…부산대 학생의 날카로운 자유발언\n\n부산대학교 학생총회에서 자유발언에 나선 이준혁 학생이 과거 운동권 세대의 이중잣대를 비판했다.\n\n영상 속 이 학생은 1980년대 학생운동을 했던 이들이 기득권이 된 지금, 오늘날 대학생들의 목소리를 대하는 태도에 문제를 제기했다. 과거 자신들의 행동과 현재 학생들을 향한 기준이 일관되는지 되물은 것이다.\n\n특히 “우리는 극우가 아닙니다”라고 강조하며, 자신들의 행동이 민주주의를 지키기 위한 것이라는 뜻을 밝혔다. 이어 권력의 주체에 따라 달라지는 민주주의의 기준과 이중잣대를 “더 이상 좌시하지 않을 겁니다”라고 말했다.\n\n함께 제시된 댓글에서는 발언에 대한 호응이 나타났다. “말 정말 잘하네. 나는 어버버하다 내려올 것 같은데”, “멋있네요” 등 학생의 전달력과 당당함을 칭찬하는 반응이 이어졌다.\n\n한 댓글 작성자는 “기득권이 된 당시 운동권 세대가 지금 운동하고자 하는 학생들을 탄압한다면 그 시절 독재와 다를 게 무엇이냐”고 비판했다. 또 다른 댓글에는 “운동권? 이제는 그저 어둠의 전사모”라는 날 선 표현도 담겼다.', 'uploader': 'ㅎㄹㅈ', 'duration': 'None', 'width': 'None', 'height': 'None', 'like_count': '876'}
-[]
-media/20261222-pnujun/video/ig00000.info.json {'description': '“우리는 극우가 아닙니다”…부산대 학생의 날카로운 자유발언\n\n부산대학교 학생총회에서 자유발언에 나선 이준혁 학생이 과거 운동권 세대의 이중잣대를 비판했다.\n\n영상 속 이 학생은 1980년대 학생운동을 했던 이들이 기득권이 된 지금, 오늘날 대학생들의 목소리를 대하는 태도에 문제를 제기했다. 과거 자신들의 행동과 현재 학생들을 향한 기준이 일관되는지 되물은 것이다.\n\n특히 “우리는 극우가 아닙니다”라고 강조하며, 자신들의 행동이 민주주의를 지키기 위한 것이라는 뜻을 밝혔다. 이어 권력의 주체에 따라 달라지는 민주주의의 기준과 이중잣대를 “더 이상 좌시하지 않을 겁니다”라고 말했다.\n\n함께 제시된 댓글에서는 발언에 대한 호응이 나타났다. “말 정말 잘하네. 나는 어버버하다 내려올 것 같은데”, “멋있네요” 등 학생의 전달력과 당당함을 칭찬하는 반응이 이어졌다.\n\n한 댓글 작성자는 “기득권이 된 당시 운동권 세대가 지금 운동하고자 하는 학생들을 탄압한다면 그 시절 독재와 다를 게 무엇이냐”고 비판했다. 또 다른 댓글에는 “운동권? 이제는 그저 어둠의 전사모”라는 날 선 표현도 담겼다.', 'uploader': 'ㅎㄹㅈ', 'duration': 'None', 'width': 'None', 'height': 'None', 'like_count': '876'}
-[]
-YT android_vr 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-
-YT tv 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-
-YT web_embedded 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-
-YT mweb 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
-
-PAGE https://www.yonhapnewstv.co.kr/search?query=%EB%B6%80%EC%82% 1658
-
-PAGE https://search.naver.com/search.naver?where=news&query=%EC%9 203800
-
-PAGE https://search.naver.com/search.naver?where=video&query=%EB% 111819
-
+fm 7314
