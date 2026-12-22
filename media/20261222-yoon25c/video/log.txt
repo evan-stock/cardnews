@@ -1,0 +1,11 @@
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://www.ktv.go.kr/content/player?content_id=704957
+실패: https://www.ktv.go.kr/content/player?content_id=704957
+total 388
+drwxr-xr-x 2 runner runner   4096 Dec 22 01:05 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 01:05 ..
+-rw-r--r-- 1 runner runner    207 Dec 22 01:05 log.txt
+-rw-r--r-- 1 runner runner   4875 Dec 22 01:05 page1.html
+-rw-r--r-- 1 runner runner 155567 Dec 22 01:05 page2.html
+-rw-r--r-- 1 runner runner  86017 Dec 22 01:05 page3.html
+-rw-r--r-- 1 runner runner 128731 Dec 22 01:05 page4.html

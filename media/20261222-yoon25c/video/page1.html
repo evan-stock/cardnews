@@ -1,0 +1,201 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>KTV VOD Player</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<meta name="title" content="윤 대통령 &amp;#34;소상공인 충분히 지원···현금 살포는 미봉책&amp;#34;" />
+<script>
+var wp_PlayerType = "VOD";
+var wp_AodType = "S";
+//###### elearningUserID = 플레이어 개인정보 설정 및 이어보기 기능에서의 사용자별 세션 아이디 입력. (빈문자열 오류 발생)
+var elearningUserID = "3.42.157.173.aaank";	// (50BYTE)
+var elearningReserve1 = ""; //이름 (100BYTE)
+var elearningReserve2 = ""; //소속 (100BYTE)
+//###### elearningUserID = 플레이어 개인정보 설정 및 이어보기 기능에서의 사용자별 세션 아이디 입력. (빈문자열 오류 발생)
+var playerContentId = "704957";
+</script>
+<script src="/resources/js/library/vodplayer/lib/hls.js"></script>
+<script src="/resources/js/library/vodplayer/lib/jquery-3.4.1.min.js"></script>
+<script src="/resources/js/library/vodplayer/extend/js/mobile-detect.min.js"></script>
+<script src="/resources/js/library/vodplayer/extend/js/env.js?v=icobsa"></script>
+<script src="/resources/js/library/vodplayer/lib/jquery.iecors.js"></script>
+
+<script>
+var view = {playerId : "divPlayer"
+		  , fileId    : "7eac5a1f-0594-4ebb-852d-c461d538011f"
+		  , thumb     : "/media/contents/image/2024/07/04/V6gdfgZktf.jpg"};
+var media;
+jQuery(document).ready(function() {
+
+	// settId를 입력하지 않으면 smil파일을 이용하여 Auto Adaptive 처리됨.
+	media = new WeNMediaPlayer(
+			  "VOD"			
+			,view.playerId
+			,""
+			,view.fileId
+			,""
+			,"100%"
+			,"100%"
+			,""    	
+			,"HLS"		
+			,""		
+			,""		
+			,"0"	    	
+			,"0"		    	
+			,"N"			
+			,""	    	
+			,""			
+			,"N"		
+			,"Y"	
+			,"N"			
+			,"N"		
+			,"N"		
+			,"N"		
+			,"Y"			
+			,"false"     
+			,""   
+			,"S"			
+			,""			
+			,""				
+			,""		
+			,""			
+			,view.thumb				
+	);
+
+	if ($("#"+view.playerId).length > 0){
+		media.show("media");
+	}
+
+});
+
+//ktvApp
+var appCheck=false;
+if (navigator.userAgent.indexOf("ktvApp_") > -1){  //기존안드로이드앱과 구분을위한 _ 추가
+	appCheck = "true";
+}
+
+//플레이어 로딩완료
+function playerLoadComplete(){
+	//console.log("로딩완료");
+	//wenplayer(view.playerId).on("play", function(event){
+	wenplayer(view.playerId).onPlay(function(event){
+		//console.log("플레이");
+		
+			vodViewCount();	//조회수증가
+		
+		
+	});
+}
+
+//조회수증가
+var viewCount = 0;
+function vodViewCount(){
+	//console.log(viewCount);
+	if (viewCount == 0){
+		$.ajax({
+			url : "/content/vodViewCount",
+			dataType : "json",
+			type : "get",
+			data : {
+				 "type" : "program"
+				,"content_id" : '704957'
+				,"ref" : ""
+			},
+			success: function(data) {},
+			error:function(request,status,error){}
+		});
+	}
+	viewCount++;
+}
+
+//플레이어 현재상태
+function playerGetState(){
+	return wenplayer(view.playerId).getState();
+}
+//플레이어 현재시간
+function playerGetPosition(){
+	return media.getPosition();
+}
+
+//플레이어 해상도
+function playerGetStreamUri(){
+	//var oPlayer = wenplayer(view.playerId);
+	//console.log(oPlayer.getQualityLevels());		//해상도종류
+	//console.log(oPlayer.getCurrentQuality());		//선택해상도
+	//console.log(wenGlobalObj.wenMapStreamFileUrl);	//스트리밍주소
+	//console.log(wenGlobalObj.wenCurrentFileId);		//파일ID
+
+	var streamUri = wenGlobalObj.wenMapStreamFileUrl.get(wenGlobalObj.wenCurrentFileId).get(0);
+	//console.log(streamUri)
+	return streamUri;
+}
+
+function getPipData(){
+	//영상중지
+	if (playerGetState() === "playing"){
+		wenplayer(view.playerId).pause();
+	}
+
+	return { streamUri : playerGetStreamUri()
+			, position  : playerGetPosition()	};
+}
+
+//받을message 선언
+window.addEventListener('message', function(e) {
+	//console.log('www.ktv message start');
+	//console.log(e.data);
+	//console.log("www.ktv e.origin : " + e.origin);
+
+	if(e.data.sendFunction === 'getPipData'){
+		//message전송
+		window.parent.postMessage({ returnFunction : e.data.sendFunction
+			                      , playerData : getPipData() } , e.origin);
+	}
+});
+
+
+
+window.addEventListener("pageshow", function(event) {
+	if (event.persisted) {
+		// BFCache에서 복원된 경우 // 뒤로가기 등
+		location.reload();
+	}
+});
+
+</script>
+</head>
+<body bgcolor="#FFFFFF" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" style="margin:0px;background:#FFFFFF">
+
+	
+	
+
+	
+		
+			<div id="divPlayer"></div>
+		
+		
+	
+
+
+	
+
+</body>
+</html>
