@@ -1,0 +1,51 @@
+{
+ "id": "20261222-unigm3",
+ "finished_at": "2026-12-22T03:58:03+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/shorts/gm6lmMB9O0c",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-unigm3/video/y1.mp4",
+   "mb": 6.7,
+   "view_count": 44457,
+   "title": "고려대 학생총회, 6시간 34분 만에 개의…규탄안 2,166표 찬성"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/shorts/FUB8_TQ1J00",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-unigm3/video/y2.mp4",
+   "mb": 8.4,
+   "view_count": 32357,
+   "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결…찬성 2166표 #shorts"
+  },
+  {
+   "n": 3,
+   "url": "https://www.youtube.com/shorts/AYYoeOnhQKE",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-unigm3/video/y3.mp4",
+   "mb": 21.2,
+   "view_count": 26563,
+   "title": "새벽 3시, 2,200여 명 모였다…고려대 총학, ‘조희대 탄핵 규탄 결의’ 채택"
+  },
+  {
+   "n": 4,
+   "url": "https://www.youtube.com/watch?v=Z9zHqYkyPcM",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-unigm3/video/y4.mp4",
+   "mb": 51.5,
+   "error": "재시도 실패",
+   "view_count": 292329,
+   "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결 / KBS 2026.12.18."
+  }
+ ]
+}
