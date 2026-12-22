@@ -10,3 +10,19 @@ drwxr-xr-x 3 runner runner   4096 Dec 22 02:37 ..
 -rw-r--r-- 1 runner runner 127473 Dec 22 02:37 page2.html
 -rw-r--r-- 1 runner runner 483397 Dec 22 02:37 page4.html
 -rw-r--r-- 1 runner runner 908902 Dec 22 02:37 v1.mp4
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] S2W0Wyzs_M0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] egBJPqQW0tQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] peNHw9l5WtQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+실패: ytsearch3:부산대_학생총회_이상혁
+total 1624
+drwxr-xr-x 2 runner runner   4096 Dec 22 02:40 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 02:39 ..
+-rw-r--r-- 1 runner runner 163355 Dec 22 02:40 img3.jpg
+-rw-r--r-- 1 runner runner   2524 Dec 22 02:40 log.txt
+-rw-r--r-- 1 runner runner  11686 Dec 22 02:40 page1.html
+-rw-r--r-- 1 runner runner  74762 Dec 22 02:40 page2.html
+-rw-r--r-- 1 runner runner 483397 Dec 22 02:39 page4.html
+-rw-r--r-- 1 runner runner 908902 Dec 22 02:39 v1.mp4

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8"/>
+	<meta name="robots" content="noindex,indexifembedded">
+	
+	<title>[현장영상] &quot;성적 맘에 안 들면 교수 바꾸면 돼&quot;&hellip;&#39;압도적 가결&#39; 부산대 학생의 &#39;뼈 때리는 비유&#39; | SBS 뉴스</title>
+	<meta name="description" content="[현장영상] &quot;성적 맘에 안 들면 교수 바꾸면 돼&quot;&hellip;&#39;압도적 가결&#39; 부산대 학생의 &#39;뼈 때리는 비유&#39; - SBS 뉴스 동영상">
+	<style>html, body {height: 100%;overflow: hidden;margin: 0px;padding: 0;background:#000000;}.SBSPlayer{width:100%;height:100%;}.SBSPlayer:focus{border: 4px solid yellow;}
+	.SBSPlayerIframe{width: 100%;height: 100%;border: none;display: block;}</style>
+	<link rel="canonical" href="https://news.sbs.co.kr/news/player.do?newsId=N1008903942">
+</head>
+<body>
+<iframe src="" class="SBSPlayerIframe" id="SBSPlayerIframe" width="100%" height="100%" frameborder="0" mozallowfullscreen webkitallowfullscreen allowfullscreen allow="autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write; accelerometer; gyroscope; web-share"
+ sandbox="allow-scripts allow-same-origin allow-presentation allow-popups allow-forms" fetchpriority="high"></iframe>
+<div class='SBSPlayer' id="SBSPlayerOrigin">
+    <INPUT TYPE='hidden' ID='CONTENT_ID' VALUE='N1008903942' />
+    <INPUT TYPE='hidden' ID='CONTENT_TYPE' VALUE='NEWS' />
+    <INPUT TYPE='hidden' ID='PLAYER_MODE' VALUE='' />
+    <INPUT TYPE='hidden' ID='CUSTOM_PARAM' VALUE='' />
+    <INPUT TYPE='hidden' ID='AUTOPLAY' VALUE='Y' />
+    <INPUT TYPE='hidden' ID='NOAD' VALUE='N' />
+    <INPUT TYPE='hidden' ID='SCRAP' VALUE='Y' />
+    <INPUT TYPE='hidden' ID='DEFAULT_IMAGE' VALUE='' />
+    <INPUT TYPE='hidden' ID='HOME_URL' VALUE='' />
+    <INPUT TYPE='hidden' ID='WMODE' value='opaque' />
+    <INPUT TYPE='hidden' ID='REFER_URL' value='' />
+    <INPUT TYPE='hidden' ID='CURRENTSECOND' value='' />
+</div>
+<img id="notice-oldbrowser" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" alt="구형 브라우저 동영상 불가 및 대체 브라우저 안내" width="100%" style="display:none;" loading="async"/>
+<script>
+	
+/**
+ * 부모 ↔ 이 iframe ↔ 내부 iframe(플레이어) 사이에서
+ * postMessage를 중계해 주는 브릿지
+ *
+ * @param {string} innerFrameId 내부 iframe의 id (예: "SBSPlayerIframe")
+ * @param {Array<string>} allowedOrigins 허용할 origin 리스트 (보안용)
+ */
+function setupMessageBridge(innerFrameId, allowedOrigins) {
+    var innerFrame = document.getElementById(innerFrameId);
+
+    if (!innerFrame) {
+        console.warn("setupMessageBridge: inner iframe not found:", innerFrameId);
+        return;
+    }
+
+    window.addEventListener("message", function (event) {
+        var data = event.data;
+        var source = event.source;
+        var origin = event.origin;
+
+        // 1) origin 필터 (보안용, 필요 없으면 주석)
+        if (Array.isArray(allowedOrigins) && allowedOrigins.length > 0) {
+            if (allowedOrigins.indexOf(origin) === -1 && allowedOrigins.indexOf("*") === -1) {
+                // console.warn("Blocked message from origin:", origin);
+                return;
+            }
+        }
+
+        // 2) 이미 브릿지를 통해 한번 지나간 메시지는 다시 중계하지 않기 (__fromBridge 플래그)
+        if (!data || data.__fromBridge) {
+            return;
+        }
+
+        // 3) 부모 → 내부 iframe 방향
+        if (source === window.parent) {
+            // console.log("Bridge: message from parent → inner iframe", data);
+            if (innerFrame.contentWindow) {
+                innerFrame.contentWindow.postMessage(
+                    Object.assign({}, data, {
+                        __fromBridge: true,
+                        __via: "parent-to-inner"
+                    }),
+                    "*"
+                );
+            }
+            return;
+        }
+
+        // 4) 내부 iframe → 부모 방향
+        if (innerFrame.contentWindow && source === innerFrame.contentWindow) {
+            // console.log("Bridge: message from inner iframe → parent", data);
+            if (window.parent && window.parent !== window) {
+                window.parent.postMessage(
+                    Object.assign({}, data, {
+                        __fromBridge: true,
+                        __via: "inner-to-parent"
+                    }),
+                    "*"
+                );
+            }
+            return;
+        }
+
+        // 그 외 출처는 무시 (원하면 로그만)
+        // console.log("Bridge: unknown source, ignored", data);
+    });
+}
+
+ setupMessageBridge("SBSPlayerIframe", [
+	    "*"   // 필요하면 임시로 전체 허용
+]);
+ 
+	//jQuery 없이 변경
+	document.addEventListener('DOMContentLoaded', function() {
+	    try{
+			if (isLowMSIE()) {
+		        document.getElementById('SBSPlayerOrigin').style.display = 'none';
+		        const noticeOldBrowser = document.getElementById('notice-oldbrowser');
+		        noticeOldBrowser.src = "https://img.sbs.co.kr/newimg/news/20201203/201497591_1280.jpg";
+		        noticeOldBrowser.style.display = 'block';
+		        noticeOldBrowser.style.cursor = 'pointer';
+		        noticeOldBrowser.addEventListener('click', edgedownload);
+		    } else {
+		        setTimeout(()=>{CreateSBSPlayer();},10);
+		    }
+	    }catch(e){
+	    	setTimeout(()=>{CreateSBSPlayer();},10);
+	    }
+	});
+	
+	function edgedownload (){
+		window.open(
+			'https://support.microsoft.com/ko-kr/topic/internet-explorer-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0-d49e1f0d-571c-9a7b-d97e-be248806ca70',
+			'edge',
+			'menubar=yes,location=yes,resizable=yes,scrollbars=yes,status=yes'
+		);
+		
+		// 2026.11.26.김요한.수정 - XSS 스크립트방지
+		
+		document.location.href='microsoft-edge:https://news.sbs.co.kr/news/endPage.do?news_id=N1008903942&plnk=MSIE&cooper=SBSNEWSVIEWER';
+	}
+	function isLowMSIE(){
+		if(navigator.userAgent.indexOf('MSIE 6') > -1 || 
+				navigator.userAgent.indexOf('MSIE 7') > -1 || 
+				navigator.userAgent.indexOf('MSIE 8') > -1 || 
+				navigator.userAgent.indexOf('MSIE 9') > -1){
+			return true;		
+		}
+		return false;
+	}
+	function CreateSBSPlayer() {
+		var objectTag="";
+		var flashVars="";
+
+		var contentID="";
+		var playerType="";
+		var playerMode="";
+		var playerAutoplay="N";
+		var playerNoAD = "N";
+		var wmode="";
+		var replaceUrl = "";
+		var currentSecondParam = "";
+		
+		var contentID = document.getElementById("CONTENT_ID") ? document.getElementById("CONTENT_ID").value : null;
+		var playerType = document.getElementById("CONTENT_TYPE") ? document.getElementById("CONTENT_TYPE").value : null;
+		var playerMode = document.getElementById("PLAYER_MODE") ? document.getElementById("PLAYER_MODE").value : null;
+		var playerNoAD = document.getElementById("NOAD") ? document.getElementById("NOAD").value : null;
+
+		var playerAutoplay;
+		try {
+		    playerAutoplay = document.getElementById("AUTOPLAY") ? document.getElementById("AUTOPLAY").value : null;
+		} catch (e) {
+		    console.error(e);
+		}
+
+		var wmode = "window";
+		if (document.getElementById("WMODE")) {
+		    var wmodeValue = document.getElementById("WMODE").value;
+		    if (wmodeValue !== "" && typeof wmodeValue !== "undefined") {
+		        wmode = wmodeValue;
+		    }
+		}
+
+		var currentSecondParam = "";
+		if (document.getElementById("CURRENTSECOND")) {
+		    var currentSecondValue = document.getElementById("CURRENTSECOND").value;
+		    if (currentSecondValue !== "" && typeof currentSecondValue !== "undefined") {
+		        currentSecondParam = "&t=" + currentSecondValue;
+		    }
+		}
+		try {
+		    var iframe = document.getElementById("SBSPlayerIframe");
+		    if (!iframe) {
+		        console.warn("SBSPlayerIframe not found.");
+		        return;
+		    }
+
+		    // ZUM
+		    if (isZum()) {
+		        iframe.src =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=SBSNEWS&cooper=ZUM" +
+		            "&autoplay=Y&vodId=" +
+		            "&embedtype=news_embed_zum" +
+		            currentSecondParam;
+		        return;
+		    }
+
+		    // 네이트
+		    if (isNate()) {
+		        iframe.src =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=NATE&cooper=NATE" +
+		            "&autoplay=Y&vodId=" +
+		            "&embedtype=news_embed_nate" +
+		            currentSecondParam;
+		        return;
+		    }
+
+		    // 스브프리미엄
+		    if (isPremium()) {
+		        iframe.src =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=PREMIUM&cooper=PREMIUM" +
+		            "&autoplay=Y&vodId=" +
+		            currentSecondParam;
+		        return;
+		    }
+
+		    // AMP 타입
+		    if (
+		        document.location.href.indexOf("type=NEWS") > -1 &&
+		        document.location.href.indexOf("plink=SBSNEWSAMP") > -1
+		    ) {
+		        var replaceUrl =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=SBSNEWSAMP" +
+		            currentSecondParam;
+
+		        if (document.location.href.indexOf("cooper=ZUM") > -1) {
+		            replaceUrl =
+		                "/news/newsPlayerIframe.do?news_id=" + contentID +
+		                "&type=NEWS&plink=SBSNEWS&cooper=SBSNEWSAMP" +
+		                "&autoplay=Y" +
+		                currentSecondParam;
+		        }
+
+		        iframe.src = replaceUrl;
+		        return;
+		    }
+
+		    // stg / 10.10 / mnews referrer
+		    if (
+		        document.referrer.indexOf("stg.") > -1 ||
+		        document.referrer.indexOf("10.10.") > -1 ||
+		        document.referrer.indexOf("mnews.sbs.co.kr") > -1
+		    ) {
+		        iframe.src =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=SBSNEWS" +
+		            "&autoplay=" + playerAutoplay +
+		            "&playmode=" + playerMode +
+		            "&NoAD=" + playerNoAD +
+		            "&vodId=" +
+		            currentSecondParam;
+		        return;
+		    }
+
+		    // news.sbs.co.kr
+		    if (document.location.href.indexOf("news.sbs.co.kr") > -1) {
+		        iframe.src =
+		            "/news/newsPlayerIframe.do?news_id=" + contentID +
+		            "&type=NEWS&plink=SBSNEWS" +
+		            "&autoplay=" + playerAutoplay +
+		            "&playmode=" + playerMode +
+		            "&NoAD=" + playerNoAD +
+		            "&vodId=" +
+		            currentSecondParam;
+		        return;
+		    }
+
+		} catch (e) {
+		    console.error(e);
+		}
+
+		// fallback
+		var iframe = document.getElementById("SBSPlayerIframe");
+		if (iframe) {
+		    iframe.src =
+		        "/news/newsPlayerIframe.do?news_id=" + contentID +
+		        "&type=NEWS&plink=SBSNEWS&cooper=ZUM" +
+		        "&autoplay=Y&vodId=" +
+		        "&embedtype=sbs_news_desktop";
+		}
+
+	}
+	
+	function isZum() {
+	    const href = document.location.href;
+	    return ["type=NEWS", "plink=ZUM", "cooper=ZUM"].every(param => href.includes(param));
+	}
+
+	
+	function isNate() {
+	    const href = document.location.href;
+	    return ["type=NEWS", "plink=NATE", "cooper=NATE"].every(param => href.includes(param));
+	}
+
+	function isPremium() {
+	    const href = document.location.href;
+	    return ["type=NEWS", "plink=PREMIUM"].every(param => href.includes(param));
+	}
+	
+</script>
+</body>
