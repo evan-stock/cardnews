@@ -1,13 +1,10 @@
 import json,os,subprocess,time
 from playwright.sync_api import sync_playwright
-O='media/20261222-yoon25/src'; os.makedirs(O,exist_ok=True); L=open(O+'/log.txt','w')
+O='media/20261222-yoon25/src'; os.makedirs(O,exist_ok=True); L=open(O+'/log2.txt','w')
 def log(*a): print(*a,flush=True); print(*a,file=L,flush=True)
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126 Safari/537.36'
 def curl(u,o,ref=''): 
     r=subprocess.run(['curl','-sSL','-m','40','-A',UA,'-e',ref,'-o',O+'/'+o,u],capture_output=True,text=True); log(o,r.returncode,r.stderr[:200])
-curl('https://image.fnnews.com/resource/media/image/2026/11/30/202611301523419453_l.jpg','kim1130.jpg','https://www.fnnews.com/')
-curl('https://newsimage.einfomax.co.kr/PYH2026121405130001300_P2.jpg','kim1214.jpg','https://kbthink.com/')
-curl('https://image.fnnews.com/resource/media/image/2026/12/20/202612201650005223_l.jpg','dang1220.jpg','https://www.fnnews.com/')
 urls=[]
 def dl(name,page_url,play=None):
     urls.clear()
@@ -33,12 +30,14 @@ def dl(name,page_url,play=None):
         r=subprocess.run(['ffmpeg','-loglevel','error','-y','-rw_timeout','20000000','-user_agent',UA,'-headers',f'Referer: {page_url}\r\n','-i',u,'-t','400','-c','copy','-bsf:a','aac_adtstoasc',o],capture_output=True,text=True)
         log('ff',u[:120],r.returncode,r.stderr[-300:])
         if os.path.exists(o) and os.path.getsize(o)>200000: break
-dl('ktv','https://www.ktv.go.kr/content/player?content_id=704957')
+# ktv.mp4 는 받음(playlist.m3u8)
 from faster_whisper import WhisperModel
-m=WhisperModel('small',device='cpu',compute_type='int8')
+m=WhisperModel('medium',device='cpu',compute_type='int8')
 for f in ('src/ktv.mp4','src/ref.mp4'):
     p='media/20261222-yoon25/'+f
     if not os.path.exists(p): continue
     log(subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,duration,bit_rate','-of','csv=p=0',p],capture_output=True,text=True).stdout)
-    s,_=m.transcribe(p,language='ko',word_timestamps=True)
+    import numpy as np
+    a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+    s,_=m.transcribe(a,language='ko',word_timestamps=True)
     json.dump([{'s':x.start,'e':x.end,'t':x.text,'w':[[w.word,round(w.start,2),round(w.end,2)] for w in x.words]} for x in s],open(p[:-4]+'.words.json','w'),ensure_ascii=False,indent=0)
