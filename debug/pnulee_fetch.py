@@ -22,7 +22,7 @@ for h in [h for h in hits if (".mp4" in h or ".m3u8" in h) and not re.search(r"a
     if r.returncode: L("dl fail",h[:120],r.stderr[-200:]); continue
     d=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",D+"/t.mp4"],capture_output=True,text=True).stdout or 0)
     L("dl",h[:160],d,os.path.getsize(D+"/t.mp4"))
-    if d>120: os.replace(D+"/t.mp4",D+"/sbs.mp4"); break
+    if d>120: subprocess.run(["ffmpeg","-y","-loglevel","error","-i",D+"/t.mp4","-c:v","libx264","-preset","veryfast","-crf","20","-maxrate","4M","-bufsize","8M","-c:a","aac","-b:a","160k",D+"/sbs.mp4"],check=True); break
 if os.path.exists(D+"/t.mp4"): os.remove(D+"/t.mp4")
 import numpy as np
 from faster_whisper import WhisperModel
