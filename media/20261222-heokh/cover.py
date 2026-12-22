@@ -11,7 +11,7 @@ if os.path.exists("/opt/pw-browsers/chromium"):
 from cardnews.render import render
 D = Path(__file__).resolve().parent
 W, H = 1080, 1350
-T = os.environ.get("T", "허경환 '결혼' 맞힌 무당\n발표 '46일 전' 소름 영상")
+T = os.environ.get("T", "무당한테 '딱 걸린' 허경환\n46일 뒤 진짜 '결혼 발표'")  # 사용자 12.22 후보 B 선택
 Q = os.environ.get("Q", "\"경환님\n결혼하실 거예요?\"")
 OUT = os.environ.get("OUT", "01.jpg")
 def grab(t, delogo, out):
