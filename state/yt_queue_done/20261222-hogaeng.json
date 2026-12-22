@@ -1,0 +1,28 @@
+{
+ "id": "20261222-hogaeng",
+ "finished_at": "2026-12-22T23:31:24+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=wc_SgltzZ84",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-hogaeng/video/y1.mp4",
+   "mb": 25.9,
+   "view_count": 2767,
+   "title": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상] / 채널A"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=YxK93qbCLNg",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-hogaeng/video/y2.mp4",
+   "mb": 24.0,
+   "view_count": 2020,
+   "title": "이재명, 한미정상회담 두고 \"아낌없이 퍼주는 글로벌 호갱 외교\""
+  }
+ ]
+}
