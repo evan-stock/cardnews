@@ -1,52 +1,21 @@
-fm 1 200 video/mp4 
-938,1192
+IG 1 ase report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ERROR: [Instagram] DhOycvFvugE: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
 
-32.116667
- 
-fm 2 200 video/mp4 
-938,1192
+media/20261222-pnujun/video/ig00001.info.json {'description': '“우리는 극우가 아닙니다”…부산대 학생의 날카로운 자유발언\n\n부산대학교 학생총회에서 자유발언에 나선 이준혁 학생이 과거 운동권 세대의 이중잣대를 비판했다.\n\n영상 속 이 학생은 1980년대 학생운동을 했던 이들이 기득권이 된 지금, 오늘날 대학생들의 목소리를 대하는 태도에 문제를 제기했다. 과거 자신들의 행동과 현재 학생들을 향한 기준이 일관되는지 되물은 것이다.\n\n특히 “우리는 극우가 아닙니다”라고 강조하며, 자신들의 행동이 민주주의를 지키기 위한 것이라는 뜻을 밝혔다. 이어 권력의 주체에 따라 달라지는 민주주의의 기준과 이중잣대를 “더 이상 좌시하지 않을 겁니다”라고 말했다.\n\n함께 제시된 댓글에서는 발언에 대한 호응이 나타났다. “말 정말 잘하네. 나는 어버버하다 내려올 것 같은데”, “멋있네요” 등 학생의 전달력과 당당함을 칭찬하는 반응이 이어졌다.\n\n한 댓글 작성자는 “기득권이 된 당시 운동권 세대가 지금 운동하고자 하는 학생들을 탄압한다면 그 시절 독재와 다를 게 무엇이냐”고 비판했다. 또 다른 댓글에는 “운동권? 이제는 그저 어둠의 전사모”라는 날 선 표현도 담겼다.', 'uploader': 'ㅎㄹㅈ', 'duration': 'None', 'width': 'None', 'height': 'None', 'like_count': '876'}
+[]
+media/20261222-pnujun/video/ig00000.info.json {'description': '“우리는 극우가 아닙니다”…부산대 학생의 날카로운 자유발언\n\n부산대학교 학생총회에서 자유발언에 나선 이준혁 학생이 과거 운동권 세대의 이중잣대를 비판했다.\n\n영상 속 이 학생은 1980년대 학생운동을 했던 이들이 기득권이 된 지금, 오늘날 대학생들의 목소리를 대하는 태도에 문제를 제기했다. 과거 자신들의 행동과 현재 학생들을 향한 기준이 일관되는지 되물은 것이다.\n\n특히 “우리는 극우가 아닙니다”라고 강조하며, 자신들의 행동이 민주주의를 지키기 위한 것이라는 뜻을 밝혔다. 이어 권력의 주체에 따라 달라지는 민주주의의 기준과 이중잣대를 “더 이상 좌시하지 않을 겁니다”라고 말했다.\n\n함께 제시된 댓글에서는 발언에 대한 호응이 나타났다. “말 정말 잘하네. 나는 어버버하다 내려올 것 같은데”, “멋있네요” 등 학생의 전달력과 당당함을 칭찬하는 반응이 이어졌다.\n\n한 댓글 작성자는 “기득권이 된 당시 운동권 세대가 지금 운동하고자 하는 학생들을 탄압한다면 그 시절 독재와 다를 게 무엇이냐”고 비판했다. 또 다른 댓글에는 “운동권? 이제는 그저 어둠의 전사모”라는 날 선 표현도 담겼다.', 'uploader': 'ㅎㄹㅈ', 'duration': 'None', 'width': 'None', 'height': 'None', 'like_count': '876'}
+[]
+YT android_vr 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 
-36.016667
- 
-YT 부산대 이준혁
-S3Ftv0Kasuw | "당신들이 하면 민주화 운동, 우리가 하면 극우 운동?"…부산대 21학번 학생이 던진 질문 [현장쏙] / 연합뉴스TV(YonhapnewsTV) | 연합뉴스TV | 328 | 11487
-QzYmcX2LA_A | 【#예능썰】 인생이 시트콤, 이준혁 국가권력급 썰 몰아보기 | 라디오스타 | TVPP | MBC 160921 방송 외 | TV-People | 2383 | 613948
-wcRfC_S-kw0 | 이름에게(cover 키보드-이준혁, 보컬-예린,최혜영 - 2022 소리터 가을 온천천버스킹 | 부산대학교 소리터 pnu music band | 297 | 251
-pjMMYUIhHMQ | Hello(cover 보컬-손병규,키보드-이준혁) - 소리터 가을 온천천버스킹 | 부산대학교 소리터 pnu music band | 256 | 171
-gD18FSu8Uek | Vocal in YUNiverse 2nd 연말 프로젝트(음원 ver.) / 잠이 오질 않네요 - Cover by 이준혁 | Vocal_in_YUNiverse | 283 | 76
-_d5tvpYlKxI | 경북대 스트라이크 이준혁 타격 | VITA TV | 126 | 331
-BMvE5Fwak6Y | 팜픽 홍보영상 | 부산대 약대 학생회 WITH | 109 | 216
-Iv3ItzDbATE | 1  팝핀   임윤구,김준혁,신찬용,이준혁,최유창 | 입큰개그리 IPKN GAGRY CNU | 120 | 294
-F9RuFuifsCI | 16. 05. 01 부산대 점프 vs 경남대 파이오니아 3쿼터 | JUMP PNU | 534 | 435
-q7Y4gkGJKs4 | [CINE-YOUTH] 땅콩 작전(peanut operation)(2026) / 땅콩 무비즈(Peanut Movies) | 부산대학교 예술문화영상학과 | 873 | 257
-ZXD9p30VxD8 | 남대,남일 200m  결승, 48회 KBS배 전국육상선수권 in 예천 | Track & Field Korea | 89 | 1387
-PYiDF6BTaBo | 남자 대학부 100미터 결승 - 2019 전국체전 | sportsKorea 스포츠코리아 | 179 | 1577
-jn5mHxaLkz4 | 좋은나라 온라인 여름 버스킹 //  John Legend - All of me | 부산대 좋은나라 - PNU Good nation | 284 | 479
-3mT8gfG75QA | 진격의 부산시 선수단 '전국체전 제패하라!' | 국제신문 | 106 | 6122
-w-gu4HnFL0E | [2017 전국대회] 170821 부산대 화경 vs 경북대학교 스트라이크strike중앙동아리 | VITA TV | 5615 | 579
+YT tv 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 
-YT 부산대 이준혁 학생총회 발언
-S3Ftv0Kasuw | "당신들이 하면 민주화 운동, 우리가 하면 극우 운동?"…부산대 21학번 학생이 던진 질문 [현장쏙] / 연합뉴스TV(YonhapnewsTV) | 연합뉴스TV | 328 | 11487
+YT web_embedded 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 
-YT 우리가 하는 건 극우 운동입니까 부산대
-Q69I0XPeevI | 이준석 폭주, 또 털린 김기현 멘붕왔다!ㅋㅋㅋ 이재오 일침 "김재원 쓰리아웃, 조수진 밥많이, 이용 간신질" - 부산대 교수들 '윤석열 규탄' 시국선언 예고.. 이재명 비판 | 알리미 황희두 | 334 | 42341
-w8G49WDrGhY | 기도를 배우는 중입니다 0_“우리 기도, 현주소는?” | 하나복DNA네트워크 | 2894 | 24913
-j4oo61ItEVo | [역사다방65회] 혐오의 칼에 남이 찔려도 나만 아니면 된다는 비겁  | 찬탁 vs 반탁 구도는 왜 허구인가? | 정준희의 해시티비 | 8864 | 28462
-8gAOT7AnTR4 | [현대사라떼65] 자주독립 민족국가의 염원이 반탁이란 허구 속에 흩어지다 | 역사다방 65회 | 정준희의 해시티비 | 4448 | 3413
-Be1nXExfqlY | 🔴속보 | 한동훈 “윤석열 부부, 발목 잡지 말고 민주당 가라!” | SBS 대선 라이브 | SBS 뉴스 | 6475 | 12110
-8szSxryrKMU | [주진우라이브] 풀영상 - 조수진 최고위원의 '밥 한 공기' 발언 논란 + 대통령이 거부권 행사한 양곡관리법의 미래는?ㅣKBS 230405 방송 | KBS 1라디오 | 6820 | 24336
-DfELPmnyiGM | '5.18 Forum' sparks controversy across aisles... Jeon Won-chaek agrees, "It needs to be done" #Le... | OBS 시사 | 161 | 90539
-YRw0j_MuMb4 | 트럼프를 거슬리게 한 남자, 조란 맘다니는 누구? [뉴스in뉴스] / KBS  2025.07.02. | KBS News | 454 | 113776
-rG0jUUf1XIY | 개헌안, 다시 국회로…'반대' 국힘 이탈표 나올까 / 연합뉴스TV (YonhapnewsTV) | 연합뉴스TV | 159 | 8058
-I1UlZg_aToA | 보수텃밭 울산 남구, 민주당  최덕종 후보 당선 !!! | 이송원TV | 5573 | 17450
-UA93g74WUmE | [팩트체크K] “日 정부, 한국 여행 경보 발령?”…따져보니 / KBS뉴스(News) | KBS News | 217 | 3425
-Mj45_4iLHTI | 대통령실 "확대해석 바람직하지 않아"...강기훈은 누구? / YTN |  YTN | 220 | 7749
+YT mweb 1 -do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
 
-YT 채널PNU 부산대 학생총회 자유발언
-lCZQZtucABc | 부산대 학생총회 레전드 발언 모음집｜“바다가 한강에게 질 순 없다!” 8년 만에 3,928명 집결 | 권력의 수읽기 | 1763 | 240
-p1CdbOpR_hc | 부산대 학생총회 발언 모음 “우리가 극우입니까?”… | 조선영상실록 | 344 | 36
-nmlMCB8dtxw | [Breaking] Closing remarks by PNU Student Body President... "The official stance of Pusan Nationa... | 채널A News | 241 | 188572
-sxl64ZT4D5I | Pusan National University student takes the podium: "If we fail to convene, they'll say we countr... | 채널A News | 86 | 98647
-Y8nVp0y-nTs | 김지성, 탄핵 찬성 외부인 향해 “우리 부산대학교의 이름을 절대 사용할 수 없습니다” | 보수의 발견 특별편 | 보수의 발견 | 343 | 3
-CWYYTAP_SSo | “이젠 우리 차례입니다” 중앙대·고려대·부산대·연세대 학생들의 시국선언 | 보수의 발견 특별편 | 보수의 발견 | 271 | 0
+PAGE https://www.yonhapnewstv.co.kr/search?query=%EB%B6%80%EC%82% 1658
+
+PAGE https://search.naver.com/search.naver?where=news&query=%EC%9 203800
+
+PAGE https://search.naver.com/search.naver?where=video&query=%EB% 111819
 
