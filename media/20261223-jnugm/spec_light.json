@@ -1,0 +1,140 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/g_votes.png",
+  "src": "출처: 매일신문·헤럴드경제(2026.12.22)",
+  "sub": "조희대 대법원장 탄핵소추를 두고 열린 총회",
+  "title": "다른 대학은 줄줄이\n탄핵 규탄 '가결'",
+  "out": "media/20261223-jnugm/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/g_election.png",
+  "src": "출처: 중앙선거관리위원회",
+  "sub": "그런데 전남대가 있는 광주는",
+  "title": "이재명 대통령 득표율\n'84.77%' 나온 곳",
+  "out": "media/20261223-jnugm/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/2_난이도댓글.jpg",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "한양대생 글에 퍼진 전남대생 댓글",
+  "title": "“너네랑은\n'난이도'가 달라 ㅋㅋ”",
+  "out": "media/20261223-jnugm/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/g_two.png",
+  "src": "출처: 전남대 중앙운영위원회·총학생회장 성명",
+  "sub": "회장은 이후 사과하고 글을 내렸습니다",
+  "title": "학생 대표끼리도\n입장이 '정반대'",
+  "out": "media/20261223-jnugm/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 750,
+  "cap_max_h": 790,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/fm_gonggo",
+  "src": "출처: 전남대 총학생회 공고",
+  "sub": "서명 1,000여 명, 기준 5,000명엔 못 미쳤지만",
+  "title": "총학생회가\n총회를 '열기로' 했다",
+  "out": "media/20261223-jnugm/07.jpg",
+  "cap_crop": [
+   70,
+   60,
+   1109,
+   1150
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 900,
+  "cap_max_h": 790,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/g_place.png",
+  "src": "출처: 전남대 총학생회 안내",
+  "sub": "그리고 하루 전, 장소는 5·18광장으로",
+  "title": "외부인 출입 통제\n'정치인 방문 금지'",
+  "out": "media/20261223-jnugm/08.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 920,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/9_보여줄게짤.webp",
+  "src": "출처: 에브리타임(2026.12.22) 일부",
+  "sub": "총회 전날 밤 전남대생이 올린 짤",
+  "title": "맞서야 할 상대에\n'부모님'까지 있다",
+  "out": "media/20261223-jnugm/09.jpg",
+  "cap_crop": [
+   75,
+   1021,
+   1205,
+   1990
+  ]
+ }
+]
