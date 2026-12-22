@@ -1,0 +1,18 @@
+{
+ "id": "20261222-yjs2016c",
+ "finished_at": "2026-12-22T23:50:53+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=gUXwXUanI9I",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-yjs2016c/video/y1.mp4",
+   "mb": 65.5,
+   "error": "재시도 실패",
+   "view_count": 220706,
+   "title": "[2016 MBC Entertainment Awards]2016MBC 방송연예대상- Jae-suk, 영예의 '대상' 수상!! '20161229"
+  }
+ ]
+}
