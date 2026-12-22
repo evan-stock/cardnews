@@ -55,42 +55,6 @@
  },
  {
   "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-ewhapill/cand/open_card.png",
-  "src": "출처: 온라인 커뮤니티(2026.12.23)",
-  "sub": "그런데 이걸 밤새 응원한 곳은",
-  "title": "여대와 가장 멀어 보이던\n'남초 커뮤니티'였다",
-  "out": "media/20261223-ewhapill/05.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 900,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   17,
-   17,
-   17
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-ewhapill/cand/yeocho_c.png",
-  "src": "출처: 온라인 커뮤니티(2026.12.22~23)",
-  "sub": "반면 여초 커뮤니티에서는",
-  "title": "“수치스럽다” “자랑스러워지네”\n댓글 417개로 '엇갈린 반응'",
-  "out": "media/20261223-ewhapill/06.jpg"
- },
- {
-  "theme": "light",
   "box_w": 960,
   "cap_max_h": 880,
   "sub_pos": "below",
@@ -103,9 +67,9 @@
   "fit": "contain",
   "cap": "media/20261223-ewhapill/cand/pill.png",
   "src": "출처: 온라인 커뮤니티(2026.12.23)",
-  "sub": "그날 밤 조회 19만 회를 넘긴 글",
+  "sub": "그런데 그날 밤 조회 19만 회를 넘긴 글",
   "title": "이대 총회 보고\n'빨간약' 먹었다는 사람",
-  "out": "media/20261223-ewhapill/07.jpg"
+  "out": "media/20261223-ewhapill/05.jpg"
  },
  {
   "theme": "light",
@@ -123,7 +87,7 @@
   "src": "출처: 에브리타임(2026.12.22) 재구성",
   "sub": "대학생들 사이에서도 하루 전부터",
   "title": "“이 기회에 '사라졌음' 하는가”\n공감 371개",
-  "out": "media/20261223-ewhapill/08.jpg"
+  "out": "media/20261223-ewhapill/06.jpg"
  },
  {
   "theme": "light",
@@ -141,6 +105,6 @@
   "src": "출처: 에브리타임(2026.12.22)",
   "sub": "그러자 5년 전 그 그래프를 들고",
   "title": "'남녀갈등' 종영 인사까지\n올라온 상황 ㅋㅋ",
-  "out": "media/20261223-ewhapill/09.jpg"
+  "out": "media/20261223-ewhapill/07.jpg"
  }
 ]
