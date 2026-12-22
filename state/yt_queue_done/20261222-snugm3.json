@@ -1,0 +1,22 @@
+{
+ "id": "20261222-snugm3",
+ "finished_at": "2026-12-22T23:09:08+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=RK4UI2Ew6zQ",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=N9jEDgYzl1k",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
