@@ -15,7 +15,7 @@ jobs:
           sparse-checkout: |
             debug
             scripts
-      - run: bash scripts/ffmpeg_fast.sh; pip install -q -U yt-dlp faster-whisper
+      - run: bash scripts/ffmpeg_fast.sh
       - run: python3 debug/pnulee_fetch.py
       - if: always()
         run: |
