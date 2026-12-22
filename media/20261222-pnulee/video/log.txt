@@ -1,0 +1,12 @@
+ERROR: [Instagram] DhOYyg1T7eg: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+실패: https://www.instagram.com/p/DhOY0niE09A/
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://news.sbs.co.kr/news/endPage.do?news_id=N1008903942
+실패: https://news.sbs.co.kr/news/endPage.do?news_id=N1008903942
+total 1504
+drwxr-xr-x 2 runner runner   4096 Dec 22 02:37 .
+drwxr-xr-x 3 runner runner   4096 Dec 22 02:37 ..
+-rw-r--r-- 1 runner runner    494 Dec 22 02:37 log.txt
+-rw-r--r-- 1 runner runner 127473 Dec 22 02:37 page2.html
+-rw-r--r-- 1 runner runner 483397 Dec 22 02:37 page4.html
+-rw-r--r-- 1 runner runner 908902 Dec 22 02:37 v1.mp4
