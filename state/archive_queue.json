@@ -35,73 +35,10 @@
   ]
  },
  {
-  "id": "20261214-bubryun",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261214-bubryun/01.jpg",
-   "media/20261214-bubryun/02.jpg",
-   "media/20261214-bubryun/03.jpg",
-   "media/20261214-bubryun/04.jpg",
-   "media/20261214-bubryun/05.jpg",
-   "media/20261214-bubryun/06.jpg",
-   "media/20261214-bubryun/07.jpg",
-   "media/20261214-bubryun/08.jpg",
-   "media/20261214-bubryun/09.jpg",
-   "media/20261214-bubryun/10.jpg",
-   "media/20261214-bubryun/all.jpg",
-   "media/20261214-bubryun/cov_f1.jpg",
-   "media/20261214-bubryun/cov_f2.jpg",
-   "media/20261214-bubryun/cov_f3.jpg",
-   "media/20261214-bubryun/cov_g1.jpg",
-   "media/20261214-bubryun/cov_g2.jpg",
-   "media/20261214-bubryun/cov_g3.jpg",
-   "media/20261214-bubryun/cov_h1.jpg",
-   "media/20261214-bubryun/cov_h2.jpg",
-   "media/20261214-bubryun/cov_i1.jpg",
-   "media/20261214-bubryun/cov_mid1.jpg",
-   "media/20261214-bubryun/cov_mid2.jpg",
-   "media/20261214-bubryun/cov_n1.jpg",
-   "media/20261214-bubryun/cov_n2.jpg",
-   "media/20261214-bubryun/cov_t1.jpg",
-   "media/20261214-bubryun/cov_t2.jpg",
-   "media/20261214-bubryun/cov_t3.jpg"
-  ]
- },
- {
-  "id": "20261214-bubryun-6",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261214-bubryun-6/01.jpg",
-   "media/20261214-bubryun-6/02.jpg",
-   "media/20261214-bubryun-6/03.jpg",
-   "media/20261214-bubryun-6/04.jpg",
-   "media/20261214-bubryun-6/05.jpg",
-   "media/20261214-bubryun-6/06.jpg",
-   "media/20261214-bubryun-6/07.jpg",
-   "media/20261214-bubryun-6/08.jpg",
-   "media/20261214-bubryun-6/09.jpg",
-   "media/20261214-bubryun-6/10.jpg"
-  ]
- },
- {
   "id": "20261214-charizard-reel",
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261214-charizard-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261214-kimeojun",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261214-kimeojun/01.jpg",
-   "media/20261214-kimeojun/02.jpg",
-   "media/20261214-kimeojun/03.jpg",
-   "media/20261214-kimeojun/04.jpg",
-   "media/20261214-kimeojun/05.jpg",
-   "media/20261214-kimeojun/06.jpg",
-   "media/20261214-kimeojun/07.jpg",
-   "media/20261214-kimeojun/all.jpg"
   ]
  },
  {
@@ -117,35 +54,6 @@
    "media/20261214-leeyh/07.jpg",
    "media/20261214-leeyh/08.jpg",
    "media/20261214-leeyh/all.jpg"
-  ]
- },
- {
-  "id": "20261214-metadown",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261214-metadown/01.jpg",
-   "media/20261214-metadown/02.jpg",
-   "media/20261214-metadown/03.jpg",
-   "media/20261214-metadown/04.jpg",
-   "media/20261214-metadown/05.jpg",
-   "media/20261214-metadown/06.jpg",
-   "media/20261214-metadown/all.jpg"
-  ]
- },
- {
-  "id": "20261214-muskt",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261214-muskt/01.jpg",
-   "media/20261214-muskt/02.jpg",
-   "media/20261214-muskt/02.mp4",
-   "media/20261214-muskt/03.jpg",
-   "media/20261214-muskt/03.mp4",
-   "media/20261214-muskt/04.jpg",
-   "media/20261214-muskt/04.mp4",
-   "media/20261214-muskt/05.jpg",
-   "media/20261214-muskt/05.mp4",
-   "media/20261214-muskt/all.jpg"
   ]
  },
  {
@@ -604,12 +512,79 @@
   ]
  },
  {
+  "id": "20261221-caugm",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261221-caugm/01.jpg",
+   "media/20261221-caugm/02.mp4",
+   "media/20261221-caugm/02_still.jpg",
+   "media/20261221-caugm/03.mp4",
+   "media/20261221-caugm/03_still.jpg",
+   "media/20261221-caugm/04.mp4",
+   "media/20261221-caugm/04_still.jpg",
+   "media/20261221-caugm/05.mp4",
+   "media/20261221-caugm/05_still.jpg",
+   "media/20261221-caugm/06.mp4",
+   "media/20261221-caugm/06_still.jpg",
+   "media/20261221-caugm/07.mp4",
+   "media/20261221-caugm/07_still.jpg",
+   "media/20261221-caugm/08.jpg",
+   "media/20261221-caugm/all.jpg"
+  ]
+ },
+ {
+  "id": "20261221-dune3china",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261221-dune3china/01.jpg",
+   "media/20261221-dune3china/02.jpg",
+   "media/20261221-dune3china/03.jpg",
+   "media/20261221-dune3china/04.jpg",
+   "media/20261221-dune3china/05.jpg",
+   "media/20261221-dune3china/06.jpg",
+   "media/20261221-dune3china/07.jpg",
+   "media/20261221-dune3china/all.jpg"
+  ]
+ },
+ {
   "id": "20261221-junghyuk",
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261221-junghyuk/01.jpg",
    "media/20261221-junghyuk/02.mp4",
    "media/20261221-junghyuk/03.jpg"
+  ]
+ },
+ {
+  "id": "20261221-leetunsolved",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261221-leetunsolved/01.jpg",
+   "media/20261221-leetunsolved/02.jpg",
+   "media/20261221-leetunsolved/03.jpg",
+   "media/20261221-leetunsolved/04.jpg",
+   "media/20261221-leetunsolved/05.jpg",
+   "media/20261221-leetunsolved/06.jpg",
+   "media/20261221-leetunsolved/07.jpg",
+   "media/20261221-leetunsolved/08.jpg",
+   "media/20261221-leetunsolved/09.jpg",
+   "media/20261221-leetunsolved/10.jpg"
+  ]
+ },
+ {
+  "id": "20261221-poseidon",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261221-poseidon/01.jpg",
+   "media/20261221-poseidon/02.jpg",
+   "media/20261221-poseidon/03.jpg",
+   "media/20261221-poseidon/04.mp4",
+   "media/20261221-poseidon/04_still.jpg",
+   "media/20261221-poseidon/05.mp4",
+   "media/20261221-poseidon/05_still.jpg",
+   "media/20261221-poseidon/06.jpg",
+   "media/20261221-poseidon/07.jpg",
+   "media/20261221-poseidon/all.jpg"
   ]
  }
 ]

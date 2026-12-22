@@ -1,8 +1,0 @@
-ERROR: [twitter] 2134076244367122718: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
-받음 v1.mp4 7039KB (fxtwitter)
-total 7056
-drwxr-xr-x 2 runner runner    4096 Dec 19 07:51 .
-drwxr-xr-x 3 runner runner    4096 Dec 19 07:51 ..
--rw-r--r-- 1 runner runner     170 Dec 19 07:51 log.txt
--rw-r--r-- 1 runner runner 7208537 Dec 19 07:51 v1.mp4
--rw-r--r-- 1 runner runner     536 Dec 19 07:51 x1.json
