@@ -1,0 +1,146 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/g_survey.png",
+  "src": "출처: 서울신문·현대리서치연구소(2021.7)",
+  "sub": "5년 전 20대가 꼽은 가장 심각한 갈등",
+  "title": "빈부격차도 이념도 아닌\n'남녀 갈등'이 1위",
+  "out": "media/20261223-ewhapill/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/stairs.png",
+  "src": "사진: 이데일리(2026.12.22)",
+  "sub": "그런데 입장을 미루던 이대에서도",
+  "title": "자정까지 '1,490명' 모여\n학생총회가 열렸다",
+  "out": "media/20261223-ewhapill/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/pass.png",
+  "src": "화면: 이화여대 방송국 EUBS",
+  "sub": "31명이 모자라 멈췄다 다시 모인 끝에",
+  "title": "새벽 4시 반 '가결'\n찬성 1,312명·반대 111명",
+  "out": "media/20261223-ewhapill/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/g_open.png",
+  "src": "온라인 커뮤니티 글(2026.12.23) 재구성",
+  "sub": "그런데 이걸 밤새 응원한 곳은",
+  "title": "여대와 가장 멀어 보이던\n'남초 커뮤니티'였다",
+  "out": "media/20261223-ewhapill/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 960,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/pill.png",
+  "src": "출처: 온라인 커뮤니티(2026.12.23)",
+  "sub": "그날 밤 조회 19만 회를 넘긴 글",
+  "title": "이대 총회 보고\n'빨간약' 먹었다는 사람",
+  "out": "media/20261223-ewhapill/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 900,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   17,
+   17,
+   17
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/g_eta7.png",
+  "src": "출처: 에브리타임(2026.12.22) 재구성",
+  "sub": "대학생들 사이에서도 하루 전부터",
+  "title": "“이 기회에 '사라졌음' 하는가”\n공감 371개",
+  "out": "media/20261223-ewhapill/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 860,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   17,
+   17,
+   17
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/g_eta8.png",
+  "src": "출처: 에브리타임(2026.12.22) 댓글 재구성",
+  "sub": "여러 대학 학생들이 남긴 댓글",
+  "title": "중3 때부터 이어진 '냉전'\n“이제 10년이 지나서야 끊는구나”",
+  "out": "media/20261223-ewhapill/08.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   17,
+   17,
+   17
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-ewhapill/cand/eta9a.png",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "그러자 5년 전 그 그래프를 들고",
+  "title": "'남녀갈등' 종영 인사까지\n올라온 상황 ㅋㅋ",
+  "out": "media/20261223-ewhapill/09.jpg"
+ }
+]
