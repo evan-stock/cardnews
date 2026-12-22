@@ -19,7 +19,7 @@ def single(**s):
 def video():
     ph = TMP / "ph.png"; Image.new("RGB", (BW, BH), (255, 0, 255)).save(ph)
     bg = single(cap=str(ph), fit="cover", box_h=BH, src="영상: 유튜브 '언발란스 식당'(11.05)",
-                sub="허경환 결혼 발표 46일 전, 무속인 설화와의 식사 자리", title="\"새신랑 기운\" 한마디에\n'귀까지 빨개진' 허경환")
+                sub="허경환 결혼 발표 46일 전, 무속인 설화와의 식사 자리", title="만나는 사람 있냐고 묻자\n'\"따로 한번 찾아뵙겠습니다\"'")
     import numpy as np
     a = np.asarray(bg).astype(int); ys, xs = np.where((a[..., 0] > 200) & (a[..., 1] < 60) & (a[..., 2] > 200))
     x0, y0, x1, y1 = xs.min(), ys.min(), xs.max() + 1, ys.max() + 1; w, h = (x1 - x0) // 2 * 2, (y1 - y0) // 2 * 2
