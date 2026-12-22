@@ -1,7 +1,7 @@
 """lay one 표지를 PIL로 재현 (templates/renderer.html oneCover와 같은 수치) + 킬포인트 상자(20261217-dawnban 방식).
 사용: python cover.py <배경> <출력> [얇은줄] [굵은줄] [킬문구] [킬y] [초점y 0~1]"""
 import sys
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 W, H = 1080, 1350
 F = lambda w, s: ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf", s)
 bg, out = sys.argv[1], sys.argv[2]
@@ -15,6 +15,11 @@ sc = max(W / src.width, H / src.height)
 src = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
 x0 = (src.width - W) // 2; y0 = int((src.height - H) * fy)
 im = src.crop((x0, y0, x0 + W, y0 + H)).convert("RGBA")
+# 패딩 가슴에 전남대 마크(흰색 프린트처럼)
+mk = Image.open("media/20261223-jnugm/cand/jnu_mark.png").convert("L")
+mw = 104; mk = mk.resize((mw, round(mw * mk.height / mk.width)), Image.LANCZOS)
+ma = mk.point(lambda v: max(0, min(255, int((245 - v) * 1.9)))).rotate(-2, expand=True, resample=Image.BICUBIC).filter(ImageFilter.GaussianBlur(0.6))
+im.paste(Image.new("RGBA", ma.size, (240, 242, 240, 255)), (800, 640), ImageChops.multiply(ma, im.convert("L").crop((800, 640, 800 + ma.width, 640 + ma.height)).point(lambda v: min(255, 185 + v * 2))))
 # 아래 그라데이션 (H*0.42 → H : 0, .45→.72*shade, 1→.97*shade), shade 1.02
 shade = 1.02; g = Image.new("L", (1, H), 0)
 top = int(H * 0.42)

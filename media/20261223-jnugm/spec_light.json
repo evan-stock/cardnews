@@ -11,11 +11,35 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_votes.png",
-  "src": "출처: 매일신문(2026.12.22 오전 기준)",
-  "sub": "조희대 대법원장 탄핵소추를 두고 열린 총회",
-  "title": "다른 대학은 줄줄이\n탄핵 규탄 '가결'",
+  "cap": "media/20261223-jnugm/cand/2_난이도댓글.jpg",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "한양대생 글에 퍼진 전남대생 댓글",
+  "title": "“우린 부모랑\n'의절할 각오'로 나오는 거임”",
   "out": "media/20261223-jnugm/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   17,
+   17,
+   17
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/부모님이랑싸움.webp",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "같은 날 밤 전남대 에타에 올라온 글",
+  "title": "지금까지 잘 지냈는데\n'부모님이랑 싸움'",
+  "out": "media/20261223-jnugm/03.jpg",
+  "cap_crop": [
+   0,
+   170,
+   1206,
+   500
+  ]
  },
  {
   "theme": "light",
@@ -29,11 +53,17 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_election.png",
-  "src": "출처: 중앙선거관리위원회",
-  "sub": "그런데 전남대가 있는 광주는",
-  "title": "이재명 대통령 득표율\n'84.77%' 나온 곳",
-  "out": "media/20261223-jnugm/03.jpg"
+  "cap": "media/20261223-jnugm/cand/들키면큰일.webp",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "총회 전날 밤, 또 다른 학생은",
+  "title": "“나간 거 '들키면'\n개인적으로 큰일 나서”",
+  "out": "media/20261223-jnugm/04.jpg",
+  "cap_crop": [
+   0,
+   170,
+   1280,
+   788
+  ]
  },
  {
   "theme": "light",
@@ -49,69 +79,15 @@
   "fit": "contain",
   "cap": "media/20261223-jnugm/cand/답한다_고화질.jpg",
   "src": "출처: 에브리타임(2026.12.21)",
-  "sub": "그 전남대 에타에 올라온 글",
-  "title": "“고려대의 외침에\n'전남대'가 답한다”",
-  "out": "media/20261223-jnugm/04.jpg",
+  "sub": "상대는 부모님만이 아니라는 글",
+  "title": "“수많은 방해공작과\n'억압'이 예상되지만”",
+  "out": "media/20261223-jnugm/05.jpg",
   "cap_crop": [
    60,
    72,
    1220,
    1180
   ]
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/2_난이도댓글.jpg",
-  "src": "출처: 에브리타임(2026.12.22)",
-  "sub": "다음 날 새벽, 다른 대학까지 퍼진 전남대생 댓글",
-  "title": "“우린 부모랑\n'의절할 각오'로 나오는 거임”",
-  "out": "media/20261223-jnugm/05.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_ktx.png",
-  "src": "출처: 에브리타임(2026.12.21~22)",
-  "sub": "타지에 있던 학생들도",
-  "title": "총회 하나 때문에\n'광주행' 표 끊는 중",
-  "out": "media/20261223-jnugm/06.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 820,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_plaza.png",
-  "src": "출처: 에브리타임(2026.12.22)",
-  "sub": "총회 전날 저녁, 5·18광장",
-  "title": "“살면서 처음”\n'방송국 차'까지 떴다",
-  "out": "media/20261223-jnugm/07.jpg"
  },
  {
   "theme": "light",
@@ -127,8 +103,32 @@
   "fit": "contain",
   "cap": "media/20261223-jnugm/cand/g_meme.png",
   "src": "출처: 에브리타임(2026.12.22) 일부",
-  "sub": "그날 밤 올라온 전남대생의 각오",
+  "sub": "그래서 전남대생이 올린 한 장 요약",
   "title": "맞서야 할 상대에\n'부모님'까지 있다",
-  "out": "media/20261223-jnugm/08.jpg"
+  "out": "media/20261223-jnugm/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/ufc.webp",
+  "src": "출처: 에브리타임(2026.12.22) 일부",
+  "sub": "다른 대학 학생이 본 난이도",
+  "title": "총회 여는 것만으로\n사실상 'UFC'",
+  "out": "media/20261223-jnugm/07.jpg",
+  "cap_crop": [
+   0,
+   170,
+   1170,
+   535
+  ]
  }
 ]
