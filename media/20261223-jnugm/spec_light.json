@@ -37,7 +37,7 @@
  },
  {
   "theme": "light",
-  "box_w": 860,
+  "box_w": 820,
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
@@ -54,9 +54,9 @@
   "out": "media/20261223-jnugm/04.jpg",
   "cap_crop": [
    60,
-   120,
+   72,
    1220,
-   1165
+   1180
   ]
  },
  {
