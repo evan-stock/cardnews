@@ -23,15 +23,6 @@ for y in range(top, H):
     a = (0.72 * shade) * (t / 0.45) if t < 0.45 else 0.72 * shade + (0.97 * shade - 0.72 * shade) * (t - 0.45) / 0.55
     g.putpixel((0, y), int(min(1, a) * 255))
 im = Image.alpha_composite(im, Image.merge("RGBA", [Image.new("L", (W, H), 0)] * 3 + [g.resize((W, H))]))
-# 에타 댓글 캡처 카드(왼쪽 가운데, 흰 테두리 둥근 상자 — 참고 bythepulse 표지 배치)
-cd = Image.open("media/20261223-jnugm/cand/card.png").convert("RGB")
-cw = 660; ch = round(cd.height * cw / cd.width); cd = cd.resize((cw, ch), Image.LANCZOS); cx, cy, bd = 44, 560, 9
-sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-ImageDraw.Draw(sh).rounded_rectangle((cx, cy + 10, cx + cw + 2 * bd, cy + ch + 2 * bd + 10), 30, fill=(0, 0, 0, 170))
-im = Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(18)))
-ImageDraw.Draw(im).rounded_rectangle((cx, cy, cx + cw + 2 * bd, cy + ch + 2 * bd), 30, fill=(255, 255, 255, 255))
-m = Image.new("L", (cw, ch), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, cw - 1, ch - 1), 22, fill=255)
-im.paste(cd, (cx + bd, cy + bd), m)
 # 글자
 base = H - 118 - 54
 def segs(t):

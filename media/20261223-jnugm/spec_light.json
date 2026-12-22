@@ -37,6 +37,30 @@
  },
  {
   "theme": "light",
+  "box_w": 860,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/답한다_고화질.jpg",
+  "src": "출처: 에브리타임(2026.12.21)",
+  "sub": "그 전남대 에타에 올라온 글",
+  "title": "“고려대의 외침에\n'전남대'가 답한다”",
+  "out": "media/20261223-jnugm/04.jpg",
+  "cap_crop": [
+   60,
+   120,
+   1220,
+   1165
+  ]
+ },
+ {
+  "theme": "light",
   "box_w": 1000,
   "cap_max_h": 880,
   "sub_pos": "below",
@@ -49,9 +73,9 @@
   "fit": "contain",
   "cap": "media/20261223-jnugm/cand/2_난이도댓글.jpg",
   "src": "출처: 에브리타임(2026.12.22)",
-  "sub": "한양대생 글에 퍼진 전남대생 댓글",
-  "title": "“너네랑은\n'난이도'가 달라 ㅋㅋ”",
-  "out": "media/20261223-jnugm/04.jpg"
+  "sub": "다음 날 새벽, 다른 대학까지 퍼진 전남대생 댓글",
+  "title": "“우린 부모랑\n'의절할 각오'로 나오는 거임”",
+  "out": "media/20261223-jnugm/05.jpg"
  },
  {
   "theme": "light",
@@ -65,57 +89,15 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_two.png",
-  "src": "출처: 전남대 중앙운영위원회·총학생회장 성명",
-  "sub": "회장은 이후 사과하고 글을 내렸습니다",
-  "title": "학생 대표끼리도\n입장이 '정반대'",
+  "cap": "media/20261223-jnugm/cand/g_ktx.png",
+  "src": "출처: 에브리타임(2026.12.21~22)",
+  "sub": "타지에 있던 학생들도",
+  "title": "총회 하나 때문에\n'광주행' 표 끊는 중",
   "out": "media/20261223-jnugm/06.jpg"
  },
  {
   "theme": "light",
-  "box_w": 750,
-  "cap_max_h": 790,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/fm_gonggo",
-  "src": "출처: 전남대 총학생회 공고",
-  "sub": "서명 1,000여 명, 기준 5,000명엔 못 미쳤지만",
-  "title": "총학생회가\n총회를 '열기로' 했다",
-  "out": "media/20261223-jnugm/07.jpg",
-  "cap_crop": [
-   70,
-   60,
-   1109,
-   1150
-  ]
- },
- {
-  "theme": "light",
-  "box_w": 900,
-  "cap_max_h": 790,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/g_place.png",
-  "src": "출처: 전남대 총학생회 안내",
-  "sub": "그리고 하루 전, 장소는 5·18광장으로",
-  "title": "외부인 출입 통제\n'정치인 방문 금지'",
-  "out": "media/20261223-jnugm/08.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 920,
+  "box_w": 820,
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
@@ -125,16 +107,28 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-jnugm/cand/9_보여줄게짤.webp",
+  "cap": "media/20261223-jnugm/cand/g_plaza.png",
+  "src": "출처: 에브리타임(2026.12.22)",
+  "sub": "총회 전날 저녁, 5·18광장",
+  "title": "“살면서 처음”\n'방송국 차'까지 떴다",
+  "out": "media/20261223-jnugm/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 840,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-jnugm/cand/g_meme.png",
   "src": "출처: 에브리타임(2026.12.22) 일부",
-  "sub": "총회 전날 밤 전남대생이 올린 짤",
+  "sub": "그날 밤 올라온 전남대생의 각오",
   "title": "맞서야 할 상대에\n'부모님'까지 있다",
-  "out": "media/20261223-jnugm/09.jpg",
-  "cap_crop": [
-   75,
-   1021,
-   1205,
-   1990
-  ]
+  "out": "media/20261223-jnugm/08.jpg"
  }
 ]

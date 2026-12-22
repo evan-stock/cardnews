@@ -38,26 +38,20 @@ for lab, v, hi in (("광주", 84.77, True), ("전국", 49.42, False)):
     y += 370
 im.save(O + "g_election.png")
 
-# 6장: 두 성명 제목
-a = Image.open(O + "x_HZjGauFaYAAgxJP").convert("RGB")
-L, Q = a.crop((112, 22, 475, 70)), a.crop((475, 22, 896, 70))  # 한 줄 제목을 두 줄로 나눠 크게
-a = Image.new("RGB", (440, 100), (255, 255, 255)); a.paste(L, (38, 0)); a.paste(Q, (9, 50))
-b = Image.open(O + "x_HZiv7Vwb0AAE8Ud").convert("RGB").crop((200, 10, 980, 150))
-W, H = 1500, 900
-im = Image.new("RGB", (W, H), (255, 255, 255)); d = ImageDraw.Draw(im)
-for y, lab, g, h in ((40, "12월 11일 · 중앙운영위원회", a, 350), (460, "12월 14일 · 총학생회장", b, 400)):
-    d.rounded_rectangle((60, y, W - 60, y + h), 28, outline=(222, 222, 226), width=4)
-    f = F("ExtraBold", 48); w = d.textlength(lab, font=f)
-    d.rounded_rectangle((100, y + 40, 100 + w + 56, y + 120), 40, fill=INK)
-    d.text((128, y + 50), lab, font=f, fill=(255, 255, 255))
-    gw = 960 if g.width == 440 else 1300; k = gw / g.width; g = g.resize((gw, round(g.height * k)), Image.LANCZOS)
-    im.paste(g, ((W - gw) // 2, y + 140 + (h - 160 - g.height) // 2))
-im.save(O + "g_two.png")
+# 6장: 광주로 내려가는 에타 글 세 개
+s = Image.open(O + "광주행_모음.webp").convert("RGB")
+a, b, c = s.crop((375, 40, 722, 606)), s.crop((745, 130, 1095, 500)), s.crop((745, 752, 1095, 860))
+im = Image.new("RGB", (1500, 1190), (255, 255, 255)); d = ImageDraw.Draw(im)
+for g, x, y in ((a, 20, 15), (b, 765, 15), (c, 765, 890)):
+    im.paste(g.resize((712, round(g.height * 712 / g.width)), Image.LANCZOS), (x, y))
+d.line((750, 40, 750, 1150), fill=(225, 225, 230), width=3); d.line((775, 835, 1470, 835), fill=(225, 225, 230), width=3)
+im.save(O + "g_ktx.png")
 
-# 8장: 장소 변경 + 방문 금지 안내 위아래
-a = Image.open(O + "x_HaHre61aAAEPwRl").convert("RGB").crop((60, 310, 1040, 820))
-b = Image.open(O + "ban_8b2").convert("RGB")
-b.paste(b.crop((612, 325, 652, 380)), (612, 385)); b = b.crop((8, 215, 652, 436))  # 뷰어의 넘김 화살표 가림
-b = b.resize((980, round(b.height * 980 / b.width)), Image.LANCZOS)
-im = Image.new("RGB", (980, a.height + b.height + 14), (255, 255, 255)); im.paste(a, (0, 0)); im.paste(b, (0, a.height + 14))
-im.save(O + "g_place.png")
+# 7장: 5·18광장 글(사진 아래쪽 자름)
+Image.open(O + "518광장_전날밤_에타.webp").convert("RGB").crop((0, 135, 1080, 1210)).save(O + "g_plaza.png")
+
+# 8장: 짤 글 머리 + 짤 일부
+s = Image.open(O + "9_보여줄게짤.webp").convert("RGB")
+a, b = s.crop((0, 165, 1280, 412)), s.crop((75, 1021, 1205, 1990))
+im = Image.new("RGB", (1280, a.height + b.height + 60), (255, 255, 255)); im.paste(a, (0, 0)); im.paste(b, (75, a.height + 10))
+im.save(O + "g_meme.png")
