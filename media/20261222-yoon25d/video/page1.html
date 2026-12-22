@@ -1,0 +1,101 @@
+//###### 위안미디어 플레이어 설정.
+var mediaHost = "http://hdvod.ktv.go.kr:8080"; //위안미디어 서버 주소(예 - http://demo.weandsoft.com)
+var sourcePath = "/resources/js/library/vodplayer"; //샘플소스를 복사한 웹 접근 경로(예 - /wenUploader)
+var accessibility = false; // 웹접근성 기능 사용 여부 true or false
+
+var wp_fullscreen_controlbar_size = true;	//전체화면모드에서의 제어바 확대 기능 사용여부 true or false
+//###### 위안미디어 플레이어 설정.
+
+//###### 위안미디어 프록시 파일 설정.
+//var proxyHost =  sourcePath + "/proxy.jsp"; 			//프록시 경로 (JSP)
+var proxyHost =  "/content/playerProxy"; 			//프록시 경로 (JSP)
+var ajaxMediaHost = proxyHost + "?" + mediaHost;			//프록시 경로 (JSP)
+
+//var proxyHost =  sourcePath + "/proxy.php"; 			//프록시 경로 (PHP)
+//var ajaxMediaHost = proxyHost + "?url=" + mediaHost;	//프록시 경로 (PHP)
+
+//var proxyHost =  sourcePath + "/proxy.asp"; 			//프록시 경로 (ASP)
+//var ajaxMediaHost = proxyHost + "?" + mediaHost;		//프록시 경로 (ASP)
+//###### 위안미디어 프록시 파일 설정.
+
+var browser;
+
+jQuery.uaMatch = function (ua) {
+    ua = ua.toLowerCase();
+
+    var match = /(chrome)[ \/]([\w.]+)/.exec(ua) ||
+        /(webkit)[ \/]([\w.]+)/.exec(ua) ||
+        /(opera)(?:.*version|)[ \/]([\w.]+)/.exec(ua) ||
+        /(msie) ([\w.]+)/.exec(ua) || ua.indexOf("compatible") < 0 && /(mozilla)(?:.*? rv:([\w.]+)|)/.exec(ua) || [];
+
+    return {
+        browser: match[1] || "",
+        version: match[2] || "0"
+    };
+};
+
+
+var isMobile = {
+	    Android: function() {
+	        return navigator.userAgent.match(/Android/i);
+	    },
+	    BlackBerry: function() {
+	        return navigator.userAgent.match(/BlackBerry/i);
+	    },
+	    iOS: function() {
+	        return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+	    },
+	    Opera: function() {
+	        return navigator.userAgent.match(/Opera Mini/i);
+	    },
+	    Windows: function() {
+	        return navigator.userAgent.match(/IEMobile/i);
+	    },
+	    any: function() {
+	        return (isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows());
+	    }
+	};
+
+// Don't clobber any existing jQuery.browser in case it's different
+if (!jQuery.browser) {
+    matched = jQuery.uaMatch(navigator.userAgent);
+    browser = {};
+
+    if (matched.browser) {
+        browser[matched.browser] = true;
+        browser.type = matched.browser;
+        browser.version = matched.version;
+    }
+
+    if (isMobile.any()) {
+    	browser.ismobile = true;
+    }
+    //if(browser.msie && browser.version < 6) {  // 임시 : 사이버다임ECM Agent에서 브라우저 버전이 7로 추출되는 문제로 인한 대응코드
+    if(browser.msie && browser.version < 9) {
+    	browser.isSupport = false;
+    } else {
+    	browser.isSupport = true;
+    }
+    if(browser.isSupport && browser.ismobile) {
+    	if (navigator.userAgent.match(/Android 4/)||navigator.userAgent.match(/Android 3/)||navigator.userAgent.match(/Android 2/)){
+    		var md = new MobileDetect(navigator.userAgent);
+    		//Webkit버전이 535이상 버전에서만 지원 (안드로이드 4.X 기본브라우저 534버전)
+    		if(parseInt(md.version('Webkit')) >= 535) browser.isSupport = true;
+    		else browser.isSupport = false;
+    	}
+    }
+    jQuery.browser = browser;
+
+    //alert(navigator.userAgent);
+    //alert("isSupport:" + jQuery.browser.isSupport);
+
+}
+
+
+if(jQuery.browser.isSupport) {
+	document.write('<script type="text/javascript" src="' + sourcePath + '/extend/js/util.js"></script>');
+	document.write('<script type="text/javascript" src="' + sourcePath + '/extend/js/init.js"></script>');
+	document.write('<script type="text/javascript" src="' + sourcePath + '/wenplayer.js"></script>');
+} else {
+	document.write('<script type="text/javascript" src="' + sourcePath + '/player/wenplayer_5.js"></script>');
+}
