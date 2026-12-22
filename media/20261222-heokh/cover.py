@@ -16,15 +16,24 @@ Q = os.environ.get("Q", "\"경환님\n결혼하실 거예요?\"")
 OUT = os.environ.get("OUT", "01.jpg")
 def grab(t, delogo, out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", str(D / "video/src.mp4"), "-frames:v", "1", "-vf", "delogo=" + delogo, str(D / "cand" / out)], check=True)
-grab(29.6, "x=390:y=868:w=1130:h=92", "seolhwa.png")   # 원본 말자막 지움
+grab(35.2, "x=60:y=20:w=230:h=170", "seolhwa.png")   # 두 손이 안 보이는 정면 컷
 grab(19.4, "x=660:y=220:w=220:h=120", "heo.png")       # 원본 '(!!!)' 지움
-def side(f, z, cx, cy, tx, ty):
-    im = Image.open(D / "cand" / f).convert("RGB")
-    s = im.resize((int(im.width * z), int(im.height * z)), Image.LANCZOS)
-    x, y = int(cx * z - tx), max(0, min(int(cy * z - ty), s.height - H))
-    return s.crop((x, y, x + W, y + H))
-l = side("seolhwa.png", 1.35, 985, 230, 285, 400)
-r = side("heo.png", 1.45, float(os.environ.get("HX", 1140)), 270, 800, 400)
+def side(f, z, cx, ey, tx, ty=350, cut=1080):
+    """얼굴 중심 cx·눈높이 ey(원본 좌표)를 (tx, ty)에 맞춘다. 원본 cut 아래는 마지막 줄을 늘리며 검정으로 흐려 제목 그라데이션에 잇는다."""
+    im = Image.open(D / "cand" / f).convert("RGB").crop((0, 0, 1920, cut))
+    s = np.asarray(im.resize((int(1920 * z), int(cut * z)), Image.LANCZOS))
+    x, y = int(cx * z - tx), int(ey * z - ty)
+    assert x >= 0
+    s = np.pad(s[max(0, y):, x:x + W], ((max(0, -y), 0), (0, 0), (0, 0)), mode="edge")[:H]
+    s = np.pad(s, ((0, 0), (0, W - s.shape[1]), (0, 0)), mode="edge")
+    n = len(s); s = np.pad(s, ((0, H - n), (0, 0), (0, 0)), mode="edge").astype("float32")
+    if n < H:
+        k = np.clip(1 - (np.arange(H) - (n - 150)) / 260, 0, 1); k = k * k * (3 - 2 * k)
+        s = s * k[:, None, None] + 14 * (1 - k[:, None, None])
+    return Image.fromarray(s.astype("uint8"))
+# 사용자 12.22 "표지 구도가 비대칭임": 두 얼굴 크기·눈높이·좌우 위치를 맞춤
+l = side("seolhwa.png", float(os.environ.get("LZ", 0.79)), 978, 428, 270, cut=984)
+r = side("heo.png", float(os.environ.get("RZ", 1.34)), float(os.environ.get("HX", 1180)), 284, 805)
 x = np.clip((np.arange(W) - 430) / 220, 0, 1); x = x * x * (3 - 2 * x)
 m = Image.fromarray(np.tile((x * 255).astype("uint8"), (H, 1)))
 Image.composite(r, l, m).save(D / "cand/cover_bg.jpg", quality=95)
