@@ -12,27 +12,24 @@ with sync_playwright() as p:
         try:
             pg.goto(u,timeout=30000,wait_until="domcontentloaded"); time.sleep(8)
             for f in pg.frames:
-                h=f.content(); hits+=re.findall(r"https?:[^\"'\s<>]+?\.(?:mp4|m3u8)[^\"'\s<>]*",h.replace("\\/","/"))
+                h=f.content().replace("\\u003d","=").replace("\\u0026","&"); hits+=re.findall(r"https?:[^\"'\s<>]+?\.(?:mp4|m3u8)[^\"'\s<>]*",h.replace("\\/","/"))
         except Exception as e: L("ERR",u,repr(e)[:200])
     b.close()
 hits=list(dict.fromkeys(hits)); L("HITS"); [L(h[:400]) for h in hits]
-for h in [h for h in hits if (".mp4" in h or ".m3u8" in h) and not re.search(r"ad[sv]?[./]",h.split("?")[0])][:6]:
+for h in [h for h in hits if (".mp4" in h or ".m3u8" in h) and not re.search(r"ad[sv]?[./]",h.split("?")[0])][::-1][:8]:
+    if "voddown" not in h: continue
     r=subprocess.run(["ffmpeg","-y","-loglevel","error","-user_agent",UA,"-headers","Referer: https://news.sbs.co.kr/\r\n","-i",h,"-c","copy",D+"/t.mp4"],capture_output=True,text=True,timeout=150)
     if r.returncode: L("dl fail",h[:120],r.stderr[-200:]); continue
     d=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",D+"/t.mp4"],capture_output=True,text=True).stdout or 0)
     L("dl",h[:160],d,os.path.getsize(D+"/t.mp4"))
     if d>120: os.replace(D+"/t.mp4",D+"/sbs.mp4"); break
 if os.path.exists(D+"/t.mp4"): os.remove(D+"/t.mp4")
-for q in ["부산대 학생총회 이상혁","부산대 이상혁 발언","부산대 학생총회 자유발언"]:
-    r=subprocess.run(["yt-dlp","--flat-playlist","--print","%(id)s | %(title)s | %(channel)s | %(duration)s | %(view_count)s","ytsearch15:"+q],capture_output=True,text=True); L("YT",q); L(r.stdout)
-for i,n in enumerate(["2026122200401492982","2026122200323851337","2026122200324226046"]):
-    for dom in ["https://www.busan.com","https://mobile.busan.com"]:
-        r=subprocess.run(["curl","-sS","-m","20","-A",UA,"-e","https://www.busan.com/","-o",f"{D}/busan{i+1}.jpg",f"{dom}/nas/wcms/wcms_data/photos/2026/12/22/{n}_l.jpg"],capture_output=True,text=True); L("photo",i,r.returncode,r.stderr[:100])
-        if r.returncode==0: break
+import numpy as np
 from faster_whisper import WhisperModel
 m=WhisperModel("medium",device="cpu",compute_type="int8")
-for f in ["sbs","v1"]:
+for f in ["sbs"]:
     if not os.path.exists(f"{D}/{f}.mp4"): continue
-    segs,_=m.transcribe(f"{D}/{f}.mp4",language="ko",word_timestamps=True)
+    a=np.frombuffer(subprocess.run(["ffmpeg","-v","error","-i",f"{D}/{f}.mp4","-ac","1","-ar","16000","-f","f32le","-"],capture_output=True,check=True).stdout,np.float32)
+    segs,_=m.transcribe(a,language="ko",word_timestamps=True)
     out=[{"start":round(s.start,2),"end":round(s.end,2),"text":s.text.strip(),"words":[{"w":w.word,"s":round(w.start,2),"e":round(w.end,2)} for w in s.words]} for s in segs]
     json.dump(out,open(f"{D}/{f}.words.json","w"),ensure_ascii=False,indent=1)
