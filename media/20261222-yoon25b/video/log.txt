@@ -1,0 +1,23 @@
+WARNING: [generic] Falling back on generic information extractor
+WARNING: [youtube] h2I8Q8A-Nl8: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+WARNING: [youtube] h2I8Q8A-Nl8: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+WARNING: [youtube] h2I8Q8A-Nl8: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+WARNING: [youtube] h2I8Q8A-Nl8: Unable to download API page: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+ERROR: [youtube] h2I8Q8A-Nl8: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+실패: https://www.ytn.co.kr/_ln/0101_202407031805417932
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://m.ktv.go.kr/news/latest/view?content_id=704957
+실패: https://m.ktv.go.kr/news/latest/view?content_id=704957
+WARNING: [generic] Falling back on generic information extractor
+ERROR: Unsupported URL: https://imnews.imbc.com/news/2024/politics/article/6613693_36431.html
+실패: https://imnews.imbc.com/news/2024/politics/article/6613693_36431.html
+total 1840
+drwxr-xr-x 2 runner runner    4096 Dec 22 00:58 .
+drwxr-xr-x 3 runner runner    4096 Dec 22 00:54 ..
+-rw-r--r-- 1 runner runner    1328 Dec 22 00:59 log.txt
+-rw-r--r-- 1 runner runner   51429 Dec 22 00:54 page1.html
+-rw-r--r-- 1 runner runner   30440 Dec 22 00:54 page2.html
+-rw-r--r-- 1 runner runner   35163 Dec 22 00:54 page3.html
+-rw-r--r-- 1 runner runner   47101 Dec 22 00:54 page4.html
+-rw-r--r-- 1 runner runner  483423 Dec 22 00:58 page6.html
+-rw-r--r-- 1 runner runner 1210831 Dec 22 00:58 v7.mp4
