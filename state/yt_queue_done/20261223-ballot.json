@@ -1,0 +1,17 @@
+{
+ "id": "20261223-ballot",
+ "finished_at": "2026-12-23T05:21:25+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=ICdgSAcRtLY",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261223-ballot/video/y1.mp4",
+   "mb": 20.3,
+   "view_count": 91,
+   "title": "투표소 14곳 투표용지 부족…선관위 대국민 사과"
+  }
+ ]
+}
