@@ -1,0 +1,25 @@
+{
+ "id": "20261222-yjs2016b",
+ "finished_at": "2026-12-22T23:46:02+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=gUXwXUanI9I",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 283MB"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=OQbav8tJ42Q",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261222-yjs2016b/video/y2.mp4",
+   "mb": 21.3,
+   "view_count": 154463,
+   "title": "mbc연예대상 유재석 수상소감 대한민국이 꽃길로 바뀌어 모두가 꽃길만걷길"
+  }
+ ]
+}
