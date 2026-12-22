@@ -37,6 +37,10 @@ while d0.textlength(bold.replace("'", ""), font=fb) > W - 160 and szB > 50:
     szB -= 2; fb = F("Black", szB)
 sz1 = round(szB * 0.85); ft = F("SemiBold", sz1)
 while sz1 > 44 and d0.textlength(thin, font=ft) > W - 160: sz1 -= 2; ft = F("SemiBold", sz1)
+# 위아랫줄 길이 맞춤(2026-12-23 사용자 요청): 윗줄을 아랫줄 폭까지 키우되 아랫줄 글자 크기는 넘지 않는다
+wB = d0.textlength(bold.replace("'", ""), font=fb)
+while sz1 < szB and d0.textlength(thin.replace("'", ""), font=F("SemiBold", sz1 + 1)) <= wB: sz1 += 1
+ft = F("SemiBold", sz1); print("폭", d0.textlength(thin.replace("'", ""), font=ft), wB, sz1, szB)
 layer = Image.new("RGBA", (W, H), (0, 0, 0, 0)); shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 def line(y, text, f, alpha=255, spacing=0):
     for tgt, isS in ((shadow, True), (layer, False)):
