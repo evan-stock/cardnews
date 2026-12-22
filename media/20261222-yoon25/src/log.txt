@@ -1,0 +1,18 @@
+kim1130.jpg 0 
+kim1214.jpg 0 
+dang1220.jpg 0 
+REQ https://www.ktv.go.kr/content/player?content_id=704957
+REQ https://www.ktv.go.kr/content/playerProxy?http://hdvod.ktv.go.kr:8080/rest/file2/stream/7eac5a1f-0594-4ebb-852d-c461d538011f;protocol=http;branchCd=;settId=;userId=3.42.157.131.aaaxz;contentId=704957&_=1797901870402
+REQ https://www.ktv.go.kr/content/playerProxy?http://hdvod.ktv.go.kr:8080/rest/file/view/7eac5a1f-0594-4ebb-852d-c461d538011f;userId=3.42.157.131.aaaxz;contentId=704957&_=1797901870403
+REQ https://hdvod.ktv.go.kr/streams/7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/preview/7eac5a1f-0594-4ebb-852d-c461d538011f.vtt
+REQ https://hdvod.ktv.go.kr:8443/streams/_definst_/smil:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/7eac5a1f-0594-4ebb-852d-c461d538011f.smil/playlist.m3u8
+REQ https://www.ktv.go.kr/resources/js/library/vodplayer/wenplayer/external/7.4.3/wen-icons.woff
+REQ https://www.ktv.go.kr/content/playerProxy?http://hdvod.ktv.go.kr:8080/addon/rest/elearning/player/view/3.42.157.131.aaaxz&_=1797901870404
+REQ https://hdvod.ktv.go.kr:8443/streams/_definst_/smil:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/7eac5a1f-0594-4ebb-852d-c461d538011f.smil/chunklist_w387506821_b2072896.m3u8
+REQ blob:https://www.ktv.go.kr/3a4b36b5-1f95-459e-8f93-42acd6f44928
+state https://hdvod.ktv.go.kr:8443/streams/_definst_/mp4:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/24be2272-e05c-4acb-a51f-c8f47927f792.mp4/playlist.m3u8
+M3U8 ['https://hdvod.ktv.go.kr:8443/streams/_definst_/smil:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/7eac5a1f-0594-4ebb-852d-c461d538011f.smil/playlist.m3u8', 'https://hdvod.ktv.go.kr:8443/streams/_definst_/smil:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-852d-c461d538011f/7eac5a1f-0594-4ebb-852d-c461d538011f.smil/chunklist_w387506821_b2072896.m3u8']
+ff https://hdvod.ktv.go.kr:8443/streams/_definst_/smil:7df25851-29bb-48ce-b3ed-12d715903294/2024/07/04/7eac5a1f-0594-4ebb-8 0 
+h264,1280,720,132.098767,2075042
+aac,132.160000,126599
+
