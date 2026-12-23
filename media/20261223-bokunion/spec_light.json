@@ -29,10 +29,10 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-bokunion/cand/s1.png",
+  "cap": "media/20261223-bokunion/cand/state.png",
   "src": "출처: 한국은행 노동조합 성명(2026.12.23)",
   "sub": "그러자 같은 날 노조가 낸 성명",
-  "title": "정부 보고서를\n“'찢어버리길' 바란다”",
+  "title": "“'5년짜리 정부'가 이렇게\n나라 망신을 시켜도…”",
   "out": "media/20261223-bokunion/03.jpg"
  },
  {
@@ -47,10 +47,10 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-bokunion/cand/s2.png",
-  "src": "출처: 한국은행 노동조합 성명(2026.12.23)",
-  "sub": "믿고 기다렸는데 배신당했다며",
-  "title": "“'5년짜리 정부'가 이렇게\n나라 망신을 시켜도…”",
+  "cap": "media/20261223-bokunion/cand/tear_c.png",
+  "src": "사진: 뉴스1(2026.12.23)",
+  "sub": "성명에 “찢어버리길 바란다”고 쓰더니",
+  "title": "노조위원장이 진짜로\n정부 계획안을 '찢었다'",
   "out": "media/20261223-bokunion/04.jpg"
  },
  {
@@ -65,10 +65,10 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-bokunion/cand/s3.png",
-  "src": "출처: 한국은행 노동조합 성명(2026.12.23)",
-  "sub": "그리고 성명의 마지막 문장",
-  "title": "“이재명 정부에 선포한다\n'이제 전쟁이다'”",
+  "cap": "media/20261223-bokunion/cand/g_indep.png",
+  "src": "신현송 총재 글(12.16)·한은 직원 발언 바탕으로 정리",
+  "sub": "세종에 가면 왜 독립성이 흔들린다는 걸까",
+  "title": "문제는 거리가 아니라\n'정부가 정해서' 옮긴다는 것",
   "out": "media/20261223-bokunion/05.jpg"
  },
  {
@@ -83,9 +83,9 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-bokunion/cand/shin_c.png",
-  "src": "사진: SBS Biz",
-  "sub": "노조만 화난 게 아니다. 일주일 전엔 총재까지 나서",
+  "cap": "media/20261223-bokunion/cand/g_worry.png",
+  "src": "사진: SBS Biz / 뉴스1·이투데이 보도",
+  "sub": "노조만이 아니다. 일주일 전 총재도 경고했다",
   "title": "“심장을 몸에서\n'분리'하는 것과 같다”",
   "out": "media/20261223-bokunion/06.jpg"
  },
@@ -109,6 +109,24 @@
  },
  {
   "theme": "light",
+  "box_w": 850,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-bokunion/cand/profile.png",
+  "src": "출처: 한국은행 직원 일동 입장문(온라인 커뮤니티)",
+  "sub": "직원들 카톡 프사로 번지고 있다는 입장문",
+  "title": "“중앙은행, '정치 수단'이\n되어서는 안 됩니다”",
+  "out": "media/20261223-bokunion/08.jpg"
+ },
+ {
+  "theme": "light",
   "box_w": 1000,
   "cap_max_h": 880,
   "sub_pos": "below",
@@ -119,10 +137,10 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261223-bokunion/cand/tears.png",
+  "cap": "media/20261223-bokunion/cand/shave_c.png",
   "src": "사진: 연합뉴스(2026.12.23)",
-  "sub": "세종 이전이 발표된 날, 한은 집회에서는",
-  "title": "발언하던 조합원이\n끝내 '눈물'을 흘렸다",
-  "out": "media/20261223-bokunion/08.jpg"
+  "sub": "그리고 23일 밤, 노조 추산 1천여 명이 보는 앞에서",
+  "title": "노조 부위원장 2명\n끝내 '삭발'까지 했다",
+  "out": "media/20261223-bokunion/09.jpg"
  }
 ]
