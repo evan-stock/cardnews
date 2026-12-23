@@ -10,11 +10,14 @@ bold = sys.argv[4] if len(sys.argv) > 4 else "중국서 '간첩' 징역 8년"
 kill = sys.argv[5] if len(sys.argv) > 5 else "“아내 장례식에도 못 갔다”"
 ky = int(sys.argv[6]) if len(sys.argv) > 6 else 880
 fy = float(sys.argv[7]) if len(sys.argv) > 7 else 0.4
-src = Image.open(bg).convert("RGB")
-sc = max(W / src.width, H / src.height)
-src = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
-x0 = (src.width - W) // 2; y0 = int((src.height - H) * fy)
-im = src.crop((x0, y0, x0 + W, y0 + H)).convert("RGBA")
+if bg == "none":  # 영상 표지용: 투명 바탕에 글자·그라데이션만 (PNG로 저장)
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+else:
+    src = Image.open(bg).convert("RGB")
+    sc = max(W / src.width, H / src.height)
+    src = src.resize((round(src.width * sc), round(src.height * sc)), Image.LANCZOS)
+    x0 = (src.width - W) // 2; y0 = int((src.height - H) * fy)
+    im = src.crop((x0, y0, x0 + W, y0 + H)).convert("RGBA")
 # 아래 그라데이션 (H*0.42 → H : 0, .45→.72*shade, 1→.97*shade), shade 1.02
 shade = 1.02; g = Image.new("L", (1, H), 0)
 top = int(H * 0.42)
@@ -71,5 +74,5 @@ lg = Image.open("brand/logo_typo_A.png").convert("RGBA")
 lh = 54; lg = lg.resize((round(lg.width * lh / lg.height), lh), Image.LANCZOS)
 a = lg.split()[3].point(lambda v: int(v * .95)); lg.putalpha(a)
 im.alpha_composite(lg, ((W - lg.width) // 2, H - 62 - lh))
-im.convert("RGB").save(out, quality=93)
+im.save(out) if bg == "none" else im.convert("RGB").save(out, quality=93)
 print("saved", out, szB)
