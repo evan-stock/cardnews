@@ -2,7 +2,7 @@
  "id": "20261224-hostspeech",
  "slot": "manual",
  "slot_label": "수동",
- "status": "approved",
+ "status": "hold",
  "created_at": "2026-12-24T03:44:21.041154+09:00",
  "publish_at": "2026-12-24T03:44:21.041154+09:00",
  "decided_at": "2026-12-24T03:44:21.041154+09:00",
