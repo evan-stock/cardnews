@@ -1,0 +1,18 @@
+{
+ "id": "20261223-sinchonclap",
+ "finished_at": "2026-12-23T19:26:27+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=KbV9apnHb5w",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261223-sinchonclap/video/y1.mp4",
+   "mb": 89.9,
+   "error": "재시도 실패",
+   "view_count": 3730,
+   "title": "[LIVE] 신촌 현지 생방송! 전국 대학생 총궐기!\"조희대 탄핵 멈춰라!\" 탄핵 규탄 집회 현장!"
+  }
+ ]
+}
