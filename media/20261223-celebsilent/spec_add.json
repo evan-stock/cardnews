@@ -1,0 +1,27 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261223-celebsilent/cand/sjw.png",
+  "cap_crop": [
+   0,
+   0,
+   1087,
+   850
+  ],
+  "src": "사진: 신지원 인스타그램",
+  "sub": "물론 모두가 조용했던 건 아니다",
+  "title": "신지원 “여러분의 용기와\n노력에 깊은 '감사와 존경'”",
+  "body": "최시원·비와이도 고려대 총학 글에 응원 댓글",
+  "out": "media/20261223-celebsilent/add_sjw.jpg"
+ }
+]
