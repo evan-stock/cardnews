@@ -8,7 +8,7 @@ D = Path(__file__).resolve().parent
 VD = D / "video"
 BW = 1000
 
-CROP = (420, 150, 1580, 1080)  # 왼쪽 위 날짜 딱지·오른쪽 위 방송사 로고 제외
+CROP = (400, 115, 1540, 985)  # 왼쪽 위 날짜 딱지·오른쪽 위 방송사 로고 제외
 SRC = "영상: 뉴스핌TV(12.23)"
 SLIDES = json.load(open(D / "slides.json"))
 
