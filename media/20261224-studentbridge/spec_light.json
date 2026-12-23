@@ -1,0 +1,128 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/yh1.png",
+  "src": "사진: 연합뉴스",
+  "sub": "국회의 조희대 대법원장 탄핵소추에 반대해",
+  "title": "과잠 입은 대학생들이\n'신촌'에 모였다",
+  "out": "media/20261224-studentbridge/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/se1.png",
+  "src": "사진: 서울경제",
+  "sub": "32개 대학 공동 시국선언을 마친 저녁 8시 5분쯤",
+  "title": "5천여 명이 함께\n'국회'로 출발했다",
+  "out": "media/20261224-studentbridge/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/se2.png",
+  "src": "사진: 서울경제",
+  "sub": "신촌역을 지나 서강대 쪽으로 접어들자",
+  "title": "육교 위 시민들이\n'“파이팅”'을 외쳤다",
+  "out": "media/20261224-studentbridge/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/hk2.png",
+  "src": "사진: 한국경제",
+  "sub": "“헌정질서 수호하자”를 외치던 행렬은",
+  "title": "밤 8시 50분쯤\n'서강대교'에 올랐다",
+  "out": "media/20261224-studentbridge/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/se3.png",
+  "src": "사진: 서울경제",
+  "sub": "다리 위에서 기다리던 시민들은 과자를 건네며",
+  "title": "손글씨로 전했다\n“'자랑스럽다 고마워!'”",
+  "out": "media/20261224-studentbridge/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/se4.png",
+  "src": "사진: 서울경제 / 인원: 주최 측 추산",
+  "sub": "걷는 동안 시민 3,500여 명이 더해져",
+  "title": "8,500여 명이\n'국회 앞'에 도착했다",
+  "out": "media/20261224-studentbridge/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-studentbridge/cand/se5.png",
+  "src": "사진: 서울경제",
+  "sub": "국회 앞 집회까지 마친 밤 10시 55분",
+  "title": "휴대폰 불빛을 켜고\n'큰 충돌 없이' 끝났다",
+  "out": "media/20261224-studentbridge/08.jpg"
+ }
+]
