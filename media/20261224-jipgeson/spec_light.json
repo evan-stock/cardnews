@@ -1,0 +1,130 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c2.png",
+  "src": "엑스 게시물 화면(2026.12.23)",
+  "sub": "12월 23일, 하루도 안 돼 6만 번 넘게 공유된 글",
+  "title": "친구가 '마녀사냥'으로\n죽었다는 폭로글",
+  "out": "media/20261224-jipgeson/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c3.png",
+  "src": "게임 화면: 세븐나이츠 리버스 / 빨간 선은 온라인에서 표시",
+  "sub": "발단은 1년 반 전, 2025년 6월",
+  "title": "게임 '세븐나이츠'에서\n불거진 '집게손' 논란",
+  "out": "media/20261224-jipgeson/03.jpg",
+  "body": "(당시 담당자로 지목돼 괴롭힘을 당했다는 주장)"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c4.png",
+  "src": "JTBC 기사 화면(2026.12.24)",
+  "sub": "글이 퍼진 다음 날 아침 8시 20분",
+  "title": "JTBC까지 이 글을\n'뉴스'로 내보냈다",
+  "out": "media/20261224-jipgeson/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c5.png",
+  "src": "엑스 게시물 댓글(2026.12.24)",
+  "sub": "그런데 빈소 사진을 본 사람들이",
+  "title": "“'부,모 글자'는 왜\n캡쳐 마냥 선명하고”",
+  "out": "media/20261224-jipgeson/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c6.png",
+  "src": "엑스 계정 정보 화면",
+  "sub": "글 올린 계정을 눌러 보니",
+  "title": "이번 달에 만든 계정에\n접속 위치는 '네덜란드'",
+  "out": "media/20261224-jipgeson/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c7.png",
+  "src": "세븐나이츠 리버스 공식 포럼(2026.12.24)",
+  "sub": "결국 게임사 넷마블이 직접 나섰다",
+  "title": "고인으로 지목된 직원들\n“현재 '재직 중'”",
+  "out": "media/20261224-jipgeson/07.jpg",
+  "body": "(고인에 관한 내용은 “단정하기 어렵습니다”)"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-jipgeson/cand/c8.png",
+  "src": "네이버 뉴스 화면",
+  "sub": "아침에 나온 JTBC 기사를 다시 눌러 보니",
+  "title": "“언론사 요청에 의해\n'삭제된 기사'입니다”",
+  "out": "media/20261224-jipgeson/08.jpg"
+ }
+]
