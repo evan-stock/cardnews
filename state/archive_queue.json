@@ -35,50 +35,6 @@
   ]
  },
  {
-  "id": "20261217-asianamock",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261217-asianamock/01.jpg",
-   "media/20261217-asianamock/02.jpg",
-   "media/20261217-asianamock/03.jpg",
-   "media/20261217-asianamock/04.jpg",
-   "media/20261217-asianamock/05.jpg",
-   "media/20261217-asianamock/06.jpg",
-   "media/20261217-asianamock/07.jpg",
-   "media/20261217-asianamock/08.jpg",
-   "media/20261217-asianamock/09.jpg",
-   "media/20261217-asianamock/10.jpg"
-  ]
- },
- {
-  "id": "20261217-dawnban",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261217-dawnban/01.jpg",
-   "media/20261217-dawnban/02.jpg",
-   "media/20261217-dawnban/03.jpg",
-   "media/20261217-dawnban/04.jpg",
-   "media/20261217-dawnban/05.jpg",
-   "media/20261217-dawnban/06.jpg",
-   "media/20261217-dawnban/07.jpg",
-   "media/20261217-dawnban/all.jpg"
-  ]
- },
- {
-  "id": "20261217-doomcurse",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261217-doomcurse/01.jpg",
-   "media/20261217-doomcurse/02.jpg",
-   "media/20261217-doomcurse/03.jpg",
-   "media/20261217-doomcurse/04.jpg",
-   "media/20261217-doomcurse/05.jpg",
-   "media/20261217-doomcurse/06.jpg",
-   "media/20261217-doomcurse/07.jpg",
-   "media/20261217-doomcurse/all.jpg"
-  ]
- },
- {
   "id": "20261217-lyhparksy",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -93,21 +49,6 @@
    "media/20261217-lyhparksy/08.jpg",
    "media/20261217-lyhparksy/09.jpg",
    "media/20261217-lyhparksy/all.jpg"
-  ]
- },
- {
-  "id": "20261217-ronaldo",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261217-ronaldo/01.jpg",
-   "media/20261217-ronaldo/02.mp4",
-   "media/20261217-ronaldo/02_poster.jpg",
-   "media/20261217-ronaldo/03.mp4",
-   "media/20261217-ronaldo/03_poster.jpg",
-   "media/20261217-ronaldo/04.mp4",
-   "media/20261217-ronaldo/04_poster.jpg",
-   "media/20261217-ronaldo/05.jpg",
-   "media/20261217-ronaldo/all.jpg"
   ]
  },
  {
@@ -471,6 +412,21 @@
   ]
  },
  {
+  "id": "20261224-celebspeak",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261224-celebspeak/01.jpg",
+   "media/20261224-celebspeak/02.jpg",
+   "media/20261224-celebspeak/03.jpg",
+   "media/20261224-celebspeak/04.jpg",
+   "media/20261224-celebspeak/05.jpg",
+   "media/20261224-celebspeak/06.jpg",
+   "media/20261224-celebspeak/07.jpg",
+   "media/20261224-celebspeak/08.jpg",
+   "media/20261224-celebspeak/all.jpg"
+  ]
+ },
+ {
   "id": "20261224-hostspeech",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -482,6 +438,21 @@
    "media/20261224-hostspeech/06.mp4",
    "media/20261224-hostspeech/07.jpg",
    "media/20261224-hostspeech/all.jpg"
+  ]
+ },
+ {
+  "id": "20261224-kimeojun2",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261224-kimeojun2/01.jpg",
+   "media/20261224-kimeojun2/02.jpg",
+   "media/20261224-kimeojun2/03.jpg",
+   "media/20261224-kimeojun2/04.jpg",
+   "media/20261224-kimeojun2/05.jpg",
+   "media/20261224-kimeojun2/06.jpg",
+   "media/20261224-kimeojun2/07.jpg",
+   "media/20261224-kimeojun2/08.jpg",
+   "media/20261224-kimeojun2/all.jpg"
   ]
  },
  {
@@ -498,6 +469,23 @@
    "media/20261224-studentbridge/08.jpg",
    "media/20261224-studentbridge/09.jpg",
    "media/20261224-studentbridge/10.jpg"
+  ]
+ },
+ {
+  "id": "20261225-leejiyoung",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261225-leejiyoung/01.jpg",
+   "media/20261225-leejiyoung/02.jpg",
+   "media/20261225-leejiyoung/03.jpg",
+   "media/20261225-leejiyoung/04.jpg",
+   "media/20261225-leejiyoung/05.jpg",
+   "media/20261225-leejiyoung/06.jpg",
+   "media/20261225-leejiyoung/07.jpg",
+   "media/20261225-leejiyoung/08.jpg",
+   "media/20261225-leejiyoung/09.jpg",
+   "media/20261225-leejiyoung/10.jpg",
+   "media/20261225-leejiyoung/all.jpg"
   ]
  }
 ]
