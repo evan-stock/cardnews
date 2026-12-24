@@ -1,0 +1,18 @@
+{
+ "id": "20261225-yeosuclose-c",
+ "finished_at": "2026-12-25T03:05:18+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=3JYATzTYMJo",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261225-yeosuclose-c/video/y1.mp4",
+   "mb": 48.6,
+   "error": "재시도 실패",
+   "view_count": 120115,
+   "title": "전남대학교 여수캠퍼스 학생총회 라이브"
+  }
+ ]
+}
