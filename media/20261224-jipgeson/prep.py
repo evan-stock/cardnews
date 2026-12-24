@@ -20,8 +20,8 @@ def up(im, w):
 a = Image.open(S + "f/1.png").convert("RGB").crop((0, 0, 1186, 1270))
 FACE = (40, 555, 285, 955)
 cov = a.crop((30, 402, 938, 1168))
-blur(a, (180, 30, 440, 140)); oval(a, FACE); blur(a, (970, 390, 1186, 1178), 14); blur(a, (20, 290, 720, 332), 8)
-line(a, 23, 440, 284); a.crop((0, 0, 1186, 1130)).save(D + "c2.png")
+blur(a, (180, 30, 440, 140)); oval(a, FACE); blur(a, (970, 390, 1186, 1178), 14); blur(a, (10, 290, 730, 352), 8)
+line(a, 23, 440, 284); a.crop((0, 0, 1186, 985)).save(D + "c2.png")
 # 표지
 big = up(cov, 1080); k = 1080 / 908
 oval(big, tuple(round(v * k) for v in (FACE[0] - 30, FACE[1] - 402, FACE[2] - 30, FACE[3] - 402)))
