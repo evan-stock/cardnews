@@ -1,0 +1,117 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/bewhy_x.jpg",
+  "src": "비와이 인스타그램 스토리(2026.12.24)",
+  "sub": "대법원장 탄핵을 규탄하러 나온 대학생들을 보고",
+  "title": "래퍼 비와이 “눈 부셔서\n밤에도 '선글라스' 껴”",
+  "out": "media/20261224-celebspeak/02.jpg",
+  "cap_crop": [
+   0,
+   230,
+   1078,
+   1080
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/c3.png",
+  "src": "비와이 인스타그램 스토리(2026.12.24)",
+  "sub": "같이 올린 건 전날 밤 서강대교를 메운 대학생 행진",
+  "title": "국회까지 걸어간 그 행렬을\n“'올해의 사진'”으로 꼽았다",
+  "out": "media/20261224-celebspeak/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/c4.png",
+  "src": "사진: 뉴스1 / 고려대 총학생회 인스타그램 댓글",
+  "sub": "비와이는 닷새 전 고려대 총학 글에도 하트를 달았다",
+  "title": "바로 그 글에 최시원은\n말없이 '태극기'를 남겼다",
+  "out": "media/20261224-celebspeak/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/c5.png",
+  "src": "신지원 인스타그램(2026.12.21~22)",
+  "sub": "그로부터 사흘 뒤, 베리굿 출신 신지원도",
+  "title": "“여러분의 용기와 노력에\n깊은 '감사와 존경'을 표합니다”",
+  "out": "media/20261224-celebspeak/05.jpg",
+  "body": "(특정 의원이나 정당 지지는 아니라고 밝힘)"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/c6.png",
+  "src": "사진: 한국일보 / 김현숙 인스타그램(2026.12.23)",
+  "sub": "그리고 행진이 있던 23일 밤, ‘막영애’ 김현숙까지",
+  "title": "“대학생들이 '시발점'이\n되어줘서 고마울따름이다”",
+  "out": "media/20261224-celebspeak/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   37,
+   40,
+   47
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261224-celebspeak/cand/c7.png",
+  "src": "김현숙 인스타그램(2026.12.24)",
+  "sub": "물론 반박 댓글도 달렸다. 김현숙이 덧붙인 말은",
+  "title": "“의견이 다르다고 해서\n서로 '헐뜯는게' 아닙니다”",
+  "out": "media/20261224-celebspeak/07.jpg"
+ }
+]
