@@ -21,11 +21,11 @@
   "frames": [
    {
     "img": "media/20261225-leejiyoung/cand/s3a.png",
-    "sub": "재계약한 이유는 '단 하나'였다\n“모든 학생이 경제적 부담 없이”"
+    "sub": "“이투스와 재계약을 결정했던\n가장 큰 이유는 '단 하나'였습니다”"
    },
    {
     "img": "media/20261225-leejiyoung/cand/s3b.png",
-    "sub": "“'월 2만 원 이내'의 합리적 비용으로\n양질의 강의를 들을 수 있게”"
+    "sub": "“'월 2만 원 이내'의 합리적 비용으로\n… 들을 수 있게 하겠다는 약속”"
    }
   ]
  },
@@ -47,30 +47,30 @@
  {
   "kind": "stack",
   "out": "media/20261225-leejiyoung/05.jpg",
-  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24) / 가격: 이투스 홈페이지(12.25)",
+  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24)",
   "frames": [
    {
     "img": "media/20261225-leejiyoung/cand/s5a.png",
-    "sub": "그런데 한 달 만인 12월 23일\n“'일방적으로' 판매 중단해 버렸습니다”"
+    "sub": "“개인 패스를 '일방적으로' 12월 23일 오후\n판매 중단해 버렸습니다”"
    },
    {
-    "img": "media/20261225-leejiyoung/cand/p48.png",
-    "sub": "남은 건 전 과목 패스뿐인데\n46만 원이 그새 '48만 원'이 됐다"
+    "img": "media/20261225-leejiyoung/cand/s5b.png",
+    "sub": "“'46만 원짜리' 연간 패스를\n결제하는 길밖에 남지 않았습니다”"
    }
   ]
  },
  {
   "kind": "stack",
   "out": "media/20261225-leejiyoung/06.jpg",
-  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24)",
+  "src": "사진: 이투스 홈페이지(12.25)",
   "frames": [
    {
-    "img": "media/20261225-leejiyoung/cand/s6a.png",
-    "sub": "사실 둘은 악연이었다\n“저를 향한 '조직적인 댓글 알바 공격'”"
+    "img": "media/20261225-leejiyoung/cand/etoos.png",
+    "sub": "이투스는 판매 중단은 맞다면서\n입장은 '“정리 중”'이라고 했다"
    },
    {
-    "img": "media/20261225-leejiyoung/cand/s6b.png",
-    "sub": "그래도 참은 건 “'가장 저렴한 가격'에\n제공할 수 있는 유일한 창구였기에”"
+    "img": "media/20261225-leejiyoung/cand/p48.png",
+    "sub": "46만 원이라던 연간 패스는\n홈페이지에 '48만 원'으로 올라 있다"
    }
   ]
  },
@@ -80,27 +80,42 @@
   "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24)",
   "frames": [
    {
-    "img": "media/20261225-leejiyoung/cand/s7a.png",
-    "sub": "“학생들을 향한 저의 '진심마저 짓밟으며'\n마지막 신뢰마저 깨뜨렸습니다”"
+    "img": "media/20261225-leejiyoung/cand/s7c.png",
+    "sub": "“이투스 역시 저에게\n'깊은 상처'를 남긴 곳이었습니다”"
    },
    {
-    "img": "media/20261225-leejiyoung/cand/s7b.png",
-    "sub": "돌아갈 '유일한 조건'은 하나\n“개인 패스 판매를 '원상 복구'하는 것”"
+    "img": "media/20261225-leejiyoung/cand/s6a.png",
+    "sub": "“저를 향한 '조직적인 댓글 알바 공격'을\n자행하였습니다”"
    }
   ]
  },
  {
   "kind": "stack",
   "out": "media/20261225-leejiyoung/08.jpg",
-  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24) / 이투스 홈페이지",
+  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24)",
   "frames": [
+   {
+    "img": "media/20261225-leejiyoung/cand/s8b.png",
+    "sub": "“학생들에게 '가장 저렴한 가격'에 강의를\n제공할 수 있는 유일한 창구였기에\n… 묵묵히 감내해 왔습니다”"
+   },
+   {
+    "img": "media/20261225-leejiyoung/cand/s7a.png",
+    "sub": "“학생들을 향한 저의 '진심마저 짓밟으며'\n… 마지막 신뢰마저 깨뜨렸습니다”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261225-leejiyoung/09.jpg",
+  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(12.24)",
+  "frames": [
+   {
+    "img": "media/20261225-leejiyoung/cand/s7b.png",
+    "sub": "“다시 이투스와 함께 할 수 있는\n'유일한 조건'은 … 제 개인 패스 판매를\n'원상 복구'하는 것입니다”"
+   },
    {
     "img": "media/20261225-leejiyoung/cand/s8a.png",
     "sub": "“12월 '28일까지' 이투스의\n책임 있는 답변을 기다리겠습니다”"
-   },
-   {
-    "img": "media/20261225-leejiyoung/cand/etoos.png",
-    "sub": "이투스는 판매 중단은 맞다면서\n입장은 '“정리 중”'이라고 했다"
    }
   ]
  }
