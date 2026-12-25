@@ -13,7 +13,7 @@ def blank(): im=Image.new('RGBA',(1080,1920),(0,0,0,0)); return im,ImageDraw.Dra
 def top():
     im,d=blank(); lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); im.alpha_composite(lg,(70,326))
     f=F(FX,34); t='HBO 드라마'; tw=d.textlength(t,font=f); d.rounded_rectangle((70,398,70+tw+36,450),radius=8,fill=Y); d.text((88,424),t,font=f,fill=(0,0,0),anchor='lm')
-    for i,l in enumerate(['해리포터 캐스팅 논란','팬들이 갈라진 이유']): d.text((70,521+i*88),l,font=F(FB,78),fill=Y if i else W,anchor='ls')
+    for i,l in enumerate(['해리포터 캐스팅 논란','팬들이 반발하는 이유']): d.text((70,521+i*88),l,font=F(FB,78),fill=Y if i else W,anchor='ls')
     im.save(f'{R}/top.png')
 def cap(n,small,b1,b2,split):
     im,d=blank(); d.text((70,1450),small,font=F(FM,38),fill=(225,225,225),anchor='ls')
@@ -55,7 +55,7 @@ def cover():
     im=Image.new('RGB',(1080,1920)); a=Image.open(f'{R}/c1.png').convert('RGB'); b=ImageEnhance.Brightness(Image.open(f'{R}/c2.png').convert('RGB')).enhance(1.35)
     im.paste(a,(0,330)); im.paste(b,(540,330)); d=ImageDraw.Draw(im); d.rectangle((537,330,542,1049),fill=(0,0,0))
     for x,t in((28,'2001'),(572,'2026')): d.text((x,1022),t,font=F(FB,64),fill=W,anchor='ls',stroke_width=4,stroke_fill=(0,0,0))
-    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); lg=lg.resize((int(lg.width*44/lg.height),44)); L=['해리포터 캐스팅 논란','팬들이 갈라진 이유']
+    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); lg=lg.resize((int(lg.width*44/lg.height),44)); L=['해리포터 캐스팅 논란','팬들이 반발하는 이유']
     y=1535; im.paste(lg,(70,y-118-30-44),lg); s=118
     while max(d.textlength(l,font=F(FB,s)) for l in L)>960: s-=1
     print('cover size',s)
