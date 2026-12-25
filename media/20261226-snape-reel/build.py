@@ -61,4 +61,4 @@ def cover():
     print('cover size',s)
     for i,l in enumerate(L): d.text((70,y+i*140),l,font=F(FB,s),fill=Y if i else W,anchor='ls')
     im.save(f'{OUT}/reel_cover.jpg',quality=94)
-if __name__=='__main__': cover(); reel()
+if __name__=='__main__': reel()  # 커버는 세 줄판으로 확정(2026-12-26), 다시 만들지 않는다
