@@ -10,45 +10,11 @@
    255,
    255
   ],
-  "cap": "media/20261226-prepay/cand/s2.png",
-  "src": "사진: OSEN, 스타뉴스",
-  "sub": "2024년 12월, 탄핵 촉구 집회 때",
-  "title": "유리는 '김밥', 아이유는 '국밥'\n집회 가는 팬들에게 샀다",
-  "out": "media/20261226-prepay/02.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261226-prepay/cand/s3.png",
-  "src": "사진: 뉴시스(2026.12.23) / 유리 인스타그램 댓글",
-  "sub": "2년 뒤, 이번엔 대법원장 탄핵 반대 집회가 커지자",
-  "title": "“이번 시국엔 커피차\n'안 보내시나요?'”",
-  "out": "media/20261226-prepay/03.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "cap": "media/20261226-prepay/cand/s4.png",
   "src": "화면: 아이유 인스타그램",
-  "sub": "아이유에게도 “국밥 보내라”는 댓글이 몰렸고",
+  "sub": "“국밥 보내라”는 선결제 요구 댓글이 몰리더니",
   "title": "23일, 아이유 인스타\n'댓글창'이 닫혔다",
-  "out": "media/20261226-prepay/04.jpg"
+  "out": "media/20261226-prepay/02.jpg"
  },
  {
   "theme": "light",
@@ -63,26 +29,9 @@
   ],
   "cap": "media/20261226-prepay/cand/s5.png",
   "src": "유리 공식 인스타그램 공지(2026.12.24)",
-  "sub": "바로 다음 날, 유리 측은 악성 글에 고소를 예고했다",
-  "title": "“선처나 합의도 없을 것”\n'선결제' 얘기는 없었다",
-  "out": "media/20261226-prepay/05.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261226-prepay/cand/s6.png",
-  "src": "사진: 스타뉴스 / 진중권 페이스북(2026.12.24)",
-  "sub": "같은 날, 진중권 전 교수도 한마디 했다",
-  "title": "“누구도 이래라저래라\n'강요'할 수 없음”",
-  "out": "media/20261226-prepay/06.jpg"
+  "sub": "다음 날엔 같은 댓글이 몰리던 소녀시대 유리 측이",
+  "title": "“선처나 합의도 없을 것”\n악성 글에 '고소' 예고",
+  "out": "media/20261226-prepay/03.jpg"
  },
  {
   "theme": "light",
@@ -97,8 +46,25 @@
   ],
   "cap": "media/20261226-prepay/cand/s7.png",
   "src": "사진: 아이유 고등학교 스승 페이스북",
-  "sub": "25일엔 아이유의 고등학교 스승까지 나섰다",
+  "sub": "25일, 이번엔 고등학교 스승이 사진과 함께 글을 올렸다",
+  "title": "2년 전 제자의 선결제는\n“얼마나 '아름다운 소신'이냐”",
+  "out": "media/20261226-prepay/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-prepay/cand/s8.png",
+  "src": "아이유 고등학교 스승 페이스북 글(2026.12.25)",
+  "sub": "그러면서 칸트까지 인용해 꾸짖었다",
   "title": "“하고 싶으면 네놈들이\n벌어서 '직접' 해라”",
-  "out": "media/20261226-prepay/07.jpg"
+  "out": "media/20261226-prepay/05.jpg"
  }
 ]

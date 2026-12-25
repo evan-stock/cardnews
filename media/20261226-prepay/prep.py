@@ -15,37 +15,23 @@ def patch(im, box, dx, dy):  # 마우스 커서 자리를 옆 배경으로 덮�
     w, h = box[2] - box[0], box[3] - box[1]
     m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rectangle((5, 5, w - 6, h - 6), fill=255)
     im.paste(im.crop((box[0] + dx, box[1] + dy, box[2] + dx, box[3] + dy)), box[:2], m.filter(ImageFilter.GaussianBlur(3)))
-# 2장: 유리(OSEN 2024) | 아이유(스타뉴스) 워터마크 위까지만
-a = o("yuri24.png").crop((0, 20, 650, 800)); b = o("jin.png").crop((522, 0, 1038, 619)).resize((650, 780), Image.LANCZOS)
-p = Image.new("RGB", (1306, 780), (255, 255, 255)); p.paste(a, (0, 0)); p.paste(b, (656, 0)); p.save(D + "s2.png")
-# 댓글 카드: 선결제 요구 댓글 두 개만, 아이디·프로필 가림
-c = o("yuricmt.png"); BG = c.getpixel((700, 120))
-def row(y0, y1, idw):
-    r = c.crop((0, y0, 994, y1)); blur(r, (24, 4, 100, min(84, r.height)), 12); blur(r, (126, 0, idw, 48), 9); return r
-r1, r2 = row(446, 536, 254), row(8, 100, 243)
-card = Image.new("RGB", (760, 250), BG); card.paste(r1.crop((0, 0, 760, 90)), (0, 25)); card.paste(r2.crop((0, 0, 760, 92)), (0, 137)); card.save(D + "cmt.png")
-one = Image.new("RGB", (680, 124), BG); one.paste(r1.crop((0, 0, 680, 90)), (0, 18))
-def rounded(im, w, r=20):
-    im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).convert("RGBA")
-    m = Image.new("L", im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), r, fill=255); im.putalpha(m); return im
-def drop(bg, c, xy, ang=0):
-    c = c.rotate(ang, expand=True, resample=Image.BICUBIC); s = Image.new("L", bg.size, 0); s.paste(c.split()[3].point(lambda v: int(v * .7)), (xy[0] + 8, xy[1] + 14))
-    bg.paste((0, 0, 0), (0, 0), s.filter(ImageFilter.GaussianBlur(18))); bg.paste(c, xy, c)
-# 3장: 집회 사진 + 댓글 카드
-r = o("rally.png"); patch(r, (828, 396, 862, 436), 0, -44)
-r = r.crop((0, 0, 1100, 690)); s3 = r.resize((1400, 878), Image.LANCZOS); s3 = s3.crop((0, 0, 1400, 860))
-drop(s3, rounded(card, 1000, 26), (200, 500)); s3.save(D + "s3.png")
-# 5장: 공지 두 문단 + 빨간 밑줄
-n = o("notice.png"); n = n.resize((n.width * 2, n.height * 2), Image.LANCZOS)
-q = n.crop((0, 484, 1558, 930)); d = ImageDraw.Draw(q)
-d.line((284, 372, 846, 372), fill=(226, 32, 32), width=6)
-f = Image.new("RGB", (1640, 446 + 90), (255, 255, 255)); f.paste(q, (45, 45)); f.save(D + "s5.png")
+# 표지: 스승이 올린 졸업식 사진에서 아이유 쪽만. 아래는 검정으로 이어짐
+t = up(o("grad.png").crop((20, 12, 768, 840)), None); t = t.resize((1080, round(t.height * 1080 / t.width)), Image.LANCZOS)
+bg = Image.new("RGB", (1080, 1350)); k = Image.new("L", t.size, 255); kd = ImageDraw.Draw(k)
+for y in range(200): kd.line((0, t.height - 200 + y, 1080, t.height - 200 + y), fill=round(255 * (1 - y / 199)))
+bg.paste(t, (0, 0), k); bg.save(D + "cover_v2.png")
 o("iu_nocmt.png").crop((8, 8, 1290, 916)).save(D + "s4.png")
-up(o("jin.png").crop((0, 40, 518, 480)), "s6.png")
-# 7장: 스승 얼굴은 일반인이라 가림
+# 유리 공지 두 문단 + 빨간 밑줄
+n = o("notice.png"); n = n.resize((n.width * 2, n.height * 2), Image.LANCZOS)
+q = n.crop((0, 484, 1558, 930)); d = ImageDraw.Draw(q); d.line((284, 372, 846, 372), fill=(226, 32, 32), width=6)
+f = Image.new("RGB", (1640, 446 + 90), (255, 255, 255)); f.paste(q, (45, 45)); f.save(D + "s5.png")
+# 졸업식 사진(스승 얼굴 가림)
 g = up(o("grad.png"), None); m = Image.new("L", g.size, 0); ImageDraw.Draw(m).ellipse((1760, 470, 2400, 1140), fill=255)
 g.paste(g.filter(ImageFilter.GaussianBlur(34)), (0, 0), m.filter(ImageFilter.GaussianBlur(16))); g.save(D + "s7.png")
-# 표지: 집회 사진은 분위기만(흐리게, 개인 얼굴 안 보이게), 카드 두 장이 주인공
-bg = ImageOps.fit(r.crop((330, 0, 882, 690)), (1080, 1350), Image.LANCZOS).filter(ImageFilter.GaussianBlur(7)); bg = ImageEnhance.Brightness(bg).enhance(.7)
-nt = Image.new("RGB", (1010, 210), (255, 255, 255)); nt.paste(n.crop((270, 806, 1140, 866)), (70, 75)); ImageDraw.Draw(nt).line((84, 140, 648, 140), fill=(226, 32, 32), width=7)
-drop(bg, rounded(one, 960, 28), (45, 130), 3); drop(bg, rounded(nt, 960, 28), (55, 420), -3); bg.save(D + "cover_A.png")
+# 스승 글 원문 발췌: 글씨가 크게 보이도록 어절 사이에서 줄만 나눔(글자는 그대로)
+b = o("fbtext.png"); f = Image.new("RGB", (700, 262), (255, 255, 255)); y = 26
+for x0, x1, y0, gap in ((443, 785, 360, 0), (785, 1249, 360, 14), (18, 523, 454, 0), (524, 1150, 454, 0)):
+    f.paste(b.crop((x0, y0, x1, y0 + 42)), (30, y))
+    if x0 == 785: ImageDraw.Draw(f).line((36, y + 41, 490, y + 41), fill=(226, 32, 32), width=3)
+    y += 44 + gap
+f.crop((0, 0, 700, y + 20)).save(D + "s8.png")
