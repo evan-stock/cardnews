@@ -31,7 +31,7 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 1000,
+  "box_w": 960,
   "cap_max_h": 1190,
   "box_bg": [
    255,
