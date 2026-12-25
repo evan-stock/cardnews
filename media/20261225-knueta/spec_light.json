@@ -73,7 +73,7 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 930,
+  "box_w": 1000,
   "cap_max_h": 1190,
   "box_bg": [
    255,
