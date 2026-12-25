@@ -1,5 +1,5 @@
 """표지 배경(제미나이 AI 이미지 이어붙이기 + 별 지우기 + 과잠 글자)과 마지막 장(총회 일시·장소)을 만든다. 저장소 맨 위에서 실행."""
-import subprocess, sys
+import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, "scripts")
@@ -50,7 +50,7 @@ drop = np.roll(np.asarray(am.filter(ImageFilter.GaussianBlur(3)), float), (3, 2)
 base = src * (1 - drop)
 im.paste(Image.fromarray((base * (1 - al) + I * al).astype("uint8")), (X, Y))
 im.resize((1080, 1350), Image.LANCZOS).save(M + "cand/cover_bg.png")
-subprocess.run([sys.executable, "scripts/cover_lay_one.py", M + "cand/cover_bg.png", M + "01.jpg", "전국 에타 '접수'한", "'경북대' 총회 드립 모음", "“니가 대구 놈이냐?”", "868"], check=True)
+subprocess.run([sys.executable, "scripts/cover_lay_one.py", M + "cand/cover_bg.png", M + "01.jpg", "전국 에타 '접수'한", "'경북대' 총회 드립 모음", "“대진연들아 우리 로고는 원래 빨갛지 않았어”", "868"], check=True, env={**os.environ, "KX": "105"})
 # 마지막 장
 W, H = 1080, 1350
 INK, GR = (24, 24, 28), (110, 112, 118)
