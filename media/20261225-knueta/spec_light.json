@@ -73,7 +73,7 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 960,
+  "box_w": 800,
   "cap_max_h": 1190,
   "box_bg": [
    255,
@@ -87,7 +87,7 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 800,
+  "box_w": 1000,
   "cap_max_h": 1190,
   "box_bg": [
    255,
@@ -96,19 +96,5 @@
   ],
   "cap": "media/20261225-knueta/cand/08.png",
   "out": "media/20261225-knueta/08.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 1190,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261225-knueta/cand/09.png",
-  "out": "media/20261225-knueta/09.jpg"
  }
 ]

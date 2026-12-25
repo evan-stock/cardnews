@@ -1,6 +1,6 @@
 """펨코에서 받은 에타 캡처를 자르고 욕설을 가려 cand/에 두고 spec.json을 만든다."""
 import json, sys
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter
 D, M = sys.argv[1], "media/20261225-knueta"
 o = lambda f: Image.open(f"{D}/{f}").convert("RGB")
 def blur(im, b):
@@ -15,9 +15,6 @@ def stack(ims, w, gap=0, bg=(255, 255, 255)):
     return S
 def pad(im, p):
     S = Image.new("RGB", (im.width, im.height + 2 * p), (255, 255, 255)); S.paste(im, (0, p)); return S
-def skip():  # 1~9번을 뺐다는 표시
-    S = Image.new("RGB", (1080, 90), (255, 255, 255))
-    ImageDraw.Draw(S).text((72, 18), "(중략)", font=ImageFont.truetype("assets/fonts/Pretendard-Medium.otf", 36), fill=(150, 150, 150)); return S
 c32 = blur(blur(o("C32"), (262, 456, 362, 508)), (646, 722, 748, 774))
 e8 = o("E08")
 e8 = e8.crop((0, 0, e8.width, int(e8.height * .97)))
@@ -28,9 +25,8 @@ c = {
  "04": (o("C22"), 860),
  "05": (pad(o("A01").crop((0, 215, 1280, 640)), 50), 1000),
  "06": (o("A09"), 1000),
- "07": (stack([o("C35").crop((0, 0, 1080, 325)), skip(), o("C36").crop((0, 672, 1080, 1089)), o("C37").crop((0, 0, 1080, 375))], 1080), 960),
- "08": (o("D02").crop((0, 145, 1230, 1880)), 800),
- "09": (o("C34"), 1000),
+ "07": (o("D02").crop((0, 145, 1230, 1880)), 800),
+ "08": (o("C34"), 1000),
 }
 spec = []
 for k, (im, w) in c.items():
