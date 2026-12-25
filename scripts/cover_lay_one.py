@@ -1,12 +1,12 @@
 """lay one 표지 공용 도구(templates/renderer.html oneCover와 같은 수치) + 흰 인용 상자.
 표지마다 media/<id>/cover.py로 복사하지 말고 이 파일을 그대로 부른다(값이 딸려 가는 문제 방지, 2026-12-25).
-윗줄 크기는 아랫줄의 85%로 고정(2026-12-25 사용자 결정). 윗줄이 짧아도 키우지 않는다.
+윗줄 크기는 아랫줄의 90%로 고정(2026-12-25 사용자 결정). 윗줄이 짧아도 키우지 않는다.
 사용(저장소 맨 위에서): python scripts/cover_lay_one.py <배경> <출력> <윗줄> <아랫줄> [인용문구] [인용y] [초점y 0~1]
 환경변수: KX=인용 상자 왼쪽 x(기본 오른쪽 정렬). 인용문구의 '|'는 줄바꿈."""
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H = 1080, 1350
-TOP_RATIO = 0.85  # 윗줄/아랫줄 글자 크기
+TOP_RATIO = 0.90  # 윗줄/아랫줄 글자 크기
 F = lambda w, s: ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf", s)
 bg, out = sys.argv[1], sys.argv[2]
 thin = sys.argv[3]
