@@ -1,0 +1,146 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c2.png",
+  "sub": "부모님 반대 무릅쓰고 나온 전남대와 정반대",
+  "title": "안 나가면 부모님이랑\n'의절할 각오'",
+  "src": "출처: 에브리타임(2026.12.24)",
+  "out": "media/20261225-knudrip/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c3.png",
+  "sub": "실제로 부모님이 총회 안 가냐고 묻길래",
+  "title": "장난으로 안 간다 했다가\n'욕먹은' 영남대생",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c4.png",
+  "sub": "휴학 중인 경북대생에게 온 카톡",
+  "title": "휴학했다고 했더니\n'\"쓸데가 읎노\"'",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c5.png",
+  "sub": "심지어 서울에서 학교 다니는 아들한테도",
+  "title": "동국대 다닌다고 했더니\n'\"둘다가라\"'",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c6.png",
+  "sub": "부모님만 그런 게 아니다. 택시를 타도",
+  "title": "총회 안 가면\n'강제 하차'라는 드립까지",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c7.png",
+  "sub": "졸업생들이 보낸다며 올라온 지원 물품 목록",
+  "title": "핫팩만 '1만 개'\n\"경대 니네는 전쟁나감?\"",
+  "src": "출처: 에브리타임(2026.12.24)",
+  "out": "media/20261225-knudrip/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c8.png",
+  "sub": "그러니 재학생들은 벌써 몸 푸는 중",
+  "title": "3일째 집에서\n'쉐도우 복싱'하는 남친",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knudrip/cand/c9.png",
+  "sub": "그런데 정작 기대를 한몸에 받은 경북대는",
+  "title": "부담감에 짓눌려\n'\"우리 그정도 아니라고\"'",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/09.jpg"
+ }
+]
