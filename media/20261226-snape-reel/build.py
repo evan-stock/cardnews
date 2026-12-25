@@ -12,8 +12,8 @@ def F(p,s): return ImageFont.truetype(p,s)
 def blank(): im=Image.new('RGBA',(1080,1920),(0,0,0,0)); return im,ImageDraw.Draw(im)
 def top():
     im,d=blank(); lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); h=46; lg=lg.resize((int(lg.width*h/lg.height),h)); im.alpha_composite(lg,(70,326))
-    f=F(FX,34); t='HBO 드라마'; tw=d.textlength(t,font=f); d.rounded_rectangle((70,398,70+tw+36,450),radius=8,fill=Y); d.text((88,424),t,font=f,fill=(0,0,0),anchor='lm')
-    for i,l in enumerate(['해리포터 캐스팅 논란','팬들이 반발하는 이유']): d.text((70,521+i*88),l,font=F(FB,78),fill=Y if i else W,anchor='ls')
+    f=F(FX,34); t='해리포터 드라마'; tw=d.textlength(t,font=f); d.rounded_rectangle((70,398,70+tw+36,450),radius=8,fill=Y); d.text((88,424),t,font=f,fill=(0,0,0),anchor='lm')
+    for i,l in enumerate(['확 바뀐 스네이프 교수','팬들 반발 터진 이유']): d.text((70,521+i*88),l,font=F(FB,78),fill=Y if i else W,anchor='ls')
     im.save(f'{R}/top.png')
 def cap(n,small,b1,b2,split):
     im,d=blank(); d.text((70,1450),small,font=F(FM,38),fill=(225,225,225),anchor='ls')
@@ -28,7 +28,7 @@ def split(o,n): return dict(d=2.6,inp=[(OLD,o),(NEW,n)],fc=f"[0:v]crop=375:500:2
 def one(src,ss,d,crop): return dict(d=d,inp=[(src,ss)],fc=f"[0:v]crop={crop},scale=1080:720:flags=lanczos,setsar=1,fps=30",a='0:a',split=False)
 OLDCAP=('2001년 영화 · 앨런 릭먼','"포터 군,','우리의 새 유명인"')
 S=[ # (장면, 자막 목록(시작,끝,작은줄,굵은1,굵은2), 소리 크기 dB)
- (split(0.45,37.3),[(0,9,'해리를 노려보는 같은 장면','25년 만에 바뀐','스네이프 교수')],'g0'),
+ (split(0.45,37.3),[(0,9,'해리를 노려보는 같은 장면','2001년 앨런 릭먼','2026년 파파 에시에두')],'g0'),
  (one(CLS,68.2,1.8,'1200:800:520:140'),[(0,9,*OLDCAP)],'cls1'),
  (one(CLS,72.2,3.4,'1200:800:330:140'),[(0,9,*OLDCAP)],'cls'),
  (one(TR,34.0,4.2,'870:580:230:70'),[(0,9,'2026년 드라마 · 파파 에시에두','"유명인께선','주목이 낯선가 보군"')],'tr'),
@@ -55,7 +55,7 @@ def cover():
     im=Image.new('RGB',(1080,1920)); a=Image.open(f'{R}/c1.png').convert('RGB'); b=ImageEnhance.Brightness(Image.open(f'{R}/c2.png').convert('RGB')).enhance(1.35)
     im.paste(a,(0,330)); im.paste(b,(540,330)); d=ImageDraw.Draw(im); d.rectangle((537,330,542,1049),fill=(0,0,0))
     for x,t in((28,'2001'),(572,'2026')): d.text((x,1022),t,font=F(FB,64),fill=W,anchor='ls',stroke_width=4,stroke_fill=(0,0,0))
-    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); lg=lg.resize((int(lg.width*44/lg.height),44)); L=['해리포터 캐스팅 논란','팬들이 반발하는 이유']
+    lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); lg=lg.resize((int(lg.width*44/lg.height),44)); L=['확 바뀐 스네이프 교수','팬들 반발 터진 이유']
     y=1535; im.paste(lg,(70,y-118-30-44),lg); s=118
     while max(d.textlength(l,font=F(FB,s)) for l in L)>960: s-=1
     print('cover size',s)
