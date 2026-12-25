@@ -4,5 +4,5 @@
 장면 4/7 silent 누적 9.4초
 장면 5/7 typecast 누적 11.8초
 장면 6/7 silent 누적 14.0초
-장면 7/7 silent 누적 17.7초
-완성: /home/runner/work/cardnews/cardnews/media/20261226-wrongname/short.mp4 (17.7초, TTS ['silent', 'typecast'])
+장면 7/7 silent 누적 17.9초
+완성: /home/runner/work/cardnews/cardnews/media/20261226-wrongname/short.mp4 (17.9초, TTS ['silent', 'typecast'])
