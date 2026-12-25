@@ -1,0 +1,114 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 920,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/02.png",
+  "out": "media/20261225-knueta/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/03.png",
+  "out": "media/20261225-knueta/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/04.png",
+  "out": "media/20261225-knueta/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/05.png",
+  "out": "media/20261225-knueta/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/06.png",
+  "out": "media/20261225-knueta/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/07.png",
+  "out": "media/20261225-knueta/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 780,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/08.png",
+  "out": "media/20261225-knueta/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 800,
+  "cap_max_h": 1190,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261225-knueta/cand/09.png",
+  "out": "media/20261225-knueta/09.jpg"
+ }
+]
