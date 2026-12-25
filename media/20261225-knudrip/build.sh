@@ -7,6 +7,6 @@ python3 scripts/react_light.py media/20261225-knudrip/react.json
 python3 - <<'P'
 from PIL import Image
 D='media/20261225-knudrip/'; s=Image.new('RGB',(6*600,1500),(247,246,242))
-for i in range(11): s.paste(Image.open(D+f'{i+1:02d}.jpg').resize((600,750)),(i%6*600,i//6*750))
+for i in range(12): s.paste(Image.open(D+f'{i+1:02d}.jpg').resize((600,750)),(i%6*600,i//6*750))
 s.save(D+'all.jpg',quality=88)
 P

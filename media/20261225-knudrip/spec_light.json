@@ -119,11 +119,29 @@
    255,
    255
   ],
+  "cap": "media/20261225-knudrip/cand/c7b.png",
+  "sub": "쿠팡에서 박스 나르던 목포대생도",
+  "title": "경북대 가는 박스에\n'응원 담아' 보냄ㅋㅋ",
+  "src": "출처: 에브리타임(2026.12.25)",
+  "out": "media/20261225-knudrip/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
   "cap": "media/20261225-knudrip/cand/c8.png",
   "sub": "경북대생 남친 둔 여친의 하소연",
   "title": "3일째 방구석에서\n'쉐도우 복싱' 중ㄷㄷ",
   "src": "출처: 에브리타임(2026.12.25)",
-  "out": "media/20261225-knudrip/08.jpg"
+  "out": "media/20261225-knudrip/09.jpg"
  },
  {
   "theme": "light",
@@ -141,7 +159,7 @@
   "sub": "급기야 군가까지 부르기 시작",
   "title": "'멸공의 횃불' 무한 반복\n여친도 가사 다 외움ㅋㅋ",
   "src": "출처: 에브리타임(2026.12.25)",
-  "out": "media/20261225-knudrip/09.jpg"
+  "out": "media/20261225-knudrip/10.jpg"
  },
  {
   "theme": "light",
@@ -159,6 +177,6 @@
   "sub": "근데 정작 기대 다 받은 경북대생들은",
   "title": "부담돼 죽겠음\n'\"우리 그정도 아니라고\"'",
   "src": "출처: 에브리타임(2026.12.25)",
-  "out": "media/20261225-knudrip/10.jpg"
+  "out": "media/20261225-knudrip/11.jpg"
  }
 ]
