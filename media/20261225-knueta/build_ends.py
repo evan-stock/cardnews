@@ -13,17 +13,42 @@ im = im.crop((0, 0, 1387, 1734))
 x0, y0, x1, y1 = 1150, 867 + 630, 1255, 867 + 735
 m = Image.new("L", (x1 - x0, y1 - y0), 0); ImageDraw.Draw(m).ellipse((6, 6, x1 - x0 - 7, y1 - y0 - 7), fill=255)
 im.paste(im.crop((x0 - 130, y0, x1 - 130, y1)), (x0, y0), m.filter(ImageFilter.GaussianBlur(6)))
-# 과잠 등판 '경북대학교' (주름 명암을 따라가게)
-X, Y, W, H = 530, 800, 350, 130
+# 과잠 등판: 아치형 영문 자수 + 경북대 마크 패치. 옷 주름을 따라 휘고 명암을 받게 한다.
+S = 3; X, Y, W, H = 520, 730, 360, 380
+def arc(text, font, cx, cy, r, track):  # 원호를 따라 글자를 놓은 마스크
+    m = Image.new("L", (W * S, H * S), 0)
+    ws = [font.getlength(ch) + track for ch in text]; ang = -sum(ws) / r / 2
+    for ch, w in zip(text, ws):
+        th = ang + w / r / 2; ang += w / r
+        g = Image.new("L", (400, 400), 0); ImageDraw.Draw(g).text((200, 200), ch, font=font, fill=255, anchor="ms", stroke_width=2)
+        g = g.rotate(-np.degrees(th), Image.BICUBIC, center=(200, 200))
+        q = Image.new("L", m.size, 0); q.paste(g, (round(cx + r * np.sin(th) - 200), round(cy - r * np.cos(th) - 200)))
+        m = Image.fromarray(np.maximum(np.asarray(m), np.asarray(q)))
+    return m
+ink = Image.new("RGB", (W * S, H * S), (236, 231, 224)); mask = arc("KYUNGPOOK", ImageFont.truetype(M + "cand/Graduate.ttf", 47 * S), 180 * S, 480 * S, 378 * S, 0)
+e = Image.open(M + "cand/emblem_src.png").convert("RGB"); ea = np.asarray(e).astype(int)
+ys, xs = np.where((ea[..., 0] - ea[..., 1] > 90) & (np.arange(e.height)[:, None] > 380))
+bx = (xs.min(), ys.min(), xs.max(), ys.max()); print("마크", bx)
+D = 208 * S; e = e.crop(bx).resize((D, D), Image.LANCZOS)
+em = Image.new("L", (D, D), 0); ImageDraw.Draw(em).ellipse((2, 2, D - 3, D - 3), fill=255)
+R = D + 14 * S; ring = Image.new("RGB", (R, R), (236, 231, 224)); ring.paste(e, (7 * S, 7 * S), em)
+rm = Image.new("L", (R, R), 0); ImageDraw.Draw(rm).ellipse((0, 0, R - 1, R - 1), fill=255)
+px, py = 178 * S - R // 2, 250 * S - R // 2
+ink.paste(ring, (px, py), rm); mask.paste(255, (px, py), rm)
+ink, mask = ink.resize((W, H), Image.LANCZOS), mask.resize((W, H), Image.LANCZOS)
 src = np.asarray(im.crop((X, Y, X + W, Y + H)), float)
-t = Image.new("L", (W, H), 0)
-ImageDraw.Draw(t).text((W / 2 - 4, H / 2), "경북대학교", font=F("Black", 66), fill=255, anchor="mm")
-t = t.rotate(1.5, Image.BICUBIC)
-lum = np.asarray(im.crop((X, Y, X + W, Y + H)).convert("L").filter(ImageFilter.GaussianBlur(4)), float)
-sh = np.clip((lum / np.percentile(lum, 70)) ** 0.7, 0.55, 1.1)[..., None]
-al = np.asarray(t.filter(ImageFilter.GaussianBlur(0.8)), float)[..., None] / 255 * 0.94
-ink = np.clip(np.array([236, 230, 226]) * sh, 0, 245)
-im.paste(Image.fromarray((src * (1 - al) + ink * al).astype("uint8")), (X, Y))
+lum = np.asarray(im.crop((X, Y, X + W, Y + H)).convert("L").filter(ImageFilter.GaussianBlur(5)), float)
+gy, gx = np.gradient(lum); yy, xx = np.mgrid[0:H, 0:W]
+sx = np.clip(xx + gx * 1.2, 0, W - 1).round().astype(int); sy = np.clip(yy + gy * 1.2, 0, H - 1).round().astype(int)
+I = np.asarray(ink, float)[sy, sx]; A = np.asarray(mask)[sy, sx]
+sh = np.clip((lum / np.percentile(lum, 75)) ** 0.85, 0.45, 1.12)[..., None]
+rng = np.random.default_rng(3)
+tex = np.asarray(Image.fromarray(rng.integers(0, 255, (H, W), dtype="uint8")).filter(ImageFilter.GaussianBlur(0.9)), float)[..., None]
+I = np.clip(I * sh * np.array([0.88, 0.85, 0.86]) + (tex - 127) * 0.22, 0, 240)
+am = Image.fromarray(A); al = np.asarray(am.filter(ImageFilter.GaussianBlur(0.7)), float)[..., None] / 255 * 0.97
+drop = np.roll(np.asarray(am.filter(ImageFilter.GaussianBlur(3)), float), (3, 2), (0, 1))[..., None] / 255 * 0.55  # 두께 그림자
+base = src * (1 - drop)
+im.paste(Image.fromarray((base * (1 - al) + I * al).astype("uint8")), (X, Y))
 im.resize((1080, 1350), Image.LANCZOS).save(M + "cand/cover_bg.png")
 subprocess.run([sys.executable, "scripts/cover_lay_one.py", M + "cand/cover_bg.png", M + "01.jpg", "전국 에타 '접수'한", "'경북대' 총회 드립 모음"], check=True)
 # 마지막 장
@@ -45,4 +70,4 @@ for i, (k, v) in enumerate([("일시", ["12월 28일(월)", "오후 6시 30분"]
     y += 35
 print("표 끝", y)
 logo(c, 0, H - 78, 40, center=True, dark=True)
-c.save(M + "09.jpg", quality=93)
+c.save(M + "10.jpg", quality=93)
