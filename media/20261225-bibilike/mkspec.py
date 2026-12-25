@@ -9,5 +9,4 @@ json.dump([dict(theme="light", box_w=1000, cap_max_h=880, sub_pos="below", box_b
     open(D + "spec_light.json", "w"), ensure_ascii=False, indent=1)
 json.dump([dict(out=D + "06.jpg", sub="누리꾼 반응", title="", note="온라인 커뮤니티 반응(2026.12.25)", items=[
  "오늘부터 비비팬이다", "우리의 애국자 비비님 당신이 있어서 든든합니다", "할수있지ㅇㅇ",
- "필요하면 좋아요 누를수 있지 그걸 득달같이 캡처해서 논란을 만드나 참나",
- "가\n나"])], open(D + "react.json", "w"), ensure_ascii=False, indent=1)
+ "필요하면 좋아요 누를수 있지 그걸 득달같이 캡처해서 논란을 만드나 참나"])], open(D + "react.json", "w"), ensure_ascii=False, indent=1)
