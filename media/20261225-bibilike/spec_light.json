@@ -70,5 +70,23 @@
   "sub": "연예인들이 입장을 요구받던 그때, 비비는",
   "title": "말 대신 '좋아요' 하나\n그 '한 번'에 난리가 났다",
   "out": "media/20261225-bibilike/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/c6.png",
+  "src": "온라인 커뮤니티 반응",
+  "sub": "좋아요 하나를 두고 이런 글까지 올라왔다",
+  "title": "“밤양갱 비비 얘 '2찍'이었냐?”\n좋아요 한 번에 '날 선 말'도",
+  "out": "media/20261225-bibilike/06.jpg"
  }
 ]
