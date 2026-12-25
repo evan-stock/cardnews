@@ -50,7 +50,7 @@ drop = np.roll(np.asarray(am.filter(ImageFilter.GaussianBlur(3)), float), (3, 2)
 base = src * (1 - drop)
 im.paste(Image.fromarray((base * (1 - al) + I * al).astype("uint8")), (X, Y))
 im.resize((1080, 1350), Image.LANCZOS).save(M + "cand/cover_bg.png")
-subprocess.run([sys.executable, "scripts/cover_lay_one.py", M + "cand/cover_bg.png", M + "01.jpg", "전국 에타 '접수'한", "'경북대' 총회 드립 모음", "“아버지한테 맞음 ㅠㅠ”", "868"], check=True)
+subprocess.run([sys.executable, "scripts/cover_lay_one.py", M + "cand/cover_bg.png", M + "01.jpg", "전국 에타 '접수'한", "'경북대' 총회 드립 모음", "“니가 대구 놈이냐?”", "868"], check=True)
 # 마지막 장
 W, H = 1080, 1350
 INK, GR = (24, 24, 28), (110, 112, 118)
