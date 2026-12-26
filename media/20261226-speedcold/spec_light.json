@@ -1,0 +1,104 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/vest.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "결국 시장 가서\n'김장조끼' 풀장착ㅋㅋ",
+  "out": "media/20261226-speedcold/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/lie.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "핫도그 한입 물더니\n길바닥에 그대로 '벌러덩'",
+  "out": "media/20261226-speedcold/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/bite.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "그 와중에 일행은\n핫도그부터 '뺏어 먹음'",
+  "out": "media/20261226-speedcold/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/cola.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "김장조끼 입고 클럽 입장\n근데 이제 '콜라텍'인..",
+  "out": "media/20261226-speedcold/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/jjim.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "다음 코스는 '한증막'\n수건까지 야무지게 두름",
+  "out": "media/20261226-speedcold/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 760,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-speedcold/cand/bath.png",
+  "src": "IShowSpeed 유튜브",
+  "sub": "",
+  "title": "마무리는 '목욕탕'\n이 정도면 한국인 아님?ㅋㅋ",
+  "out": "media/20261226-speedcold/08.jpg"
+ }
+]
