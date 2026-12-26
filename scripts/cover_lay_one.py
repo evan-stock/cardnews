@@ -1,8 +1,10 @@
 """lay one 표지 공용 도구(templates/renderer.html oneCover와 같은 수치) + 흰 인용 상자.
 표지마다 media/<id>/cover.py로 복사하지 말고 이 파일을 그대로 부른다(값이 딸려 가는 문제 방지, 2026-12-25).
 윗줄 크기는 아랫줄의 90%로 고정(2026-12-25 사용자 결정). 윗줄이 짧아도 키우지 않는다.
-사용(저장소 맨 위에서): python scripts/cover_lay_one.py <배경> <출력> <윗줄> <아랫줄> [인용문구] [인용y] [초점y 0~1]
-환경변수: KX=인용 상자 왼쪽 x(기본 오른쪽 정렬). 인용문구의 '|'는 줄바꿈."""
+사용(저장소 맨 위에서): python scripts/cover_lay_one.py <배경> <출력> <윗줄> <아랫줄> <인용문구> [인용y] [초점y 0~1]
+환경변수: KX=인용 상자 왼쪽 x(기본 오른쪽 정렬). 인용문구의 '|'는 줄바꿈.
+인용문구가 없으면 멈춘다. 뺄 이유가 있을 때만 NO_QUOTE='이유'로 넘어간다(2026-12-26)."""
+import os
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H = 1080, 1350
@@ -12,6 +14,11 @@ bg, out = sys.argv[1], sys.argv[2]
 thin = sys.argv[3]
 bold = sys.argv[4]
 kill = sys.argv[5] if len(sys.argv) > 5 else ""
+# 인용 상자가 없으면 멈춘다(2026-12-26 사용자 승인: 규칙·점검 목록에 있어도 세 번 빠뜨림)
+no_quote = os.environ.get("NO_QUOTE", "").strip()
+if not kill.strip() and not no_quote:
+    sys.exit("멈춤: 표지에 인용 상자가 없습니다. 화제가 된 실제 한마디를 5번째 인자로 넣으세요.\n"
+             "정말 뺄 때만 NO_QUOTE='이유'를 붙이고, 그 이유를 미리보기에 적으세요.")
 ky = int(sys.argv[6]) if len(sys.argv) > 6 else 880
 fy = float(sys.argv[7]) if len(sys.argv) > 7 else 0.4
 src = Image.open(bg).convert("RGB")
@@ -56,7 +63,6 @@ im = Image.alpha_composite(im, shadow.filter(ImageFilter.GaussianBlur(12)))
 im = Image.alpha_composite(im, layer)
 # 킬포인트 상자
 if kill:
-    import os
     ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
     if os.environ.get("KSTYLE", "white") == "white":  # 2026.12.17 사용자 확정: 흰 상자 + 굵은 빨간 테두리 + 검정 글씨, 인물 옆 말풍선처럼(참고 media/ref-coverquote)
         fk = F("Medium", 46); kl = kill.split("|")  # 20261220-mbcsbs: '|'로 두 줄 상자
@@ -78,4 +84,4 @@ lh = 54; lg = lg.resize((round(lg.width * lh / lg.height), lh), Image.LANCZOS)
 a = lg.split()[3].point(lambda v: int(v * .95)); lg.putalpha(a)
 im.alpha_composite(lg, ((W - lg.width) // 2, H - 62 - lh))
 im.convert("RGB").save(out, quality=93)
-print(f"saved {out} 윗줄 {sz1}px 아랫줄 {szB}px ({sz1 / szB:.0%})")
+print(f"saved {out} 윗줄 {sz1}px 아랫줄 {szB}px ({sz1 / szB:.0%})" + (f" / 인용 상자 없음: {no_quote}" if not kill.strip() else ""))
