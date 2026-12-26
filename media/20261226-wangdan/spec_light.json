@@ -1,0 +1,152 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/seoul_up.png",
+  "src": "사진: 왕단 페이스북 게시물",
+  "sub": "대법원장 탄핵소추에 반대해 국회까지 걸어간 23일 밤",
+  "title": "한겨울 추위에도 거리로\n쏟아져 나온 '한국 대학생들'",
+  "out": "media/20261226-wangdan/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/x1.png",
+  "src": "왕단 본인 계정(2026.12.24) / 한국어 자동 번역 화면",
+  "sub": "그런데 이 모습을 본 한 중국인이 글을 올렸다",
+  "title": "한국 대학생들 보고\n37년 전 '베이징'을 떠올린 사람",
+  "out": "media/20261226-wangdan/03.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1194,
+   425
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 760,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/wd1989.png",
+  "src": "사진: 온라인 커뮤니티(1989년 베이징 천안문 광장)",
+  "sub": "글쓴이는 1989년 천안문 시위를 이끈 왕단",
+  "title": "당시 스무 살 베이징대생\n광장에서 '마이크'를 잡았다",
+  "out": "media/20261226-wangdan/04.jpg",
+  "cap_crop": [
+   0,
+   90,
+   1420,
+   1560
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/sold_up.png",
+  "src": "사진: 왕단 페이스북 게시물(1989년 베이징)",
+  "sub": "하지만 그해 6월, 시위는 유혈 진압으로 끝났고",
+  "title": "왕단은 '수배 1호'가 돼\n두 번 옥살이하고 미국 망명",
+  "out": "media/20261226-wangdan/05.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1400,
+   1120
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 600,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/fb2.png",
+  "src": "왕단 페이스북(2026.12)",
+  "sub": "그로부터 37년 뒤, 왕단이 직접 나란히 올린 사진",
+  "title": "1989년 5월의 '베이징'\n2026년 12월의 '서울'",
+  "out": "media/20261226-wangdan/06.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1280,
+   1690
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/x2_cut.png",
+  "src": "왕단 본인 계정(2026.12.24) / 한국어 자동 번역 화면",
+  "sub": "행진 직후 올린 글에는 이런 말도 있었다",
+  "title": "한국 민주주의는\n'이 세대'가 지킨다고 봤다",
+  "out": "media/20261226-wangdan/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/fb1_cut.png",
+  "src": "왕단 페이스북(2026.12)",
+  "sub": "그리고 글 마지막에 덧붙인 두 문장",
+  "title": "“젊은 세대는 침묵하면 안 된다\n'중국 대학생'에게도 하는 말이다”",
+  "out": "media/20261226-wangdan/08.jpg"
+ }
+]
