@@ -1,4 +1,4 @@
-"""4장 결별 고백 영상(흰 배경 6번 틀, 20261226-speedkorea build_v4.py 방식). 저장소 맨 위에서 실행. 인자: 원본 mp4, 시작, 길이"""
+"""3장 결별 고백 영상(흰 배경 6번 틀, 20261226-speedkorea build_v4.py 방식). 저장소 맨 위에서 실행. 인자: 원본 mp4, 시작, 길이"""
 import sys, subprocess
 from pathlib import Path
 from PIL import Image, ImageDraw
@@ -15,4 +15,4 @@ card.putalpha(k); card.save("/tmp/card.png")
 fc = (f"[0:v]fps=30,crop={w}:{hh}:{x}:{y},scale={BW}:{BH}:flags=lanczos,setsar=1,setpts=PTS-STARTPTS,pad=1080:1350:40:{TOP}[a];"
       f"[a][1:v]overlay=0:0,format=yuv420p[v];[0:a]asetpts=PTS-STARTPTS,aresample=48000,afade=t=out:st={float(du)-.4}:d=0.4[s]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", st, "-t", du, "-i", src, "-i", "/tmp/card.png", "-filter_complex", fc, "-map", "[v]", "-map", "[s]",
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "160k", "-t", du, "-use_editlist", "0", "-movflags", "+faststart", str(ID / "04.mp4")], check=True)
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "160k", "-t", du, "-use_editlist", "0", "-movflags", "+faststart", str(ID / "03.mp4")], check=True)
