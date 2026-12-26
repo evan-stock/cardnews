@@ -1,0 +1,56 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261226-dickhunter/03.jpg",
+  "src": "영상: 유튜브 '퍼스트펭귄 이선민'(12.26)",
+  "frames": [
+   {
+    "img": "media/20261226-dickhunter/cand/t10.0.png",
+    "crop": [
+     420,
+     0,
+     1828,
+     880
+    ],
+    "sub": "“'공개 연애'를 결심하게 된\n결정적인 이유가 있습니까?”"
+   },
+   {
+    "img": "media/20261226-dickhunter/cand/t13.3.png",
+    "crop": [
+     300,
+     0,
+     1708,
+     880
+    ],
+    "sub": "“제가 이거 '진짜 재밌는 거' 알려줄게요\n대신 '꼭 웃어주세요'”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261226-dickhunter/04.jpg",
+  "src": "영상: 유튜브 '퍼스트펭귄 이선민'(12.26)",
+  "frames": [
+   {
+    "img": "media/20261226-dickhunter/cand/t18.9.png",
+    "crop": [
+     96,
+     0,
+     1824,
+     1080
+    ],
+    "sub": "“'헤어졌습니다'”"
+   },
+   {
+    "img": "media/20261226-dickhunter/cand/t21.2.png",
+    "crop": [
+     400,
+     150,
+     1568,
+     880
+    ],
+    "sub": "“'거짓말'하지 마십시오”"
+   }
+  ]
+ }
+]
