@@ -111,8 +111,10 @@ def punch(d, text, fill=YE):
     lines = text.split("\n")
     s = fit_size(d, lines, PUNCH_SIZE, "ExtraBold", 940, 36)
     ys = [PUNCH_C1] if len(lines) == 1 else list(PUNCH_C2)
+    # 강조('…')가 있으면 바탕 글씨 흰색 + 강조만 노랑, 없으면 줄 전체 노랑(2026.12.26 사용자 지적: 강조가 흰색으로 나오던 것)
+    base = (255, 255, 255) if any(hl for l in lines for _, hl in parts(l)) else fill
     for l, y in zip(lines, ys):
-        mixed_line(d, y, l, s, F("ExtraBold", s), F("ExtraBold", s), fill, (255, 255, 255))
+        mixed_line(d, y, l, s, F("ExtraBold", s), F("ExtraBold", s), base, fill)
 
 
 def bubble(im, b):
