@@ -1,6 +1,51 @@
 [
- {"theme":"light","kind":"single","cap":"media/20261226-akmu/cand/concert.png","fit":"cover","box_h":740,"src":"사진: 영감의 샘터(10월 서울 공연)","sub":"크리스마스 오후 4시, 광주에서 열린","title":"'악뮤' 전국투어\n마지막 공연이 끝났다","out":"media/20261226-akmu/02.jpg"},
- {"theme":"light","kind":"single","cap":"media/20261226-akmu/cand/src2.png","fit":"cover","box_h":720,"src":"사진: 온라인 커뮤니티","sub":"밴드와 댄서들까지 다 같이 가서","title":"캐럴 불러 주고\n'선물'도 나눠 줬다","out":"media/20261226-akmu/04.jpg"},
- {"theme":"light","kind":"single","cap":"media/20261226-akmu/cand/snuh2023.png","fit":"cover","box_h":750,"src":"사진: 위키트리(2023.12.20)","sub":"그런데 처음이 아니다. 3년 전 서울대어린이병원에선","title":"20분 하기로 한 공연을\n'50분' 가까이 했다","out":"media/20261226-akmu/06.jpg"},
- {"theme":"light","kind":"single","cap":"media/20261226-akmu/cand/group.png","cap_crop":[0,60,2520,1484],"cap_max_h":700,"src":"사진: 소속사 고원준 씨 인스타그램","sub":"그리고 올해, 소속사 직원이 단체사진에 남긴 한마디","title":"\"사랑의 치유가\n'임하길'\"","out":"media/20261226-akmu/07.jpg"}
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "media/20261226-akmu/cand/concert.png",
+  "fit": "cover",
+  "box_h": 740,
+  "src": "사진: 영감의 샘터(10월 서울 공연)",
+  "sub": "크리스마스 오후 4시, 광주",
+  "title": "전국투어 마지막 공연을\n막 끝낸 '악뮤'",
+  "out": "media/20261226-akmu/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "media/20261226-akmu/cand/src2.png",
+  "fit": "cover",
+  "box_h": 720,
+  "src": "사진: 온라인 커뮤니티",
+  "sub": "밴드와 댄서들까지 다 같이",
+  "title": "캐럴에 '선물'까지,\n깜짝 산타가 된 공연팀",
+  "out": "media/20261226-akmu/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "media/20261226-akmu/cand/snuh2023.png",
+  "fit": "cover",
+  "box_h": 750,
+  "src": "사진: 위키트리(2023.12.20)",
+  "sub": "사실 3년 전에도 서울대어린이병원에서",
+  "title": "20분 예정이던 공연을\n'50분' 가까이 했던 남매",
+  "out": "media/20261226-akmu/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "media/20261226-akmu/cand/group.png",
+  "cap_crop": [
+   0,
+   60,
+   2520,
+   1484
+  ],
+  "cap_max_h": 700,
+  "src": "사진: 소속사 고원준 씨 인스타그램",
+  "sub": "그리고 올해, 소속사 직원이 단체사진에 남긴 한마디",
+  "title": "\"사랑의 치유가\n'임하길'\"",
+  "out": "media/20261226-akmu/07.jpg"
+ }
 ]
