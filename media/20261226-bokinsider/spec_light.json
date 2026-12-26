@@ -13,8 +13,8 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c2.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
-  "sub": "블라인드에 올라온 한국은행 현직자의 글",
-  "title": "윗선이 왜 한은을\n'미워하게' 됐는지 털어놨다",
+  "sub": "한국은행 직원이 블라인드에 올린 글",
+  "title": "윗선이 한은을 '미워하는'\n이유 4가지를 적었다",
   "out": "media/20261226-bokinsider/02.jpg"
  },
  {
@@ -31,8 +31,8 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/p3.png",
   "src": "사진: 사진공동취재단(2026.11.26)",
-  "sub": "시작은 11월 26일 신현송 총재 기자간담회",
-  "title": "“주식시장이 침체되면서\n'민간소비'에 영향을 미쳤다”",
+  "sub": "이유 ① 주가 떨어진 얘기를 해서",
+  "title": "총재가 주가 하락 때문에\n'소비가 줄었다'고 말하자",
   "out": "media/20261226-bokinsider/03.jpg"
  },
  {
@@ -49,28 +49,9 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c4.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
-  "sub": "그런데 이 말에 윗선이 발칵 뒤집혔다는 주장",
-  "title": "“주가급락 '언급 말라' 난리\n계속 전화하고 난리”",
+  "sub": "윗선에서 전화가 쏟아졌다는 주장",
+  "title": "주가 떨어졌단 말은\n'꺼내지도 말라'고 했다고",
   "out": "media/20261226-bokinsider/04.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-bokinsider/cand/p5.png",
-  "src": "사진: 뉴스1(12.15) / 발언: 파이낸셜뉴스(10.22)",
-  "sub": "그보다 한 달 전엔 석유 최고가격제에도 쓴소리",
-  "title": "“오래 지속될수록\n'가격 구조를 왜곡'하고…”",
-  "out": "media/20261226-bokinsider/05.jpg",
-  "body": "현직자는 이 말에도 윗선이 “빡쳐함”이라고 적었습니다"
  },
  {
   "theme": "light",
@@ -86,10 +67,10 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c6.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
-  "sub": "여기에 돈 문제까지 겹쳤다",
-  "title": "정부가 꺼낸 '한은 이익금'\n서민금융에 쓰자는 구상",
-  "out": "media/20261226-bokinsider/06.jpg",
-  "body": "한은은 독립성이 흔들린다며 난색을 보였습니다(경향신문)"
+  "sub": "이유 ② 돈 풀자는 걸 거절해서",
+  "title": "한은이 번 돈을 '서민 지원'에\n쓰자 했지만 한은이 난색",
+  "out": "media/20261226-bokinsider/05.jpg",
+  "body": "정부가 실제로 검토했고, 한은은 독립성을 걱정했습니다(경향신문)"
  },
  {
   "theme": "light",
@@ -105,9 +86,28 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c7.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
-  "sub": "전망과 통계를 낼 때도 마찬가지였다고 한다",
-  "title": "“어떻게든 자기들\n'원하는대로' 하고싶어서 전화”",
-  "out": "media/20261226-bokinsider/07.jpg"
+  "sub": "이유 ③ 숫자를 입맛대로 안 내줘서",
+  "title": "경제 전망·통계 낼 때도\n'원하는 대로' 하라 전화했다고",
+  "out": "media/20261226-bokinsider/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p5.png",
+  "src": "사진: 뉴스1(12.15) / 발언: 파이낸셜뉴스(10.22)",
+  "sub": "이유 ④ 기름값 정책을 비판해서",
+  "title": "기름값 상한제 오래 끌면\n'부작용' 난다고 말한 총재",
+  "out": "media/20261226-bokinsider/07.jpg",
+  "body": "석유 최고가격제: 정부가 기름값 상한선을 정해 두는 제도"
  },
  {
   "theme": "light",
@@ -123,8 +123,8 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/p8.png",
   "src": "사진: 뉴스1(2026.12.20)",
-  "sub": "그 사이 한은은 세종 이전 대상에 올랐다",
-  "title": "직원들은 거리로 나왔고\n총재도 '공개 반대'했다",
+  "sub": "그런 한은이 지방 이전 대상에 올랐다",
+  "title": "본점을 '세종으로' 옮기란 말에\n직원들은 반대 시위 중",
   "out": "media/20261226-bokinsider/08.jpg",
   "body": "재경부는 “이익금 검토와 지방이전은 전혀 관계가 없다”는 입장"
  },
@@ -142,7 +142,7 @@
   "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c9.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
-  "sub": "현직자의 글은 이렇게 끝난다",
+  "sub": "직원이 글 끝에 남긴 말",
   "title": "“아닌걸 아니다 말하는\n총재님 있어서 '다행'”",
   "out": "media/20261226-bokinsider/09.jpg"
  }
