@@ -1,0 +1,56 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/x1_a.png",
+  "src": "왕단 본인 계정(2026.12.24) / 한국어 자동 번역 화면",
+  "sub": "그런데 이 모습을 본 한 중국인이 글을 올렸다",
+  "title": "한국 대학생들 보고\n37년 전 '베이징'을 떠올린 사람",
+  "out": "media/20261226-wangdan/03_b.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/x2_cut2.png",
+  "src": "왕단 본인 계정(2026.12.24) / 한국어 자동 번역 화면",
+  "sub": "행진 직후 올린 글에는 이런 말도 있었다",
+  "title": "한국 민주주의는\n'이 세대'가 지킨다고 봤다",
+  "out": "media/20261226-wangdan/07_b.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "sub_pos": "below",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wangdan/cand/x1_b.png",
+  "src": "왕단 본인 계정(2026.12.24) / 한국어 자동 번역 화면",
+  "sub": "그리고 글 마지막에 덧붙인 두 문장",
+  "title": "“젊은 세대는 침묵해서는 안 된다\n'중국 대학생'에게도 하는 말이다”",
+  "out": "media/20261226-wangdan/08_b.jpg"
+ }
+]
