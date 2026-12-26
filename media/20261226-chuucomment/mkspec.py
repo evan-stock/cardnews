@@ -19,5 +19,9 @@ for i, (c, bg, src, sub, t, b) in enumerate(S, 2):
 json.dump(out, open(D + "spec_light.json", "w"), ensure_ascii=False, indent=1)
 json.dump([{"out": D + "09.jpg", "sub": "누리꾼 반응", "title": "", "note": "온라인 커뮤니티 반응(2026.12.26)", "items": [
  "미쳤네 사람들 제정신 아니구만 선은 좀 지켜야지",
+ "JTBC 출연해서 좌파면?? JTBC 뭉쳐야 찬다에 나왔던 진종오 국회의원도 좌파인가??",
+ "저렇게 연예인들 공격하는게 무슨 도움이 되는거임?",
  "진짜 좌던 우던 역겨움 지들편 안들면 사상검증 하고 돌팔매질 하는 거",
+ "외국인들은 왜 저래 ㅋㅋㅋㅋㅋ",
+ "츄한테 왜 그래ㅠㅠ 츄 나한테 기대렴",
  "아 저래서 댓글 막아뒀구나"]}], open(D + "react.json", "w"), ensure_ascii=False, indent=1)
