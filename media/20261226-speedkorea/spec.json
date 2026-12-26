@@ -5,29 +5,11 @@
   "fit": "contain",
   "box_w": 1000,
   "cap_max_h": 880,
-  "cap": "media/20261226-speedkorea/cand/kim2.png",
-  "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
-  "sub": "",
-  "title": "6400만 유튜버 한국 라방\n시작은 '김성원' 개인기ㅋㅋ",
-  "out": "media/20261226-speedkorea/02.jpg",
-  "cap_crop": [
-   178,
-   0,
-   1456,
-   818
-  ]
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
   "cap": "media/20261226-speedkorea/cand/h2h.png",
   "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
   "sub": "",
   "title": "차에 탔더니 '하츠투하츠'가\n약과 먹이고 '9점' 받아냄",
-  "out": "media/20261226-speedkorea/03.jpg",
+  "out": "media/20261226-speedkorea/04.jpg",
   "cap_crop": [
    80,
    0,
@@ -45,43 +27,13 @@
   "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
   "sub": "",
   "title": "찜질방 갔더니 이번엔\n'식케이·김하온'이랑 양머리",
-  "out": "media/20261226-speedkorea/04.jpg",
+  "out": "media/20261226-speedkorea/05.jpg",
   "cap_crop": [
    178,
    0,
    1456,
    818
   ]
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "cap": "media/20261226-speedkorea/cand/bath.png",
-  "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
-  "sub": "",
-  "title": "올데프 '타잔'이랑 목욕탕\n냉탕은 끝까지 '거부'ㅋㅋ",
-  "out": "media/20261226-speedkorea/05.jpg",
-  "cap_crop": [
-   0,
-   0,
-   1278,
-   818
-  ]
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "cap": "media/20261226-speedkorea/cand/soccer.png",
-  "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
-  "sub": "",
-  "title": "'이강인'은 처음 듣는데\n'손흥민'은 바로 찰칵ㅋㅋ",
-  "out": "media/20261226-speedkorea/06.jpg"
  },
  {
   "theme": "light",
