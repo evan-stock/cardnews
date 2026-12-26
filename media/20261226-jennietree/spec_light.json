@@ -1,0 +1,92 @@
+[
+ {
+  "theme": "light",
+  "box_w": 690,
+  "cap_max_h": 900,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-jennietree/cand/c2.png",
+  "src": "제니 인스타그램(2023.12.31)",
+  "sub": "2023년 마지막 날, 제니가 올린 트리 인증샷",
+  "title": "선물까지 쫙 깔아 둔\n천장 닿을 듯한 '대형 트리'",
+  "out": "media/20261226-jennietree/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 860,
+  "cap_max_h": 900,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-jennietree/cand/c3.png",
+  "src": "제니 유튜브 'This or That'(2024.12.14)",
+  "sub": "그런데 1년 뒤 영상 속 트리는",
+  "title": "갑자기 '반쪽'이 됐다\n슬슬 귀찮아진 건가ㅋㅋ",
+  "out": "media/20261226-jennietree/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 860,
+  "cap_max_h": 900,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-jennietree/cand/c4.png",
+  "src": "온라인 커뮤니티 확산 이미지",
+  "sub": "그리고 2026년 버전이라며 퍼진 사진",
+  "title": "잎은 다 어디 가고\n'나뭇가지'에 방울 몇 개ㅋㅋ",
+  "out": "media/20261226-jennietree/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-jennietree/cand/c5.png",
+  "src": "왼쪽: 제17회 대중문화예술상 현장 영상(2026.10.29)",
+  "sub": "근데 이 옷, 이 머리 어디서 봤다 했더니",
+  "title": "10월 '수상소감' 영상에\n나뭇가지만 '합성'한 짤이었음",
+  "out": "media/20261226-jennietree/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 630,
+  "cap_max_h": 900,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-jennietree/cand/c6.png",
+  "src": "제니 인스타그램(2026.12.25)",
+  "sub": "짤이 퍼진 그날 저녁, 제니가 올린 사진",
+  "title": "진짜 2026년 트리는\n줄기는커녕 '초대형'이었음ㅋㅋ",
+  "out": "media/20261226-jennietree/06.jpg"
+ }
+]
