@@ -1,0 +1,150 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/c2.png",
+  "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
+  "sub": "블라인드에 올라온 한국은행 현직자 글",
+  "title": "한은이 정부 '눈 밖에 난' 이유\n내부 직원이 입을 열었다",
+  "out": "media/20261226-bokinsider/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p3.png",
+  "src": "사진: 사진공동취재단(2026.11.26)",
+  "sub": "발단은 11월 26일 기자간담회",
+  "title": "신현송 총재가 '증시 침체'로\n민간소비 줄었다고 말함",
+  "out": "media/20261226-bokinsider/03.jpg",
+  "body": "실제 발언: “주식시장이 침체되면서 민간소비에 영향을 미쳤다”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/c4.png",
+  "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
+  "sub": "이유 1. 주가 급락",
+  "title": "총재가 '주가 급락' 언급하자\n정부가 입단속 전화 돌렸다고",
+  "out": "media/20261226-bokinsider/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/c6.png",
+  "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
+  "sub": "이유 2. 서민금융",
+  "title": "정부가 '한은 이익금' 쓰자는데\n한은이 선 긋자 미운털 박힘",
+  "out": "media/20261226-bokinsider/05.jpg",
+  "body": "정부가 실제로 검토했고, 한은은 독립성 위축을 우려(경향신문)"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/c7.png",
+  "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
+  "sub": "이유 3. 전망·통계",
+  "title": "정부가 전망·통계까지\n'입맛대로' 하려고 압박 전화",
+  "out": "media/20261226-bokinsider/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p5.png",
+  "src": "사진: 뉴스1(12.15) / 발언: 파이낸셜뉴스(10.22) / 정부 반응: 현직자 글",
+  "sub": "이유 4. 석유 최고가격제",
+  "title": "총재가 '부작용' 콕 집었다가\n정부 심기 제대로 건드림",
+  "out": "media/20261226-bokinsider/07.jpg",
+  "body": "실제 발언: “오래 지속될수록 가격 구조를 왜곡하고\n소비를 억제하지 못한다”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p8.png",
+  "src": "사진: 뉴스1(12.20) / 신현송 총재 직원 서한(12.16)",
+  "sub": "12월 23일 한은 세종 이전 발표, 총재·노조는 반대",
+  "title": "이래서 '한은 독립성'이 중요함\n정부 맘대로 옮기면 신뢰 깨짐",
+  "out": "media/20261226-bokinsider/08.jpg",
+  "body": "총재가 직원들에게 쓴 글: “정부 방침으로 본점을 이전하는 것은\n우리나라 중앙은행 제도에 대한 대내외 신뢰를 훼손”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/c9.png",
+  "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
+  "sub": "현직자가 글 끝에 남긴 말",
+  "title": "할 말 하는 총재 있어서\n그나마 '다행'이라는 현직자",
+  "out": "media/20261226-bokinsider/09.jpg"
+ }
+]
