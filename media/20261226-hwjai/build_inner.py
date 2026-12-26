@@ -14,7 +14,7 @@ for n in ("adult", "qa", "warm"): trim(n)
 trim("push", (0, 0, 1130, 680))
 trim("expl", (60, 200, 1180, 720), lines=[(100, 545, 444), (553, 1098, 444), (100, 470, 496), (655, 1040, 600)])
 Image.open(C + "selfie_src.png").convert("RGB").crop((15, 135, 1186, 1008)).save(C + "selfie_t.png")
-S = ""
+S = "현우진 인스타그램"
 rows = [("02", "selfie", 940, "", "수학 일타 '현우진' 셀카에\n조언 구하는 댓글이 달림"),
  ("03", "adult", 940, "", "곧 성인 된다는 학생에겐\n“'ㅂㅅ' 잘 피하렴”ㅋㅋ"),
  ("04", "qa", 940, "", "예비 중1한텐 한술 더 떠\n“어차피 ai한테 '대체당함'”"),
@@ -24,6 +24,6 @@ rows = [("02", "selfie", 940, "", "수학 일타 '현우진' 셀카에\n조언 �
 json.dump([{"theme": "light", "kind": "single", "fit": "contain", "box_w": w, "cap_max_h": 860, "box_bg": [255, 255, 255],
   "cap": C + n + "_t.png", "src": S, "sub": s, "title": t, "out": M + k + ".jpg"} for k, n, w, s, t in rows], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
 json.dump([{"sub": "누리꾼 반응", "items": ["거짓된 희망 주는게 더 안 좋은듯", "조언 = 따뜻한 말이 아님",
-  "현직 강사신데 이렇게 솔직하게\n말하시는게 개멋있네 ㄷㄷ", "ai를 유능하게 쓰는 역할도 ai가 담당할거라 무의미함"], "title": "", "note": "", "out": M + "08.jpg"}], open(M + "react.json", "w"), ensure_ascii=False, indent=1)
+  "현직 강사신데 이렇게 솔직하게\n말하시는게 개멋있네 ㄷㄷ", "ai를 유능하게 쓰는 역할도 ai가 담당할거라 무의미함"], "title": "", "note": "현우진 인스타그램 댓글(2026.12.26)", "out": M + "08.jpg"}], open(M + "react.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/video_cap_card.py", M + "spec_light.json"], check=True)
 subprocess.run([sys.executable, "scripts/react_light.py", M + "react.json"], check=True)
