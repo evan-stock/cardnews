@@ -1,0 +1,92 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/c2.png",
+  "src": "명피디 인스타그램 화면(2026.12.24)",
+  "sub": "성탄 전야, 인스타그램 화면 한 장이 퍼졌다",
+  "title": "'좋아요' 누른 사람에\n가수 '비비' 이름이 떴다",
+  "out": "media/20261225-bibilike/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/c3.png",
+  "src": "명피디 인스타그램(화질 보정본)",
+  "sub": "비비가 누른 건 23일 밤 서강대교를 건넌 대학생들 사진",
+  "title": "“2026년 역사에 남을\n'최고의 사진'”",
+  "out": "media/20261225-bibilike/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   12,
+   16,
+   22
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/iucmt.png",
+  "src": "아이유 인스타그램 댓글 일부(2026.12.23)",
+  "sub": "그 무렵 다른 연예인 SNS는 이런 댓글로 몸살이었다",
+  "title": "“학생들에게 힘을 보태주세요”\n아이유는 결국 '댓글창' 닫았다",
+  "out": "media/20261225-bibilike/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/c5.png",
+  "src": "비비 인스타그램(2026.11.20)",
+  "sub": "연예인들이 입장을 요구받던 그때, 비비는",
+  "title": "말 대신 '좋아요' 하나\n그 '한 번'에 난리가 났다",
+  "out": "media/20261225-bibilike/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261225-bibilike/cand/c6.png",
+  "src": "온라인 커뮤니티 반응",
+  "sub": "좋아요 하나를 두고 이런 글까지 올라왔다",
+  "title": "“밤양갱 비비 얘 '2찍'이었냐?”\n좋아요 한 번에 '날 선 말'도",
+  "out": "media/20261225-bibilike/06.jpg"
+ }
+]
