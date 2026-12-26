@@ -1,0 +1,121 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/selfie_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "발단은 12월 24일에 올린 연말 셀카",
+  "title": "댓글에 답글 달아 주던\n수학 일타 '현우진'",
+  "out": "media/20261226-hwjai/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/qa_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "그런데 예비 중1에게 조언을 부탁하자",
+  "title": "좋아요 '2,400개' 넘게 받은\n현우진식 '팩폭' 한 줄",
+  "out": "media/20261226-hwjai/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 860,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/push_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "그러자 님도 대체되겠다는 반격이 나왔는데",
+  "title": "우리 모두의 미래라며\n'모여라꿈동산' 소환함",
+  "out": "media/20261226-hwjai/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/soft_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "그래도 이런 말은 덧붙였다",
+  "title": "대체는 대체고\n뭐라도 '열심히'는 하라고",
+  "out": "media/20261226-hwjai/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 980,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/expl_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "반발이 이어지자 이틀 뒤 해명 글까지 등장",
+  "title": "우리 모두 대체되는 중이라\n'짧게' 답한 거라고",
+  "out": "media/20261226-hwjai/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 860,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/warm_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "해명 글에도 왜 따뜻한 말을 못 해주냐고 따지자",
+  "title": "따뜻한 건 '손난로'에서\n찾으라는 현우진",
+  "out": "media/20261226-hwjai/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/parent_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "게다가 처음 조언을 부탁한 사람은",
+  "title": "애초에 '학생'도\n아니었다는 '반전'",
+  "out": "media/20261226-hwjai/08.jpg"
+ }
+]
