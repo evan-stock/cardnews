@@ -5,40 +5,6 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-chuucomment/cand/c_attack.png",
-  "src": "가수 츄 인스타그램 댓글 일부(2026.12.26)",
-  "title": "산타 머리띠 사진 한 장에\n'댓글창'이 난장판 됐다",
-  "out": "media/20261226-chuucomment/02.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   23,
-   23,
-   23
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-chuucomment/cand/weather_full.png",
-  "src": "JTBC News 유튜브(2026.12.24)",
-  "title": "성탄절 이브, 츄는 JTBC에서\n'일일 기상캐스터'를 했다",
-  "out": "media/20261226-chuucomment/03.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
    37,
    40,
    47
@@ -47,8 +13,25 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_post.png",
   "src": "츄 인스타그램(2026.12.25)",
-  "title": "다음 날 올린 앵커석 사진에\n'정치 얘기'는 없었는데",
-  "out": "media/20261226-chuucomment/04.jpg"
+  "title": "산타 머리띠 하고\n'JTBC 뉴스룸' 사진 올린 츄",
+  "out": "media/20261226-chuucomment/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-chuucomment/cand/c_attack.png",
+  "src": "가수 츄 인스타그램 댓글 일부(2026.12.26)",
+  "title": "사진 올라온 뒤 댓글창에\n'정치 댓글' 줄줄이",
+  "out": "media/20261226-chuucomment/03.jpg"
  },
  {
   "theme": "light",
@@ -64,25 +47,8 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_candle.png",
   "src": "츄 SNS 스토리(2024.12) / 스포츠경향 보도",
-  "title": "사람들이 다시 꺼낸 건\n2년 전 탄핵 때 '촛불 이모지'",
-  "out": "media/20261226-chuucomment/05.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   23,
-   23,
-   23
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-chuucomment/cand/c_march.png",
-  "src": "사진: 더팩트(2026.12.23) / 대법원장 탄핵 규탄 행진",
-  "title": "'대학생들'이 나선 지금은\n왜 조용하냐는 얘기였다",
-  "out": "media/20261226-chuucomment/06.jpg"
+  "title": "2년 전 탄핵 때 올린\n'촛불 이모지'까지 재소환",
+  "out": "media/20261226-chuucomment/04.jpg"
  },
  {
   "theme": "light",
@@ -98,25 +64,8 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_fans.png",
   "src": "츄 인스타그램 댓글 일부(2026.12.26)",
-  "title": "여기에 외국인들까지 몰려와\n'손가락 이모지'로 맞불",
-  "out": "media/20261226-chuucomment/07.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   23,
-   23,
-   23
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-chuucomment/cand/c_iu.png",
-  "src": "츄 공식 인스타그램(2026.12.23)",
-  "title": "며칠 전 같이 영상 찍은\n'아이유'도 댓글창을 닫았다",
-  "out": "media/20261226-chuucomment/08.jpg"
+  "title": "외국인들은 “그만 괴롭혀라”\n'손가락 이모지'로 맞대응",
+  "out": "media/20261226-chuucomment/05.jpg"
  },
  {
   "theme": "light",
@@ -132,7 +81,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_limit.png",
   "src": "츄 인스타그램(2026.12.26)",
-  "title": "하트 7만 개 받은 츄 사진도\n'댓글창'은 결국 닫혔다",
-  "out": "media/20261226-chuucomment/09.jpg"
+  "title": "하트 7만 개 받은 사진\n하루 만에 '댓글 제한'",
+  "out": "media/20261226-chuucomment/06.jpg"
  }
 ]
