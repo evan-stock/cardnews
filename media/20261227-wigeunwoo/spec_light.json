@@ -1,0 +1,110 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261227-wigeunwoo/02.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/p2.png",
+  "src": "영상: 서강대 방송국 SGBS / 연합뉴스TV",
+  "sub": "12월 22일 서강대 학생총회, 대구 출신 학생의 자유발언",
+  "title": "“전라도 친구들,\n나 대구 사람인데 '너희가 좋다'”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261227-wigeunwoo/03.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/p3.png",
+  "src": "사진: 세바시 / 글: 위근우 인스타그램",
+  "sub": "박수가 쏟아지자 칼럼니스트 위근우가 글을 올렸다",
+  "title": "“일방적 사랑 고백은\n'폭력'이 될 수 있음을”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261227-wigeunwoo/04.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/p4.png",
+  "src": "사진: 교보문고 / 글: 위근우 인스타그램",
+  "sub": "학생 말고, 그 발언을 띄운 언론에는 욕까지 박았다",
+  "title": "“이게 '폭력'이라고\n시X롬들아”"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   37,
+   40,
+   47
+  ],
+  "out": "media/20261227-wigeunwoo/05.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/cap_ig.png",
+  "src": "위근우 인스타그램 화면(2026.12.27)",
+  "sub": "답변할 기회를 뺏는 게 폭력이라더니",
+  "title": "정작 본인 글은\n'댓글 기능 제한'"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "out": "media/20261227-wigeunwoo/06.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/cap_2022.png",
+  "src": "위근우 인스타그램(2022.01.12)",
+  "sub": "2022년엔 조롱 섞인 위문편지를 받은 군인에게",
+  "title": "위로는커녕\n이런 걸로 '삐쳤다'는 위근우"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "out": "media/20261227-wigeunwoo/07.jpg",
+  "cap": "media/20261227-wigeunwoo/cand/cap_2023.png",
+  "src": "위근우 엑스(2023.08.15)",
+  "sub": "이듬해 윤석열 당시 대통령 부친 별세 소식에는",
+  "title": "남의 부고에 '살' 날렸다던 사람이\n지금은 '사랑'을 가르치는 중"
+ }
+]
