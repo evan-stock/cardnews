@@ -5,15 +5,15 @@
   "fit": "contain",
   "box_w": 1000,
   "cap_max_h": 880,
-  "cap": "media/20261226-speedkorea/cand/kim.png",
+  "cap": "media/20261226-speedkorea/cand/kim2.png",
   "src": "아이쇼스피드 유튜브 라이브(2026.12.26)",
   "sub": "",
   "title": "6400만 유튜버 한국 라방\n시작은 '김성원' 개인기ㅋㅋ",
   "out": "media/20261226-speedkorea/02.jpg",
   "cap_crop": [
-   90,
+   178,
    0,
-   1368,
+   1456,
    818
   ]
  },
