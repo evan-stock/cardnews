@@ -1,0 +1,87 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/selfie_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "수학 일타 현우진 셀카에 달린 댓글 하나",
+  "title": "예비 중1한테\n'조언 한마디만' 해달라길래",
+  "out": "media/20261226-hwjai/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/qa_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "보통은 열심히 하라고 할 텐데",
+  "title": "현우진은 딱 한마디\n“어차피 ai한테 '대체당함'”",
+  "out": "media/20261226-hwjai/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/push_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "한 누리꾼이 쌤도 대체되겠다고 긁었지만",
+  "title": "타격 '1도' 없음\n어차피 다 같이 당한다고",
+  "out": "media/20261226-hwjai/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 980,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/expl_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "애한테 너무한다고 말 나오니까 직접 올린 글",
+  "title": "AI 걱정할 시간에\n'본인부터' 갈고닦으라네",
+  "out": "media/20261226-hwjai/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 860,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/warm_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "빈말이라도 따뜻하게 해주라는 댓글에는",
+  "title": "“따듯한건 '손난로'에서\n찾길 바람”",
+  "out": "media/20261226-hwjai/06.jpg"
+ }
+]
