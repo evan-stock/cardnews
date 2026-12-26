@@ -1,0 +1,22 @@
+{
+ "id": "20261226-dickhunter",
+ "finished_at": "2026-12-27T00:04:36+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=nzxdgBGw2AE#sec=1438-1515",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=nzxdgBGw2AE#sec=1268-1438",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "[download] Download completed"
+  }
+ ]
+}
