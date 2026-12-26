@@ -13,8 +13,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_attack.png",
   "src": "가수 츄 인스타그램 댓글 일부(2026.12.26)",
-  "sub": "산타 머리띠 쓴 사진 한 장에 달린 댓글들",
-  "title": "“언팔하고 갑니다 안녕”\n'댓글창'이 난장판 됐다",
+  "title": "산타 머리띠 사진 한 장에\n'댓글창'이 난장판 됐다",
   "out": "media/20261226-chuucomment/02.jpg"
  },
  {
@@ -31,8 +30,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/weather_full.png",
   "src": "JTBC News 유튜브(2026.12.24)",
-  "sub": "츄가 JTBC에 간 건 날씨를 전하기 위해서였다",
-  "title": "성탄절 이브 아침 날씨 전한\n'일일 기상캐스터'",
+  "title": "성탄절 이브, 츄는 JTBC에서\n'일일 기상캐스터'를 했다",
   "out": "media/20261226-chuucomment/03.jpg"
  },
  {
@@ -49,8 +47,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_post.png",
   "src": "츄 인스타그램(2026.12.25)",
-  "sub": "그리고 다음 날 밤, 앵커석 기념사진을 올렸다",
-  "title": "글은 “Jtbc 뉴스룸” 한 줄\n'정치 얘기'는 없었다",
+  "title": "다음 날 올린 앵커석 사진에\n'정치 얘기'는 없었는데",
   "out": "media/20261226-chuucomment/04.jpg"
  },
  {
@@ -67,8 +64,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_candle.png",
   "src": "츄 SNS 스토리(2024.12) / 스포츠경향 보도",
-  "sub": "그런데 온라인에선 2년 전 게시물까지 다시 꺼냈다",
-  "title": "2024년 탄핵 정국 때 올린\n'촛불 이모지' 하나",
+  "title": "사람들이 다시 꺼낸 건\n2년 전 탄핵 때 '촛불 이모지'",
   "out": "media/20261226-chuucomment/05.jpg"
  },
  {
@@ -83,10 +79,9 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-chuucomment/cand/c_iu.png",
-  "src": "츄 공식 인스타그램(2026.12.23)",
-  "sub": "조짐은 이틀 전, 아이유가 댓글창을 닫을 때부터 있었다",
-  "title": "아이유와 찍은 성탄 영상도\n'정치 댓글'을 못 피했다",
+  "cap": "media/20261226-chuucomment/cand/c_march.png",
+  "src": "사진: 더팩트(2026.12.23) / 대법원장 탄핵 규탄 행진",
+  "title": "'대학생들'이 나선 지금은\n왜 조용하냐는 얘기였다",
   "out": "media/20261226-chuucomment/06.jpg"
  },
  {
@@ -103,9 +98,25 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_fans.png",
   "src": "츄 인스타그램 댓글 일부(2026.12.26)",
-  "sub": "여기에 해외 팬으로 보이는 계정들까지 몰려왔다",
-  "title": "“그만 괴롭혀라”에\n'손가락 이모지' 맞불까지",
+  "title": "여기에 외국인들까지 몰려와\n'손가락 이모지'로 맞불",
   "out": "media/20261226-chuucomment/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   23,
+   23,
+   23
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-chuucomment/cand/c_iu.png",
+  "src": "츄 공식 인스타그램(2026.12.23)",
+  "title": "며칠 전 같이 영상 찍은\n'아이유'도 댓글창을 닫았다",
+  "out": "media/20261226-chuucomment/08.jpg"
  },
  {
   "theme": "light",
@@ -121,8 +132,7 @@
   "fit": "contain",
   "cap": "media/20261226-chuucomment/cand/c_limit.png",
   "src": "츄 인스타그램(2026.12.26)",
-  "sub": "사진을 올린 지 하루도 안 돼 뜬 문구",
-  "title": "하트 7만 개 받은 사진\n'댓글창'은 결국 닫혔다",
-  "out": "media/20261226-chuucomment/08.jpg"
+  "title": "하트 7만 개 받은 츄 사진도\n'댓글창'은 결국 닫혔다",
+  "out": "media/20261226-chuucomment/09.jpg"
  }
 ]
