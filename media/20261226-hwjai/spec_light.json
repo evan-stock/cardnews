@@ -1,0 +1,121 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/selfie_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "수학 일타 '현우진' 셀카에\n조언 구하는 댓글이 달림",
+  "out": "media/20261226-hwjai/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/adult_m_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "'ㅂㅅ' 잘 피하라고..\n맞말이라 할 말이 없음",
+  "out": "media/20261226-hwjai/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/qa_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "꿈과 희망 대신\n'AI 대체' 통보ㄷㄷ",
+  "out": "media/20261226-hwjai/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/push_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "우리 다 같은 신세라며\n'꿈동산' 찾지 말라고ㅋㅋ",
+  "out": "media/20261226-hwjai/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/soft_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "사실 본인도 '혼란' 상태\n그래도 뭐라도 하긴 해야 함",
+  "out": "media/20261226-hwjai/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 980,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/expl_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "AI 걱정할 시간에\n'본인부터' 갈고닦기",
+  "out": "media/20261226-hwjai/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 860,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261226-hwjai/cand/warm_t.png",
+  "src": "현우진 인스타그램",
+  "sub": "",
+  "title": "따뜻한 건 '손난로' 담당\n현우진 담당 아님ㅋㅋ",
+  "out": "media/20261226-hwjai/08.jpg"
+ }
+]
