@@ -43,7 +43,7 @@
  },
  {
   "theme": "light",
-  "box_w": 760,
+  "box_w": 1000,
   "cap_max_h": 930,
   "sub_pos": "below",
   "box_bg": [
@@ -53,17 +53,11 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-wangdan/cand/wd1989.png",
-  "src": "사진: 온라인 커뮤니티(1989년 베이징 천안문 광장)",
+  "cap": "media/20261226-wangdan/cand/wd_hd.jpg",
+  "src": "자료사진: 아이리시 인디펜던트(1989.5.27 천안문 광장)",
   "sub": "글쓴이는 1989년 천안문 시위를 이끈 왕단",
   "title": "당시 스무 살 베이징대생\n광장에서 '마이크'를 잡았다",
-  "out": "media/20261226-wangdan/04.jpg",
-  "cap_crop": [
-   0,
-   90,
-   1420,
-   1560
-  ]
+  "out": "media/20261226-wangdan/04.jpg"
  },
  {
   "theme": "light",
