@@ -11,11 +11,29 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-wibyeong/cand/anchor.jpg",
+  "cap": "media/20261226-wibyeong/cand/night.jpg",
   "src": "영상: TV조선 뉴스9(2026.12.25)",
-  "sub": "내년부터 육군 학교기관 2곳에서",
+  "sub": "내년부터 육군 학교기관 2곳 위병소에서",
   "title": "현역 병사 옆에\n'민간 경비원'도 같이 선다",
   "out": "media/20261226-wibyeong/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-wibyeong/cand/train.jpg",
+  "src": "영상: JTBC 뉴스룸(2026.12)",
+  "sub": "이유는 간단하다. 군대 갈 사람이 줄어서",
+  "title": "병사는 '훈련'에 집중하고\n문 지키는 일은 '외주'로",
+  "out": "media/20261226-wibyeong/03.jpg"
  },
  {
   "theme": "light",
@@ -65,64 +83,10 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-wibyeong/cand/expert.jpg",
-  "src": "영상: TV조선 뉴스9(2026.12.25)",
-  "sub": "이번에도 우려가 나온다. 부대 문을 지키는 일은",
-  "title": "군사 보안, 작전 태세와\n'직결되는 문제'라는 지적",
-  "out": "media/20261226-wibyeong/06.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
   "cap": "media/20261226-wibyeong/cand/gate.jpg",
   "src": "영상: TV조선 뉴스9(2026.12.25)",
   "sub": "그럼 누가 뚫고 들어오면? 육군이 내놓은 보완책은",
   "title": "감시장비 돌리고\n상황 터지면 '군이 출동'",
-  "out": "media/20261226-wibyeong/07.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-wibyeong/cand/eok.jpg",
-  "src": "영상: JTBC 뉴스룸 / 경향신문(2026.12.21) 보도",
-  "sub": "사람이 모자라니 선택적 모병제까지 추진 중인데",
-  "title": "3년 복무하면 1억?\n절반은 '본인 저축'",
-  "out": "media/20261226-wibyeong/08.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-wibyeong/cand/comments.png",
-  "src": "TV조선 유튜브 영상 댓글(2026.12.26)",
-  "sub": "이 소식을 본 누리꾼들은",
-  "title": "벌써 '혈압 상승' 중",
-  "out": "media/20261226-wibyeong/09.jpg"
+  "out": "media/20261226-wibyeong/06.jpg"
  }
 ]
