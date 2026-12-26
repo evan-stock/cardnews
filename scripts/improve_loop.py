@@ -7,6 +7,8 @@
 승인받은 뒤:  python scripts/improve_loop.py rule <항목> "<점검 문장>"
 미리보기 전:  python scripts/improve_loop.py check media/<id>
     media/<id>/check.json: {"cover":{"top","bottom","quote","no_quote"},"items":{"<항목>":"무엇을 보고 확인했는지"}}
+    릴스처럼 잰 값이 안 맞는 형식이면 "skip":{"slides":"릴스라 장이 없음"}처럼 이유를 적는다(점검표에 그대로 보인다).
+    표지 인용 상자는 skip이 아니라 "no_quote"에 뺀 이유를 적는다.
     하나라도 비면 멈추고 점검표를 안 만든다. 통과하면 check.jpg(미리보기에 붙인다)를 만든다.
 현황:  python scripts/improve_loop.py status"""
 import json
@@ -78,6 +80,9 @@ def check(path):
     for key, r in db["rules"].items():
         if r.get("auto"):
             ok, why = au.get(key, (False, "재는 방법 없음"))
+            skip = str(meta.get("skip", {}).get(key, "")).strip()
+            if not ok and len(skip) >= 5 and key != "quote":
+                ok, why = True, "해당 없음, " + skip
         else:
             why = str(meta.get("items", {}).get(key, "")).strip()
             ok = len(why) >= 5
