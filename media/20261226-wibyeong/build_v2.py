@@ -16,7 +16,8 @@ s.paste(o("1798284019491-pr6fq9-a909cf68.jpg").crop((97,0,1396,812)).resize((108
 d=ImageDraw.Draw(s,"RGBA"); f=ImageFont.truetype("assets/fonts/Pretendard-SemiBold.otf",22); t="영상: TV조선 뉴스9(2026.12.25)"
 w=d.textlength(t,font=f); d.rectangle((1080-w-34,637,1080,675),fill=(0,0,0,120)); d.text((1080-w-17,643),t,font=f,fill=(255,255,255,235))
 s.save(D+"03.jpg",quality=93)
-o("1798284229359-cy2dza-bf8012e2.png").crop((0,0,900,975)).save(C+"comments.png")
+o("1798284229359-cy2dza-bf8012e2.png").crop((0,0,900,965)).save(C+"comments.png")
+q=Image.new("RGB",(1100,965),(255,255,255)); q.paste(Image.open(C+"comments.png"),(40,0)); q.save(C+"comments.png")
 TV="영상: TV조선 뉴스9(2026.12.25)"
 S=[("02","anchor.jpg",TV,"내년부터 육군 학교기관 2곳에서","현역 병사 옆에\n'민간 경비원'도 같이 선다"),
 ("04","gun.jpg",TV,"그럼 총은? 시범사업 동안에는","총은 '현역만' 든다\n민간 경비원에겐 '안 준다'"),
