@@ -35,60 +35,6 @@
   ]
  },
  {
-  "id": "20261218-sbsclosing2-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261218-sbsclosing2-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261218-yoonhasu6-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261218-yoonhasu6-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261219-catgpt-reel",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261219-catgpt-reel/reel.mp4"
-  ]
- },
- {
-  "id": "20261219-natreturn",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261219-natreturn/01.jpg",
-   "media/20261219-natreturn/02.jpg",
-   "media/20261219-natreturn/03.jpg",
-   "media/20261219-natreturn/04.jpg",
-   "media/20261219-natreturn/05.jpg",
-   "media/20261219-natreturn/06.jpg",
-   "media/20261219-natreturn/07.jpg",
-   "media/20261219-natreturn/08.jpg",
-   "media/20261219-natreturn/09.jpg",
-   "media/20261219-natreturn/all.jpg"
-  ]
- },
- {
-  "id": "20261219-usfk",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261219-usfk/01.jpg",
-   "media/20261219-usfk/02.jpg",
-   "media/20261219-usfk/03.jpg",
-   "media/20261219-usfk/04.jpg",
-   "media/20261219-usfk/05.jpg",
-   "media/20261219-usfk/06.jpg",
-   "media/20261219-usfk/07.jpg",
-   "media/20261219-usfk/08.jpg",
-   "media/20261219-usfk/09.jpg",
-   "media/20261219-usfk/10.jpg",
-   "media/20261219-usfk/all.jpg"
-  ]
- },
- {
   "id": "20261220-mbcsbs",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -459,10 +405,99 @@
   ]
  },
  {
+  "id": "20261226-bokinsider",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-bokinsider/01.jpg",
+   "media/20261226-bokinsider/02.jpg",
+   "media/20261226-bokinsider/03.jpg",
+   "media/20261226-bokinsider/04.jpg",
+   "media/20261226-bokinsider/05.jpg",
+   "media/20261226-bokinsider/06.jpg",
+   "media/20261226-bokinsider/07.jpg",
+   "media/20261226-bokinsider/08.jpg",
+   "media/20261226-bokinsider/09.jpg",
+   "media/20261226-bokinsider/10.jpg"
+  ]
+ },
+ {
+  "id": "20261226-dickhunter",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-dickhunter/01.jpg",
+   "media/20261226-dickhunter/02.jpg",
+   "media/20261226-dickhunter/03.jpg",
+   "media/20261226-dickhunter/04.jpg",
+   "media/20261226-dickhunter/05.jpg"
+  ]
+ },
+ {
+  "id": "20261226-hwjai",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-hwjai/01.jpg",
+   "media/20261226-hwjai/02.jpg",
+   "media/20261226-hwjai/03.jpg",
+   "media/20261226-hwjai/04.jpg",
+   "media/20261226-hwjai/05.jpg",
+   "media/20261226-hwjai/06.jpg",
+   "media/20261226-hwjai/07.jpg",
+   "media/20261226-hwjai/08.jpg",
+   "media/20261226-hwjai/09.jpg"
+  ]
+ },
+ {
   "id": "20261226-snape-reel",
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261226-snape-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261226-speedkorea",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-speedkorea/01.jpg",
+   "media/20261226-speedkorea/02.mp4",
+   "media/20261226-speedkorea/03.jpg",
+   "media/20261226-speedkorea/04.jpg",
+   "media/20261226-speedkorea/05.jpg",
+   "media/20261226-speedkorea/06.mp4",
+   "media/20261226-speedkorea/07.jpg",
+   "media/20261226-speedkorea/08.jpg",
+   "media/20261226-speedkorea/09.mp4",
+   "media/20261226-speedkorea/10.jpg"
+  ]
+ },
+ {
+  "id": "20261226-wangdan",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-wangdan/01.jpg",
+   "media/20261226-wangdan/02.jpg",
+   "media/20261226-wangdan/02_yna.jpg",
+   "media/20261226-wangdan/03.jpg",
+   "media/20261226-wangdan/04.jpg",
+   "media/20261226-wangdan/05.jpg",
+   "media/20261226-wangdan/06.jpg",
+   "media/20261226-wangdan/07.jpg",
+   "media/20261226-wangdan/08.jpg",
+   "media/20261226-wangdan/09.jpg",
+   "media/20261226-wangdan/all.jpg"
+  ]
+ },
+ {
+  "id": "20261226-wibyeong",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261226-wibyeong/01.jpg",
+   "media/20261226-wibyeong/02.jpg",
+   "media/20261226-wibyeong/03.jpg",
+   "media/20261226-wibyeong/04.jpg",
+   "media/20261226-wibyeong/05.jpg",
+   "media/20261226-wibyeong/06.jpg",
+   "media/20261226-wibyeong/07.jpg",
+   "media/20261226-wibyeong/08.jpg"
   ]
  }
 ]
