@@ -6,17 +6,11 @@ sys.path.insert(0, "scripts")
 import video_cap_card as V
 ID = Path("media/20261226-speedkorea"); C = ID / "cand"; SRC = Path("/tmp/dl")
 LIVE = "아이쇼스피드 유튜브 라이브(2026.12.26)"
-# 표지 배경: 화질 올린 장면과 원본을 섞어 가로 폭에 맞추고 아래만 검정으로 페이드
-u = Image.open(SRC / "cu.png").convert("RGB"); o = Image.open(SRC / "cc.png").convert("RGB")
-h = round(1080 * o.height / o.width)
-s = Image.blend(o.resize((1080, h), Image.LANCZOS), u.resize((1080, h), Image.LANCZOS), .75).point(lambda v: min(255, round(v * 1.1)))
-m = Image.new("L", (1, h), 255)
-for y in range(620, h): m.putpixel((0, y), max(0, int(255 * (830 - y) / 210)))
-bg = Image.new("RGB", (1080, 1350)); bg.paste(s, (0, 0), m.resize((1080, h))); bg.save(C / "cover_bg_v4.png")
+# 표지는 build_cover_v6.py
 # 영상 장: no, 파일, 시작, 길이, 크롭(x, y, w, h), 정지 화면 시각, 제목
-VIDS = [("02", "j2.mp4", 0, 9.2, (215, 0, 1040, 576), 7.7, "곱창집에서 만난 '민니'가\n'줴줴이야' 직접 가르침ㅋㅋ"),
-        ("03", "10691864061.mp4", 0, 31.3, (0, 0, 1280, 708), 2.4, "6400만 유튜버 한국 라방\n시작부터 '김성원' 트럼펫ㅋㅋ"),
-        ("06", "10692149121.mp4", 0, 12.9, (0, 0, 668, 370), 11.7, "목욕탕 같이 간 '타잔'이\n'이강인' 아냐니까 모름ㅋㅋ")]
+VIDS = [("09", "j2.mp4", 0, 9.2, (215, 0, 1040, 576), 7.7, "곱창집에서 만난 '민니'한테\n결국 '줴줴이야' 배움ㅋㅋ"),
+        ("02", "10691864061.mp4", 0, 31.3, (0, 0, 1280, 708), 2.4, "6400만 유튜버 한국 라방\n시작부터 '김성원' 트럼펫ㅋㅋ"),
+        ("05", "10692149121.mp4", 0, 12.9, (0, 0, 668, 370), 11.7, "목욕탕 같이 간 '타잔'이\n'이강인' 아냐니까 모름ㅋㅋ")]
 for no, f, st, du, (x, y, w, hh), still, title in VIDS:
     BW = 1000; BH = round(BW * hh / w / 2) * 2; TOP = 260; out = ID / f"{no}.mp4"
     Image.new("RGB", (BW, BH)).save("/tmp/dl/blank.png")
@@ -29,7 +23,7 @@ for no, f, st, du, (x, y, w, hh), still, title in VIDS:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(still), "-i", str(out), "-frames:v", "1", "-q:v", "2", str(ID / f"{no}_still.jpg")], check=True)
 # 사진 장: v3 장면을 그대로 쓰고 번호만 맞춘다
 old = {Path(s["out"]).stem: s for s in json.load(open(ID / "v3/spec.json"))}
-sp = [{**old[a], "out": str(ID / f"{b}.jpg")} for a, b in (("03", "04"), ("04", "05"), ("07", "07"), ("08", "08"), ("09", "09"))]
+sp = [{**old[a], "out": str(ID / f"{b}.jpg")} for a, b in (("03", "03"), ("04", "04"), ("07", "06"), ("08", "07"), ("09", "08"))]
 json.dump(sp, open(ID / "spec.json", "w"), ensure_ascii=False, indent=1)
 r = json.load(open(ID / "v3/react.json"))
 r[0]["items"] = ["아니 도대체 민니는\n줴줴이야 밈을 어케아는거야 ㅋㅋ", "외국인이 외국인한테 한국 유행어\n알려주는게 개웃기넼ㅋㅋㅋㅋ", "풀코스로 즐기긴 하네 ㅋㅋㅋㅋㅋ", "강인누구신지ㅋㅋ", "아니 근데 활동량 지리네ㅋㅋ\n하루만에 다 만난거임?"]
