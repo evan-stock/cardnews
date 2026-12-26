@@ -29,29 +29,11 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-bokinsider/cand/p3.png",
-  "src": "사진: 사진공동취재단(2026.11.26)",
-  "sub": "발단은 11월 26일 기자간담회",
-  "title": "신현송 총재가 '증시 침체'로\n민간소비 줄었다고 말함",
-  "out": "media/20261226-bokinsider/03.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c4.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "현직자가 주장한 첫 번째 이유",
-  "title": "그 말에 정부가 '노발대발'\n한은에 계속 전화하고 난리",
-  "out": "media/20261226-bokinsider/04.jpg"
+  "title": "총재가 '주가 급락' 언급하니\n정부가 노발대발, 전화하고 난리",
+  "out": "media/20261226-bokinsider/03.jpg"
  },
  {
   "theme": "light",
@@ -69,7 +51,7 @@
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "두 번째 이유는 서민금융 재원",
   "title": "정부가 한은 이익금 쓰자는데\n한은이 거절하니 '짜증 확 남'",
-  "out": "media/20261226-bokinsider/05.jpg"
+  "out": "media/20261226-bokinsider/04.jpg"
  },
  {
   "theme": "light",
@@ -87,7 +69,7 @@
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "세 번째 이유는 전망과 통계",
   "title": "정부가 어떻게든 '원하는대로'\n하고싶어서 한은에 또 전화",
-  "out": "media/20261226-bokinsider/06.jpg"
+  "out": "media/20261226-bokinsider/05.jpg"
  },
  {
   "theme": "light",
@@ -105,7 +87,7 @@
   "src": "사진: 뉴스1(12.15) / 발언: 파이낸셜뉴스(10.22)",
   "sub": "네 번째 이유는 석유 최고가격제",
   "title": "총재가 '가격 구조 왜곡'한다니\n정부가 또 빡쳐함",
-  "out": "media/20261226-bokinsider/07.jpg"
+  "out": "media/20261226-bokinsider/06.jpg"
  },
  {
   "theme": "light",
@@ -123,6 +105,24 @@
   "src": "사진: 뉴스1(2026.12.20)",
   "sub": "그리고 12월 23일",
   "title": "정부가 한은 본점을\n'세종으로' 옮긴다고 발표함",
+  "out": "media/20261226-bokinsider/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p3.png",
+  "src": "사진: 사진공동취재단(11.26) / 신현송 총재 직원 서한(12.16)",
+  "sub": "총재와 노조가 세종 이전 반대하는 이유",
+  "title": "이래서 '한은 독립성'이 중요함\n정부 맘대로 옮기면 신뢰 깨짐",
   "out": "media/20261226-bokinsider/08.jpg"
  },
  {
