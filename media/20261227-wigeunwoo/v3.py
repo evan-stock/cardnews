@@ -1,4 +1,4 @@
-"""3차안: 6번 흰 배경 양식. 표지는 lay one + 서강대생 원형 장면."""
+"""3차안: 6번 흰 배경 양식. 표지는 lay one + 기사 제목 카드."""
 import sys, subprocess, json
 sys.path.insert(0, "scripts")
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops, ImageEnhance
@@ -11,14 +11,12 @@ import numpy as np, cv2
 k = cv2.dilate((np.array(m) > 20).astype(np.uint8) * 255, np.ones((41, 41), np.uint8))
 sm = cv2.inpaint(np.array(im.resize((270, 338))), cv2.resize(k, (270, 338)), 7, cv2.INPAINT_TELEA)  # 인물을 지운 배경
 bg = ImageEnhance.Brightness(Image.fromarray(sm).resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(14))).enhance(.45)
-R = 400; cx, cy = 850, 330
-s = Image.open(C + "sg65.png").crop((250, 200, 850, 800)).resize((R, R), Image.LANCZOS)
-cm = Image.new("L", (R * 4, R * 4), 0); ImageDraw.Draw(cm).ellipse((0, 0, R * 4 - 1, R * 4 - 1), fill=255); cm = cm.resize((R, R), Image.LANCZOS)
-ring = Image.new("RGB", (R + 18, R + 18), "white"); rm = cm.resize((R + 18, R + 18))
+hl = Image.open(C + "headline.png"); hw = 440; hl = hl.resize((hw, round(hl.height * hw / hl.width)), Image.LANCZOS)  # 욕이 언론을 향한 것임이 보이게 기사 제목(2026-12-27)
+pad = Image.new("RGB", (hw + 24, hl.height + 28), "white"); pad.paste(hl, (12, 14)); hx, hy = W - 36 - pad.width, 400
 ox = -150  # 인물을 왼쪽으로
 def sh(im): o = Image.new(im.mode, im.size, 0); o.paste(im, (ox, 0)); return o
 p, m = sh(im), sh(m)
-bg.paste(ring, (cx - R // 2 - 9, cy - R // 2 - 9), rm); bg.paste(s, (cx - R // 2, cy - R // 2), cm)
+bg.paste(pad, (hx, hy))
 q = Image.new("L", (W, H), 0); q.paste(m.point(lambda v: int(v * .75)), (18, 14)); q = q.filter(ImageFilter.GaussianBlur(22))
 bg.paste((0, 0, 0), (0, 0), q); bg.paste(p, (0, 0), m); bg.save(C + "cover2.png")
 subprocess.run([sys.executable, "scripts/cover_lay_one.py", C + "cover2.png", D + "01.jpg", "'전라도·여자 좋다' 박수에", "'욕' 박은 위근우", "“이게 폭력이라고|시X롬들아”", "640"], check=True)
