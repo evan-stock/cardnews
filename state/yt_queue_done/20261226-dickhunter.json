@@ -1,22 +1,18 @@
 {
  "id": "20261226-dickhunter",
- "finished_at": "2026-12-27T00:04:36+0900",
+ "finished_at": "2026-12-27T00:09:36+0900",
  "results": [
   {
    "n": 1,
-   "url": "https://www.youtube.com/watch?v=nzxdgBGw2AE#sec=1438-1515",
+   "url": "https://www.youtube.com/watch?v=nzxdgBGw2AE",
    "ok": false,
    "cookies": false,
    "ffmpeg": true,
-   "error": "[download] Download completed"
-  },
-  {
-   "n": 2,
-   "url": "https://www.youtube.com/watch?v=nzxdgBGw2AE#sec=1268-1438",
-   "ok": false,
-   "cookies": false,
-   "ffmpeg": true,
-   "error": "[download] Download completed"
+   "file": "media/20261226-dickhunter/video/y1.mp4",
+   "mb": 44.0,
+   "error": "재시도 실패",
+   "view_count": 122130,
+   "title": "크리스마스에도 3분만 토크합니다 | 이선미니쇼 (정은지, 유재필, 허영지, 양상국, 원빈, 딕헌터, 사내뷰공업, 오마이걸 승희, 낭만부부 희원이, 고재영, 허성범, 조훈)"
   }
  ]
 }
