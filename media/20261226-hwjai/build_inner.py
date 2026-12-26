@@ -13,9 +13,13 @@ def trim(n, box=None, pad=44, lines=()):
 for n in ("adult", "qa", "warm", "push", "soft"): trim(n)
 trim("expl", (60, 200, 1180, 720), lines=[(100, 545, 444), (553, 1098, 444), (100, 470, 496), (655, 1040, 600)])
 Image.open(C + "selfie_src.png").convert("RGB").crop((15, 135, 1186, 1008)).save(C + "selfie_t.png")
+# 3장 답글 욕설 둘째 글자만 모자이크(첫 글자는 남겨 뜻은 알 수 있게)
+a = Image.open(C + "adult.png").convert("RGB"); b = (671, 598, 722, 660); w, h = b[2] - b[0], b[3] - b[1]
+a.paste(a.crop(b).resize((4, 5), Image.BOX).resize((w, h), Image.NEAREST), b[:2]); a.save(C + "adult_m.png")
+trim("adult_m")
 S = "현우진 인스타그램"
 rows = [("02", "selfie", 940, "", "수학 일타 '현우진' 셀카에\n조언 구하는 댓글이 달림"),
- ("03", "adult", 940, "", "'ㅂㅅ' 잘 피하라고..\n맞말이라 할 말이 없음"),
+ ("03", "adult_m", 940, "", "'ㅂㅅ' 잘 피하라고..\n맞말이라 할 말이 없음"),
  ("04", "qa", 940, "", "꿈과 희망 대신\n'AI 대체' 통보ㄷㄷ"),
  ("05", "push", 900, "", "우리 다 같은 신세라며\n'꿈동산' 찾지 말라고ㅋㅋ"),
  ("06", "soft", 940, "", "사실 본인도 '혼란' 상태\n그래도 뭐라도 하긴 해야 함"),
