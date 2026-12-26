@@ -29,11 +29,29 @@
   ],
   "kind": "single",
   "fit": "contain",
+  "cap": "media/20261226-bokinsider/cand/p3.png",
+  "src": "사진: 사진공동취재단(2026.11.26)",
+  "sub": "발단은 11월 26일 기자간담회",
+  "title": "신현송 총재가 '증시 침체'로\n민간소비 줄었다고 말함",
+  "out": "media/20261226-bokinsider/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
   "cap": "media/20261226-bokinsider/cand/c4.png",
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "현직자가 주장한 첫 번째 이유",
   "title": "총재가 '주가 급락' 언급하자\n정부가 입단속 전화 돌렸다고",
-  "out": "media/20261226-bokinsider/03.jpg"
+  "out": "media/20261226-bokinsider/04.jpg"
  },
  {
   "theme": "light",
@@ -51,7 +69,7 @@
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "현직자가 주장한 두 번째 이유, 서민금융 재원",
   "title": "정부가 '한은 이익금' 쓰자는데\n한은이 선 긋자 미운털 박힘",
-  "out": "media/20261226-bokinsider/04.jpg"
+  "out": "media/20261226-bokinsider/05.jpg"
  },
  {
   "theme": "light",
@@ -69,7 +87,7 @@
   "src": "한국은행 현직자 블라인드 글(온라인 커뮤니티 확산)",
   "sub": "현직자가 주장한 세 번째 이유, 전망과 통계",
   "title": "정부가 전망·통계까지\n'입맛대로' 하려고 압박 전화",
-  "out": "media/20261226-bokinsider/05.jpg"
+  "out": "media/20261226-bokinsider/06.jpg"
  },
  {
   "theme": "light",
@@ -87,24 +105,6 @@
   "src": "사진: 뉴스1(12.15) / 발언: 파이낸셜뉴스(10.22)",
   "sub": "현직자가 주장한 네 번째 이유, 석유 최고가격제",
   "title": "총재가 '부작용' 콕 집었다가\n정부 심기 제대로 건드림",
-  "out": "media/20261226-bokinsider/06.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20261226-bokinsider/cand/p8.png",
-  "src": "사진: 뉴스1(2026.12.20)",
-  "sub": "그리고 12월 23일",
-  "title": "정부가 발표한 이전 명단에\n한은 본점 '세종행' 포함",
   "out": "media/20261226-bokinsider/07.jpg"
  },
  {
@@ -119,9 +119,9 @@
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20261226-bokinsider/cand/p3.png",
-  "src": "사진: 사진공동취재단(11.26) / 신현송 총재 직원 서한(12.16)",
-  "sub": "총재와 노조가 세종 이전 반대하는 이유",
+  "cap": "media/20261226-bokinsider/cand/p8.png",
+  "src": "사진: 뉴스1(12.20) / 신현송 총재 직원 서한(12.16)",
+  "sub": "12월 23일 한은 세종 이전 발표, 총재·노조는 반대",
   "title": "이래서 '한은 독립성'이 중요함\n정부 맘대로 옮기면 신뢰 깨짐",
   "out": "media/20261226-bokinsider/08.jpg"
  },
