@@ -5,20 +5,16 @@ M = "media/20261227-gosimeme/"; C = M + "cand/"
 subprocess.run([sys.executable, "scripts/cover_lay_one.py", C + "cover_bg.png", M + "01.jpg", "대학생도 '감당' 못 하는", "'고딩 시위' 밈 모음", "“시위를 좀 대국적으로 하십시오”", "868"], check=True)
 E, EP = "에브리타임 댓글", "에브리타임 게시글"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.6", "-i", C + "don.mp4", "-frames:v", "1", C + "don.png"], check=True)
-rows = [("02", "diff", 800, EP, "대학생은 '자중' 모드\n고딩은 '더쳐맞자' 모드ㅋㅋ"),
-("03", "yea", 940, EP, "극우 소리 들은 10대\n대답은 짧고 굵게 '예아!'"),
-("04", "chokbeop", 940, E, "대학생들이 붙여 준\n새 이름 '촉법애국단'"),
-("05", "poktan", 940, EP, "고딩 잘못 건드리면\n그날로 'UFC' 개막이라고ㄷㄷ"),
-("06", "don", 1000, "온라인 커뮤니티 확산 영상", "남의 '돈까스' 집어 먹은 서영교\n고딩들은 아직 안 잊음ㅋㅋ"),
-("07", "damim", 940, EP, "시위 나갔는데 하필\n'담임쌤' 카톡 도착"),
-("08", "yumo", 860, "온라인 커뮤니티 게시글", "10대보고 극우라길래\n'광우병' 시절 꺼내 옴"),
-("09", "daeguk", 940, E, "'대국적으로' 하라고\n훈수 듣는 대학생들ㅋㅋ")]
-json.dump([dict(theme="light", kind="single", fit="contain", box_w=w, cap_max_h=900, box_bg=[255, 255, 255], cap=C + n + ".png", src=s, sub="", title=t, out=M + k + ".jpg") for k, n, w, s, t in rows], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
+# 자막은 최소로(사용자 요청): 짤만으로 읽히는 장은 비우고, 맥락이 필요한 06만 한 줄
+rows = [("02", "diff", 960, EP, ""), ("03", "yea", 1000, EP, ""), ("04", "chokbeop", 1000, E, ""), ("05", "poktan", 1000, EP, ""),
+("06", "don", 1000, "온라인 커뮤니티 확산 영상", "'서영교 돈까스' 소환ㅋㅋ"),
+("07", "damim", 1000, EP, ""), ("08", "yumo", 1000, "온라인 커뮤니티 게시글", ""), ("09", "daeguk", 1000, E, "")]
+json.dump([dict(theme="light", kind="single", fit="contain", box_w=w, cap_max_h=1010, box_bg=[255, 255, 255], cap=C + n + ".png", src=s, sub="", title=t, out=M + k + ".jpg") for k, n, w, s, t in rows], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
 json.dump([dict(sub="누리꾼 반응", items=["MBC추산 12명", "???? : 히히 재밌다\n이걸 여태 왜 안했대", "성인에게서는 볼 수 없는 광기다", "지금 10대는 우리도 감당못함 ㅋㅋㅋㅋ"], title="", note="온라인 커뮤니티 반응(2026.12.27)", out=M + "10.jpg")], open(M + "react.json", "w"), ensure_ascii=False, indent=1)
 for a in (["scripts/video_cap_card.py", M + "spec_light.json"], ["scripts/react_light.py", M + "react.json"]): subprocess.run([sys.executable] + a, check=True)
 # 06 영상: 카드 상자 자리에 영상 얹기 (gosiwi build.py와 같은 방식)
 im = Image.open(C + "don.png"); bh = round(im.height * 1000 / im.width); lg = round(64 * 73 / 54); gh = round(64 * 52 / 54)
-y = 320  # 소제목이 없을 때 06.jpg 사진 상자 위끝(재서 맞춤)
+y = 364  # 소제목이 없을 때 06.jpg 사진 상자 위끝(재서 맞춤)
 m = Image.new("L", (1000, bh // 2 * 2), 0); ImageDraw.Draw(m).rounded_rectangle((2, 2, 997, bh - 3), 16, fill=255); m.save(C + "mask.png")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", M + "06.jpg", "-i", C + "don.mp4", "-loop", "1", "-framerate", "30", "-i", C + "mask.png", "-filter_complex",
  f"[1:v]scale=1000:{bh//2*2}[v];[2:v]format=gray[m];[v][m]alphamerge[a];[0:v][a]overlay=40:{y}:shortest=1,format=yuv420p[o]", "-map", "[o]", "-map", "1:a", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", M + "06.mp4"], check=True)
