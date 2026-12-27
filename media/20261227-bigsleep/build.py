@@ -7,20 +7,15 @@ C = "media/20261227-bigsleep/cand/"
 F = lambda w, s: ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf", s)
 INK, GR, YE, ZZ = (20, 20, 24), (130, 132, 138), (255, 216, 77), (226, 230, 236)
 
-# 표지: 키보드 위 고양이. 위에서부터 채우고 아래는 검정으로 페이드
-a, b = (Image.open(C + f"cat{i}.png").convert("RGB") for i in (1, 2))
-cat = Image.new("RGB", (a.width, a.height + b.height)); cat.paste(a, (0, 0)); cat.paste(b, (0, a.height))
-k = Image.open(C + "cat2_clean.png").convert("RGB").resize(b.size, Image.LANCZOS).crop((1290, 0, 1345, 50)); cat.paste(k, (1290, a.height))  # 마우스 자국 지우기
-h = 860; w = round(cat.width * h / cat.height); cat = cat.resize((w, h), Image.LANCZOS)
-x = int((w - 1080) * .3); cat = cat.crop((x, 0, x + 1080, h))
-m = Image.new("L", (1, h), 255)
-for y in range(h - 230, h): m.putpixel((0, y), int(255 * (h - y) / 230))
-bg = Image.new("RGB", (1080, 1350)); bg.paste(cat, (0, 0), m.resize((1080, h))); bg.save(C + "cover_bg.png")
+# 표지: 제미나이 웹에서 만든 AI 이미지(두 조각 캡처를 이어붙임), 별 표시 지우고 70px 위로
+a, b = (Image.open(C + f"ai{i}.png").convert("RGB") for i in (1, 2)); k = 1080 / a.width
+a, b = (t.resize((1080, round(t.height * k)), Image.LANCZOS) for t in (a, b))
+ai = Image.new("RGB", (1080, 1350)); ai.paste(b, (0, 600)); ai.paste(a.crop((0, 0, 1080, 800)), (0, 0))
+ai.paste(ai.crop((770, 1160, 870, 1255)), (885, 1160))
+bg = Image.new("RGB", (1080, 1350)); bg.paste(ai.crop((0, 70, 1080, 1350)), (0, 0)); bg.paste(ai.crop((0, 1270, 1080, 1340)), (0, 1280)); bg.save(C + "cover_bg.png")
 
 # 2장
-q = ImageOps.fit(Image.open(C + "students.jpg").convert("RGB"), (1000, 750), Image.LANCZOS)
-q = shade(q, start=.4, alpha=215)
-subtitle(q, "AI는 몇 달마다 훨씬 똑똑해지니까\n지금 힘 빼지 말고 '푹 자다가'\n다음 AI한테 시키자는 이론", q.height - 40, size=50); q.save(C + "s2.png")
+ImageOps.fit(Image.open(C + "students.jpg").convert("RGB"), (1000, 750), Image.LANCZOS).save(C + "s2.png")
 
 # 3장: 쉬운 예시(온라인 커뮤니티 경험담을 그림으로)
 im = Image.new("RGB", (1500, 1130), (255, 255, 255)); d = ImageDraw.Draw(im)
