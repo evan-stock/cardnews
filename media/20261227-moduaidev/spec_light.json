@@ -1,0 +1,104 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 860,
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap": "media/20261227-moduaidev/cand/p2.png",
+  "src": "이재명 대통령 SNS(12.25)",
+  "sub": "",
+  "title": "대통령까지 직접 나서서\n'클로드' 안 부럽다고 응원함",
+  "out": "media/20261227-moduaidev/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-moduaidev/cand/p3.png",
+  "src": "블라인드 게시글",
+  "sub": "",
+  "title": "그런데 블라인드에\n'개발 참여자'라는 사람 등판",
+  "out": "media/20261227-moduaidev/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-moduaidev/cand/p4.png",
+  "src": "블라인드 게시글",
+  "sub": "",
+  "title": "오픈 '한 달 전'까지\n기획안도 못 정했다고 함",
+  "out": "media/20261227-moduaidev/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-moduaidev/cand/p5.png",
+  "src": "블라인드 게시글",
+  "sub": "",
+  "title": "'3주' 전에야 개발 시작\n자체 모델은 품질 미달이었다고",
+  "out": "media/20261227-moduaidev/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-moduaidev/cand/p6.png",
+  "src": "블라인드 게시글",
+  "sub": "",
+  "title": "그럼 클로드라도 쓰자니까\n'결재' 올리라며 시간만 끎",
+  "out": "media/20261227-moduaidev/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-moduaidev/cand/p7.png",
+  "src": "블라인드 게시글",
+  "sub": "",
+  "title": "결국 '내돈내산' 클로드로\n간신히 오픈했다는 결말ㅋㅋ",
+  "out": "media/20261227-moduaidev/07.jpg"
+ }
+]
