@@ -1,0 +1,104 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p2.png",
+  "src": "사진: 헤럴드경제",
+  "sub": "영하의 날씨에 국회 앞",
+  "title": "교복에 '패딩' 껴입고\n중고딩들이 모이기 시작함",
+  "out": "media/20261227-gosiwi/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p3.png",
+  "src": "사진: 뉴스1 / 발언: 인사이트(12.27) 보도",
+  "sub": "대법원장 탄핵소추에 반대한다며",
+  "title": "“'내가 살아갈 나라'인데\n지켜야 된다 생각해”",
+  "out": "media/20261227-gosiwi/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p4.png",
+  "src": "영상: 시사포커스 라이브",
+  "sub": "그런데 갑자기 터져 나온 구호",
+  "title": "“MBC는 '나가라!'”\n눈치 안 보고 떼창",
+  "out": "media/20261227-gosiwi/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p6.png",
+  "src": "사진: 뉴스1 / 세계일보(12.25) 보도",
+  "sub": "여야 가리지 않고 선 그음",
+  "title": "정치인 방문은 '사양'한다고\n미리 공지까지 띄움",
+  "out": "media/20261227-gosiwi/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p7.png",
+  "src": "사진: 아시아투데이",
+  "sub": "그리고 오후 2시 반쯤 행진 시작",
+  "title": "국힘 당사 거쳐 민주당사로\n'여야' 둘 다 찾아 나섬",
+  "out": "media/20261227-gosiwi/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 620,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosiwi/cand/p8.png",
+  "src": "대학생 커뮤니티 게시글",
+  "sub": "이걸 본 대학생이 정리한 차이",
+  "title": "몰아갈까 봐 자중한 대학생\n'타격감 제로' 고딩ㅋㅋ",
+  "out": "media/20261227-gosiwi/07.jpg"
+ }
+]
