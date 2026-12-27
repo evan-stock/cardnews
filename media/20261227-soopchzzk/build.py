@@ -55,19 +55,25 @@ c4 = Image.new("RGB", (960, n.height + o.height + 150), (255, 255, 255)); d = Im
 for lab, x in (("SOOP 발표 화면", n), ("치지직에 올라온 원래 공지", o)):
     d.text((8, y + 12), lab, font=F("ExtraBold", 36), fill=(17, 17, 17)); c4.paste(x, (0, y + 68)); y += 68 + x.height + 14
 c4.crop((0, 0, 960, y - 14)).save(C + "c4.png")
-# 5장: 소개서 화면 위쪽 + 왼쪽 추천 채널 확대
-q = op("pdf.png"); top = q.crop((4, 6, 1186, 330)); top = top.resize((960, round(top.height * 960 / top.width)), Image.LANCZOS)
-side = q.crop((14, 262, 180, 346)); f = 960 / side.width; side = side.resize((960, round(side.height * f)), Image.LANCZOS)
-ImageDraw.Draw(side).rounded_rectangle((8, round(54 * f), 951, side.height - 8), 18, outline=RED, width=9)
-c5 = Image.new("RGB", (960, top.height + side.height + 12), (255, 255, 255)); c5.paste(top, (0, 0)); c5.paste(side, (0, top.height + 12)); c5.save(C + "c5.png")
+# 5장: 소개서 쪽 전체(어디에 넣었는지) + 추천 채널 확대
+pg = op("pdf_page.png"); z = 1456 / 1046; q = op("pdf.png")
+pg.paste(q.resize((round(486 * z), round(317 * z)), Image.LANCZOS), (round(16 * z), round(142 * z)))  # 마우스 커서 없는 화면으로 덮기
+d = ImageDraw.Draw(pg); d.rounded_rectangle((28, 376, 124, 399), 6, outline=RED, width=5)
+pg = pg.crop((0, 70, 1456, 640)); pg = pg.resize((960, round(pg.height * 960 / pg.width)), Image.LANCZOS)
+side = q.crop((14, 286, 180, 346)); f = 960 / side.width; side = side.resize((960, round(side.height * f)), Image.LANCZOS)
+ImageDraw.Draw(side).rounded_rectangle((8, round(31 * f), 951, side.height - 8), 18, outline=RED, width=9)
+c5 = Image.new("RGB", (960, pg.height + side.height + 150), (255, 255, 255)); d = ImageDraw.Draw(c5); y = 0
+for lab, x in (("광고주용 '치지직 광고 상품 소개서'", pg), ("소개서 속 '추천 채널' 확대", side)):
+    d.text((8, y + 12), lab, font=F("ExtraBold", 36), fill=(17, 17, 17)); c5.paste(x, (0, y + 68)); y += 68 + x.height + 14
+c5.crop((0, 0, 960, y - 14)).save(C + "c5.png")
 op("stage.png").crop((100, 102, 1456, 820)).save(C + "stage_c.png")
 S = []
 for i, (cap, src, t) in enumerate([
-    ("stage_c.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "SOOP 대표가 직접 나와\n'내년 화면' 공개하는 중"),
+    ("stage_c.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "SOOP 대표가 직접 나와\n'내년 UI' 공개하는 중"),
     ("c3.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "근데 화면에 왜\n'치지직 스트리머'가..?"),
     ("c4.png", "2026 SOOP 스트리머 대상 중계 / 텐코 시부키 치지직 공지", "공지도 그대로인데\n'치지직에'만 쏙 빠짐ㅋㅋ"),
-    ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "근데 치지직도 똑같이\n'페이커'를 갖다 씀ㅋㅋ"),
-    ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "하필 그해 페이커는\n'SOOP 광고 모델'이었음ㄷㄷ")], 2):
+    ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "근데 치지직 광고 소개서엔\n'페이커'가 추천 채널로 있음"),
+    ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "정작 페이커는 그해\n'SOOP 광고 모델'이었음ㄷㄷ")], 2):
     S.append({"theme": "light", "kind": "single", "fit": "contain", "box_w": 960, "cap_max_h": 860, "box_bg": [255, 255, 255],
               "cap": C + cap, "src": src, "sub": "", "title": t, "out": f"{D}/{i:02d}.jpg"})
 json.dump(S, open(D + "/spec_light.json", "w"), ensure_ascii=False, indent=1)
