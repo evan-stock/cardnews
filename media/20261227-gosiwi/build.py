@@ -2,7 +2,7 @@
 import json,subprocess,sys
 from PIL import Image,ImageDraw
 M="media/20261227-gosiwi/";C=M+"cand/"
-for ss,v,o in (("5","clip","p4"),("5.5","clip2","p6")): subprocess.run(["ffmpeg","-v","error","-y","-ss",ss,"-i",C+v+".mp4","-frames:v","1",C+o+".png"],check=True)
+for ss,v,o in (("5","clip","p4"),("3","clip2","p6")): subprocess.run(["ffmpeg","-v","error","-y","-ss",ss,"-i",C+v+".mp4","-frames:v","1",C+o+".png"],check=True)
 S="SNS 현장 사진"
 rows=[("02","s_uni",S,"영하의 날씨에 국회 앞","교복에 '패딩' 껴입고\n중고딩들이 모이기 시작함"),
 ("03","s_air","사진: 연합뉴스TV","위에서 내려다보니 이 정도","1천 명 신고했는데\n주최 측 집계 '2,100명'"),
