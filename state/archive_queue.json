@@ -35,38 +35,6 @@
   ]
  },
  {
-  "id": "20261220-mbcsbs",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261220-mbcsbs/01.jpg",
-   "media/20261220-mbcsbs/02.jpg",
-   "media/20261220-mbcsbs/03.jpg",
-   "media/20261220-mbcsbs/04.jpg",
-   "media/20261220-mbcsbs/05.jpg",
-   "media/20261220-mbcsbs/06.jpg",
-   "media/20261220-mbcsbs/07.jpg",
-   "media/20261220-mbcsbs/08.jpg",
-   "media/20261220-mbcsbs/all.jpg"
-  ]
- },
- {
-  "id": "20261220-punch",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261220-punch/01.jpg",
-   "media/20261220-punch/02.mp4",
-   "media/20261220-punch/03.jpg",
-   "media/20261220-punch/04.jpg",
-   "media/20261220-punch/05.jpg",
-   "media/20261220-punch/06.mp4",
-   "media/20261220-punch/07.jpg",
-   "media/20261220-punch/08.jpg",
-   "media/20261220-punch/09.jpg",
-   "media/20261220-punch/10.jpg",
-   "media/20261220-punch/all.jpg"
-  ]
- },
- {
   "id": "20261220-studentmarch",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -498,6 +466,110 @@
    "media/20261226-wibyeong/06.jpg",
    "media/20261226-wibyeong/07.jpg",
    "media/20261226-wibyeong/08.jpg"
+  ]
+ },
+ {
+  "id": "20261227-bigsleep",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-bigsleep/01.jpg",
+   "media/20261227-bigsleep/02.jpg",
+   "media/20261227-bigsleep/03.jpg",
+   "media/20261227-bigsleep/04.jpg",
+   "media/20261227-bigsleep/05.jpg",
+   "media/20261227-bigsleep/06.jpg",
+   "media/20261227-bigsleep/07.jpg",
+   "media/20261227-bigsleep/08.jpg",
+   "media/20261227-bigsleep/09.jpg"
+  ]
+ },
+ {
+  "id": "20261227-fsdgrok-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-fsdgrok-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261227-gosimeme",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-gosimeme/01.jpg",
+   "media/20261227-gosimeme/02.jpg",
+   "media/20261227-gosimeme/03.jpg",
+   "media/20261227-gosimeme/04.jpg",
+   "media/20261227-gosimeme/05.jpg",
+   "media/20261227-gosimeme/06.jpg",
+   "media/20261227-gosimeme/06.mp4",
+   "media/20261227-gosimeme/07.jpg",
+   "media/20261227-gosimeme/08.jpg",
+   "media/20261227-gosimeme/09.jpg",
+   "media/20261227-gosimeme/10.jpg"
+  ]
+ },
+ {
+  "id": "20261227-gosiwi",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-gosiwi/01.jpg",
+   "media/20261227-gosiwi/02.jpg",
+   "media/20261227-gosiwi/03.jpg",
+   "media/20261227-gosiwi/04.jpg",
+   "media/20261227-gosiwi/05.jpg",
+   "media/20261227-gosiwi/05.mp4",
+   "media/20261227-gosiwi/06.jpg",
+   "media/20261227-gosiwi/06.mp4",
+   "media/20261227-gosiwi/07.jpg",
+   "media/20261227-gosiwi/08.jpg",
+   "media/20261227-gosiwi/09.jpg",
+   "media/20261227-gosiwi/10.jpg",
+   "media/20261227-gosiwi/all.jpg"
+  ]
+ },
+ {
+  "id": "20261227-hpcompare",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-hpcompare/01.jpg",
+   "media/20261227-hpcompare/02.jpg",
+   "media/20261227-hpcompare/03.jpg",
+   "media/20261227-hpcompare/04.jpg",
+   "media/20261227-hpcompare/05.jpg",
+   "media/20261227-hpcompare/06.jpg",
+   "media/20261227-hpcompare/07.jpg",
+   "media/20261227-hpcompare/08.jpg",
+   "media/20261227-hpcompare/09.jpg",
+   "media/20261227-hpcompare/10.jpg",
+   "media/20261227-hpcompare/all.jpg"
+  ]
+ },
+ {
+  "id": "20261227-moduaidev",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-moduaidev/01.jpg",
+   "media/20261227-moduaidev/02.jpg",
+   "media/20261227-moduaidev/03.jpg",
+   "media/20261227-moduaidev/04.jpg",
+   "media/20261227-moduaidev/05.jpg",
+   "media/20261227-moduaidev/06.jpg",
+   "media/20261227-moduaidev/07.jpg",
+   "media/20261227-moduaidev/08.jpg",
+   "media/20261227-moduaidev/all.jpg"
+  ]
+ },
+ {
+  "id": "20261227-uniformspeech",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261227-uniformspeech/01.jpg",
+   "media/20261227-uniformspeech/02.jpg",
+   "media/20261227-uniformspeech/03.mp4",
+   "media/20261227-uniformspeech/04.mp4",
+   "media/20261227-uniformspeech/05.mp4",
+   "media/20261227-uniformspeech/06.mp4",
+   "media/20261227-uniformspeech/07.jpg",
+   "media/20261227-uniformspeech/all.jpg"
   ]
  }
 ]
