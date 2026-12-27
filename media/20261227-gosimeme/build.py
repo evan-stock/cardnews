@@ -6,9 +6,9 @@ subprocess.run([sys.executable, "scripts/cover_lay_one.py", C + "cover_bg.png", 
 E, EP = "에브리타임 댓글", "에브리타임 게시글"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.6", "-i", C + "don.mp4", "-frames:v", "1", C + "don.png"], check=True)
 # 자막은 최소로(사용자 요청): 짤만으로 읽히는 장은 비우고, 맥락이 필요한 06만 한 줄
-rows = [("02", "diff", 960, EP, ""), ("03", "yea", 1000, EP, ""), ("04", "chokbeop", 1000, E, ""), ("05", "poktan", 1000, EP, ""),
+rows = [("02", "diff", 960, EP, ""), ("03", "yea_w", 1000, EP, ""), ("04", "chokbeop_w", 1000, E, ""), ("05", "poktan_w", 1000, EP, ""),
 ("06", "don", 1000, "온라인 커뮤니티 확산 영상", "'서영교 돈까스' 소환ㅋㅋ"),
-("07", "damim", 1000, EP, ""), ("08", "yumo", 1000, "온라인 커뮤니티 게시글", ""), ("09", "daeguk", 1000, E, "")]
+("07", "damim_w", 1000, EP, ""), ("08", "yumo", 1000, "온라인 커뮤니티 게시글", ""), ("09", "daeguk", 1000, E, "")]
 json.dump([dict(theme="light", kind="single", fit="contain", box_w=w, cap_max_h=1010, box_bg=[255, 255, 255], cap=C + n + ".png", src=s, sub="", title=t, out=M + k + ".jpg") for k, n, w, s, t in rows], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
 json.dump([dict(sub="누리꾼 반응", items=["MBC추산 12명", "???? : 히히 재밌다\n이걸 여태 왜 안했대", "성인에게서는 볼 수 없는 광기다", "지금 10대는 우리도 감당못함 ㅋㅋㅋㅋ"], title="", note="온라인 커뮤니티 반응(2026.12.27)", out=M + "10.jpg")], open(M + "react.json", "w"), ensure_ascii=False, indent=1)
 for a in (["scripts/video_cap_card.py", M + "spec_light.json"], ["scripts/react_light.py", M + "react.json"]): subprocess.run([sys.executable] + a, check=True)
