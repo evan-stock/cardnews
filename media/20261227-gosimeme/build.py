@@ -2,7 +2,7 @@
 import json, subprocess, sys
 from PIL import Image, ImageDraw
 M = "media/20261227-gosimeme/"; C = M + "cand/"
-subprocess.run([sys.executable, "scripts/cover_lay_one.py", C + "cover_bg3.png", M + "01.jpg", "대학생도 '감당' 못 하는", "'고딩 시위' 밈 모음", "“시위를 좀 대국적으로 하십시오”", "868"], check=True)
+subprocess.run([sys.executable, "scripts/cover_lay_one.py", C + "cover_bg3.png", M + "01.jpg", "대학생도 '감당' 못 하는", "'고딩 시위' 드립 모음", "“시위를 좀 대국적으로 하십시오”", "868"], check=True)
 E, EP = "에브리타임 댓글", "에브리타임 게시글"
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "2.6", "-i", C + "don.mp4", "-frames:v", "1", C + "don.png"], check=True)
 # 자막은 최소로(사용자 요청): 짤만으로 읽히는 장은 비우고, 맥락이 필요한 06만 한 줄
