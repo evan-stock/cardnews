@@ -73,7 +73,7 @@ for i, (cap, src, t) in enumerate([
     ("c3.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "근데 화면에 왜\n'치지직 스트리머'가..?"),
     ("c4.png", "2026 SOOP 스트리머 대상 중계 / 텐코 시부키 치지직 공지", "공지도 그대로인데\n'치지직에'만 쏙 빠짐ㅋㅋ"),
     ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "근데 치지직 광고 소개서엔\n'페이커'가 추천 채널로 있음"),
-    ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "정작 페이커는 그해\n'SOOP 광고 모델'이었음ㄷㄷ")], 2):
+    ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "정작 페이커는\n'SOOP 전속'으로 방송 중ㄷㄷ")], 2):
     S.append({"theme": "light", "kind": "single", "fit": "contain", "box_w": 960, "cap_max_h": 860, "box_bg": [255, 255, 255],
               "cap": C + cap, "src": src, "sub": "", "title": t, "out": f"{D}/{i:02d}.jpg"})
 json.dump(S, open(D + "/spec_light.json", "w"), ensure_ascii=False, indent=1)
