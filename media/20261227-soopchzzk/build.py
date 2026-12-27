@@ -1,0 +1,67 @@
+# SOOP·치지직: 표지 배경 합성 + 안쪽 장 캡처 다듬기 (저장소 맨 위에서 실행)
+import os, json
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
+D = "media/20261227-soopchzzk"; C = D + "/cand/"
+F = lambda w, s: ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf", s)
+RED = (226, 32, 32)
+op = lambda n: Image.open(C + n).convert("RGB")
+# 표지: 문제의 SOOP 예시 화면 앞에 발표하는 대표(누끼 + 그림자)
+ui = op("ui.png"); s = 1.65
+ui = ui.resize((round(ui.width * s), round(ui.height * s)), Image.LANCZOS)
+bg = ui.crop((ui.width - 1080, 0, ui.width, 1350)).convert("RGBA")
+if not os.path.exists(C + "person.png"):
+    from rembg import remove, new_session
+    src = Image.blend(op("ceo_up.png").resize((2094, 2296), Image.LANCZOS), op("ceo.png").resize((2094, 2296), Image.LANCZOS), .6)
+    remove(src, session=new_session("isnet-general-use")).save(C + "person.png")
+p = Image.open(C + "person.png").convert("RGBA")
+k = 1.22 / 2; p = p.resize((round(p.width * k), round(p.height * k)), Image.LANCZOS)
+# 배경 보석 조각이 누끼에 딸려 온 부분을 팔 윤곽선 밖으로 잘라낸다
+m = Image.new("L", p.size, 255)
+ImageDraw.Draw(m).polygon([(round(x * 1.22), round(y * 1.22)) for x, y in ((0, 0), (388, 0), (388, 391), (330, 402), (300, 425), (278, 505), (262, 620), (252, 700), (262, 740), (300, 770), (0, 1148))], fill=0)
+p.putalpha(ImageChops.multiply(p.getchannel("A"), m).filter(ImageFilter.GaussianBlur(1)))
+px, py = 385 - round(545 * 1.22), 110 - round(103 * 1.22)
+full = Image.new("RGBA", bg.size, (0, 0, 0, 0)); full.paste(p, (px, py))
+sh = Image.new("RGBA", bg.size, (0, 0, 0, 0))
+sh.paste((0, 0, 0, 255), (18, 14), full.getchannel("A").point(lambda v: int(v * .75)))
+bg = Image.alpha_composite(bg, sh.filter(ImageFilter.GaussianBlur(22)))
+Image.alpha_composite(bg, full).convert("RGB").save(C + "cover_bg.png")
+# 3장: 전체 화면(빨간 네모) + 두 곳 확대
+im = op("ui.png"); d = ImageDraw.Draw(im)
+d.rounded_rectangle((1172, 48, 1440, 232), 14, outline=RED, width=7)
+d.rounded_rectangle((676, 764, 1000, 802), 10, outline=RED, width=6)
+im = im.resize((960, round(820 * 960 / 1456)), Image.LANCZOS)
+a = op("notice.png").crop((205, 125, 760, 400)); b = op("neneko.png").crop((45, 512, 745, 598))
+a = a.resize((960, round(a.height * 960 / a.width)), Image.LANCZOS).crop((0, 0, 960, 185))
+b = b.resize((960, round(b.height * 960 / b.width)), Image.LANCZOS)
+c3 = Image.new("RGB", (960, im.height + a.height + b.height + 24), (255, 255, 255)); y = 0
+for x in (im, a, b): c3.paste(x, (0, y)); y += x.height + 12
+c3.save(C + "c3.png")
+# 4장: 공지 비교
+n = op("notice.png").crop((205, 125, 760, 400)); r = 960 / n.width
+n = n.resize((960, round(n.height * r)), Image.LANCZOS); d = ImageDraw.Draw(n)
+P = lambda x, y: (round((x - 205) * r), round((y - 125) * r))
+d.line([P(327, 361), P(487, 367)], fill=RED, width=8)
+o = op("fm4.png").crop((4, 222, 876, 400)); o = o.resize((960, round(o.height * 960 / o.width)), Image.LANCZOS)
+c4 = Image.new("RGB", (960, n.height + o.height + 150), (255, 255, 255)); d = ImageDraw.Draw(c4); y = 0
+for lab, x in (("SOOP 발표 화면", n), ("치지직에 올라온 원래 공지", o)):
+    d.text((8, y + 12), lab, font=F("ExtraBold", 36), fill=(17, 17, 17)); c4.paste(x, (0, y + 68)); y += 68 + x.height + 14
+c4.crop((0, 0, 960, y - 14)).save(C + "c4.png")
+# 5장: 소개서 화면 위쪽 + 왼쪽 추천 채널 확대
+q = op("pdf.png"); top = q.crop((4, 6, 1186, 330)); top = top.resize((960, round(top.height * 960 / top.width)), Image.LANCZOS)
+side = q.crop((14, 262, 180, 346)); f = 960 / side.width; side = side.resize((960, round(side.height * f)), Image.LANCZOS)
+ImageDraw.Draw(side).rounded_rectangle((8, round(54 * f), 951, side.height - 8), 18, outline=RED, width=9)
+c5 = Image.new("RGB", (960, top.height + side.height + 12), (255, 255, 255)); c5.paste(top, (0, 0)); c5.paste(side, (0, top.height + 12)); c5.save(C + "c5.png")
+op("stage.png").crop((100, 102, 1456, 820)).save(C + "stage_c.png")
+S = []
+for i, (cap, src, t) in enumerate([
+    ("stage_c.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "SOOP 대표가 직접 나와\n'내년 화면' 공개하는 중"),
+    ("c3.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "근데 화면에 왜\n'치지직 스트리머'가..?"),
+    ("c4.png", "2026 SOOP 스트리머 대상 중계 / 텐코 시부키 치지직 공지", "공지도 그대로인데\n'치지직에'만 쏙 빠짐ㅋㅋ"),
+    ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "그러자 치지직 소개서에선\n'페이커'가 발굴됨"),
+    ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "하필 그해 페이커는\n'SOOP 광고 모델'이었음ㄷㄷ")], 2):
+    S.append({"theme": "light", "kind": "single", "fit": "contain", "box_w": 960, "cap_max_h": 860, "box_bg": [255, 255, 255],
+              "cap": C + cap, "src": src, "sub": "", "title": t, "out": f"{D}/{i:02d}.jpg"})
+json.dump(S, open(D + "/spec_light.json", "w"), ensure_ascii=False, indent=1)
+json.dump([{"sub": "누리꾼 반응", "items": ["AI 찐빠났네ㅋㅋㅋ 검수 좀 하지", "ㅋㅋㅋㅋ 투기장이네",
+  "저대로 컨펌되는동안\n아무도 못알아보는게 말이되나", "쌍방 고소 드가자~~ ㅋㅋ"], "title": "",
+  "note": "온라인 커뮤니티 반응(2026.12.27)", "out": D + "/07.jpg"}], open(D + "/react.json", "w"), ensure_ascii=False, indent=1)

@@ -1,0 +1,87 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-soopchzzk/cand/stage_c.png",
+  "src": "영상: 2026 SOOP 스트리머 대상 중계(12.26)",
+  "sub": "",
+  "title": "SOOP 대표가 직접 나와\n'내년 화면' 공개하는 중",
+  "out": "media/20261227-soopchzzk/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-soopchzzk/cand/c3.png",
+  "src": "영상: 2026 SOOP 스트리머 대상 중계(12.26)",
+  "sub": "",
+  "title": "근데 화면에 왜\n'치지직 스트리머'가..?",
+  "out": "media/20261227-soopchzzk/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-soopchzzk/cand/c4.png",
+  "src": "2026 SOOP 스트리머 대상 중계 / 텐코 시부키 치지직 공지",
+  "sub": "",
+  "title": "공지도 그대로인데\n'치지직에'만 쏙 빠짐ㅋㅋ",
+  "out": "media/20261227-soopchzzk/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-soopchzzk/cand/c5.png",
+  "src": "치지직 광고 상품 소개서(2025년 7월)",
+  "sub": "",
+  "title": "그러자 치지직 소개서에선\n'페이커'가 발굴됨",
+  "out": "media/20261227-soopchzzk/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-soopchzzk/cand/faker.png",
+  "src": "영상: SOOP 브랜드 광고(2025년 5월 공개)",
+  "sub": "",
+  "title": "하필 그해 페이커는\n'SOOP 광고 모델'이었음ㄷㄷ",
+  "out": "media/20261227-soopchzzk/06.jpg"
+ }
+]
