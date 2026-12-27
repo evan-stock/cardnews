@@ -1,8 +1,8 @@
-"""표지 배경: 얼굴을 흐린 영상 장면을 Real-ESRGAN으로 키워 가로 폭에 맞춰 맨 위부터 채우고 아래 250px는 검정으로 페이드. 저장소 맨 위에서 실행."""
+"""표지 배경: 영상 장면을 Real-ESRGAN으로 키워 가로 폭에 맞춰 맨 위부터 채우고 아래 250px는 검정으로 페이드. 저장소 맨 위에서 실행."""
 import subprocess,sys
 from PIL import Image,ImageFilter
 D="media/20261227-uniformspeech/";PTH=sys.argv[1]
-subprocess.run(["ffmpeg","-v","error","-y","-ss","15.5","-i",D+"video/b_blur.mp4","-frames:v","1","/tmp/cv.png"],check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-ss",(sys.argv[2] if len(sys.argv)>2 else "18.7"),"-i",D+"video/b.mp4","-frames:v","1","/tmp/cv.png"],check=True)
 s=Image.open("/tmp/cv.png").convert("RGB").crop((230,8,1010,712));s.save("/tmp/cvc.png")
 subprocess.run([sys.executable,"scripts/cover_upscale.py",PTH,"/tmp/cvc.png","/tmp/cvh.png"],check=True)
 h=round(1080*704/780);a=s.resize((1080,h),Image.LANCZOS);b=Image.open("/tmp/cvh.png").convert("RGB").resize((1080,h),Image.LANCZOS)
