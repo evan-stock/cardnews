@@ -20,7 +20,7 @@ al = np.where(t < .45, .734 * t / .45, .734 + .255 * (t - .45) / .55); g = np.cl
 g = np.where(y > 930, np.maximum(1, g - (y - 930) / 200), g)
 b = Image.fromarray(np.clip(255 * (1 - np.exp(-n * g[:, None, None] / 255 * 1.15)) / (1 - np.exp(-1.15 * g[:, None, None])) * np.minimum(g[:, None, None], 1.6) ** .35, 0, 255).astype('uint8'))
 bg.paste(b, (0, 562)); bg.paste(a, (0, 0)); bg.save(f'{D}/cand/cover_bg.png')
-subprocess.run(['python3', 'scripts/cover_lay_one.py', f'{D}/cand/cover_bg.png', f'{D}/01.jpg', "'25년' 만에 다시 돌아온", "'해리포터' 신구 비교", '"내 어린 시절은|완전히 끝났다"', '630', '0'], check=True, env={**__import__('os').environ, 'KX': '40'})
+subprocess.run(['python3', 'scripts/cover_lay_one.py', f'{D}/cand/cover_bg.png', f'{D}/01.jpg', "'25년' 만에 다시 돌아온", "'해리포터' 신구 비교", '"원조 해리가 너무|해리포터 같이 생김"', '630', '0'], check=True, env={**__import__('os').environ, 'KX': '40'})
 im = Image.open(f'{D}/01.jpg'); d = ImageDraw.Draw(im); f = ImageFont.truetype('assets/fonts/Pretendard-Black.otf', 76)
 for y, t in ((520, '2001'), (890, '2026')): d.text((1036, y), t, font=f, fill=(255, 255, 255), anchor='rs', stroke_width=4, stroke_fill=(0, 0, 0))
 im.save(f'{D}/01.jpg', quality=93)
@@ -37,8 +37,8 @@ spec = [{"kind": "stack", "out": f"{D}/{i:02d}.jpg", "src": "사진: 워너브�
 json.dump(spec, open(f'{D}/spec.json', 'w'), ensure_ascii=False, indent=1)
 subprocess.run(['python3', 'scripts/video_cap_card.py', f'{D}/spec.json'], check=True)
 json.dump([{"kind": "reactions", "out": f"{D}/10.jpg", "bg": f"{D}/cand/cover_bg.png", "sub": "누리꾼 반응",
-  "items": ["난 그냥 원조 해리로 남을래", "내 어린 시절은 완전히 끝났다", "솔직히 원조 해리포터는 뭔가 다름", "2001년이 최고의 추억\n등장인물 전부 다 좋았음", "원조가 낫다"],
-  "title": "당신은 '2001'파? '2026'파?", "note": "인스타그램 신구 비교 게시물 댓글 번역(2026.12.27)"}], open(f'{D}/react.json', 'w'), ensure_ascii=False, indent=1)
+  "items": ["영화는 걍 캐스팅+브금이 완벽함", "진짜 해리포터 1편 다니엘 래드클리프는\n그냥 책에서 끄집어낸거같네", "솔직히 영화는 못뛰어넘음ㅋㅋㅋㅋ", "저 영화를 내가 25년전 영화관에서\n봤다는게 안 믿겨짐 ㅋㅋㅋ", "내 청소년기의 추억이\n다시 살아나는 것 같다"],
+  "title": "당신은 '2001'파? '2026'파?", "note": "온라인 커뮤니티 반응(2026.12.27)"}], open(f'{D}/react.json', 'w'), ensure_ascii=False, indent=1)
 subprocess.run(['python3', 'scripts/graphic_cards.py', f'{D}/react.json'], check=True)
 s = Image.new('RGB', (5 * 540, 2 * 675))
 for i in range(10): s.paste(Image.open(f'{D}/{i+1:02d}.jpg').resize((540, 675), Image.LANCZOS), (i % 5 * 540, i // 5 * 675))
