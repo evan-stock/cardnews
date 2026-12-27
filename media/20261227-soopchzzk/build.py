@@ -24,6 +24,15 @@ full = Image.new("RGBA", bg.size, (0, 0, 0, 0)); full.paste(p, (px, py))
 sh = Image.new("RGBA", bg.size, (0, 0, 0, 0))
 sh.paste((0, 0, 0, 255), (18, 14), full.getchannel("A").point(lambda v: int(v * .75)))
 bg = Image.alpha_composite(bg, sh.filter(ImageFilter.GaussianBlur(22)))
+# 치지직 소개서 카드(로고 + Faker 줄)를 대표 뒤 오른쪽에: 양쪽 다 걸렸다는 게 보이게
+q = op("pdf.png"); h1 = q.crop((14, 10, 180, 40)); h2 = q.crop((14, 262, 180, 346)); f = 420 / 166
+card = Image.new("RGB", (420, round(30 * f) + round(84 * f)), (17, 18, 20))
+card.paste(h1.resize((420, round(30 * f)), Image.LANCZOS), (0, 0)); card.paste(h2.resize((420, round(84 * f)), Image.LANCZOS), (0, round(30 * f)))
+ImageDraw.Draw(card).rectangle((5, round(84 * f), 414, card.height - 5), outline=RED, width=6)
+X, Y = 630, 440
+cs = Image.new("RGBA", bg.size, (0, 0, 0, 0)); cs.paste((0, 0, 0, 200), (X + 8, Y + 10, X + 428, Y + 10 + card.height))
+bg = Image.alpha_composite(bg, cs.filter(ImageFilter.GaussianBlur(16)))
+ImageDraw.Draw(bg).rectangle((X - 5, Y - 5, X + 424, Y + card.height + 4), fill=(255, 255, 255, 255)); bg.paste(card, (X, Y))
 Image.alpha_composite(bg, full).convert("RGB").save(C + "cover_bg.png")
 # 3장: 전체 화면(빨간 네모) + 두 곳 확대
 im = op("ui.png"); d = ImageDraw.Draw(im)
@@ -57,7 +66,7 @@ for i, (cap, src, t) in enumerate([
     ("stage_c.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "SOOP 대표가 직접 나와\n'내년 화면' 공개하는 중"),
     ("c3.png", "영상: 2026 SOOP 스트리머 대상 중계(12.26)", "근데 화면에 왜\n'치지직 스트리머'가..?"),
     ("c4.png", "2026 SOOP 스트리머 대상 중계 / 텐코 시부키 치지직 공지", "공지도 그대로인데\n'치지직에'만 쏙 빠짐ㅋㅋ"),
-    ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "그러자 치지직 소개서에선\n'페이커'가 발굴됨"),
+    ("c5.png", "치지직 광고 상품 소개서(2025년 7월)", "근데 치지직도 똑같이\n'페이커'를 갖다 씀ㅋㅋ"),
     ("faker.png", "영상: SOOP 브랜드 광고(2025년 5월 공개)", "하필 그해 페이커는\n'SOOP 광고 모델'이었음ㄷㄷ")], 2):
     S.append({"theme": "light", "kind": "single", "fit": "contain", "box_w": 960, "cap_max_h": 860, "box_bg": [255, 255, 255],
               "cap": C + cap, "src": src, "sub": "", "title": t, "out": f"{D}/{i:02d}.jpg"})
