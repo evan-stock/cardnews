@@ -1,0 +1,122 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/02.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/ron01.jpg",
+    "sub": "'2001' 론 · 루퍼트 그린트"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/ron26.jpg",
+    "sub": "'2026' 앨러스테어 스타우트\n빨간 머리는 끝까지 사수함"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/03.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/her01c.jpg",
+    "sub": "'2001' 헤르미온느 · 엠마 왓슨"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/her26.jpg",
+    "sub": "'2026' 아라벨라 스탠턴\n전교 1등 눈빛 그대로"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/04.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/snape01b.jpg",
+    "sub": "'2001' 스네이프 · 앨런 릭먼"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/snape26.jpg",
+    "sub": "'2026' 파파 에시에두\n캐스팅 때부터 제일 시끄러웠던 자리"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/05.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/dumb01c.jpg",
+    "sub": "'2001' 덤블도어 · 리처드 해리스"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/dumb26.jpg",
+    "sub": "'2026' 존 리스고\n이번 교장쌤은 미국 배우"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/06.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/hag01c.jpg",
+    "sub": "'2001' 해그리드 · 로비 콜트레인"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/hag26.jpg",
+    "sub": "'2026' 닉 프로스트\n<새벽의 황당한 저주> 그 배우 맞음"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/07.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/mcg01c.jpg",
+    "sub": "'2001' 맥고나걸 · 매기 스미스"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/mcg26c.jpg",
+    "sub": "'2026' 재닛 맥티어\n모자 벗어도 무서운 교수님"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/08.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/mal01.jpg",
+    "sub": "'2001' 말포이 · 톰 펠턴"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/mal26.jpg",
+    "sub": "'2026' 록스 프랫\n올백 버리고 곱슬로 돌아온 도련님"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261227-hpcompare/09.jpg",
+  "src": "사진: 워너브러더스 / HBO",
+  "frames": [
+   {
+    "img": "media/20261227-hpcompare/cand/durs01.jpg",
+    "sub": "'2001' 이모네 부부\n리처드 그리피스·피오나 쇼"
+   },
+   {
+    "img": "media/20261227-hpcompare/cand/durs26.jpg",
+    "sub": "'2026' 다니엘 릭비·벨 파울리\n얄밉던 이모네도 확 젊어짐"
+   }
+  ]
+ }
+]
