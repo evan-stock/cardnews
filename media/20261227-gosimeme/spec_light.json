@@ -1,0 +1,138 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/p2.png",
+  "src": "온라인 커뮤니티 확산 사진",
+  "sub": "",
+  "title": "영하에 시위 나온 고딩들\n표정은 '수학여행'ㅋㅋ",
+  "out": "media/20261227-gosimeme/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/daeguk.png",
+  "src": "에브리타임 댓글",
+  "sub": "",
+  "title": "'대국적으로' 하라고\n훈수 듣는 대학생들ㅋㅋ",
+  "out": "media/20261227-gosimeme/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/gamdang.png",
+  "src": "에브리타임 댓글",
+  "sub": "",
+  "title": "경북대생마저\n'감당 불가' 선언",
+  "out": "media/20261227-gosimeme/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/malgeun.png",
+  "src": "에브리타임 댓글",
+  "sub": "",
+  "title": "맑은 눈에\n'광기'가 돈다고 함ㄷㄷ",
+  "out": "media/20261227-gosimeme/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/p6.png",
+  "src": "펜앤마이크 라이브 화면",
+  "sub": "",
+  "title": "1호선 스타 '의왕깡패 할배'\n현장서 고딩들이랑 팬미팅",
+  "out": "media/20261227-gosimeme/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/wave_c.png",
+  "src": "온라인 커뮤니티 확산 사진",
+  "sub": "",
+  "title": "시위하다 말고\n갑자기 '파도타기' 가즈아~",
+  "out": "media/20261227-gosimeme/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/p8.png",
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "",
+  "title": "보기만 해도\n'도가니' 시린 아저씨들",
+  "out": "media/20261227-gosimeme/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/p9.png",
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "",
+  "title": "28일 총회인 '경북대'\n부담 백배 됨ㅋㅋㅋ",
+  "out": "media/20261227-gosimeme/09.jpg"
+ }
+]
