@@ -3,15 +3,15 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 960,
+  "box_w": 1000,
   "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/diff.png",
-  "src": "에브리타임 게시글",
+  "cap": "media/20261227-gosimeme/cand/mbc_state.png",
+  "src": "온라인 커뮤니티 게시글 / MBC 보도 화면",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/02.jpg"
@@ -27,8 +27,8 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/yea_w.png",
-  "src": "에브리타임 게시글",
+  "cap": "media/20261227-gosimeme/cand/mbc_why.png",
+  "src": "온라인 커뮤니티 게시글 / MBC 보도 화면",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/03.jpg"
@@ -44,8 +44,8 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/chokbeop_w.png",
-  "src": "에브리타임 댓글",
+  "cap": "media/20261227-gosimeme/cand/yumo.png",
+  "src": "온라인 커뮤니티 게시글",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/04.jpg"
@@ -61,8 +61,8 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/poktan_w.png",
-  "src": "에브리타임 게시글",
+  "cap": "media/20261227-gosimeme/cand/jingyeok.png",
+  "src": "온라인 커뮤니티 게시글 / 뉴스1",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/05.jpg"
@@ -95,7 +95,7 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/damim_w.png",
+  "cap": "media/20261227-gosimeme/cand/yea_w.png",
   "src": "에브리타임 게시글",
   "sub": "",
   "title": "",
@@ -112,8 +112,8 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/yumo.png",
-  "src": "온라인 커뮤니티 게시글",
+  "cap": "media/20261227-gosimeme/cand/chokbeop_w.png",
+  "src": "에브리타임 댓글",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/08.jpg"
@@ -129,8 +129,8 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/jingyeok.png",
-  "src": "온라인 커뮤니티 게시글 / 뉴스1",
+  "cap": "media/20261227-gosimeme/cand/damim_w.png",
+  "src": "에브리타임 게시글",
   "sub": "",
   "title": "",
   "out": "media/20261227-gosimeme/09.jpg"
