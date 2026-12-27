@@ -2,7 +2,7 @@
  "id": "20261227-fsdgrok-reel",
  "format": "reel",
  "slot": "evening",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-27T16:02:34+09:00",
  "publish_at": "2026-12-27T16:02:34+09:00",
  "decided_at": "2026-12-27T16:02:34+09:00",
@@ -29,5 +29,8 @@
   "원 게시자 Nic Cruz Patane"
  ],
  "manual": true,
- "claimed_at": "2026-12-27T16:03:44.583576+09:00"
+ "claimed_at": "2026-12-27T16:03:44.583576+09:00",
+ "ig_media_id": "18402246085167935",
+ "permalink": "https://www.instagram.com/reel/DhcWPu_hqqC/",
+ "published_at": "2026-12-27T16:04:24.809351+09:00"
 }
