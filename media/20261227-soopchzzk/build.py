@@ -60,8 +60,8 @@ pg = op("pdf_page.png"); z = 1456 / 1046; q = op("pdf.png")
 pg.paste(q.resize((round(486 * z), round(317 * z)), Image.LANCZOS), (round(16 * z), round(142 * z)))  # 마우스 커서 없는 화면으로 덮기
 d = ImageDraw.Draw(pg); d.rounded_rectangle((28, 376, 124, 399), 6, outline=RED, width=5)
 pg = pg.crop((0, 70, 1456, 640)); pg = pg.resize((960, round(pg.height * 960 / pg.width)), Image.LANCZOS)
-side = q.crop((14, 286, 180, 346)); f = 960 / side.width; side = side.resize((960, round(side.height * f)), Image.LANCZOS)
-ImageDraw.Draw(side).rounded_rectangle((8, round(31 * f), 951, side.height - 8), 18, outline=RED, width=9)
+side = q.crop((14, 289, 180, 346)); f = 960 / side.width; side = side.resize((960, round(side.height * f)), Image.LANCZOS)
+ImageDraw.Draw(side).rounded_rectangle((8, round(28 * f), 951, side.height - 12), 18, outline=RED, width=9)
 c5 = Image.new("RGB", (960, pg.height + side.height + 150), (255, 255, 255)); d = ImageDraw.Draw(c5); y = 0
 for lab, x in (("광고주용 '치지직 광고 상품 소개서'", pg), ("소개서 속 '추천 채널' 확대", side)):
     d.text((8, y + 12), lab, font=F("ExtraBold", 36), fill=(17, 17, 17)); c5.paste(x, (0, y + 68)); y += 68 + x.height + 14
