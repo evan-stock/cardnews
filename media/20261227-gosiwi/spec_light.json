@@ -88,15 +88,15 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 620,
+  "box_w": 660,
+  "cap_max_h": 900,
   "box_bg": [
    255,
    255,
    255
   ],
   "cap": "media/20261227-gosiwi/cand/p8.png",
-  "src": "대학생 커뮤니티 게시글",
+  "src": "에브리타임 게시글",
   "sub": "이걸 본 대학생이 정리한 차이",
   "title": "몰아갈까 봐 자중한 대학생\n'타격감 제로' 고딩ㅋㅋ",
   "out": "media/20261227-gosiwi/07.jpg"
