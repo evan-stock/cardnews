@@ -18,7 +18,20 @@ for y in range(h - 230, h): m.putpixel((0, y), int(255 * (h - y) / 230))
 bg = Image.new("RGB", (1080, 1350)); bg.paste(cat, (0, 0), m.resize((1080, h))); bg.save(C + "cover_bg.png")
 
 # 2장
-Image.open(C + "students.jpg").convert("RGB").save(C + "s2.png")
+q = ImageOps.fit(Image.open(C + "students.jpg").convert("RGB"), (1000, 750), Image.LANCZOS)
+q = shade(q, start=.4, alpha=215)
+subtitle(q, "AI는 몇 달마다 훨씬 똑똑해지니까\n지금 힘 빼지 말고 '푹 자다가'\n다음 AI한테 시키자는 이론", q.height - 40, size=50); q.save(C + "s2.png")
+
+# 3장: 쉬운 예시(온라인 커뮤니티 경험담을 그림으로)
+im = Image.new("RGB", (1500, 1130), (255, 255, 255)); d = ImageDraw.Draw(im)
+d.text((80, 60), "예) 손글씨 만화 번역을 AI에게 시켰더니", font=F("Black", 62), fill=INK)
+y = 190
+for when, what, col, fc in (("몇 달 전", "손글씨를 하나도 못 읽음", (60, 62, 68), (255, 255, 255)), ("그동안", "그냥 방치함  Z Z Z", ZZ, (110, 116, 128)), ("다시 시킴", "전부 알아서 읽음", YE, INK)):
+    d.rounded_rectangle((80, y, 1420, y + 220), 26, fill=col)
+    d.text((130, y + 110), when, font=F("SemiBold", 48), fill=fc, anchor="lm"); d.text((420, y + 110), what, font=F("Black", 68), fill=fc, anchor="lm")
+    y += 220
+    if y < 1000: d.polygon([(720, y + 24), (780, y + 24), (750, y + 60)], fill=(170, 172, 178)); y += 84
+im.save(C + "s_ex.png")
 
 # 3장: 펑지 사진 + 웨이보 글 번역 자막
 p = ImageOps.fit(Image.open(C + "fengji.png").convert("RGB"), (1000, 780), Image.LANCZOS, centering=(.5, .1))
@@ -48,8 +61,9 @@ def graph(out, reveal):
             d.rectangle((80, y + 74, X(nap), y + 184), fill=ZZ)
             d.text((X(nap / 2), y + 129), "Z Z Z", font=F("Black", 50), fill=(150, 156, 168), anchor="mm")
         d.rectangle((X(nap), y + 74, X(nap + work), y + 184), fill=YE if hi else (60, 62, 68))
+        if hi == 1: d.text((80, y + 196), "자는 사이 더 좋은 AI가 나와서 12개월 치 일이 3.5개월로 줄어듦", font=F("SemiBold", 40), fill=(80, 82, 88))
         if work > 2: d.text((X(nap + work / 2), y + 129), f"일 {work:g}개월", font=F("ExtraBold", 46), fill=INK if hi else (255, 255, 255), anchor="mm")
-        d.text((X(nap + work) + 24, y + 129), tot, font=F("Black", 76 if on else 58), fill=(226, 32, 32) if on else INK, anchor="lm"); y += 270
+        d.text((X(nap + work) + 24, y + 129), tot, font=F("Black", 76 if on else 58), fill=(226, 32, 32) if on else INK, anchor="lm"); y += 310 if hi == 1 else 250
     if reveal: d.text((80, 1090), "데이터처럼 다음 AI에도 쓸 수 있는 일은 바로 시작한 쪽이 먼저 끝남", font=F("SemiBold", 42), fill=(80, 82, 88))
     im.crop((0, 0, 1500, 1180 if reveal else 1090)).save(C + out)
 graph("s5.png", False); graph("s6.png", True)

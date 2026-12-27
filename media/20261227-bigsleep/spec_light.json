@@ -13,8 +13,25 @@
   "cap": "media/20261227-bigsleep/cand/s2.png",
   "src": "자료사진: 위키미디어 공용",
   "sub": "",
-  "title": "어차피 다음 AI가 다 하니까\n'잠이나 자라'는 대수면 이론",
+  "title": "'대수면' = 크게 잔다는 뜻\n중국에서 뜬 'AI 시대 처세술'",
   "out": "media/20261227-bigsleep/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-bigsleep/cand/s_ex.png",
+  "src": "온라인 커뮤니티 경험담(2026.12.27) 재구성",
+  "sub": "",
+  "title": "사람이 끙끙대는 것보다\n'다음 AI' 기다리는 게 빠름ㅋㅋ",
+  "out": "media/20261227-bigsleep/03.jpg"
  },
  {
   "theme": "light",
@@ -30,8 +47,8 @@
   "cap": "media/20261227-bigsleep/cand/s3.png",
   "src": "사진: 게이머스카이 / 펑지 웨이보 글(2026.12.12) 번역·요약",
   "sub": "",
-  "title": "불 지핀 건 '검은신화 오공' 대표\nAI 써 보더니 '낭비' 권장ㅋㅋ",
-  "out": "media/20261227-bigsleep/03.jpg"
+  "title": "이 이론 불 지핀 건 '검은신화 오공' 대표\nAI 써 보더니 '낭비' 권장ㅋㅋ",
+  "out": "media/20261227-bigsleep/04.jpg"
  },
  {
   "theme": "light",
@@ -48,7 +65,7 @@
   "src": "보리스 처니 게시물(2026.12.17) 한국어 자동 번역 화면",
   "sub": "",
   "title": "'클로드 코드' 만든 사람네 팀도\n이미 '미루는 중'ㄷㄷ",
-  "out": "media/20261227-bigsleep/04.jpg"
+  "out": "media/20261227-bigsleep/05.jpg"
  },
  {
   "theme": "light",
@@ -64,8 +81,8 @@
   "cap": "media/20261227-bigsleep/cand/s5.png",
   "src": "자료: Liu·Zheng 논문(arXiv, 2026.12.23) 재구성",
   "sub": "",
-  "title": "급기야 '논문'까지 나왔는데\n'자다 온 팀'이 4개월 빠름",
-  "out": "media/20261227-bigsleep/05.jpg"
+  "title": "진짠지 '논문'으로 따져 보니\n'자다 온 팀'이 4개월 빠름",
+  "out": "media/20261227-bigsleep/06.jpg"
  },
  {
   "theme": "light",
@@ -82,6 +99,6 @@
   "src": "자료: Liu·Zheng 논문(arXiv, 2026.12.23) 재구성",
   "sub": "",
   "title": "근데 너무 푹 자면\n그냥 '꼴찌'라고 함ㅋㅋ",
-  "out": "media/20261227-bigsleep/06.jpg"
+  "out": "media/20261227-bigsleep/07.jpg"
  }
 ]
