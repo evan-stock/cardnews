@@ -20,7 +20,7 @@ al = np.where(t < .45, .734 * t / .45, .734 + .255 * (t - .45) / .55); g = np.cl
 g = np.where(y > 930, np.maximum(1, g - (y - 930) / 200), g)
 b = Image.fromarray(np.clip(255 * (1 - np.exp(-n * g[:, None, None] / 255 * 1.15)) / (1 - np.exp(-1.15 * g[:, None, None])) * np.minimum(g[:, None, None], 1.6) ** .35, 0, 255).astype('uint8'))
 bg.paste(b, (0, 562)); bg.paste(a, (0, 0)); bg.save(f'{D}/cand/cover_bg.png')
-subprocess.run(['python3', 'scripts/cover_lay_one.py', f'{D}/cand/cover_bg.png', f'{D}/01.jpg', "'25년' 만에 싹 바뀐", "'해리포터' 신구 비교", '"내 어린 시절은|완전히 끝났다"', '630', '0'], check=True, env={**__import__('os').environ, 'KX': '40'})
+subprocess.run(['python3', 'scripts/cover_lay_one.py', f'{D}/cand/cover_bg.png', f'{D}/01.jpg', "'25년' 만에 다시 돌아온", "'해리포터' 신구 비교", '"내 어린 시절은|완전히 끝났다"', '630', '0'], check=True, env={**__import__('os').environ, 'KX': '40'})
 im = Image.open(f'{D}/01.jpg'); d = ImageDraw.Draw(im); f = ImageFont.truetype('assets/fonts/Pretendard-Black.otf', 76)
 for y, t in ((520, '2001'), (890, '2026')): d.text((1036, y), t, font=f, fill=(255, 255, 255), anchor='rs', stroke_width=4, stroke_fill=(0, 0, 0))
 im.save(f'{D}/01.jpg', quality=93)
@@ -33,7 +33,7 @@ P = [('ron01', 'ron26', '론 · 루퍼트 그린트', '앨러스테어 스타우
      ('mal01', 'mal26', '말포이 · 톰 펠턴', '록스 프랫', '올백 버리고 곱슬로 돌아온 도련님'),
      ('durs01', 'durs26', '이모네 부부\n리처드 그리피스·피오나 쇼', '다니엘 릭비·벨 파울리', '얄밉던 이모네도 확 젊어짐')]
 spec = [{"kind": "stack", "out": f"{D}/{i:02d}.jpg", "src": "사진: 워너브러더스 / HBO",
-         "frames": [{"img": f"{D}/cand/{o}.jpg", "sub": f"'2001' {on}"}, {"img": f"{D}/cand/{n}.jpg", "sub": f"'2026' {nn}\n{c}"}]} for i, (o, n, on, nn, c) in enumerate(P, 2)]
+         "frames": [{"img": f"{D}/cand/{o}.jpg", "sub": f"'2001' {on}"}, {"img": f"{D}/cand/{n}.jpg", "sub": f"'2026' {nn}"}]} for i, (o, n, on, nn, c) in enumerate(P, 2)]
 json.dump(spec, open(f'{D}/spec.json', 'w'), ensure_ascii=False, indent=1)
 subprocess.run(['python3', 'scripts/video_cap_card.py', f'{D}/spec.json'], check=True)
 json.dump([{"kind": "reactions", "out": f"{D}/10.jpg", "bg": f"{D}/cand/cover_bg.png", "sub": "누리꾼 반응",
