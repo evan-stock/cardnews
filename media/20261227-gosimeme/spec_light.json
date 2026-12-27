@@ -44,27 +44,27 @@
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/damim.png",
-  "src": "에브리타임 게시글",
+  "cap": "media/20261227-gosimeme/cand/chokbeop.png",
+  "src": "에브리타임 댓글",
   "sub": "",
-  "title": "시위 나갔는데 하필\n'담임쌤' 카톡 도착ㄷㄷ",
+  "title": "대학생들이 붙여 준\n새 이름 '촉법애국단'",
   "out": "media/20261227-gosimeme/04.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 900,
+  "box_w": 940,
   "cap_max_h": 900,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261227-gosimeme/cand/gako.png",
+  "cap": "media/20261227-gosimeme/cand/poktan.png",
   "src": "에브리타임 게시글",
   "sub": "",
-  "title": "나갈 거면 '게임' 끊길\n각오까지 하라는 서울대생",
+  "title": "고딩 잘못 건드리면\n그날로 'UFC' 개막이라고ㄷㄷ",
   "out": "media/20261227-gosimeme/05.jpg"
  },
  {
@@ -81,8 +81,42 @@
   "cap": "media/20261227-gosimeme/cand/don.png",
   "src": "온라인 커뮤니티 확산 영상",
   "sub": "",
-  "title": "여의도 한복판에서\n갑자기 '돈까스'가 왜 나와ㅋㅋ",
+  "title": "남의 '돈까스' 집어 먹은 서영교\n고딩들은 아직 안 잊음ㅋㅋ",
   "out": "media/20261227-gosimeme/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/damim.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "시위 나갔는데 하필\n'담임쌤' 카톡 도착",
+  "out": "media/20261227-gosimeme/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 860,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261227-gosimeme/cand/yumo.png",
+  "src": "온라인 커뮤니티 게시글",
+  "sub": "",
+  "title": "10대보고 극우라길래\n'광우병' 시절 꺼내 옴",
+  "out": "media/20261227-gosimeme/08.jpg"
  },
  {
   "theme": "light",
@@ -98,41 +132,7 @@
   "cap": "media/20261227-gosimeme/cand/daeguk.png",
   "src": "에브리타임 댓글",
   "sub": "",
-  "title": "'대국적으로' 하라고\n훈수 듣는 대학생들",
-  "out": "media/20261227-gosimeme/07.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 940,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261227-gosimeme/cand/gamdang.png",
-  "src": "에브리타임 댓글",
-  "sub": "",
-  "title": "경북대생마저\n'감당 불가' 선언",
-  "out": "media/20261227-gosimeme/08.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 900,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261227-gosimeme/cand/p6.png",
-  "src": "펜앤마이크 라이브 화면",
-  "sub": "",
-  "title": "1호선 스타 '의왕깡패 할배'\n현장서 고딩들이랑 팬미팅",
+  "title": "'대국적으로' 하라고\n훈수 듣는 대학생들ㅋㅋ",
   "out": "media/20261227-gosimeme/09.jpg"
  }
 ]
