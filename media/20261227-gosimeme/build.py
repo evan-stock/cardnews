@@ -19,4 +19,4 @@ im = Image.open(C + "don.png"); bh = round(im.height * 1000 / im.width); lg = ro
 y = 364  # 소제목이 없을 때 06.jpg 사진 상자 위끝(재서 맞춤)
 m = Image.new("L", (1000, bh // 2 * 2), 0); ImageDraw.Draw(m).rounded_rectangle((2, 2, 997, bh - 3), 16, fill=255); m.save(C + "mask.png")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", M + "06.jpg", "-i", C + "don.mp4", "-loop", "1", "-framerate", "30", "-i", C + "mask.png", "-filter_complex",
- f"[1:v]scale=1000:{bh//2*2}[v];[2:v]format=gray[m];[v][m]alphamerge[a];[0:v][a]overlay=40:{y}:shortest=1,format=yuv420p[o]", "-map", "[o]", "-map", "1:a", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", "5.1", "-shortest", M + "06.mp4"], check=True)
+ f"[1:v]scale=1000:{bh//2*2}[v];[2:v]format=gray[m];[v][m]alphamerge[a];[0:v][a]overlay=40:{y}:shortest=1,format=yuv420p[o]", "-map", "[o]", "-map", "1:a", "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-t", "4.8", "-shortest", M + "06.mp4"], check=True)
