@@ -1,0 +1,32 @@
+{
+ "id": "20261227-fsdgrok-reel",
+ "format": "reel",
+ "slot": "evening",
+ "status": "approved",
+ "created_at": "2026-12-27T16:02:34+09:00",
+ "publish_at": "2026-12-27T16:02:34+09:00",
+ "decided_at": "2026-12-27T16:02:34+09:00",
+ "topic": "테슬라 FSD V15.2, AI 그록에게 말로 운전 시키기",
+ "category": "테크·AI",
+ "sources": [
+  {
+   "publisher": "Drive Tesla",
+   "date": "2026.12.26",
+   "url": "https://driveteslacanada.ca/news/tesla-fsd-v15-2-grok-voice-control-rollout/"
+  },
+  {
+   "publisher": "뉴스1",
+   "date": "2026.12.21",
+   "url": "https://www.news1.kr/industry/auto-industry/6394330"
+  }
+ ],
+ "files": [
+  "media/20261227-fsdgrok-reel/reel.mp4"
+ ],
+ "cover": "media/20261227-fsdgrok-reel/reel_cover.jpg",
+ "caption_full": "[이젠 \"코스트코로 가 줘\" 한마디면 차가 출발합니다]\n\n테슬라의 자율주행 보조 기능 FSD(감독형) V15.2가 12월 25일 무렵부터 미국·캐나다의 일부 차량에 먼저 배포되고 있습니다. 가장 큰 변화는 차 안의 AI '그록'에게 말로 운전을 시킬 수 있다는 점입니다.\n\n영상 속 운전자가 목적지를 말하자 그록이 도착 시간을 알려 주고 자율주행을 켭니다. \"속도 올려\", \"속도 줄여\"라고 하면 주행 모드가 바뀌고, \"신호등에서 좌회전해\"라고 하면 경로까지 바꿉니다. 주차는 말이 아니라 화면을 터치하는 방식입니다. 빈자리를 누르면 차가 스스로 들어가고, 이 기능은 시속 25km 아래에서만 작동합니다.\n\n운전자가 계속 앞을 지켜봐야 하는 '감독형'이라 완전 무인 운전은 아닙니다. 한국은 V15 배포 날짜가 정해지지 않았고, 국내 테슬라 4대 중 3대인 중국산 차량은 FSD 자체를 아직 쓸 수 없습니다. 정부는 이달 중국산 모델3·모델Y에 FSD를 허용할지 기술검토를 시작했습니다. 온라인에서는 \"부럽다\", \"한국에서 시운전하는 걸 빨리 보고 싶다\"는 반응이 나왔습니다.\n\n말로 하는 운전, 바로 맡긴다 vs 아직은 내가 잡는다. 어느 쪽인가요?\n\n생각나는 친구에게 보내주세요! 팔로우하면 매일 화제 소식을 먼저 받아보실 수 있습니다.\n\n출처: Drive Tesla·EVXL 2026.12.26, 뉴스1 2026.12.21, Not a Tesla App\n영상: 원 게시자 Nic Cruz Patane\n\n#테슬라 #FSD #자율주행 #그록 #전기차",
+ "credits": [
+  "원 게시자 Nic Cruz Patane"
+ ],
+ "manual": true
+}
