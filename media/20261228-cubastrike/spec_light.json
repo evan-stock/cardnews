@@ -1,0 +1,104 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 800,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p2.png",
+  "src": "온라인 확산 영상(원 게시자 미상)",
+  "sub": "12월 28일 새벽 2시, 쿠바 수도 아바나",
+  "title": "하늘이 '붉게' 번쩍이더니\n폭발음이 이어졌다",
+  "out": "media/20261228-cubastrike/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p3.png",
+  "src": "사진: 트럼프 대통령 트루스소셜(2026.12.28)",
+  "sub": "8분 뒤 트럼프가 직접 밝힌 이유",
+  "title": "쿠바가 미국을 위협할\n'공격용 드론'을 만들었다는 것",
+  "out": "media/20261228-cubastrike/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p4.png",
+  "src": "사진: 트럼프 대통령 트루스소셜·루비오 국무장관 SNS(2026.12.28)",
+  "sub": "하늘을 나는 공격용 드론도 있었다는 미국",
+  "title": "그래서 F-35를 띄워\n드론 '창고 4곳'을 때림",
+  "out": "media/20261228-cubastrike/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p5.png",
+  "src": "자료: CBS·ABC 보도 종합",
+  "sub": "그런데 이 공습, 갑자기 나온 게 아니다",
+  "title": "1년 내내 조여 오다\n결국 '쿠바' 차례가 됐다",
+  "out": "media/20261228-cubastrike/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p6.png",
+  "src": "영상: 스카이뉴스 중계(2024.11.06 당선 연설)",
+  "sub": "2년 전 당선된 날 밤, 트럼프가 한 약속",
+  "title": "전쟁 '끝내겠다'더니\n이란에 이어 쿠바까지",
+  "out": "media/20261228-cubastrike/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 930,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-cubastrike/cand/p7.png",
+  "src": "마이크 리 상원의원 SNS(2026.12.28), 한국어 자동 번역 화면",
+  "sub": "같은 공화당 의원도 의회 승인은 왜 안 받았냐는데",
+  "title": "트럼프는 쿠바가 반격하면\n'더 세게' 때리겠다고 경고",
+  "out": "media/20261228-cubastrike/07.jpg"
+ }
+]
