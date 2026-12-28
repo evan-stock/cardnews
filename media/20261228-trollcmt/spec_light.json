@@ -1,0 +1,128 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/kaistpr.jpg",
+  "src": "자료: KAIST 제공",
+  "sub": "2006년부터 2025년까지, 20년 치를 통째로",
+  "title": "네이버 뉴스 댓글 '1억 1천만' 개\n카이스트가 AI로 뒤져 봤다",
+  "out": "media/20261228-trollcmt/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/keyboard.jpg",
+  "src": "사진: 게티이미지뱅크",
+  "sub": "이미 알려진 의심 계정 70개에서 출발했더니",
+  "title": "외국 연계 의심 '2만3,998개'\n이들이 단 댓글만 412만 건",
+  "out": "media/20261228-trollcmt/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/g_cmt.png",
+  "src": "출처: 매일경제(2026.8.12) 보도 내용 재구성",
+  "sub": "이 계정들이 가장 활발했던 2018년에 쓴 댓글",
+  "title": "대놓고 외국 편드는 대신\n'한국 욕'만 95%",
+  "out": "media/20261228-trollcmt/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/g_pol.png",
+  "src": "자료: KAIST 연구팀 논문·매일경제(2026.8.12)",
+  "sub": "그런데 어느 한쪽 편도 아니었다",
+  "title": "진보든 보수든\n'가리지 않고' 다 때림",
+  "out": "media/20261228-trollcmt/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/g_prof.png",
+  "src": "연합뉴스(2026.8.13) 통화 내용 / 사진: KAIST",
+  "sub": "연구를 이끈 교수가 본 이유는",
+  "title": "응원 대신 비난만 퍼부어\n'좌우 싸움'을 계속 붙인다",
+  "out": "media/20261228-trollcmt/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/g_chart.png",
+  "src": "자료: KAIST 제공 / 빨간 선은 대선, 점선은 총선·지방선거",
+  "sub": "그래서 싸움이 커지는 선거철이면",
+  "title": "새로 나타난 의심 계정이\n평소보다 '51%' 많았다",
+  "out": "media/20261228-trollcmt/07.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261228-trollcmt/cand/jang.jpg",
+  "src": "사진: 연합뉴스(2026.8.13)",
+  "sub": "어느 나라인지는 안 밝혔지만, 1월에 붙었던 논쟁이 다시 불붙었다",
+  "title": "국힘은 댓글 '국적' 표시 추진\n민주당은 '혐중'이라며 반대",
+  "out": "media/20261228-trollcmt/08.jpg"
+ }
+]
