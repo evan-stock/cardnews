@@ -19,7 +19,7 @@ bg.paste((0,0,0),(0,0),sh.filter(ImageFilter.GaussianBlur(22)));bg.paste(im,(0,0
 f=Image.new("L",(1,ph),255)   # 사진 아래 끝은 검정으로 자연스럽게
 for y in range(ph-190,ph): f.putpixel((0,y),int(255*(ph-y)/190))
 cv=Image.new("RGB",(W,H),(4,6,12));cv.paste(bg,(0,0),f.resize(sz));cv.save("/tmp/f_bg.png")
-subprocess.run([sys.executable,"scripts/cover_lay_one.py","/tmp/f_bg.png","/tmp/f_cov.png","'국힘 저격'한 이재명","'2년 전 발언' 재조명",""],check=True,env={**os.environ,"NO_QUOTE":"본인 SNS 글 카드가 한마디 역할"})
+subprocess.run([sys.executable,"scripts/cover_lay_one.py","/tmp/f_bg.png","/tmp/f_cov.png","'독재' 발언에 제대로","'긁힌' 이재명 근황",""],check=True,env={**os.environ,"NO_QUOTE":"본인 SNS 글 카드가 한마디 역할"})
 # SNS 글 카드 (3배로 그려 축소)
 S=3;cw,ch=500,190;c=Image.new("RGBA",(cw*S,ch*S),(0,0,0,0));d=ImageDraw.Draw(c)
 F=lambda w,z:ImageFont.truetype(f"assets/fonts/Pretendard-{w}.otf",z*S)
