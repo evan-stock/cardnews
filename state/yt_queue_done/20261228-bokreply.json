@@ -1,17 +1,16 @@
 {
  "id": "20261228-bokreply",
- "finished_at": "2026-12-28T14:41:42+0900",
+ "finished_at": "2026-12-28T14:44:42+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=BbG9ohwFrGQ",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20261228-bokreply/video/y1.mp4",
-   "mb": 53.3,
-   "error": "재시도 실패",
-   "view_count": 35816,
+   "mb": 14.6,
+   "view_count": 35828,
    "title": "[시선집중] 한국은행은 소방서, 사고현장에서 멀리 있는 게 말이 되나 | 이슈인터뷰 (강영대 한국은행 노조위원)"
   }
  ]
