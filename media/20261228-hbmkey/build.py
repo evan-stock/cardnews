@@ -35,7 +35,7 @@ blank = p.crop((640, 0, 1004, 360)).resize((W, H), Image.LANCZOS).filter(ImageFi
 cover_bg(blank, 1.32, -150, -20, f"{C}/cover_b.png")
 T = ["'인류 멸망' 막을 열쇠", "'한국'이 쥐고 있는 이유", "“HBM 팔지 말라”"]
 if len(sys.argv) > 1: subprocess.run([sys.executable, *sys.argv[1:]], check=True)
-# 최종 표지는 cover2.py
+# 최종 표지는 cover3.py
 for v, y, kx in (("a", "800", "70"), ("b", "560", None)):
     env = dict(os.environ, **({"KX": kx} if kx else {}))
     subprocess.run([sys.executable, "scripts/cover_lay_one.py", f"{C}/cover_{v}.png", f"{C}/01{v}.jpg", *T, y], check=True, env=env)
