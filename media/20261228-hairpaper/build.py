@@ -64,15 +64,15 @@ for lab, v in (("의학", 5465), ("생물학", 4600), ("신경과학", 962), ("�
     d.text((350 + w + 24, y + 56), f"{v:,}편", font=F("Black", 66 if hi else 50), fill=INK, anchor="lm"); y += 128
 im.save(C + "s4.png")
 
-# 6장: 댓글 캡처(아이디 모자이크)
-q = Image.open(C + "ig.png").convert("RGB"); base = q.getpixel((640, 600))
-def mosaic(b):
-    p = q.crop(b); q.paste(p.resize((max(1, p.width // 14), max(1, p.height // 14)), Image.BILINEAR).resize(p.size, Image.NEAREST), b[:2])
-for b in ((118, 152, 290, 186), (206, 410, 376, 444), (206, 650, 314, 684), (206, 446, 396, 480), (206, 686, 392, 720)): mosaic(b)
-d = ImageDraw.Draw(q)
-d.rectangle((366, 148, 420, 188), fill=base); d.rectangle((110, 335, 420, 402), fill=base)
-top = q.crop((14, 140, 660, 322)); o = Image.new("RGB", (646, 206), base); o.paste(top, (0, 14))
-o.resize((1938, 618), Image.LANCZOS).save(C + "s6.png")
+# 6장: 디시 원글 마지막 문단 + 그 글에 달린 댓글(욕설만 모자이크)
+q = Image.open(C + "dc_p.png").convert("RGB"); r = Image.open(C + "dc_c.png").convert("RGB")
+r = r.resize((q.width, round(r.height * q.width / r.width)), Image.LANCZOS)
+z = q.width / 300; b = [round(v) for v in (76 * z, 75 * z, 113.5 * z, 92 * z)]
+p = q.crop(b); q.paste(p.resize((9, 4), Image.BILINEAR).resize(p.size, Image.NEAREST), b[:2])
+base = q.getpixel((4, 4)); o = Image.new("RGB", (q.width, q.height + r.height + 70), base)
+o.paste(q, (0, 20)); o.paste(r, (0, q.height + 44)); d = ImageDraw.Draw(o)
+d.line((14, q.height + 30, q.width - 14, q.height + 30), fill=(90, 90, 94), width=2)
+o.resize((o.width * 2, o.height * 2), Image.LANCZOS).save(C + "s6.png")
 
 # 7장: CNBC 제목
 g = Image.open(C + "gs.png").convert("RGB"); p = Image.new("RGB", (g.width + 40, g.height + 60), (255, 255, 255)); p.paste(g, (20, 30)); p.save(C + "s7.png")
