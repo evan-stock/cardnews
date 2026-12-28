@@ -3,74 +3,6 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 763,
-  "cap_max_h": 1010,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261228-knulive/cand/c1.png",
-  "src": "에브리타임 게시글",
-  "sub": "",
-  "title": "",
-  "out": "media/20261228-knulive/02.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 940,
-  "cap_max_h": 1010,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261228-knulive/cand/c5.png",
-  "src": "에브리타임 게시글",
-  "sub": "",
-  "title": "개회 기준 2천 명을\n'50분' 만에 채움ㄷㄷ",
-  "out": "media/20261228-knulive/03.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 748,
-  "cap_max_h": 1010,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261228-knulive/cand/c2.png",
-  "src": "에브리타임 게시글",
-  "sub": "",
-  "title": "",
-  "out": "media/20261228-knulive/04.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 865,
-  "cap_max_h": 1010,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261228-knulive/cand/c11.png",
-  "src": "에브리타임 게시글",
-  "sub": "",
-  "title": "",
-  "out": "media/20261228-knulive/05.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
   "box_w": 1000,
   "cap_max_h": 1010,
   "box_bg": [
@@ -82,7 +14,7 @@
   "src": "에브리타임 게시글(합성 이미지)",
   "sub": "",
   "title": "",
-  "out": "media/20261228-knulive/06.jpg"
+  "out": "media/20261228-knulive/02.jpg"
  },
  {
   "theme": "light",
@@ -99,7 +31,58 @@
   "src": "에브리타임 게시글(합성 이미지)",
   "sub": "",
   "title": "",
-  "out": "media/20261228-knulive/07.jpg"
+  "out": "media/20261228-knulive/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 557,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/m_kakao.png",
+  "src": "경북대 졸업생 단톡방",
+  "sub": "",
+  "title": "후배 교통비 내주려고\n'티켓팅' 중인 졸업생들",
+  "out": "media/20261228-knulive/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 919,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/m_taxi.png",
+  "src": "에브리타임 댓글",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c5.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "개회 기준 2천 명을\n'50분' 만에 채움ㄷㄷ",
+  "out": "media/20261228-knulive/06.jpg"
  },
  {
   "theme": "light",
@@ -116,20 +99,37 @@
   "src": "에브리타임 게시글",
   "sub": "",
   "title": "",
-  "out": "media/20261228-knulive/08.jpg"
+  "out": "media/20261228-knulive/07.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 695,
+  "box_w": 604,
   "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261228-knulive/cand/c18.png",
+  "cap": "media/20261228-knulive/cand/m_mbc.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "경북대 온 MBC 차\n빨간 '보호색' 두름ㅋㅋ",
+  "out": "media/20261228-knulive/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 763,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c1.png",
   "src": "에브리타임 게시글",
   "sub": "",
   "title": "",
@@ -139,31 +139,31 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 996,
+  "box_w": 1000,
   "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261228-knulive/cand/c14.png",
-  "src": "에브리타임 게시글(합성 이미지)",
+  "cap": "media/20261228-knulive/cand/m_eomuk.png",
+  "src": "매일신문 중계 화면",
   "sub": "",
-  "title": "",
+  "title": "\"뜨끈한 '어묵' 무러 나왔습니까?\n기득권 지키러 나왔습니까?\"",
   "out": "media/20261228-knulive/10.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 980,
+  "box_w": 1000,
   "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261228-knulive/cand/c12.png",
+  "cap": "media/20261228-knulive/cand/m_team.png",
   "src": "에브리타임 게시글",
   "sub": "",
   "title": "",
