@@ -3,8 +3,8 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 900,
-  "cap_max_h": 960,
+  "box_w": 980,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -13,15 +13,15 @@
   "cap": "media/20261228-knulive/cand/c0.png",
   "src": "에브리타임 게시글 / 매일신문 중계 화면",
   "sub": "",
-  "title": "부산대생이 보다가\n'무섭다'고 할 정도",
+  "title": "",
   "out": "media/20261228-knulive/02.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 690,
-  "cap_max_h": 960,
+  "box_w": 763,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -30,7 +30,7 @@
   "cap": "media/20261228-knulive/cand/c1.png",
   "src": "에브리타임 게시글",
   "sub": "",
-  "title": "총회 선배 전남대도\n'떠는 놈' 없다고 인정",
+  "title": "",
   "out": "media/20261228-knulive/03.jpg"
  },
  {
@@ -38,7 +38,7 @@
   "kind": "single",
   "fit": "contain",
   "box_w": 940,
-  "cap_max_h": 960,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -54,8 +54,8 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 660,
-  "cap_max_h": 960,
+  "box_w": 748,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -64,15 +64,32 @@
   "cap": "media/20261228-knulive/cand/c2.png",
   "src": "에브리타임 게시글",
   "sub": "",
-  "title": "사람이 너무 와서\n'자리' 넓히는 중",
+  "title": "",
   "out": "media/20261228-knulive/05.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 900,
-  "cap_max_h": 960,
+  "box_w": 865,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c11.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -81,15 +98,15 @@
   "cap": "media/20261228-knulive/cand/c3.png",
   "src": "에브리타임 게시글(합성 이미지)",
   "sub": "",
-  "title": "펜스 밀고 밀다가\n'판문점' 도착ㅋㅋ",
-  "out": "media/20261228-knulive/06.jpg"
+  "title": "",
+  "out": "media/20261228-knulive/07.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 840,
-  "cap_max_h": 960,
+  "box_w": 944,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -98,15 +115,15 @@
   "cap": "media/20261228-knulive/cand/c4.png",
   "src": "에브리타임 게시글(합성 이미지)",
   "sub": "",
-  "title": "멈출 생각이 없음\n다음 역은 '평양'",
-  "out": "media/20261228-knulive/07.jpg"
+  "title": "",
+  "out": "media/20261228-knulive/08.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 650,
-  "cap_max_h": 960,
+  "box_w": 728,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -115,15 +132,49 @@
   "cap": "media/20261228-knulive/cand/c10.png",
   "src": "에브리타임 게시글",
   "sub": "",
-  "title": "운동장이 꽉 차니까\n'옥상'까지 올라감",
-  "out": "media/20261228-knulive/08.jpg"
+  "title": "",
+  "out": "media/20261228-knulive/09.jpg"
  },
  {
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 900,
-  "cap_max_h": 960,
+  "box_w": 695,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c18.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/10.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 996,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c14.png",
+  "src": "에브리타임 게시글(합성 이미지)",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/11.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 980,
+  "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
@@ -132,7 +183,41 @@
   "cap": "media/20261228-knulive/cand/c12.png",
   "src": "에브리타임 게시글",
   "sub": "",
-  "title": "건대생은 핫팩 들고 와\n'115개' 돌리고 감",
-  "out": "media/20261228-knulive/09.jpg"
+  "title": "",
+  "out": "media/20261228-knulive/12.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 859,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c15.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/13.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 969,
+  "cap_max_h": 1010,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c19.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "",
+  "out": "media/20261228-knulive/14.jpg"
  }
 ]
