@@ -1,0 +1,111 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-hairpaper/cand/s2.png",
+  "src": "자료사진: 서울신문",
+  "sub": "미국 FDA 승인 기준, 1990년대 후반 이후",
+  "title": "새로 나온 탈모 처방약\n'30년' 가까이 없었다",
+  "out": "media/20261228-hairpaper/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-hairpaper/cand/s3.png",
+  "src": "사진: 공개된 대장암 논문 / 표시: AI 분석 결과",
+  "sub": "그런데 최근 AI로 논문을 뒤졌더니",
+  "title": "서로 다른 실험이라더니\n'똑같은 사진'이 나옴",
+  "out": "media/20261228-hairpaper/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-hairpaper/cand/s4.png",
+  "src": "공개 AI 논문 검증 8곳 등 집계(의심 단계 포함)",
+  "sub": "그렇게 두 달 동안 의심 논문을 모아 보니",
+  "title": "하필 '의학·생물학'이\n압도적으로 많았다",
+  "out": "media/20261228-hairpaper/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-hairpaper/cand/retract.png",
+  "src": "미국 국립의학도서관 논문 검색 화면",
+  "sub": "치매 연구는 2년 전에도 크게 당한 적이 있다",
+  "title": "2,300번 인용된 치매 논문\n사진 '조작'으로 철회",
+  "out": "media/20261228-hairpaper/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   37,
+   40,
+   47
+  ],
+  "cap": "media/20261228-hairpaper/cand/s6.png",
+  "src": "온라인 커뮤니티 반응(2026.12.28)",
+  "sub": "그러자 댓글 창에서 터져 나온 말",
+  "title": "'완치'되면 장사 못 하니\n일부러 늦춘 거 아니냐",
+  "out": "media/20261228-hairpaper/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-hairpaper/cand/s7.png",
+  "src": "CNBC(2018.4.11) 기사 화면",
+  "sub": "실제로 골드만삭스가 2018년 보고서에 적은 질문",
+  "title": "“환자를 '완치'시키는 게\n지속 가능한 사업인가?”",
+  "out": "media/20261228-hairpaper/07.jpg",
+  "body": "완치율 90% 넘는 C형간염 약을 예로 들며\n환자가 나을수록 매출이 줄었다고 짚었다"
+ }
+]
