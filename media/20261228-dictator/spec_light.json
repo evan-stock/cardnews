@@ -64,25 +64,8 @@
   "cap": "media/20261228-dictator/cand/p5.png",
   "src": "영상: MBC 중계(2024.11.01 민주당 최고위원회의)",
   "sub": "그런데 2년 전, 이재명 당시 민주당 대표",
-  "title": "윤석열 정부를 비판하며\n'독재자'를 정의한 적이 있다",
+  "title": "윤석열 정부를 비판하며\n'독재자의 태도'를 정의함",
   "out": "media/20261228-dictator/05.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 900,
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261228-dictator/cand/p6.png",
-  "src": "영상: MBC 중계(2024.11.01 민주당 최고위원회의)",
-  "sub": "그때 이재명 대표가 내린 결론",
-  "title": "'내 갈 길' 가겠다는 게\n바로 독재자의 태도라고 함",
-  "out": "media/20261228-dictator/06.jpg"
  },
  {
   "theme": "light",
@@ -99,7 +82,7 @@
   "src": "이재명 대통령 SNS(2026.12.26)",
   "sub": "그랬던 사람이 대통령이 되고 쓴 문장",
   "title": "누가 비난하고 반발해도\n할 일은 '꼭' 해내겠다고",
-  "out": "media/20261228-dictator/07.jpg"
+  "out": "media/20261228-dictator/06.jpg"
  },
  {
   "theme": "light",
@@ -116,7 +99,7 @@
   "src": "이재명 대통령 SNS(2026.12.28)",
   "sub": "논란이 이어지자 아침 7시 29분에 또 등판",
   "title": "권한이 뭔지 모르겠으면\n'모두아이'에 물어보라는 반박",
-  "out": "media/20261228-dictator/08.jpg"
+  "out": "media/20261228-dictator/07.jpg"
  },
  {
   "theme": "light",
@@ -133,6 +116,6 @@
   "src": "에브리타임 게시글",
   "sub": "그래서 진짜 모두아이에 물어본 대학생",
   "title": "돌아온 AI의 답은\n법대로 '정해진 만큼만'",
-  "out": "media/20261228-dictator/09.jpg"
+  "out": "media/20261228-dictator/08.jpg"
  }
 ]
