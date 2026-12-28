@@ -25,11 +25,3 @@ bg=Image.fromarray(np.clip(np.asarray(bg)+g,0,255).astype(np.uint8))
 sh=Image.new("L",sz,0);sh.paste(m.point(lambda v:int(v*.75)),(18,14))
 bg.paste((0,0,0),(0,0),sh.filter(ImageFilter.GaussianBlur(22)));bg.paste(im,(0,0),m);bg.save("/tmp/f_bg.png")
 subprocess.run([sys.executable,"scripts/cover_lay_one.py","/tmp/f_bg.png",OUT,"이재명 '저격'에 맞받아친","한은 노조위원장의 '일침'","“대통령께서 친히 짜깁기로|비판해주시니 황송합니다”","800"],check=True)
-
-# 인용은 위원장이 아니라 직원 글이라 상자 위에 누구 말인지 꼬리표를 붙인다
-from PIL import ImageDraw,ImageFont
-q=ImageFont.truetype("assets/fonts/Pretendard-Medium.otf",46);t=ImageFont.truetype("assets/fonts/Pretendard-SemiBold.otf",30)
-c=Image.open(OUT).convert("RGB");d=ImageDraw.Draw(c)
-x=W-40-int(max(d.textlength(k,font=q) for k in ("“대통령께서 친히 짜깁기로","비판해주시니 황송합니다”"))+56)
-tag="한은 직원 블라인드 글";d.rectangle((x,754,x+d.textlength(tag,font=t)+36,803),fill=(226,32,32))
-d.text((x+18,778),tag,font=t,fill="white",anchor="lm");c.save(OUT,quality=93)
