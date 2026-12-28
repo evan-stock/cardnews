@@ -76,3 +76,7 @@ for i,(a,b,t) in enumerate(CUES):
     fc+=f"[v{i}][{i+3}:v]overlay=0:0:enable='between(t,{a-T0:.2f},{b-T0:.2f})'[v{i+1}];"
 fc+=f"[2:v]format=gray[m];[v{len(CUES)}][m]alphamerge[a];[0:v][a]overlay=40:{y}:shortest=1,format=yuv420p[o]"
 subprocess.run(["ffmpeg","-v","error","-y","-loop","1","-framerate","30","-i",M+"05.jpg","-ss",str(T0),"-t",str(round(T1-T0,2)),"-i",V,"-loop","1","-framerate","30","-i","/tmp/v_mask.png"]+ins+["-filter_complex",fc,"-map","[o]","-map","1:a","-r","30","-c:v","libx264","-crf","18","-preset","medium","-af","loudnorm=I=-16:TP=-1.5","-ar","44100","-c:a","aac","-b:a","160k","-movflags","+faststart","-shortest",M+"05.mp4"],check=True)
+# 04 영상: 왼쪽 쇼츠만 움직이고 오른쪽 자료는 그대로. "어떤 점에서요" 바로 다음에 "대면 직접 접촉으로…"로 건너뛰는 대목
+S=M+"video/short.mp4";S0,S1=12.67,20.78
+m=Image.new("L",(430,584),0);ImageDraw.Draw(m).rounded_rectangle((0,0,429,583),16,fill=255);m.save("/tmp/s_mask.png")
+subprocess.run(["ffmpeg","-v","error","-y","-loop","1","-framerate","30","-i",M+"04.jpg","-ss",str(S0),"-t",str(round(S1-S0,2)),"-i",S,"-loop","1","-framerate","30","-i","/tmp/s_mask.png","-filter_complex","[1:v]setpts=PTS-STARTPTS,fps=30:start_time=0,crop=1080:1466:0:95,scale=430:584:flags=lanczos[v];[2:v]format=gray[m];[v][m]alphamerge[a];[0:v][a]overlay=68:240:shortest=1,format=yuv420p[o]","-map","[o]","-map","1:a","-r","30","-c:v","libx264","-crf","18","-preset","medium","-af","loudnorm=I=-16:TP=-1.5","-ar","44100","-c:a","aac","-b:a","160k","-movflags","+faststart","-shortest",M+"04.mp4"],check=True)
