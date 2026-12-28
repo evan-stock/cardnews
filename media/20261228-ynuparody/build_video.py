@@ -1,4 +1,4 @@
-"""3장: 6번 흰 배경 single 틀에 영상과 말자막을 얹는다. 저장소 맨 위에서 실행."""
+"""2장: 6번 흰 배경 single 틀에 영상과 말자막을 얹는다. 저장소 맨 위에서 실행."""
 import subprocess, sys
 sys.path.insert(0, "scripts")
 from PIL import Image, ImageDraw
@@ -9,7 +9,7 @@ SUBS = [(0, 2.5, "저희들을 극우라고\n매도하는 사람이 있다면"),
         (12.63, 14.33, "대북 송금을 했습니까?"), (14.33, 17.82, "삼권분립과 자유는\n당연한 게 아니고요"),
         (17.82, 21.31, "'조희대가 탄핵되는 것이\n당연한 겁니까?'"), (21.31, 24.64, "민주주의는..."), (24.64, 27, "감사합니다")]
 base = v.single({"theme": "light", "video": CLIP, "t": 1, "box_w": BW, "box_h": BH, "src": "출처: 영남대학교 교육방송국 UBS",
-                 "title": "갑자기 눈빛 바뀌더니\n'그 밈' 그대로 재연ㅋㅋ"})
+                 "title": "갑자기 눈빛 바뀌더니\n'당연한 일이고요' 밈 재연ㅋㅋ"})
 # 상자 위치: single()과 같은 계산
 ts = 64; lg = round(ts * 73 / 54); gh = round(ts * 52 / 54)
 Y = round(675 - (BH + 38 + 42 + lg + gh) / 2); X = (1080 - BW) // 2
@@ -31,5 +31,5 @@ for i, (a, b, t) in enumerate(SUBS):
     ov = Image.fromarray(np.dstack([rgb, al]).astype("uint8"), "RGBA"); ov.alpha_composite(cr); ov.save(f"/tmp/s{i}.png")
     cmd += ["-i", f"/tmp/s{i}.png"]; fc += f";[b{i}][{i + 2}:v]overlay={X}:{Y}:enable='gte(t,{a})*lt(t,{b})'[b{i + 1}]"
 cmd += ["-filter_complex", fc, "-map", f"[b{len(SUBS)}]", "-map", "1:a", "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p",
-        "-r", "30", "-c:a", "aac", "-b:a", "160k", "-t", "26.94", "-movflags", "+faststart", D + "03.mp4"]
+        "-r", "30", "-c:a", "aac", "-b:a", "160k", "-t", "26.94", "-movflags", "+faststart", D + "02.mp4"]
 subprocess.run(cmd, check=True)
