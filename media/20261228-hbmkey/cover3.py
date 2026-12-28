@@ -1,4 +1,4 @@
-"""표지 최종: 처음 A안 구도(강연 화면 앞 인물) 그대로, 인물만 제미나이로 화질을 올린 것(cand/gemini_stage.png). 저장소 맨 위에서 실행.
+"""표지 최종: 처음 A안 구도(강연 화면 앞 인물) 그대로, 인물과 배경 화면을 제미나이로 화질을 올린 것(cand/gemini_stage.png, gemini_slide1·2.png). 저장소 맨 위에서 실행.
 상반신 아래쪽은 원본 강연 장면을 4배로 올린 것(cand/stage_up.jpg)을 이어 쓴다."""
 import os, subprocess, sys
 import numpy as np
@@ -23,9 +23,18 @@ if not os.path.exists(f"{C}/person_hq.png"):
     from rembg import remove, new_session
     remove(full, session=new_session("isnet-general-use")).save(f"{C}/person_hq.png")
 per = Image.open(f"{C}/person_hq.png")
-s = Image.open(f"{C}/stage_slide.png").convert("RGB").crop((130, 215, 830, 800)); k = 1615 / s.height
-s = s.resize((round(s.width * k), 1615), Image.LANCZOS)
-im = s.crop((90, 60, 1170, 1410)).filter(ImageFilter.GaussianBlur(1.5)).point(lambda v: int(v * .8)).convert("RGBA")
+# 배경 강연 화면: 제미나이로 화질을 올린 위·아래 두 장(원본 x150, y232 / y452 에서 폭 510)을 처음 구도 자리에 놓는다
+s = Image.open(f"{C}/stage_slide.png").convert("RGB"); k = 1615 / 585; ox, oy = 130 + 90 / k, 215 + 60 / k
+old = s.crop((130, 215, 830, 800)).resize((round(700 * k), 1615), Image.LANCZOS).crop((90, 60, 1170, 1410))
+def low(i): return np.asarray(i.resize((135, 169), Image.BOX).filter(ImageFilter.GaussianBlur(9)).resize((W, H), Image.BICUBIC), float)
+def put(n, sy):
+    q = Image.open(f"{C}/gemini_slide{n}.png"); z = 510 * k / q.width; q = q.resize((round(q.width * z), round(1016 * z)), Image.LANCZOS)
+    c = old.copy(); c.paste(q, (round((150 - ox) * k), round((sy - oy) * k)))
+    return np.asarray(c, float) + low(old) - low(c)   # 전체 밝기·색은 원본에 맞춤
+y1, y2 = round((454 - oy) * k), round((462 - oy) * k)
+w = np.clip((np.arange(H) - y1) / (y2 - y1), 0, 1)[:, None, None]
+bg = put(1, 232) * (1 - w) + put(2, 452) * w
+im = Image.fromarray((np.clip(bg, 0, 255) * .8).astype(np.uint8)).convert("RGBA")
 L = Image.new("RGBA", (W, H)); L.paste(per, (200, 250), per)
 sh = Image.new("L", (W, H)); sh.paste(L.getchannel("A").point(lambda v: v * 3 // 4), (18, 14)); sh = sh.filter(ImageFilter.GaussianBlur(22))
 im.paste((0, 0, 0, 255), (0, 0), sh); im.alpha_composite(L); im.convert("RGB").save(f"{C}/cover_d.png")
