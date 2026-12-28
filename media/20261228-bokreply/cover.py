@@ -24,4 +24,4 @@ g=np.exp(-(((xx-830)/330.)**2+((yy-330)/330.)**2))[...,None]*np.array([30,34,42]
 bg=Image.fromarray(np.clip(np.asarray(bg)+g,0,255).astype(np.uint8))
 sh=Image.new("L",sz,0);sh.paste(m.point(lambda v:int(v*.75)),(18,14))
 bg.paste((0,0,0),(0,0),sh.filter(ImageFilter.GaussianBlur(22)));bg.paste(im,(0,0),m);bg.save("/tmp/f_bg.png")
-subprocess.run([sys.executable,"scripts/cover_lay_one.py","/tmp/f_bg.png",OUT,"이재명 '저격'에 맞받아친","한은 노조위원장의 '일침'","“대통령께서 친히 짜깁기로|비판해주시니 황송합니다”","800"],check=True)
+subprocess.run([sys.executable,"scripts/cover_lay_one.py","/tmp/f_bg.png",OUT,"이재명 '저격'에 맞받아친","한은 직원들의 '일침'","“대통령께서 친히 짜깁기로|비판해주시니 황송합니다”","800"],check=True)
