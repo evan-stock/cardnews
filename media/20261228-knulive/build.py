@@ -19,10 +19,9 @@ E = "에브리타임 게시글"
 SYN = E + "(합성 이미지)"
 # (캡처, 폭, 출처, 자막) 자막은 캡처만으로 뜻이 안 통하는 장에만
 rows = [("m_team", 1000, E, ""), ("c1", 1000, E, ""),
-("m_eomuk", 1000, "매일신문 중계 화면", "\"뜨끈한 '어묵' 무러 나왔습니까?\n기득권 지키러 나왔습니까?\""),
 ("m_kakao", 1000, "경북대 졸업생 단톡방", "후배 교통비 내주려고\n'티켓팅' 중인 졸업생들"),
 ("m_taxi", 1000, "에브리타임 댓글", ""), ("m_mbc", 1000, E, "경북대 온 MBC 차\n빨간 '보호색' 두름ㅋㅋ"),
-("c3", 1000, SYN, ""), ("c4", 1000, SYN, "")]
+("c10", 1000, E, ""), ("c3", 1000, SYN, ""), ("c4", 1000, SYN, "")]
 def bw(n, w, t):  # 로고를 안 덮게 캡처 높이를 960 이하로
     i = Image.open(C + n + ".png"); return min(w, int((700 if t else 960) * i.width / i.height))
 json.dump([dict(theme="light", kind="single", fit="contain", box_w=bw(n, w, t), cap_max_h=1010, box_bg=[255, 255, 255], cap=C + n + ".png", src=s, sub="", title=t, out=M + f"{k:02d}.jpg") for k, (n, w, s, t) in enumerate(rows, 2)], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
