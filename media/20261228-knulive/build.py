@@ -13,8 +13,8 @@ s12 = o("s12"); s12.crop((0, 0, 1568, 1476)).save(C + "c12.png")
 s12 = Image.open(C + "c12.png"); ImageDraw.Draw(s12).rectangle((1480, 620, 1568, 845), fill="white"); s12.save(C + "c12.png")
 s19 = o("s19"); ImageDraw.Draw(s19).rectangle((1475, 0, 1568, s19.height), fill="white"); s19.save(C + "c19.png")
 for k in ("s1", "s2", "s3", "s4", "s5", "s10", "s11", "s14", "s15", "s16", "s18"): o(k).save(C + "c" + k[1:] + ".png")
-for k in ("1", "2", "3", "10", "11", "12", "14", "15", "18", "19"):  # 캡처 아래 흰 여백
-    im = Image.open(C + "c" + k + ".png"); n = Image.new("RGB", (im.width, im.height + 60), "white"); n.paste(im, (0, 0)); n.save(C + "c" + k + ".png")
+for k in ("1", "2", "3", "4", "10", "11", "12", "14", "15", "18", "19"):  # 캡처 아래 흰 여백
+    im = Image.open(C + "c" + k + ".png"); n = Image.new("RGB", (im.width, im.height + 90), "white"); n.paste(im, (0, 30)); n.save(C + "c" + k + ".png")
 E = "에브리타임 게시글"
 SYN = E + "(합성 이미지)"
 # (캡처, 폭, 출처, 자막) 자막은 캡처만으로 뜻이 안 통하는 장에만
