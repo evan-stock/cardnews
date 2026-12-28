@@ -54,15 +54,15 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
-  "box_w": 919,
+  "box_w": 755,
   "cap_max_h": 1010,
   "box_bg": [
    255,
    255,
    255
   ],
-  "cap": "media/20261228-knulive/cand/m_taxi.png",
-  "src": "에브리타임 댓글",
+  "cap": "media/20261228-knulive/cand/m_taxi_full.png",
+  "src": "에브리타임 게시글·댓글",
   "sub": "",
   "title": "",
   "out": "media/20261228-knulive/05.jpg"
