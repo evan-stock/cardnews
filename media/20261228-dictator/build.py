@@ -32,7 +32,7 @@ scene("sc2.png","p5.png","국민이 뭐라고 하든\n지지하든 지지하지 
 scene("sc1.png","p6.png","내 갈 길 가겠다\n이게 독재자의 태도 아니겠습니까")
 # 에타 글: 상단 바 자르고 흰 화면으로
 e=Image.open(C+"eta_src.png").convert("RGB").crop((50,330,1140,1590));e=ImageOps.invert(e)
-ic=Image.open(C+"eta_src.png").convert("RGB").crop((72,346,176,450)).point(lambda v:255 if v<150 else v);km=Image.new("L",(416,416),0);ImageDraw.Draw(km).rounded_rectangle((4,4,411,411),84,fill=255);ImageDraw.Draw(e).rectangle((15,8,132,125),fill="white");e.paste(ic,(22,16),km.resize(ic.size,1))
+ic=Image.open(C+"eta_src.png").convert("RGB").crop((72,346,176,450)).point(lambda v:255 if v<150 else v);km=Image.new("L",(416,416),0);ImageDraw.Draw(km).rounded_rectangle((4,4,411,411),84,fill=255);ImageDraw.Draw(e).rectangle((12,4,134,138),fill="white");e.paste(ic,(22,16),km.resize(ic.size,1))
 e=e.point(lambda v:255 if v>=236 else v)
 d=ImageDraw.Draw(e)
 for x0,x1,y in ((503,1048,1137),(22,815,1196)): d.line((x0,y,x1,y),fill=RED,width=4)
