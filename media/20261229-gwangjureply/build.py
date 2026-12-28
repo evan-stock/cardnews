@@ -1,4 +1,4 @@
-"""영상 장(6번 흰 배경 single + 말자막)과 맥락 장. 사용(저장소 맨 위): python3 media/20261229-gwangjureply/build.py <원본 영상 폴더>"""
+"""영상 장(6번 흰 배경 single + 말자막). 사용(저장소 맨 위): python3 media/20261229-gwangjureply/build.py <원본 영상 폴더>"""
 import json, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, "scripts")
@@ -55,7 +55,3 @@ for n, p in P.items():
     subprocess.run(["ffmpeg", "-v", "error", "-y", *inp, "-filter_complex", ";".join(fc), "-map", "[o]", "-map", "[aa]", "-t", f"{total:.3f}",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(D / f"{n}.mp4")], check=True)
     print(n, total)
-if not only or "05" in only:
-    s = dict(theme="light", cap=str(frame("sg.mp4", 47.5, 150, 175, 1350)), fit="cover", box_h=BH, src="사진: 서강대학교 방송국 SGBS 중계 화면",
-        sub="'대법원장 탄핵소추'를 논의하러 모인 자리였다".replace("'", ""), title="정치 얘기하러 모였다가\n'지역감정'부터 끊었다")
-    v.single(s).save(D / "05.jpg", quality=93)
