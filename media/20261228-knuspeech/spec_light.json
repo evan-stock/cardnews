@@ -1,0 +1,104 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/v02.png",
+  "src": "영상: 매일신문 생중계(2026.12.28)",
+  "sub": "28일 경북대 학생총회, 마이크 잡은 한 학생",
+  "title": "'5·18 전야제 날' 술판 벌인\n정치권이 훈계하냐고 직격",
+  "out": "media/20261228-knuspeech/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/v03.png",
+  "src": "영상: MBC 뉴스데스크(2000.05.25)",
+  "sub": "학생이 꺼낸 그날, 2000년 5월 17일 밤 광주",
+  "title": "전야제 끝난 뒤 정치인들이\n향한 곳은 '술집'이었다",
+  "out": "media/20261228-knuspeech/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/p4.png",
+  "src": "서울신문(2000.05.26) 기사 화면",
+  "sub": "술자리를 본 임수경이 인터넷에 올린 글",
+  "title": "광주는 음악도 삼가는 날\n'위선의 탈' 벗으라고 질타",
+  "out": "media/20261228-knuspeech/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/v05.png",
+  "src": "영상: MBC 뉴스데스크(2000.05.25)",
+  "sub": "논란이 커지자 나온 당사자들 해명",
+  "title": "종업원과 어울린 적 없다며\n'물의' 빚은 건 사과",
+  "out": "media/20261228-knuspeech/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/p6.png",
+  "src": "사진: 뉴데일리 / 참석: 서울신문(2000) / 해명: 아주경제·뉴데일리",
+  "sub": "그로부터 26년, 그때 그 이름들은 지금",
+  "title": "한 명은 '당대표'\n한 명은 '도지사'가 됐다",
+  "out": "media/20261228-knuspeech/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knuspeech/cand/v07.png",
+  "src": "영상: 매일신문 생중계(2026.12.28)",
+  "sub": "그리고 같은 총회에서 나온 또 다른 발언",
+  "title": "틀릴 수 있음을 인정하는\n'어른'이 되자는 경북대생",
+  "out": "media/20261228-knuspeech/07.jpg"
+ }
+]
