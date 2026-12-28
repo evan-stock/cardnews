@@ -1,0 +1,36 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20261228-ynuparody/cand/quote.png",
+  "src": "윤석열 전 대통령 탄핵 집회 발언(2025년 초)",
+  "title": "탄핵 집회에서 나와\n'밈' 된 한마디가 있음",
+  "out": "media/20261228-ynuparody/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 860,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20261228-ynuparody/cand/vote.png",
+  "src": "출처: 영남대학교 교육방송국 UBS",
+  "title": "탄핵소추 규탄 결의안은\n'반대 0표'로 가결됨",
+  "out": "media/20261228-ynuparody/04.jpg"
+ }
+]
