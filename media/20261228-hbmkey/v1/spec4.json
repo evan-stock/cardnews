@@ -1,0 +1,92 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/02.jpg",
+  "src": "영상: SBS D포럼 2026(11.5)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/face.png",
+    "sub": "초지능 AI를 만들면 '다 죽는다'고\n경고해 온 연구자 '유드코스키'"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/wide.png",
+    "sub": "그가 쓴 책 제목이\n'누군가 만들면 모두 죽는다'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/03.jpg",
+  "src": "영상: SBS D포럼 2026(11.5) · 유튜브 '머니인사이드'(12.26)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/two_c.png",
+    "sub": "그가 '한국'에 처음 와서\n카이스트 김대식 교수를 만났다"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/k_03_1.png",
+    "sub": "“막을 수 있는 유일한 방법이\n'딱 하나' 있고 '한국'이 해야 된대요”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/04.jpg",
+  "src": "영상: SBS D포럼 2026(11.5) · 유튜브 '머니인사이드'(12.26)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/hbm_talk.png",
+    "sub": "한국이 가진 힘이 뭐냐면\n“당연히 'HBM'에서의 큰 점유율”"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/k_08_3.png",
+    "sub": "“아무리 GPU가 있어도\n'HBM 없이는' 불가능해요”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/06.jpg",
+  "src": "영상: SBS D포럼 2026(11.5)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/stage_slide.png",
+    "sub": "그래서 강연에서 한국에 요구한 것\n'HBM'이 어디로 가는지 추적하라"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/side.png",
+    "sub": "상황이 더 나빠지면 위험한 AI엔\n'메모리 판매'를 중단하라"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/07.jpg",
+  "src": "영상: 유튜브 '머니인사이드' 김대식 교수 2부(12.26)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/k_11_2.png",
+    "sub": "그러자 김대식 교수가 되물었다\n“그럼 내 '하이닉스 주식'은?”"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/k_12_0.png",
+    "sub": "“잠깐만,\n내 '노후 대책'은?”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261228-hbmkey/08.jpg",
+  "src": "영상: 유튜브 '머니인사이드' 김대식 교수 2부(12.26)",
+  "frames": [
+   {
+    "img": "media/20261228-hbmkey/cand/k_12_1.png",
+    "sub": "김 교수가 전한 그의 대답\n“네가 '죽는 게' 좋아?”"
+   },
+   {
+    "img": "media/20261228-hbmkey/cand/k_12_2.png",
+    "sub": "“'네 주식'이\n떨어지는 게 좋아?”"
+   }
+  ]
+ }
+]

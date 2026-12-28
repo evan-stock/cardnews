@@ -1,0 +1,22 @@
+[
+ {
+  "kind": "bars",
+  "out": "media/20261228-hbmkey/05.jpg",
+  "bg": "media/20261228-hbmkey/cand/cover_b.png",
+  "sub": "2026년 전 세계 HBM 출하량(전망)",
+  "bars": [
+   {
+    "label": "한국 (SK하이닉스 46% + 삼성전자 31%)",
+    "value_text": "77%",
+    "ratio": 0.77
+   },
+   {
+    "label": "미국 (마이크론)",
+    "value_text": "22%",
+    "ratio": 0.22
+   }
+  ],
+  "title": "그 HBM을 만드는 나라가\n사실상 '한국'이다",
+  "note": "* 카운터포인트리서치 2026년 전망치(12.21 발표)"
+ }
+]
