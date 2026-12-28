@@ -1,0 +1,138 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c0.png",
+  "src": "에브리타임 게시글 / 매일신문 중계 화면",
+  "sub": "",
+  "title": "부산대생이 보다가\n'무섭다'고 할 정도",
+  "out": "media/20261228-knulive/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 690,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c1.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "총회 선배 전남대도\n'떠는 놈' 없다고 인정",
+  "out": "media/20261228-knulive/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c5.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "개회 기준 2천 명을\n'50분' 만에 채움ㄷㄷ",
+  "out": "media/20261228-knulive/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 660,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c2.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "사람이 너무 와서\n'자리' 넓히는 중",
+  "out": "media/20261228-knulive/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c3.png",
+  "src": "에브리타임 게시글(합성 이미지)",
+  "sub": "",
+  "title": "펜스 밀고 밀다가\n'판문점' 도착ㅋㅋ",
+  "out": "media/20261228-knulive/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 840,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c4.png",
+  "src": "에브리타임 게시글(합성 이미지)",
+  "sub": "",
+  "title": "멈출 생각이 없음\n다음 역은 '평양'",
+  "out": "media/20261228-knulive/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 650,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c10.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "운동장이 꽉 차니까\n'옥상'까지 올라감",
+  "out": "media/20261228-knulive/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261228-knulive/cand/c12.png",
+  "src": "에브리타임 게시글",
+  "sub": "",
+  "title": "건대생은 핫팩 들고 와\n'115개' 돌리고 감",
+  "out": "media/20261228-knulive/09.jpg"
+ }
+]
