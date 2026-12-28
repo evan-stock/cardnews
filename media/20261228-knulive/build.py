@@ -12,15 +12,15 @@ if os.path.exists(C + "s0.png"):  # 원본(얼굴 노출)은 저장소에 두지
 s12 = o("s12"); s12.crop((0, 0, 1568, 1476)).save(C + "c12.png")
 s12 = Image.open(C + "c12.png"); ImageDraw.Draw(s12).rectangle((1480, 620, 1568, 845), fill="white"); s12.save(C + "c12.png")
 s19 = o("s19"); ImageDraw.Draw(s19).rectangle((1475, 0, 1568, s19.height), fill="white"); s19.save(C + "c19.png")
-for k in ("s1", "s2", "s3", "s4", "s5", "s10", "s11", "s14", "s15", "s18"): o(k).save(C + "c" + k[1:] + ".png")
+for k in ("s1", "s2", "s3", "s4", "s5", "s10", "s11", "s14", "s15", "s16", "s18"): o(k).save(C + "c" + k[1:] + ".png")
 for k in ("1", "2", "3", "10", "11", "12", "14", "15", "18", "19"):  # 캡처 아래 흰 여백
     im = Image.open(C + "c" + k + ".png"); n = Image.new("RGB", (im.width, im.height + 60), "white"); n.paste(im, (0, 0)); n.save(C + "c" + k + ".png")
 E = "에브리타임 게시글"
 SYN = E + "(합성 이미지)"
 # (캡처, 폭, 출처, 자막) 자막은 캡처만으로 뜻이 안 통하는 장에만
-rows = [("c0", 1000, "에브리타임 게시글 / 매일신문 중계 화면", ""), ("c1", 1000, E, ""), ("c5", 940, E, "개회 기준 2천 명을\n'50분' 만에 채움ㄷㄷ"),
+rows = [("c1", 1000, E, ""), ("c5", 940, E, "개회 기준 2천 명을\n'50분' 만에 채움ㄷㄷ"),
 ("c2", 1000, E, ""), ("c11", 1000, E, ""), ("c3", 1000, SYN, ""), ("c4", 1000, SYN, ""), ("c10", 1000, E, ""), ("c18", 1000, E, ""),
-("c14", 1000, SYN, ""), ("c12", 1000, E, ""), ("c15", 1000, E, ""), ("c19", 1000, E, "")]
+("c14", 1000, SYN, ""), ("c12", 1000, E, ""), ("c15", 1000, E, ""), ("c16", 1000, "에브리타임 댓글", ""), ("c19", 1000, E, "")]
 def bw(n, w, t):  # 로고를 안 덮게 캡처 높이를 960 이하로
     i = Image.open(C + n + ".png"); return min(w, int(960 * i.width / i.height))
 json.dump([dict(theme="light", kind="single", fit="contain", box_w=bw(n, w, t), cap_max_h=1010, box_bg=[255, 255, 255], cap=C + n + ".png", src=s, sub="", title=t, out=M + f"{k:02d}.jpg") for k, (n, w, s, t) in enumerate(rows, 2)], open(M + "spec_light.json", "w"), ensure_ascii=False, indent=1)
