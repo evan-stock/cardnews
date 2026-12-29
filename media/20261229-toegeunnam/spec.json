@@ -1,57 +1,72 @@
 [
  {
-  "theme": "light",
-  "kind": "single",
-  "fit": "cover",
-  "box_w": 1000,
-  "box_h": 700,
-  "cap": "media/20261229-toegeunnam/cand/s2.png",
-  "cap_crop": [
-   330,
-   0,
-   1380,
-   735
-  ],
+  "kind": "stack",
   "src": "영상: 유튜브 '퇴근남유경우'(12.28)",
-  "sub": "퇴근 후 공장 먹방으로 48만 구독자를 모은 유경우 씨",
-  "title": "16년 다닌 공장을\n'올해까지만' 다닌다",
-  "out": "media/20261229-toegeunnam/02.jpg"
+  "out": "media/20261229-toegeunnam/02.jpg",
+  "frames": [
+   {
+    "img": "media/20261229-toegeunnam/cand/a2.png",
+    "sub": "“이 출근길이\n'얼마 남지 않은' 남자”",
+    "crop": [
+     80,
+     0,
+     1328,
+     780
+    ]
+   },
+   {
+    "img": "media/20261229-toegeunnam/cand/s2.png",
+    "sub": "퇴근 후 공장 먹방으로 '48만'을 모은 그가\n올해를 끝으로 공장을 떠난다",
+    "crop": [
+     280,
+     0,
+     1456,
+     735
+    ]
+   }
+  ]
  },
  {
-  "theme": "light",
-  "kind": "single",
-  "fit": "cover",
-  "box_w": 1000,
-  "box_h": 700,
-  "cap": "media/20261229-toegeunnam/cand/s3.png",
-  "cap_crop": [
-   330,
-   0,
-   1380,
-   735
-  ],
+  "kind": "stack",
   "src": "영상: 유튜브 '퇴근남유경우'(12.28)",
-  "sub": "2010년 면접 날, 사장님이 한 말",
-  "title": "“너만 열심히 하면\n'평생 먹고살 걱정'이 없다”",
-  "out": "media/20261229-toegeunnam/03.jpg"
+  "out": "media/20261229-toegeunnam/03.jpg",
+  "frames": [
+   {
+    "img": "media/20261229-toegeunnam/cand/a3.png",
+    "sub": "2010년, 스물일곱에 들어온 연마 공장\n근무는 기본이 '12시간'"
+   },
+   {
+    "img": "media/20261229-toegeunnam/cand/b3.png",
+    "sub": "면접 날 사장님 말은 “너만 열심히 하면\n'평생 먹고살 걱정'이 없다”",
+    "crop": [
+     0,
+     0,
+     1296,
+     810
+    ]
+   }
+  ]
  },
  {
-  "theme": "light",
-  "kind": "single",
-  "fit": "cover",
-  "box_w": 1000,
-  "box_h": 700,
-  "cap": "media/20261229-toegeunnam/cand/s4.png",
-  "cap_crop": [
-   260,
-   60,
-   1340,
-   816
-  ],
+  "kind": "stack",
   "src": "영상: 유튜브 '퇴근남유경우'(12.28)",
-  "sub": "그런데 단가 좋던 거래처부터 하나씩 연락이 끊겼다",
-  "title": "월급은 2019년 4월에\n'그대로 멈춤'",
-  "out": "media/20261229-toegeunnam/04.jpg"
+  "out": "media/20261229-toegeunnam/04.jpg",
+  "frames": [
+   {
+    "img": "media/20261229-toegeunnam/cand/a4.png",
+    "sub": "그런데 단가 좋던 업체들이\n하나씩 '연락이 끊겼다'"
+   },
+   {
+    "img": "media/20261229-toegeunnam/cand/b4.png",
+    "sub": "“'2019년 4월' 달 받은 월급이\n지금 제 월급입니다”",
+    "crop": [
+     0,
+     0,
+     1296,
+     810
+    ]
+   }
+  ]
  },
  {
   "kind": "stack",
@@ -60,60 +75,78 @@
   "frames": [
    {
     "img": "media/20261229-toegeunnam/cand/s5a.png",
+    "sub": "“지금 배에 '구멍'이 뚫렸어\n배는 조금씩 가라앉고 있습니다”",
     "crop": [
-     360,
+     280,
      0,
      1456,
-     685
-    ],
-    "sub": "“지금 배에 '구멍'이 뚫렸어\n배는 조금씩 가라앉고 있습니다”"
+     735
+    ]
    },
    {
     "img": "media/20261229-toegeunnam/cand/s5b.png",
+    "sub": "“최초에 10명이 타고 있었죠 …\n지금은 '사장님과 저' 두 명만”",
     "crop": [
-     360,
+     280,
      0,
      1456,
-     685
-    ],
-    "sub": "“최초에 10명이 타고 있었죠 …\n지금은 '사장님과 저' 두 명만”"
+     735
+    ]
    }
   ]
  },
  {
-  "theme": "light",
-  "kind": "single",
-  "fit": "cover",
-  "box_w": 1000,
-  "box_h": 700,
-  "cap": "media/20261229-toegeunnam/cand/s6.png",
-  "cap_crop": [
-   330,
-   0,
-   1380,
-   735
-  ],
+  "kind": "stack",
   "src": "영상: 유튜브 '퇴근남유경우'(12.28)",
-  "sub": "상반기에 말하려던 퇴사도 사장님이 다치자 미뤘다",
-  "title": "결국 '연말까지' 남아\n공장을 지킨 마지막 직원",
-  "out": "media/20261229-toegeunnam/06.jpg"
+  "out": "media/20261229-toegeunnam/06.jpg",
+  "frames": [
+   {
+    "img": "media/20261229-toegeunnam/cand/s6.png",
+    "sub": "퇴사는 상반기에 말하려 했지만\n사장님이 다쳐 '연말까지' 남았다",
+    "crop": [
+     280,
+     0,
+     1456,
+     735
+    ]
+   },
+   {
+    "img": "media/20261229-toegeunnam/cand/b6.png",
+    "sub": "“퇴사하는 것이 … 사장님이 '숨을 쉴 수 있는'\n… 상황이 될 것 같기도 합니다”",
+    "crop": [
+     0,
+     0,
+     1296,
+     810
+    ]
+   }
+  ]
  },
  {
-  "theme": "light",
-  "kind": "single",
-  "fit": "cover",
-  "box_w": 1000,
-  "box_h": 700,
-  "cap": "media/20261229-toegeunnam/cand/s7.png",
-  "cap_crop": [
-   330,
-   0,
-   1380,
-   735
-  ],
+  "kind": "stack",
   "src": "영상: 유튜브 '퇴근남유경우'(12.28)",
-  "sub": "월급 못 올려준 사장님을 비난하진 말아 달라던 그",
-  "title": "끝인사도 사장님께\n“행복하시고 '건강하시고'”",
-  "out": "media/20261229-toegeunnam/07.jpg"
+  "out": "media/20261229-toegeunnam/07.jpg",
+  "frames": [
+   {
+    "img": "media/20261229-toegeunnam/cand/a7.png",
+    "sub": "월급 못 올려준 사장님을 향한\n'비난의 댓글'은 “없었으면 좋겠습니다”",
+    "crop": [
+     0,
+     0,
+     1296,
+     810
+    ]
+   },
+   {
+    "img": "media/20261229-toegeunnam/cand/s7.png",
+    "sub": "마지막은 사장님께 영상 편지\n“좋은 일만 있고 '행복하시고 건강하시고'”",
+    "crop": [
+     280,
+     0,
+     1456,
+     735
+    ]
+   }
+  ]
  }
 ]
