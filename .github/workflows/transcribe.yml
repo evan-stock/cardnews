@@ -25,7 +25,7 @@ jobs:
               h=int(t//3600); mi=int(t%3600//60); s=t%60
               return f"{h:02d}:{mi:02d}:{int(s):02d},{int(round((s-int(s))*1000)):03d}"
           for f in cfg['files']:
-              a=f
+              import wave; a=np.frombuffer(wave.open(f).readframes(10**9),np.int16).astype(np.float32)/32768
               segs,_=m.transcribe(a, language=cfg.get('lang','en'), word_timestamps=True, vad_filter=False)
               out=[]; srt=[]
               for i,s in enumerate(segs,1):
