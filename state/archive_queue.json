@@ -35,21 +35,6 @@
   ]
  },
  {
-  "id": "20261220-studentmarch",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261220-studentmarch/01.jpg",
-   "media/20261220-studentmarch/02.jpg",
-   "media/20261220-studentmarch/03.jpg",
-   "media/20261220-studentmarch/04.jpg",
-   "media/20261220-studentmarch/05.jpg",
-   "media/20261220-studentmarch/06.jpg",
-   "media/20261220-studentmarch/07.jpg",
-   "media/20261220-studentmarch/08.jpg",
-   "media/20261220-studentmarch/all.jpg"
-  ]
- },
- {
   "id": "20261221-caugm",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -68,61 +53,6 @@
    "media/20261221-caugm/07_still.jpg",
    "media/20261221-caugm/08.jpg",
    "media/20261221-caugm/all.jpg"
-  ]
- },
- {
-  "id": "20261221-dune3china",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261221-dune3china/01.jpg",
-   "media/20261221-dune3china/02.jpg",
-   "media/20261221-dune3china/03.jpg",
-   "media/20261221-dune3china/04.jpg",
-   "media/20261221-dune3china/05.jpg",
-   "media/20261221-dune3china/06.jpg",
-   "media/20261221-dune3china/07.jpg",
-   "media/20261221-dune3china/all.jpg"
-  ]
- },
- {
-  "id": "20261221-junghyuk",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261221-junghyuk/01.jpg",
-   "media/20261221-junghyuk/02.mp4",
-   "media/20261221-junghyuk/03.jpg"
-  ]
- },
- {
-  "id": "20261221-leetunsolved",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261221-leetunsolved/01.jpg",
-   "media/20261221-leetunsolved/02.jpg",
-   "media/20261221-leetunsolved/03.jpg",
-   "media/20261221-leetunsolved/04.jpg",
-   "media/20261221-leetunsolved/05.jpg",
-   "media/20261221-leetunsolved/06.jpg",
-   "media/20261221-leetunsolved/07.jpg",
-   "media/20261221-leetunsolved/08.jpg",
-   "media/20261221-leetunsolved/09.jpg",
-   "media/20261221-leetunsolved/10.jpg"
-  ]
- },
- {
-  "id": "20261221-poseidon",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261221-poseidon/01.jpg",
-   "media/20261221-poseidon/02.jpg",
-   "media/20261221-poseidon/03.jpg",
-   "media/20261221-poseidon/04.mp4",
-   "media/20261221-poseidon/04_still.jpg",
-   "media/20261221-poseidon/05.mp4",
-   "media/20261221-poseidon/05_still.jpg",
-   "media/20261221-poseidon/06.jpg",
-   "media/20261221-poseidon/07.jpg",
-   "media/20261221-poseidon/all.jpg"
   ]
  },
  {
@@ -570,6 +500,151 @@
    "media/20261227-uniformspeech/06.mp4",
    "media/20261227-uniformspeech/07.jpg",
    "media/20261227-uniformspeech/all.jpg"
+  ]
+ },
+ {
+  "id": "20261228-bokreply",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-bokreply/01.jpg",
+   "media/20261228-bokreply/02.jpg",
+   "media/20261228-bokreply/03.jpg",
+   "media/20261228-bokreply/04.mp4",
+   "media/20261228-bokreply/05.mp4",
+   "media/20261228-bokreply/06.jpg",
+   "media/20261228-bokreply/07.jpg",
+   "media/20261228-bokreply/08.jpg",
+   "media/20261228-bokreply/09.jpg",
+   "media/20261228-bokreply/10.jpg"
+  ]
+ },
+ {
+  "id": "20261228-cubastrike",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-cubastrike/01.jpg",
+   "media/20261228-cubastrike/02.mp4",
+   "media/20261228-cubastrike/03.jpg",
+   "media/20261228-cubastrike/04.jpg",
+   "media/20261228-cubastrike/05.jpg",
+   "media/20261228-cubastrike/06.mp4",
+   "media/20261228-cubastrike/07.jpg",
+   "media/20261228-cubastrike/08.jpg"
+  ]
+ },
+ {
+  "id": "20261228-dictator",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-dictator/01.jpg",
+   "media/20261228-dictator/02.jpg",
+   "media/20261228-dictator/03.jpg",
+   "media/20261228-dictator/04.jpg",
+   "media/20261228-dictator/05.jpg",
+   "media/20261228-dictator/05.mp4",
+   "media/20261228-dictator/06.jpg",
+   "media/20261228-dictator/07.jpg",
+   "media/20261228-dictator/08.jpg",
+   "media/20261228-dictator/09.jpg"
+  ]
+ },
+ {
+  "id": "20261228-hbmkey",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-hbmkey/01.jpg",
+   "media/20261228-hbmkey/02.jpg",
+   "media/20261228-hbmkey/03.jpg",
+   "media/20261228-hbmkey/04.jpg",
+   "media/20261228-hbmkey/05.jpg",
+   "media/20261228-hbmkey/06.jpg",
+   "media/20261228-hbmkey/07.jpg",
+   "media/20261228-hbmkey/08.jpg",
+   "media/20261228-hbmkey/09.jpg"
+  ]
+ },
+ {
+  "id": "20261228-knulive",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-knulive/01.jpg",
+   "media/20261228-knulive/02.jpg",
+   "media/20261228-knulive/03.jpg",
+   "media/20261228-knulive/04.jpg",
+   "media/20261228-knulive/05.jpg",
+   "media/20261228-knulive/06.jpg",
+   "media/20261228-knulive/07.jpg",
+   "media/20261228-knulive/08.jpg",
+   "media/20261228-knulive/09.jpg",
+   "media/20261228-knulive/10.jpg"
+  ]
+ },
+ {
+  "id": "20261228-trollcmt",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-trollcmt/01.jpg",
+   "media/20261228-trollcmt/02.jpg",
+   "media/20261228-trollcmt/03.jpg",
+   "media/20261228-trollcmt/04.jpg",
+   "media/20261228-trollcmt/05.jpg",
+   "media/20261228-trollcmt/06.jpg",
+   "media/20261228-trollcmt/07.jpg",
+   "media/20261228-trollcmt/08.jpg",
+   "media/20261228-trollcmt/09.jpg"
+  ]
+ },
+ {
+  "id": "20261228-ynuparody",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261228-ynuparody/01.jpg",
+   "media/20261228-ynuparody/02.mp4",
+   "media/20261228-ynuparody/03.jpg",
+   "media/20261228-ynuparody/04.jpg",
+   "media/20261228-ynuparody/all.jpg"
+  ]
+ },
+ {
+  "id": "20261229-gwangjureply",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-gwangjureply/01.jpg",
+   "media/20261229-gwangjureply/02.mp4",
+   "media/20261229-gwangjureply/03.mp4",
+   "media/20261229-gwangjureply/04.mp4",
+   "media/20261229-gwangjureply/05.jpg"
+  ]
+ },
+ {
+  "id": "20261229-knuquotes",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-knuquotes/01.jpg",
+   "media/20261229-knuquotes/02.mp4",
+   "media/20261229-knuquotes/03.mp4",
+   "media/20261229-knuquotes/04.mp4",
+   "media/20261229-knuquotes/05.mp4",
+   "media/20261229-knuquotes/06.mp4",
+   "media/20261229-knuquotes/07.mp4",
+   "media/20261229-knuquotes/08.mp4",
+   "media/20261229-knuquotes/09.mp4",
+   "media/20261229-knuquotes/10.jpg"
+  ]
+ },
+ {
+  "id": "20261229-samcheokdive",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-samcheokdive/01.jpg",
+   "media/20261229-samcheokdive/02.jpg",
+   "media/20261229-samcheokdive/03.jpg",
+   "media/20261229-samcheokdive/04.jpg",
+   "media/20261229-samcheokdive/05.jpg",
+   "media/20261229-samcheokdive/06.jpg",
+   "media/20261229-samcheokdive/07.jpg",
+   "media/20261229-samcheokdive/08.jpg",
+   "media/20261229-samcheokdive/09.jpg"
   ]
  }
 ]
