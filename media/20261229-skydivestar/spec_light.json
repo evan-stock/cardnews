@@ -1,2 +1,19 @@
-[{"theme":"light","kind":"single","fit":"contain","box_w":1000,"cap_max_h":900,"box_bg":[255,255,255],"sub":"","cap":"media/20261229-skydivestar/cand/set.png","src":"영상: 침착맨 치지직 생방송(2026.12.29)","title":"침착맨이 AI한테 '스타' 시킴\n상대는 '컴퓨터 7명'","out":"media/20261229-skydivestar/02.jpg"},
-{"theme":"light","kind":"single","fit":"contain","box_w":1000,"cap_max_h":900,"box_bg":[247,246,242],"sub":"","cap":"media/20261229-skydivestar/cand/bing.png","src":"영상: 침착맨 치지직 생방송(2026.12.29)","title":"구글에서 '로봇' 걸리자마자\n바로 '빙'으로 갈아탐ㅋㅋ","out":"media/20261229-skydivestar/03.jpg"}]
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20261229-skydivestar/cand/set.png",
+  "src": "영상: 침착맨 치지직 생방송(2026.12.29)",
+  "title": "침착맨이 AI한테 '스타' 시킴\n상대는 '컴퓨터 7명'",
+  "out": "media/20261229-skydivestar/02.jpg"
+ }
+]
