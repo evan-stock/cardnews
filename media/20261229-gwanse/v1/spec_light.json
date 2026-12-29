@@ -1,0 +1,110 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_room.png",
+  "src": "사진: 연합뉴스(2026.11.24 한 국가자격시험장)",
+  "sub": "화공안전기술사 시험을 보던 40대 남성",
+  "title": "AI '부정행위' 혐의로\n시험장에서 적발돼 퇴실",
+  "out": "media/20261229-gwanse/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_corps.png",
+  "src": "사진: 연합뉴스 / 서울경찰청 광역수사단",
+  "sub": "그런데 이 남성의 아내가",
+  "title": "올해 관세사 시험 '수석'\n역시 같은 혐의로 수사 중",
+  "out": "media/20261229-gwanse/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_post.png",
+  "src": "SBS 8뉴스(12.25) 보도 화면 / 수험생 커뮤니티 글",
+  "sub": "아내를 먼저 의심한 건 수험생들이었다",
+  "title": "'수석 인터뷰'도 없고\n축하연도 안 왔다는 말까지",
+  "out": "media/20261229-gwanse/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_sick.png",
+  "src": "SBS 8뉴스(12.25) 보도 화면",
+  "sub": "합격하면 6개월간 받아야 하는 실무 수습도",
+  "title": "'질병' 때문이라며 연기 신청\n경찰이 그 서류를 확보했다",
+  "out": "media/20261229-gwanse/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_police.png",
+  "src": "사진: 연합뉴스",
+  "sub": "여기에 12월 28일 남편 적발까지 알려지면서",
+  "title": "이제 경찰이 보는 건\n부부의 '공모' 가능성",
+  "out": "media/20261229-gwanse/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261229-gwanse/cand/p_meet.png",
+  "src": "사진: 연합뉴스(2026.11.16 시험 부정행위 관계부처 회의)",
+  "sub": "국가자격시험 528종 전수조사, 전원이 의심자는 아니지만",
+  "title": "검증 대상만 '8,901명'\n결과는 내년 1월에 나온다",
+  "out": "media/20261229-gwanse/07.jpg"
+ }
+]
