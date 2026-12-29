@@ -1,0 +1,14 @@
+{
+ "id": "20261230-bigface-a",
+ "finished_at": "2026-12-30T08:54:27+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=BR7TdXnriVg",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 149MB"
+  }
+ ]
+}
