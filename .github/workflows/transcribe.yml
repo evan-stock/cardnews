@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: (sudo apt-get update -qq && sudo apt-get install -y -qq --fix-missing ffmpeg) && pip install -q faster-whisper
+      - run: pip install -q faster-whisper
       - name: transcribe
         run: |
           python3 - <<'PY'
@@ -25,7 +25,7 @@ jobs:
               h=int(t//3600); mi=int(t%3600//60); s=t%60
               return f"{h:02d}:{mi:02d}:{int(s):02d},{int(round((s-int(s))*1000)):03d}"
           for f in cfg['files']:
-              a=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','f32le','-'],capture_output=True,check=True).stdout,np.float32)
+              a=f
               segs,_=m.transcribe(a, language=cfg.get('lang','en'), word_timestamps=True, vad_filter=False)
               out=[]; srt=[]
               for i,s in enumerate(segs,1):
