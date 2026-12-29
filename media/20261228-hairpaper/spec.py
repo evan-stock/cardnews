@@ -14,4 +14,4 @@ json.dump([{"out":I+"08.jpg","sub":"누리꾼 반응","title":"","note":"온라�
  "저 ㅂㅅ논문때문에 수십조 공중분해 됨.",
  "학자들이 ai에 대해서 좋은 말 안 하던 이유가 있었네",
  "ai가 못 찾았으면 아직도 후퇴중이었겠네",
- "머리털 나는 약 : 씨X"]}],open(I+"react.json","w"),ensure_ascii=False,indent=1)
+ "온 세상이 사기판"]}],open(I+"react.json","w"),ensure_ascii=False,indent=1)
