@@ -1,0 +1,18 @@
+{
+ "id": "20261230-bigface-b",
+ "finished_at": "2026-12-30T08:57:32+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=BR7TdXnriVg",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261230-bigface-b/video/y1.mp4",
+   "mb": 84.7,
+   "error": "재시도 실패",
+   "view_count": 5940694,
+   "title": "역겨워서 다 뱉어버린 상한 음식을 파는 역대급 쓰레기 식당"
+  }
+ ]
+}
