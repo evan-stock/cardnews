@@ -35,52 +35,6 @@
   ]
  },
  {
-  "id": "20261221-caugm",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261221-caugm/01.jpg",
-   "media/20261221-caugm/02.mp4",
-   "media/20261221-caugm/02_still.jpg",
-   "media/20261221-caugm/03.mp4",
-   "media/20261221-caugm/03_still.jpg",
-   "media/20261221-caugm/04.mp4",
-   "media/20261221-caugm/04_still.jpg",
-   "media/20261221-caugm/05.mp4",
-   "media/20261221-caugm/05_still.jpg",
-   "media/20261221-caugm/06.mp4",
-   "media/20261221-caugm/06_still.jpg",
-   "media/20261221-caugm/07.mp4",
-   "media/20261221-caugm/07_still.jpg",
-   "media/20261221-caugm/08.jpg",
-   "media/20261221-caugm/all.jpg"
-  ]
- },
- {
-  "id": "20261222-pnuduo",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261222-pnuduo/01.jpg",
-   "media/20261222-pnuduo/02.mp4",
-   "media/20261222-pnuduo/02_still.jpg",
-   "media/20261222-pnuduo/03.mp4",
-   "media/20261222-pnuduo/03_still.jpg",
-   "media/20261222-pnuduo/04.mp4",
-   "media/20261222-pnuduo/04_still.jpg",
-   "media/20261222-pnuduo/05.mp4",
-   "media/20261222-pnuduo/05_still.jpg",
-   "media/20261222-pnuduo/06.mp4",
-   "media/20261222-pnuduo/06_still.jpg",
-   "media/20261222-pnuduo/07.mp4",
-   "media/20261222-pnuduo/07_still.jpg",
-   "media/20261222-pnuduo/08.mp4",
-   "media/20261222-pnuduo/08_still.jpg",
-   "media/20261222-pnuduo/09.mp4",
-   "media/20261222-pnuduo/09_still.jpg",
-   "media/20261222-pnuduo/10.jpg",
-   "media/20261222-pnuduo/all.jpg"
-  ]
- },
- {
   "id": "20261223-bokunion",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -617,6 +571,20 @@
   ]
  },
  {
+  "id": "20261229-gwanse",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-gwanse/01.jpg",
+   "media/20261229-gwanse/02.jpg",
+   "media/20261229-gwanse/03.jpg",
+   "media/20261229-gwanse/04.jpg",
+   "media/20261229-gwanse/05.jpg",
+   "media/20261229-gwanse/06.jpg",
+   "media/20261229-gwanse/07.jpg",
+   "media/20261229-gwanse/08.jpg"
+  ]
+ },
+ {
   "id": "20261229-knuquotes",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -645,6 +613,36 @@
    "media/20261229-samcheokdive/07.jpg",
    "media/20261229-samcheokdive/08.jpg",
    "media/20261229-samcheokdive/09.jpg"
+  ]
+ },
+ {
+  "id": "20261229-semugf",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-semugf/01.jpg",
+   "media/20261229-semugf/02.jpg",
+   "media/20261229-semugf/03.jpg",
+   "media/20261229-semugf/04.jpg",
+   "media/20261229-semugf/05.jpg",
+   "media/20261229-semugf/06.jpg",
+   "media/20261229-semugf/07.jpg",
+   "media/20261229-semugf/08.jpg",
+   "media/20261229-semugf/09.jpg"
+  ]
+ },
+ {
+  "id": "20261229-skydivestar",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261229-skydivestar/01.jpg",
+   "media/20261229-skydivestar/02.jpg",
+   "media/20261229-skydivestar/03.mp4",
+   "media/20261229-skydivestar/04.mp4",
+   "media/20261229-skydivestar/05.mp4",
+   "media/20261229-skydivestar/06.mp4",
+   "media/20261229-skydivestar/07.mp4",
+   "media/20261229-skydivestar/08.mp4",
+   "media/20261229-skydivestar/09.jpg"
   ]
  }
 ]
