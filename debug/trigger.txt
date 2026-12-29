@@ -1,20 +1,15 @@
-get 20261217-spy8y https://i.ytimg.com/vi/8SfIwPYGV8U/maxresdefault.jpg yt_8SfIwPYGV8U_maxresdefault.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/8SfIwPYGV8U/maxres1.jpg yt_8SfIwPYGV8U_maxres1.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/8SfIwPYGV8U/maxres2.jpg yt_8SfIwPYGV8U_maxres2.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/8SfIwPYGV8U/maxres3.jpg yt_8SfIwPYGV8U_maxres3.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/wx8kRTUqGnY/maxresdefault.jpg yt_wx8kRTUqGnY_maxresdefault.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/wx8kRTUqGnY/maxres1.jpg yt_wx8kRTUqGnY_maxres1.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/wx8kRTUqGnY/maxres2.jpg yt_wx8kRTUqGnY_maxres2.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/wx8kRTUqGnY/maxres3.jpg yt_wx8kRTUqGnY_maxres3.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/Va36uiP3dJo/maxresdefault.jpg yt_Va36uiP3dJo_maxresdefault.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/Va36uiP3dJo/maxres1.jpg yt_Va36uiP3dJo_maxres1.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/Va36uiP3dJo/maxres2.jpg yt_Va36uiP3dJo_maxres2.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/Va36uiP3dJo/maxres3.jpg yt_Va36uiP3dJo_maxres3.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/ccmFNjjfUKo/maxresdefault.jpg yt_ccmFNjjfUKo_maxresdefault.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/ccmFNjjfUKo/maxres1.jpg yt_ccmFNjjfUKo_maxres1.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/ccmFNjjfUKo/maxres2.jpg yt_ccmFNjjfUKo_maxres2.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/ccmFNjjfUKo/maxres3.jpg yt_ccmFNjjfUKo_maxres3.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/SyVHdZDgS5U/maxresdefault.jpg yt_SyVHdZDgS5U_maxresdefault.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/SyVHdZDgS5U/maxres1.jpg yt_SyVHdZDgS5U_maxres1.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/SyVHdZDgS5U/maxres2.jpg yt_SyVHdZDgS5U_maxres2.jpg
-get 20261217-spy8y https://i.ytimg.com/vi/SyVHdZDgS5U/maxres3.jpg yt_SyVHdZDgS5U_maxres3.jpg
+shot 20261229-gwanse https://news.sbs.co.kr/news/endPage.do?news_id=N1008913779 sbs desk
+shot 20261229-gwanse https://www.khan.co.kr/article/202612282045001/ khan desk
+shot 20261229-gwanse https://view.asiae.co.kr/article/2026122821323508614 asiae desk
+shot 20261229-gwanse https://www.news1.kr/society/incident-accident/6398543 news1 desk
+shot 20261229-gwanse https://www.wikitree.co.kr/articles/1187097 wikitree desk
+shot 20261229-gwanse https://www.hankyung.com/article/2026122415817 hk1 desk
+shot 20261229-gwanse https://www.hankyung.com/article/2026122520897 hk2 desk
+shot 20261229-gwanse https://www.heraldk.com/article/2026122404540694056 herald desk
+shot 20261229-gwanse https://www.daejonilbo.com/news/articleView.html?idxno=2313998 daejon desk
+shot 20261229-gwanse https://news.jkn.co.kr/post/1098385 jkn desk
+shot 20261229-gwanse https://www.jemin.com/news/articleView.html?idxno=855045 jemin desk
+shot 20261229-gwanse https://www.newsspace.kr/news/article.html?no=17872 newsspace desk
+shot 20261229-gwanse https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240187 wowtv desk
+shot 20261229-gwanse https://www.pressian.com/pages/articles/2026122514282509145 pressian desk
+shot 20261229-gwanse https://www.naewoeilbo.com/news/articleView.html?idxno=2485227 naewoe desk
