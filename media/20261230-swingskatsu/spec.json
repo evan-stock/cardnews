@@ -4,23 +4,11 @@
   "kind": "single",
   "fit": "contain",
   "sub": "",
-  "box_w": 860,
-  "cap_max_h": 860,
-  "cap": "media/20261230-swingskatsu/cand/raspo_c.png",
-  "src": "사진: MBC 라디오스타(2020.12.30)",
-  "title": "원래 '돈까스' 하면\n10년 넘게 스윙스였음",
-  "out": "media/20261230-swingskatsu/02.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "sub": "",
   "box_w": 550,
   "cap_max_h": 860,
   "cap": "media/20261230-swingskatsu/cand/story_c.png",
   "src": "스윙스 인스타그램 스토리 · 합성 이미지",
-  "title": "그걸 본 '원조' 스윙스\n타이틀 뺏겼다고 인정함ㅋㅋ",
-  "out": "media/20261230-swingskatsu/05.jpg"
+  "title": "10년 넘게 '돈까스'였던 스윙스\n타이틀 뺏겼다고 인정함ㅋㅋ",
+  "out": "media/20261230-swingskatsu/03.jpg"
  }
 ]

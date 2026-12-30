@@ -1,4 +1,4 @@
-"""3·4장: 6번 흰 배경 틀에 영상과 실제 말자막. 저장소 맨 위에서 실행."""
+"""2·4장: 6번 흰 배경 틀에 영상과 실제 말자막. 저장소 맨 위에서 실행."""
 import subprocess, sys
 sys.path.insert(0, "scripts")
 import numpy as np
@@ -26,5 +26,5 @@ def make(clip, audio, crop, BW, BH, T, src, title, subs, out):
     subprocess.run(cmd, check=True)
 SRC = "온라인 커뮤니티 확산 영상(원 게시자 미상)"
 from subs import SEO, STU, T4
-make(D + "video/seo.mp4", D + "video/seo.mp4", "crop=720:840:0:0", 720, 840, 12.8, SRC, "근데 서영교가 나타나더니\n시민 '돈까스'를 집어감ㄷㄷ", SEO, "03.mp4")
-make(D + "video/student_blur.mp4", D + "video/student.mp4", "crop=1048:502:0:0", 1000, 480, T4, SRC, "급기야 여의도 집회에선\n'뱉어내라' 구호까지 등장", STU, "04.mp4")
+make(D + "video/seo.mp4", D + "video/seo.mp4", "crop=720:840:0:0", 720, 840, 12.8, SRC, "밥 먹던 시민한테 가서\n'돈까스' 집어간 서영교ㄷㄷ", SEO, "02.mp4")
+make(D + "video/student_blur.mp4", D + "video/student.mp4", "crop=1048:502:0:0", 1000, 480, T4, SRC, "이미 여의도 집회에선\n'뱉어내라' 구호까지 나옴", STU, "04.mp4")
