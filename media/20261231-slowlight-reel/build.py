@@ -32,12 +32,12 @@ for j,(t0,t1,s,b1,b2) in enumerate(C):
     d.text((70,1500),b1,font=f,fill=W,anchor='ls'); d.text((70,1585),b2,font=f,fill=Y,anchor='ls'); im.save(f'{R}/c{j}.png')
     inp+=['-i',f'{R}/c{j}.png']; fc+=f";[{last}][{j+2}:v]overlay=enable='gte(t,{t0})*lt(t,{t1})'[c{j}]"; last=f'c{j}'
 subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f';[{last}]setpts=PTS-STARTPTS[v]','-map','[v]','-map','0:a','-af','asetpts=PTS-STARTPTS,volume=2dB,alimiter=limit=0.9:level=false,afade=t=out:st=24.6:d=0.4','-r','30','-c:v','libx264','-crf','17','-preset','slow','-pix_fmt','yuv420p','-c:a','aac','-ar','48000','-b:a','160k','-use_editlist','0','-movflags','+faststart',f'{OUT}/reel.mp4'],check=True)
-# 커버: 릴스 탭 3:4(y 240~1680) 안에 제목이 다 들어가게. 그라데이션 없음
+# 커버: reel_overlay.py 치수(118px, 기준선 1675, 줄간격 140, 사진 y=330). 릴스 탭은 9:16 전체가 보임(2026-12-31 사용자 캡처)
 def cover(ss,x,out):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(ss),'-i',SRC,'-frames:v','1',f'{R}/cov.png'],check=True)
     p=Image.open(f'{R}/cov.png').convert('RGBA').crop((x,0,x+2160,1440)).resize((1080,720),Image.LANCZOS)
-    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,390)); logo(im,44,1160)
-    d=ImageDraw.Draw(im); f=ImageFont.truetype(FB,104)
-    for i,l in enumerate(T): fit(d,l,f); d.text((70,1342+i*134),l,font=f,fill=[W,Y][i],anchor='ls')
+    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,330)); logo(im,44,1343)
+    d=ImageDraw.Draw(im); f=ImageFont.truetype(FB,118)
+    for i,l in enumerate(T): d.text((70,1535+i*140),l,font=f,fill=[W,Y][i],anchor='ls')
     im.convert('RGB').save(out,quality=93)
 cover(2.75,400,f'{OUT}/reel_cover.jpg'); cover(10.4,0,f'{R}/cB.jpg'); cover(23.6,200,f'{R}/cC.jpg')
