@@ -1,17 +1,7 @@
-get 20261230-nhis https://cdn.hansbiz.co.kr/news/photo/202612/899386_927139_586.jpg hans.jpg
-shot 20261230-nhis https://www.nursenews.co.kr/news/articleView.html?idxno=49595 nurse desk
-shot 20261230-nhis http://www.hansbiz.co.kr/news/articleView.html?idxno=899386 hansp desk
-shot 20261230-nhis https://www.segye.com/newsView/20261229509507 segye desk
-shot 20261230-nhis https://www.sedaily.com/article/20132228 sed desk
-shot 20261230-nhis https://view.asiae.co.kr/article/2026122817200950605 asiae desk
-shot 20261230-nhis https://www.kado.net/news/articleView.html?idxno=2094487 kado desk
-shot 20261230-nhis https://news.jkn.co.kr/post/1206686 jkn desk
-shot 20261230-nhis https://www.hankyung.com/article/2026122991341 hk desk
-shot 20261230-nhis https://www.daejonilbo.com/news/articleView.html?idxno=2323874 dj desk
-shot 20261230-nhis https://www.ajunews.com/view/20261229135049659 aju desk
-shot 20261230-nhis https://www.doctorsnews.co.kr/news/articleView.html?idxno=200811 doc desk
-shot 20261230-nhis https://m.news.nate.com/view/20261229n20079 nate1
-shot 20261230-nhis https://m.news.nate.com/view/20261229n23427 nate2
-shot 20261230-nhis https://m.news.nate.com/view/20261130n10175 nate3
-shot 20261230-nhis https://v.daum.net/v/20260624122156536 bai desk
-shot 20261230-nhis https://mobile.newsis.com/view/NISX20260514_0003628909 bai2
+get 20261230-nhis https://www.sedaily.com/article/20132228 sed.html
+get 20261230-nhis https://www.segye.com/newsView/20261229509507 segye.html
+get 20261230-nhis https://m.news.nate.com/view/20261229n20079 nate1.html
+get 20261230-nhis https://www.nursenews.co.kr/news/articleView.html?idxno=49595 nurse.html
+get 20261230-nhis https://view.asiae.co.kr/article/2026122817200950605 asiae.html
+get 20261230-nhis https://www.doctorsnews.co.kr/news/articleView.html?idxno=200811 doc.html
+get 20261230-nhis https://mobile.newsis.com/view/NISX20260514_0003628909 bai2.html
