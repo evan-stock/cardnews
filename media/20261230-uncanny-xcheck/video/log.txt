@@ -1,0 +1,8 @@
+ERROR: [twitter] 2137707469501792591: No video could be found in this tweet
+영상 없는 글(글만/삭제됨): https://x.com/tesla_teslaway/status/2137707469501792591
+실패: https://x.com/tesla_teslaway/status/2137707469501792591
+total 16
+drwxr-xr-x 2 runner runner 4096 Dec 30 00:08 .
+drwxr-xr-x 3 runner runner 4096 Dec 30 00:08 ..
+-rw-r--r-- 1 runner runner  233 Dec 30 00:08 log.txt
+-rw-r--r-- 1 runner runner 3726 Dec 30 00:08 x1.json
