@@ -14,7 +14,7 @@ UP = 130
 bg = Image.new("RGB", (1080, 1350), (8, 8, 10)); fm = Image.new("L", (1, 1352), 255)
 for yy in range(1100, 1352): fm.putpixel((0, yy), round(255 * (1351 - yy) / 251))
 bg.paste(g, (0, -UP), fm.resize((1080, 1352))); bg.save(C + "/cover_bg.png")
-subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"/cover_bg.png",D+"/01.jpg","이승엽 '레전드' 미담","사인 부탁에 '후다닥'","남의 아들 같지|않으셨답니다","600"],check=True)
+subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"/cover_bg.png",D+"/01.jpg","아들 입대시킨 '이승엽'","식당서 '후다닥' 나간 이유","남의 아들 같지|않으셨답니다","600"],check=True)
 grab(28.6, (0, 540, 1080, 780), C + "/soldiers.png")
 card = Image.open(C + "/soldiers.png").convert("RGB").resize((400, 289), Image.LANCZOS)
 im = Image.open(D + "/01.jpg").convert("RGB"); cx, cy = 640, 280
@@ -29,7 +29,7 @@ for x0, y0, x1 in ((358*s, 39*s, 537*s), (20*s, 75*s, 158*s)): d.line((x0, y0, x
 t.save(C + "/s5.png")
 cards = [
  ("03.jpg","s3.png",SRC,"마침 다음 날이 최근 입대한 큰아들 첫 면회","남의 아들 같지 않았던\n'군인 아빠' 이승엽",{}),
- ("05.jpg","s5.png","대구 냉면집 인스타그램(2026.12.29)","그럼 사인이라도 해 주고 가시라 붙잡았지만","사인 한 장 안 남기고\n'쿨하게' 떠난 국민타자",{"pad":40,"box_bg":(37,40,47)}),
+ ("05.jpg","s5.png","대구 냉면집 인스타그램(2026.12.29)","그럼 사인이라도 해 주고 가시라 붙잡았지만","사인 부탁이 '민망해서'\n후다닥 나간 국민타자",{"pad":40,"box_bg":(37,40,47)}),
 ]
 for o, c, src, sub, ti, ex in cards:
     single({**base, "cap": f"{C}/{c}", "src": src, "sub": sub, "title": ti, **ex}).save(f"{D}/{o}", quality=93)
