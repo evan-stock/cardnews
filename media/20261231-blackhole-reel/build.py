@@ -12,7 +12,7 @@ top=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(top); logo(top,46,
 f=ImageFont.truetype(FX,34); tag='클로드 오퍼스 5.6'; tw=d.textlength(tag,font=f)
 d.rounded_rectangle((70,398,106+tw,450),radius=8,fill=Y); d.text((88,424),tag,font=f,fill=(0,0,0),anchor='lm')
 f=ImageFont.truetype(FB,78)
-for i,l in enumerate(["AI한테 '블랙홀'","'추락' 시켜 봤더니"]):
+for i,l in enumerate(["'블랙홀' 빠지면 보이는 것","AI가 '5시간 반' 만에 구현"]):
     fit(d,l,f); d.text((70,545+i*92),l,font=f,fill=[W,Y][i],anchor='ls')
 top.save(f'{R}/top.png')
 S=[ # ss, dur, [(t0,t1,작은 줄,굵은1,굵은2)]
