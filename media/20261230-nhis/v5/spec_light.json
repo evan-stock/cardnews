@@ -1,0 +1,146 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_bai.png",
+  "src": "사진: 의협신문",
+  "sub": "12월 29일 감사원 발표, 건보공단이 정부 한도를 넘겨",
+  "title": "직원 인건비로 8년간\n무려 '5,192억'을 더 썼다",
+  "out": "media/20261230-nhis/v5/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_desk.png",
+  "src": "사진: 연합뉴스(서울의 한 건보공단 지사)",
+  "sub": "방법은 인건비 한도를 계산하는 엑셀이었다",
+  "title": "월급 적은 5·6급 직원이\n엑셀에선 '4급'으로 둔갑",
+  "out": "media/20261230-nhis/v5/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_chart.png",
+  "src": "자료: 감사원 감사보고서 표 8",
+  "sub": "그렇게 생긴 여윳돈으로 해마다 월급을 올리면서",
+  "title": "117억이던 초과액이\n7년 만에 '11배'로 뛰었다",
+  "out": "media/20261230-nhis/v5/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_docs.png",
+  "src": "자료: 감사원 감사보고서",
+  "sub": "2015년 내부 문서에 이미 '추가 가용재원'이라고 적음",
+  "title": "심지어 '알고' 있었다\n담당자는 \"좋은 기회\"라고 진술",
+  "out": "media/20261230-nhis/v5/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_mute.png",
+  "src": "자료: 감사원 감사보고서",
+  "sub": "2024년 결국 들켰는데, 그해 8월 기재부와 만난 자리",
+  "title": "노조 관리하라고 했더니\n'입막음' 이미 해놨다고 함",
+  "out": "media/20261230-nhis/v5/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_hq.png",
+  "src": "사진: 국민건강보험공단",
+  "sub": "위반 금액이 확정되고 보름 뒤, 규정보다 72억 많게",
+  "title": "반성은커녕 성과급으로\n'510억'을 통 크게 쐈다",
+  "out": "media/20261230-nhis/v5/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_bill.png",
+  "src": "사진: 뉴스1(서울 종로구 건보공단 지사)",
+  "sub": "8년간 더 쓴 5,192억 가운데",
+  "title": "건보료 등 보험 재정에서\n'4,292억'이나 빠져나감",
+  "out": "media/20261230-nhis/v5/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_left.png",
+  "src": "사진: 연합뉴스",
+  "sub": "한 번에 안 깎고 12년에 나눠 깎기로 해서 2035년까지",
+  "title": "그런데 이게 끝이 아니다\n최대 '7,717억' 더 나갈 판",
+  "out": "media/20261230-nhis/v5/09.jpg"
+ }
+]
