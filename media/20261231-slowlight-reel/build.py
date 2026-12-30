@@ -3,7 +3,7 @@ import subprocess
 from PIL import Image, ImageDraw, ImageFont
 R='/tmp/sl'; SRC='/tmp/x/v.mp4'; OUT='media/20261231-slowlight-reel'
 FB='assets/fonts/Pretendard-Black.otf'; FM='assets/fonts/Pretendard-Medium.otf'; FX='assets/fonts/Pretendard-ExtraBold.otf'
-Y=(255,216,77); W=(255,255,255); BY=716; T=["'빛'이 느려지면 겪는 일","AI가 '코드'로 구현"]
+Y=(255,216,77); W=(255,255,255); BY=716; T=["빛이 '초속 4m'로","느려진 세상"]
 def logo(im,h,y):
     lg=Image.open('brand/logo_typo_A.png').convert('RGBA'); im.alpha_composite(lg.resize((int(lg.width*h/lg.height),h),Image.LANCZOS),(70,y))
 def fit(d,t,f):
@@ -14,7 +14,7 @@ d.rounded_rectangle((70,398,106+tw,450),radius=8,fill=Y); d.text((88,424),tag,fo
 f=ImageFont.truetype(FB,78)
 for i,l in enumerate(T): fit(d,l,f); d.text((70,545+i*92),l,font=f,fill=[W,Y][i],anchor='ls')
 top.save(f'{R}/top.png')
-C=[(0,2.2,'원래는 1초에 약 30만 km','빛이 1초에 단 4m,',"'사람 달리기'만큼 느리다면"),
+C=[(0,2.2,'원래는 1초에 약 30만 km',"빛이 '사람 달리기'만큼",'느려졌다면'),
  (2.2,4.7,'나는 이미 손을 들었는데',"'그림자'는 가만히 있다가",'한 박자 늦게 듭니다'),
  (4.7,7.4,'주먹을 쥐고 손을 내려도',"그림자는 '아직도'",'손을 들고 있습니다'),
  (7.4,10.6,'영상 생성 AI가 아닙니다','동물도 식물도 바위도',"AI가 '코드'로 만든 것"),
@@ -36,8 +36,8 @@ subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f';[{last}]
 def cover(ss,x,out):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(ss),'-i',SRC,'-frames:v','1',f'{R}/cov.png'],check=True)
     p=Image.open(f'{R}/cov.png').convert('RGBA').crop((x,0,x+2160,1440)).resize((1080,720),Image.LANCZOS)
-    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,330)); logo(im,44,1203)
+    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,330)); logo(im,44,1343)
     d=ImageDraw.Draw(im); f=ImageFont.truetype(FB,118)
-    for i,l in enumerate(["'빛'이 느려지면",'겪는 일',T[1]]): fit(d,l,f); d.text((70,1395+i*140),l,font=f,fill=[W,W,Y][i],anchor='ls')
+    for i,l in enumerate(T): fit(d,l,f); d.text((70,1535+i*140),l,font=f,fill=[W,Y][i],anchor='ls')
     im.convert('RGB').save(out,quality=93)
 cover(2.75,400,f'{OUT}/reel_cover.jpg'); cover(10.4,0,f'{R}/cB.jpg'); cover(23.6,200,f'{R}/cC.jpg')
