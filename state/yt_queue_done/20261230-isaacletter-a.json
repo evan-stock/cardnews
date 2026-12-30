@@ -1,0 +1,18 @@
+{
+ "id": "20261230-isaacletter-a",
+ "finished_at": "2026-12-30T23:23:16+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=016zOo68vjA",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261230-isaacletter-a/video/y1.mp4",
+   "mb": 58.8,
+   "error": "재시도 실패",
+   "view_count": 540836,
+   "title": "햄스페셜 70개와 이삭에서 온 편지"
+  }
+ ]
+}
