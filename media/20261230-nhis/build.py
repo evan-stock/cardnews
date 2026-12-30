@@ -24,8 +24,7 @@ R = [("p_bai.png", "사진: 의협신문", "12월 29일 감사원이 공개한 �
 rows = []
 for i, (n, src, u, t) in enumerate(R):
     if not os.path.exists(C + n): print("사진 없음", n); continue
-    rows.append(dict(kind="single", fit="contain", box_w=1000, cap_max_h=880, sub_pos="below", box_bg=[12, 12, 14] if n == "p_chart.png" else [255] * 3, cap=C + n, src=src, sub=u, title=t, out=f"{D}{i + 2:02d}.jpg"))
-json.dump(rows, open(D + "spec4.json", "w"), ensure_ascii=False, indent=1)
-subprocess.run([sys.executable, "scripts/video_cap_card.py", D + "spec4.json"], check=True)
-r = json.load(open(D + "react.json")); r[0].update(kind="reactions", bg=D + "cand/cover_bg.jpg"); json.dump(r, open(D + "react.json", "w"), ensure_ascii=False, indent=1)
-subprocess.run([sys.executable, "scripts/graphic_cards.py", D + "react.json"], check=True)
+    rows.append(dict(theme="light", kind="single", fit="contain", box_w=1000, cap_max_h=880, sub_pos="below", box_bg=[255] * 3, cap=C + n, src=src, sub=u, title=t, out=f"{D}{i + 2:02d}.jpg"))
+json.dump(rows, open(D + "spec_light.json", "w"), ensure_ascii=False, indent=1)
+subprocess.run([sys.executable, "scripts/video_cap_card.py", D + "spec_light.json"], check=True)
+subprocess.run([sys.executable, "scripts/react_light.py", D + "react.json"], check=True)
