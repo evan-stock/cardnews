@@ -1,0 +1,74 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_desk.png",
+  "src": "사진: 연합뉴스(서울의 한 건보공단 지사)",
+  "sub": "월급 적은 5·6급 직원 수를 4급 칸에 넣어 한도 부풀리기",
+  "title": "5·6급을 '4급'으로 계산?\n이게 어떻게 가능하냐",
+  "out": "media/20261230-nhis/v3/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_mute.png",
+  "src": "자료: 감사원 감사보고서",
+  "sub": "2024년 8월, 노조 관리하라는 기재부 요구에 공단이 한 답",
+  "title": "노조 '입막음' 해놨다니\n이게 말이 되나??",
+  "out": "media/20261230-nhis/v3/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_hq.png",
+  "src": "사진: 국민건강보험공단",
+  "sub": "2024년 12월 지급, 규정보다 72억 많은 돈",
+  "title": "위반 확정 보름 뒤에\n성과급 '510억'을 줬다고??",
+  "out": "media/20261230-nhis/v3/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-nhis/cand/p_left.png",
+  "src": "사진: 연합뉴스",
+  "sub": "2035년까지 최대 7,717억이 더 나갈 수 있다는 감사원 추산",
+  "title": "이걸 '12년' 나눠 깎는다고?\n그 돈은 결국 누가 내냐",
+  "out": "media/20261230-nhis/v3/09.jpg"
+ }
+]
