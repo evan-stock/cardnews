@@ -13,11 +13,7 @@ zx,zy=190,945; im.paste(z,(zx,zy)); d.rectangle((zx-5,zy-5,zx+1624,zy+404),outli
 d.rectangle((zx+24*5,zy+36*5+4,zx+150*5,zy+36*5+14),fill=R)
 im.save(C+"p3.png")
 # 4장 기사 문단(제목 + SKT 답변)
-p=op("art.png"); k=4; d=ImageDraw.Draw(p)
-UL=[[236, 1580, 173.609375, 21], [15, 1608.078125, 392.109375, 21], [15, 1636.15625, 17.703125, 21]]; E=[15, 1720.390625, 22.59375, 21]; y0=1461.6875
-for x,yy,ww,h in UL: d.rectangle((x*k,(yy+h-y0)*k+2,(x+ww)*k,(yy+h-y0)*k+10),fill=R)
-d.rectangle(((E[0]+E[2])*k+4,(E[1]-y0)*k-4,p.width,p.height),fill=(255,255,255))
-o=Image.new("RGB",(p.width+20,p.height+70),(255,255,255)); o.paste(p,(10,40)); o.save(C+"p4.png")
+# cand/p4.png 은 완성된 캡처(원본 art.png 는 지움)
 # 5장 김장겸 (워터마크 줄 잘라냄)
 op("kim1.jpg").crop((0,20,1200,705)).save(C+"p7.png")
 L=[("p2","사진: 뉴스1(2026.12.14 출시 행사)","12월 15일 문을 연 전 국민 무료 AI 서비스","내년 예산만 '2,500억'\n정부가 미는 모두의 AI"),

@@ -65,47 +65,11 @@
    255,
    255
   ],
-  "cap": "media/20261230-moduainamu/cand/p5.png",
-  "src": "나무위키 대문(2026.12.30)",
-  "sub": "그런데 정작 나무위키는 대문에서",
-  "title": "누구나 고칠 수 있어서\n'검증 안 된 글' 있다고 인정",
-  "out": "media/20261230-moduainamu/05.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261230-moduainamu/cand/p6.png",
-  "src": "사진: 연합뉴스(2026.12.23 개인정보위 전체회의)",
-  "sub": "게다가 2025년 정부가 경찰에 고발한 곳",
-  "title": "자료 내라는 요구를\n'9번 모두' 거부한 나무위키",
-  "out": "media/20261230-moduainamu/06.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
   "cap": "media/20261230-moduainamu/cand/p7.png",
   "src": "사진: 연합뉴스(2025.10.24 김장겸 의원)",
-  "sub": "국민의힘 김장겸 의원은 “막대한 국민 혈세”로",
+  "sub": "이를 본 김장겸 의원은 “막대한 국민 혈세”로",
   "title": "“'허위 정보 확성기'를\n만든 셈”이라고 직격",
-  "out": "media/20261230-moduainamu/07.jpg",
+  "out": "media/20261230-moduainamu/05.jpg",
   "body": "SKT는 “서비스 수정 검토에 착수하겠다”고 답했습니다."
  }
 ]
