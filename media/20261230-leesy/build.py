@@ -14,12 +14,7 @@ UP = 130
 bg = Image.new("RGB", (1080, 1350), (8, 8, 10)); fm = Image.new("L", (1, 1352), 255)
 for yy in range(1100, 1352): fm.putpixel((0, yy), round(255 * (1351 - yy) / 251))
 bg.paste(g, (0, -UP), fm.resize((1080, 1352))); bg.save(C + "/cover_bg.png")
-subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"/cover_bg.png",D+"/01.jpg","아들 입대시킨 '이승엽'","식당서 '후다닥' 나간 이유","남의 아들 같지|않으셨답니다","600"],check=True)
-grab(28.6, (0, 540, 1080, 780), C + "/soldiers.png")
-card = Image.open(C + "/soldiers.png").convert("RGB").resize((400, 289), Image.LANCZOS)
-im = Image.open(D + "/01.jpg").convert("RGB"); cx, cy = 640, 280
-sh = Image.new("L", im.size, 0); ImageDraw.Draw(sh).rectangle((cx+6, cy+10, cx+406, cy+299), fill=150)
-im.paste((0,0,0), (0,0), sh.filter(ImageFilter.GaussianBlur(16))); im.paste(card, (cx, cy)); im.save(D + "/01.jpg", quality=93)
+subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"/cover_bg.png",D+"/01.jpg","아들 입대시킨 '이승엽'","식당서 '후다닥' 나간 이유","사인이라도|해주고 가시라니까","520"],check=True)
 # 안쪽 사진 장
 base = dict(theme="light", kind="single", fit="contain", box_w=1000, cap_max_h=880)
 grab(28.6, (0, 420, 1080, 900), C + "/s3.png")
