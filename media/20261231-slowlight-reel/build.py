@@ -36,8 +36,8 @@ subprocess.run(['ffmpeg','-v','error','-y',*inp,'-filter_complex',fc+f';[{last}]
 def cover(ss,x,out):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(ss),'-i',SRC,'-frames:v','1',f'{R}/cov.png'],check=True)
     p=Image.open(f'{R}/cov.png').convert('RGBA').crop((x,0,x+2160,1440)).resize((1080,720),Image.LANCZOS)
-    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,330)); logo(im,44,1343)
+    im=Image.new('RGBA',(1080,1920),(0,0,0,255)); im.paste(p,(0,330)); logo(im,44,1203)
     d=ImageDraw.Draw(im); f=ImageFont.truetype(FB,118)
-    for i,l in enumerate(T): d.text((70,1535+i*140),l,font=f,fill=[W,Y][i],anchor='ls')
+    for i,l in enumerate(["'빛'이 느려지면",'겪는 일',T[1]]): fit(d,l,f); d.text((70,1395+i*140),l,font=f,fill=[W,W,Y][i],anchor='ls')
     im.convert('RGB').save(out,quality=93)
 cover(2.75,400,f'{OUT}/reel_cover.jpg'); cover(10.4,0,f'{R}/cB.jpg'); cover(23.6,200,f'{R}/cC.jpg')
