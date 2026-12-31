@@ -113,6 +113,6 @@ for i, (dt, s, p) in enumerate(ROWS):
     d.text((965, y + 22), f"{p}%", font=F("Black", 32), fill=(24, 24, 28), anchor="rm")
 t.save(D + "cand/table.png")
 v.single({"kind": "single", "theme": "light", "box_w": 960, "cap": D + "cand/table.png", "cap_max_h": 1000, "src": "자료: Kevin Xu(알파AI) 영상, 2026.12.27", "sub": "1년 치 예언 18개, 확률까지 한눈에", "title": "과연 연말에 '몇 개'나\n'진짜' 뉴스로 나올까"}).save(D + "09.jpg", quality=93)
-json.dump([{"kind": "reactions", "sub": "누리꾼 반응", "items": ["AI인척하고 사실 외계인이\n딸깍하고 있는거 아니냐", "1퍼짜리는 뭔뎈ㅋㅋㅋ", "외계인 침공하면 주식 휴장하냐?", "타임지 올해의 인물 AI 선정 (13%)\n이건 왠쥐 그럴듯 한데", "오 닥터 클로드의 타임스톤"],
+json.dump([{"kind": "reactions", "sub": "누리꾼 반응", "items": ["AI인척하고 사실 외계인이\n딸깍하고 있는거 아니냐", "1퍼짜리는 뭔뎈ㅋㅋㅋ", "아직 오지도 않은 미래인데\n왠지 다 맞는 것 같기도 해", "타임지 올해의 인물 AI 선정 (13%)\n이건 왠쥐 그럴듯 한데", "오 닥터 클로드의 타임스톤"],
   "title": "", "note": "온라인 커뮤니티 반응(2026.12.28~31)", "out": D + "10.jpg"}], open(D + "react.json", "w"), ensure_ascii=False, indent=1)
 subprocess.run([sys.executable, "scripts/react_light.py", D + "react.json"], check=True)
