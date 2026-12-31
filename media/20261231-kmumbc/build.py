@@ -18,8 +18,6 @@ def sub(img,lines,out):   # 장면 위 말자막(ExtraBold, 검은 외곽선)
         y=H-62-(len(lines)-1-i)*112; segs=[(x,k%2) for k,x in enumerate(t.split("'")) if x]; x=(W-sum(d.textlength(a,font=ft) for a,_ in segs))/2
         for a,h in segs: d.text((x,y),a,font=ft,fill=YE if h else (255,255,255),stroke_width=6,stroke_fill=(0,0,0),anchor="ls"); x+=d.textlength(a,font=ft)
     im.convert("RGB").save(C+out)
-sub(op("f66.png").crop((170,232,1010,790)),["어쩌다가 입에 '자물쇠'를","차신 겁니까?"],"p4.png")
-sub(op("f90.png").crop((250,300,870,790)),["'공영방송 이름표'부터","떼십시오"],"p7.png")
 # 3장: 9번 대 0번
 g=Image.new("RGB",(1500,1010),(255,255,255)); d=ImageDraw.Draw(g)
 d.text((90,70),"뉴스데스크 클로징 앵커 논평",font=F("Black",64),fill=INK)
@@ -39,12 +37,10 @@ art("art_mt.png",(30,40,1130,770),[(348,1084,546)],"p5.png")
 art("art_hr.png",(30,40,1230,440),[(412,866,398)],"p6.png")
 L=[("p2","화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)","12월 29일 계명대, 대법원장 탄핵 규탄 학생총회","철학과 25학번이 마이크 잡고\n'MBC'를 콕 집어 불렀다"),
 ("p3","자료: 아주경제(2026.12.21) 보도","학생이 댄 숫자를 보도로 확인해 보니","그땐 열흘에 '9번'이던 논평\n이번엔 '단 한 번'도 없음"),
-("p4","화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)","숫자를 댄 그는 곧바로 MBC에 물었다","“혹시 '외압'이 있었습니까?”\n대놓고 던진 돌직구"),
 ("p5","미디어오늘(2026.12.5) 기사 화면","그런데 탄핵안 통과 엿새 전만 해도","판사들에겐 왜 '침묵'했냐고\n꾸짖던 MBC 앵커"),
-("p6","헤럴드경제(2026.12.21) 기사 화면","그리고 탄핵안 통과 뒤인 12월 19일에는","'MBC 아나운서'까지\n자기 회사에 한마디 했다"),
-("p7","화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)","학생은 이 일까지 꺼내며 못을 박았다","“정권이 바뀌면\n'기준' 바뀝니까?”")]
-sp=[dict(theme="light",kind="single",fit="contain",box_w=1000,cap_max_h=880,sub_pos="below",box_bg=[255,255,255],cap=C+c+".png",src=s,sub=b,title=t,out=f"{D}{i:02d}.jpg") for i,(c,s,b,t) in enumerate(L,2)]
+("p6","헤럴드경제(2026.12.21) 기사 화면","학생이 말한 그 글은 12월 19일에 올라왔다","'MBC 아나운서'까지\n자기 회사에 한마디 했다")]
+sp=[dict(theme="light",kind="single",fit="contain",box_w=1000,cap_max_h=880,sub_pos="below",box_bg=[255,255,255],cap=C+c+".png",src=s,sub=b,title=t,out=f"{D}{i:02d}.jpg") for i,(c,s,b,t) in zip((2,3,5,6),L)]
 json.dump(sp,open(D+"spec_light.json","w"),ensure_ascii=False,indent=1)
-json.dump([dict(out=D+"08.jpg",sub="누리꾼 반응",title="",note="KNN 유튜브 영상 댓글(2026.12.31)",items=["mbc 입에 자물쇄 채우고 모른척","자물쇠채운사람이많네","계명대 학생..멋지다! 팩폭!","똑똑한 계명대 학생들 목소리 내주셔서 감사합니다","와따마 십년묵은 체증이 내려 간다.속이 시원하다."])],open(D+"react.json","w"),ensure_ascii=False,indent=1)
+json.dump([dict(out=D+"07.jpg",sub="누리꾼 반응",title="",note="KNN 유튜브 영상 댓글(2026.12.31)",items=["mbc 입에 자물쇄 채우고 모른척","자물쇠채운사람이많네","계명대 학생..멋지다! 팩폭!","똑똑한 계명대 학생들 목소리 내주셔서 감사합니다","와따마 십년묵은 체증이 내려 간다.속이 시원하다."])],open(D+"react.json","w"),ensure_ascii=False,indent=1)
 subprocess.run(["python3","scripts/video_cap_card.py",D+"spec_light.json"],check=True)
 subprocess.run(["python3","scripts/react_light.py",D+"react.json"],check=True)
