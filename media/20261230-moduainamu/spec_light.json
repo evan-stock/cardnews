@@ -1,0 +1,131 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p2.png",
+  "src": "사진: 뉴스1(2026.12.14 출시 행사)",
+  "sub": "12월 15일 문을 연 전 국민 무료 AI 서비스",
+  "title": "내년 예산만 '2,500억'\n정부가 미는 모두의 AI",
+  "out": "media/20261230-moduainamu/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p3.png",
+  "src": "에이닷올 답변 화면(2026.12.31 직접 캡처)",
+  "sub": "모두의 AI 담당 부총리가 누군지 직접 물었더니",
+  "title": "출처 맨 위에 뜬 건\n정부 문서 아닌 '나무위키'",
+  "out": "media/20261230-moduainamu/03.jpg",
+  "body": "정작 과기정통부 장관 소개 페이지는 네 번째였습니다."
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p4.png",
+  "src": "조선일보(2026.12.30) 기사 화면",
+  "sub": "SKT가 국회에 낸 ‘에이닷올’ 답변 기준을 보니",
+  "title": "검색 상위에 뜨면\n'나무위키'도 출처로 쓴다",
+  "out": "media/20261230-moduainamu/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p7.png",
+  "src": "사진: 연합뉴스(2025.10.24 김장겸 의원)",
+  "sub": "이를 본 김장겸 의원은 “막대한 국민 혈세”로",
+  "title": "“'허위 정보 확성기'를\n만든 셈”이라고 직격",
+  "out": "media/20261230-moduainamu/05.jpg",
+  "body": "SKT는 “서비스 수정 검토에 착수하겠다”고 답했습니다."
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p_sea.png",
+  "src": "반크 제공 답변 화면(2026.12.15 에이닷올)",
+  "sub": "답변 내용도 문제였다. 첫날 동해 표기를 묻자",
+  "title": "세금 들인 정부 AI가\n'일본해가 표준'이라고 함",
+  "out": "media/20261230-moduainamu/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p_kim.png",
+  "src": "반크 제공 답변 화면(2026.12.31 공개, 에이닷올)",
+  "sub": "2주 뒤 동해 답변은 고쳤는데, 이번엔 김치",
+  "title": "김치의 기원을 물으니\n'중국'부터 꺼낸 정부 AI",
+  "out": "media/20261230-moduainamu/07.jpg",
+  "body": "31일 오전 다시 묻자 한반도에서 시작됐다고 답이 바뀌었습니다."
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261230-moduainamu/cand/p_num.png",
+  "src": "자료: 반크(2026.12.31 발표)",
+  "sub": "많이 틀렸던 30문항만 골라 다시 물었더니",
+  "title": "고쳐졌을 줄 알았는데\n오답이 '더 늘었다'",
+  "out": "media/20261230-moduainamu/08.jpg"
+ }
+]
