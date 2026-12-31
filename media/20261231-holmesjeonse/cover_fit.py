@@ -7,7 +7,7 @@ def crop(p, x0, y0, x1, y1):
     im = Image.open(p).convert("RGB"); k = im.width / 1920
     return im.crop(tuple(int(v * k) for v in (x0, y0, x1, y1))).resize((1080, round(1080 * (y1 - y0) / (x1 - x0))), L)
 if sys.argv[1] == "bg":
-    b = crop(D + "cand/f_bldg.png", 110, 262, 1800, 955); u = crop(D + "video/up_u.png", 500, 146, 1850, 975)
+    b = crop(D + "cand/f_bldg.png", 110, 262, 1800, 955); u = crop(D + "cand/up_u.jpg", 500, 146, 1850, 975)
     z = Image.new("RGB", (1080, 1350), (6, 6, 6)); z.paste(u, (0, Y)); h = Y + u.height
     f = np.clip((h - np.arange(1350)) / 200, 0, 1); f = (f * f * (3 - 2 * f))[:, None, None]
     z = Image.fromarray((np.asarray(z) * f + 6 * (1 - f)).astype("uint8"))
