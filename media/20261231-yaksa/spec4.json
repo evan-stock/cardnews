@@ -1,0 +1,77 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/02.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/room.png",
+    "sub": "유족의 요구 끝에\n이름·나이·'얼굴 공개'가 결정됐다"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/ai2.png",
+    "sub": "그런데 피의자가 '이의'를 제기해\n공개는 최소 5일 미뤄졌다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/03.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/ai3.png",
+    "sub": "5월 약사 모임에서 만나\n'결혼을 넉 달' 앞둔 동갑내기 약사"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/call.png",
+    "sub": "사건 사흘 전, 남성은 아버지에게\n전화해 '힘들다'고 털어놨다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/04.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/ai4.png",
+    "sub": "파혼을 통보받은 약혼녀는\n“'마지막으로' 저녁을 먹자”고 했다"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/cup.png",
+    "sub": "그 자리에서 '수면제' 탄 음료를\n먹인 뒤 살해한 혐의를 받는다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/05.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/door.png",
+    "sub": "유족이 검찰에서 들은 설명은\n'100번 이상' 찔렸다는 것"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/ai5.png",
+    "sub": "유족은 '손'에 상처가 없었다며\n막을 수 없는 상태였다고 봤다"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/06.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/ai6.png",
+    "sub": "범행 뒤 음주운전하다 사고,\n도와주던 운전자 '차까지 훔친' 혐의"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/ai7.png",
+    "sub": "결국 피 묻은 옷차림으로 간\n서울 파출소에서 '긴급체포'"
+   }
+  ]
+ }
+]
