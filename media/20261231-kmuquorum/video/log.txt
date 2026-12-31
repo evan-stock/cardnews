@@ -1,0 +1,28 @@
+WARNING: [youtube] 4hd8kTB__-A: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] 4hd8kTB__-A: This content isn’t available.
+실패: https://www.youtube.com/watch?v=4hd8kTB__-A
+WARNING: [youtube] kmH42qo_hOo: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] kmH42qo_hOo: This content isn’t available.
+실패: https://www.youtube.com/watch?v=kmH42qo_hOo
+WARNING: [youtube] nfianu08cuc: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] nfianu08cuc: This content isn’t available.
+실패: https://www.youtube.com/watch?v=nfianu08cuc#sec=33560-33680
+WARNING: [youtube] nfianu08cuc: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] nfianu08cuc: This content isn’t available.
+실패: https://www.youtube.com/watch?v=nfianu08cuc#sec=19480-19640
+WARNING: [youtube] nfianu08cuc: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] nfianu08cuc: This content isn’t available.
+실패: https://www.youtube.com/watch?v=nfianu08cuc#sec=39330-39430
+WARNING: [youtube] tkggneJeed4: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] tkggneJeed4: This content isn’t available.
+실패: https://www.youtube.com/watch?v=tkggneJeed4#sec=28590-28770
+WARNING: [youtube] tkggneJeed4: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] tkggneJeed4: This content isn’t available.
+실패: https://www.youtube.com/watch?v=tkggneJeed4#sec=28110-28180
+WARNING: [youtube] nfianu08cuc: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)
+ERROR: [youtube] nfianu08cuc: This content isn’t available.
+실패: https://www.youtube.com/watch?v=nfianu08cuc#sec=100-140
+total 12
+drwxr-xr-x 2 runner runner 4096 Dec 31 02:46 .
+drwxr-xr-x 3 runner runner 4096 Dec 31 02:46 ..
+-rw-r--r-- 1 runner runner 2132 Dec 31 02:46 log.txt
