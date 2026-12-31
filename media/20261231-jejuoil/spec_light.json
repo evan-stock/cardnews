@@ -11,29 +11,11 @@
    255,
    255
   ],
-  "cap": "media/20261231-jejuoil/cand/sea.png",
-  "src": "12월 30일 제주 구좌읍 행원리 앞바다 / 사진: 연합뉴스",
-  "sub": "",
-  "title": "진도 앞바다서 배끼리 쾅\n기름 '422㎘' 샌 걸로 추정",
-  "out": "media/20261231-jejuoil/02.jpg"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261231-jejuoil/cand/bird.png",
+  "cap": "media/20261231-jejuoil/cand/clean.png",
   "src": "사진: 제주일보(2026.12.30)",
   "sub": "",
-  "title": "그 기름이 제주까지 흘러와\n가마우지가 '기름 범벅'ㄷㄷ",
-  "out": "media/20261231-jejuoil/03.jpg"
+  "title": "배 사고로 제주에 기름 덮쳤는데\n'댓글창' 분위기가 이상함",
+  "out": "media/20261231-jejuoil/02.jpg"
  },
  {
   "kind": "single",
@@ -50,8 +32,8 @@
   "cap": "media/20261231-jejuoil/cand/c4.png",
   "src": "스레드 게시물(2026.12.30)",
   "sub": "",
-  "title": "근데 댓글창 열어 보니\n'꼬시다'부터 나옴",
-  "out": "media/20261231-jejuoil/04.jpg"
+  "title": "도와주자는 말보다\n'꼬시다'가 먼저 나옴",
+  "out": "media/20261231-jejuoil/03.jpg"
  },
  {
   "kind": "single",
@@ -69,6 +51,24 @@
   "src": "스레드 댓글(2026.12.30)",
   "sub": "",
   "title": "잡을 땐 어촌계 바다더니\n치울 땐 '모두의 바다'냐고ㅋㅋ",
+  "out": "media/20261231-jejuoil/04.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-jejuoil/cand/c_2k.png",
+  "src": "스레드 댓글(2026.12.30)",
+  "sub": "",
+  "title": "남의 '사유지' 못 들어가니\n알아서들 하시라는 중ㅋㅋ",
   "out": "media/20261231-jejuoil/05.jpg"
  },
  {
@@ -106,23 +106,5 @@
   "sub": "",
   "title": "태안 땐 '내 돈' 내고 닦았는데\n지금은 '후회' 중이라고",
   "out": "media/20261231-jejuoil/07.jpg"
- },
- {
-  "kind": "single",
-  "theme": "light",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20261231-jejuoil/cand/clean.png",
-  "src": "사진: 제주일보(2026.12.30)",
-  "sub": "",
-  "title": "기름 흘린 건 충돌한 '배'인데\n닦느라 고생은 '1,200여 명'이",
-  "out": "media/20261231-jejuoil/08.jpg"
  }
 ]
