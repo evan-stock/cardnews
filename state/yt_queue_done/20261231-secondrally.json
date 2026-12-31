@@ -1,0 +1,18 @@
+{
+ "id": "20261231-secondrally",
+ "finished_at": "2026-12-31T18:05:41+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=Ibm3NAkIrUM",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261231-secondrally/video/y1.mp4",
+   "mb": 40.9,
+   "error": "재시도 실패",
+   "view_count": 3663,
+   "title": "[풀영상/현장] [속보] 조희대 탄핵 반대 대학생들, 1월 8일 2차 총궐기 예고 (26.12.31) / JTBC News"
+  }
+ ]
+}
