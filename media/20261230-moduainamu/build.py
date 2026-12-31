@@ -6,11 +6,11 @@ def op(n): return Image.open(C+n).convert("RGB")
 # 2장 출시 행사
 g=op("grp.jpg"); g.crop((0,280,5000,2810)).resize((2000,1012),Image.LANCZOS).save(C+"p2.png")
 # 3장 답변 화면 + 출처 칸 확대
-w=op("wolyo.png"); base=w.crop((0,0,1562,724)).resize((2000,927),Image.LANCZOS)
-z=w.crop((1176,84,1500,164)).resize((1620,400),Image.LANCZOS)
-im=Image.new("RGB",(2000,927+400+70),(17,17,18)); im.paste(base,(0,0)); d=ImageDraw.Draw(im)
-zx,zy=190,945; im.paste(z,(zx,zy)); d.rectangle((zx-5,zy-5,zx+1624,zy+404),outline=R,width=10)
-d.rectangle((zx+24*5,zy+36*5+4,zx+150*5,zy+36*5+14),fill=R)
+w=op("adot_full.png"); base=w.resize((2000,860),Image.LANCZOS)  # 12.31 11:44 크롬 직접 캡처
+z=op("adot_src.png").crop((0,0,652,196)).resize((1500,451),Image.LANCZOS)
+im=Image.new("RGB",(2000,860+451+75),(17,17,18)); im.paste(base,(0,0)); d=ImageDraw.Draw(im)
+zx,zy=250,895; im.paste(z,(zx,zy)); d.rectangle((zx-5,zy-5,zx+1504,zy+455),outline=R,width=10)
+d.rectangle((zx+68*2.3,zy+132*2.3,zx+188*2.3,zy+132*2.3+9),fill=R)
 im.save(C+"p3.png")
 # 4장 기사 문단(제목 + SKT 답변)
 # cand/p4.png 은 완성된 캡처(원본 art.png 는 지움)
@@ -35,7 +35,7 @@ for y,lab,v,hi in ((290,"1차",53,0),(560,"2차",61,1)):
     d.text((290,y+105),f"{v}개",font=F("Black",120 if hi else 96),fill=INK,anchor="lm")
 g.save(C+"p_num.png")
 L=[("p2","사진: 뉴스1(2026.12.14 출시 행사)","12월 15일 문을 연 전 국민 무료 AI 서비스","내년 예산만 '2,500억'\n정부가 미는 모두의 AI"),
-("p3","월요신문(2026.12.15) 답변 화면 캡처","출시 첫날, 기자가 “모두의 AI는 뭐야?” 묻자","출처 맨 위에 뜬 건\n정부 문서 아닌 '나무위키'"),
+("p3","에이닷올 답변 화면(2026.12.31 직접 캡처)","모두의 AI 담당 부총리가 누군지 직접 물었더니","출처 맨 위에 뜬 건\n정부 문서 아닌 '나무위키'"),
 ("p4","조선일보(2026.12.30) 기사 화면","SKT가 국회에 낸 ‘에이닷올’ 답변 기준을 보니","검색 상위에 뜨면\n'나무위키'도 출처로 쓴다"),
 ("p7","사진: 연합뉴스(2025.10.24 김장겸 의원)","이를 본 김장겸 의원은 “막대한 국민 혈세”로","“'허위 정보 확성기'를\n만든 셈”이라고 직격"),
 ("p_sea","반크 제공 답변 화면(2026.12.15 에이닷올)","답변 내용도 문제였다. 첫날 동해 표기를 묻자","세금 들인 정부 AI가\n'일본해가 표준'이라고 함"),
@@ -44,6 +44,8 @@ L=[("p2","사진: 뉴스1(2026.12.14 출시 행사)","12월 15일 문을 연 전
 sp=[]
 for i,(c,src,sub,t) in enumerate(L,2):
     sp.append(dict(theme="light",kind="single",fit="contain",box_w=1000,cap_max_h=880,sub_pos="below",box_bg=[255,255,255],cap=C+c+".png",src=src,sub=sub,title=t,out=f"{D}{i:02d}.jpg"))
+sp[1]["body"]="정작 과기정통부 장관 소개 페이지는 네 번째였습니다."
+sp[5]["body"]="31일 오전 다시 묻자 한반도에서 시작됐다고 답이 바뀌었습니다."
 sp[3]["body"]="SKT는 “서비스 수정 검토에 착수하겠다”고 답했습니다."
 json.dump(sp,open(D+"spec_light.json","w"),ensure_ascii=False,indent=1)
 json.dump([dict(out=D+"09.jpg",sub="누리꾼 반응",title="",note="온라인 커뮤니티 반응(2026.12.30)",items=["개 쪽팔린다 진짜 ㅋㅋㅋ","모두의 세금 ㄲ ㅓ 억","나무위키 차단한다 뭐한다 하는거 아니었나?","돈을 그렇게 처박아놓고 그 결과물이 맞음?"])],open(D+"react.json","w"),ensure_ascii=False,indent=1)
