@@ -5,23 +5,8 @@
   "src": "AI 재현 이미지",
   "frames": [
    {
-    "img": "media/20261231-yaksa/cand/room.png",
-    "sub": "유족의 요구 끝에\n이름·나이·'얼굴 공개'가 결정됐다"
-   },
-   {
-    "img": "media/20261231-yaksa/cand/ai2.png",
-    "sub": "그런데 피의자가 '이의'를 제기해\n공개는 최소 5일 미뤄졌다"
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "media/20261231-yaksa/03.jpg",
-  "src": "AI 재현 이미지",
-  "frames": [
-   {
     "img": "media/20261231-yaksa/cand/ai3.png",
-    "sub": "5월 약사 모임에서 만나\n'결혼을 넉 달' 앞둔 동갑내기 약사"
+    "sub": "5월 약사 모임에서 만나 '결혼을 넉 달'\n앞둔 동갑내기 커플이었다"
    },
    {
     "img": "media/20261231-yaksa/cand/call.png",
@@ -31,7 +16,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261231-yaksa/04.jpg",
+  "out": "media/20261231-yaksa/03.jpg",
   "src": "AI 재현 이미지",
   "frames": [
    {
@@ -46,7 +31,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261231-yaksa/05.jpg",
+  "out": "media/20261231-yaksa/04.jpg",
   "src": "AI 재현 이미지",
   "frames": [
    {
@@ -61,7 +46,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20261231-yaksa/06.jpg",
+  "out": "media/20261231-yaksa/05.jpg",
   "src": "AI 재현 이미지",
   "frames": [
    {
@@ -71,6 +56,21 @@
    {
     "img": "media/20261231-yaksa/cand/ai7.png",
     "sub": "결국 피 묻은 옷차림으로 간\n서울 파출소에서 '긴급체포'"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20261231-yaksa/06.jpg",
+  "src": "AI 재현 이미지",
+  "frames": [
+   {
+    "img": "media/20261231-yaksa/cand/room.png",
+    "sub": "유족은 신상공개를 요구했고\n이름·나이·'얼굴 공개'가 결정됐다"
+   },
+   {
+    "img": "media/20261231-yaksa/cand/ai2.png",
+    "sub": "그런데 피의자가 '이의'를 제기해\n공개는 최소 5일 미뤄졌다"
    }
   ]
  }
