@@ -1,0 +1,111 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap": "media/20261231-humanorigin/cand/c2.png",
+  "src": "스티븐 핑커 엑스(2026.12.29) · 한국어 자동 번역 화면",
+  "sub": "12월 29일, 하버드대 스티븐 핑커 교수가 올린 글",
+  "title": "하버드대 교수가 갑자기\n'아프리카 기원설'을 때렸다",
+  "out": "media/20261231-humanorigin/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-humanorigin/cand/c3.png",
+  "src": "지도: 위키미디어 커먼즈 · 숫자는 몇 년 전에 도착했는지",
+  "sub": "우리가 교과서에서 배운 인류의 시작은",
+  "title": "아프리카에서 태어나\n'전 세계'로 퍼졌다는 것",
+  "out": "media/20261231-humanorigin/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-humanorigin/cand/c4.png",
+  "src": "자료: 케임브리지대·네이처 제네틱스(2025.03)",
+  "sub": "그런데 2025년 케임브리지대가 DNA를 분석해 보니",
+  "title": "조상은 한 집단이 아니라\n'두 집단'이 섞인 결과였음",
+  "out": "media/20261231-humanorigin/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 760,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap": "media/20261231-humanorigin/cand/c5.png",
+  "src": "언허드(2026.12) 기사 화면 · 주요 근거 논문은 정식 출판 전",
+  "sub": "이번에 핑커가 공유한 유전학자 라지브 칸의 글은 더 나갔다",
+  "title": "둘 중 하나는 '아프리카 밖'에\n살았을 거라는 주장",
+  "out": "media/20261231-humanorigin/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap": "media/20261231-humanorigin/cand/c6.png",
+  "src": "에일윈 스캘리 엑스(2026.12.31) · 한국어 자동 번역 화면",
+  "sub": "그러자 엑스엔 ‘흑인은 다른 종’이라는 글까지 쏟아졌다",
+  "title": "케임브리지 논문 쓴 연구자도\n질색한 '인종차별' 글들",
+  "out": "media/20261231-humanorigin/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "box_bg": [
+   0,
+   0,
+   0
+  ],
+  "cap": "media/20261231-humanorigin/cand/c7.png",
+  "src": "에일윈 스캘리 엑스(2026.12.30) · 한국어 자동 번역 화면",
+  "sub": "그가 헷갈리는 사람들을 위해 직접 정리한 답은",
+  "title": "모든 사람 조상 95% 이상은\n6만 년 전 '아프리카'에 있었다",
+  "out": "media/20261231-humanorigin/07.jpg",
+  "body": "(즉, ‘흑인은 다른 종’이라는 말은 틀렸습니다)"
+ }
+]
