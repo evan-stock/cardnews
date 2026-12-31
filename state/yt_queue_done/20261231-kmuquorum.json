@@ -1,0 +1,29 @@
+{
+ "id": "20261231-kmuquorum",
+ "finished_at": "2026-12-31T11:56:31+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=4hd8kTB__-A",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261231-kmuquorum/video/y1.mp4",
+   "mb": 44.2,
+   "error": "재시도 실패",
+   "view_count": 111962,
+   "title": "\"폐회 선언 번복\"… 계명대 총학생회장의 사과? 현장에선 무슨 일이ㅣTBC뉴스"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=kmH42qo_hOo",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261231-kmuquorum/video/y2.mp4",
+   "mb": 13.0,
+   "view_count": 15136,
+   "title": "\"괜찮아! 실수할 수 있지!!\" 계대의 새벽에 나온 사과와 함성"
+  }
+ ]
+}
