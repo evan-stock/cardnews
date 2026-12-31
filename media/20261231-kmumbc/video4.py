@@ -2,7 +2,7 @@
 import json,subprocess,sys
 from PIL import Image,ImageDraw,ImageFont
 D="media/20261231-kmumbc/"; C=D+"cand/"; SRC=D+"video/y1.mp4"
-S=json.load(open(D+"subs.json")); A,B=S["start"],S["end"]; CROP=(520,235,880,550); BW,BH,X,Y=1000,625,40,245
+S=json.load(open(D+"subs.json")); A,B=S["start"],S["end"]; CROP=(520,235,880,550); BW,BH,X,Y=1000,625,40,205
 subprocess.run(["ffmpeg","-v","error","-y","-ss",str(A),"-i",SRC,"-frames:v","1","-vf",f"crop={CROP[2]}:{CROP[3]}:{CROP[0]}:{CROP[1]},scale={BW}:{BH}",C+"v4_first.png"],check=True)
 sp=[dict(theme="light",kind="single",fit="contain",box_w=BW,cap_max_h=880,sub_pos="below",top=Y,cap=C+"v4_first.png",src="영상: 계명대 교육방송국 KMBS 생중계(2026.12.29)",sub=S["sub"],title=S["title"],out=D+"04.jpg")]
 json.dump(sp,open(C+"v4_spec.json","w"),ensure_ascii=False); subprocess.run(["python3","scripts/video_cap_card.py",C+"v4_spec.json"],check=True)
