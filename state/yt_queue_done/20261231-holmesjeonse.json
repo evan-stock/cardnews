@@ -1,0 +1,28 @@
+{
+ "id": "20261231-holmesjeonse",
+ "finished_at": "2026-12-31T10:04:31+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=cPPGZlC4Rpo",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261231-holmesjeonse/video/y1.mp4",
+   "mb": 17.3,
+   "view_count": 37159,
+   "title": "방송 나오길래 믿었는데···수십 억대 전세사기 | 대구MBC뉴스"
+  },
+  {
+   "n": 2,
+   "url": "https://www.youtube.com/watch?v=v7pjp8ZWK-s",
+   "ok": true,
+   "cookies": false,
+   "ffmpeg": true,
+   "file": "media/20261231-holmesjeonse/video/y2.mp4",
+   "mb": 35.5,
+   "view_count": 613,
+   "title": "‘방송 출연’ 공인중개사 전세사기 의혹…특별법 보호도 못 받아 / KBS 2026.12.30."
+  }
+ ]
+}
