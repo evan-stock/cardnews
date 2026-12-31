@@ -1,0 +1,128 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p2.png",
+  "src": "영상: KBS뉴스 대구경북(12.30) 화면(2019.11.10 방송분)",
+  "sub": "2019년 11월 10일 '구해줘! 홈즈' 대구 편",
+  "title": "자기 건물을 '매물'로 소개한\n공인중개사 집주인",
+  "out": "media/20261231-holmesjeonse/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p3.png",
+  "src": "영상: KBS뉴스 대구경북(12.30) 화면",
+  "sub": "방송이 나간 뒤 부동산 중개 사이트에는",
+  "title": "'홈즈 출연' 이력을 내걸고\n세입자를 모았다",
+  "out": "media/20261231-holmesjeonse/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p5.png",
+  "src": "영상: 대구MBC 뉴스데스크(12.30) 화면",
+  "sub": "또 다른 사회초년생 세입자의 집은",
+  "title": "경매 넘어가기 '열흘 전'에\n전세 계약을 갱신했다",
+  "out": "media/20261231-holmesjeonse/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p6.png",
+  "src": "사진: 전세사기·깡통전세 피해 대구대책위",
+  "sub": "결국 세입자들은 12월 30일 집단 고소에 나섰다",
+  "title": "건물 17채에 120여 가구\n피해 추산 '52억 원'",
+  "out": "media/20261231-holmesjeonse/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p7.png",
+  "src": "영상: KBS뉴스 대구경북(12.30) 화면",
+  "sub": "경찰이 사기 혐의로 수사하는 가운데 집주인은",
+  "title": "\"보증금 반환 늦어져 '죄송',\n법적 절차 성실히 임할 것\"",
+  "out": "media/20261231-holmesjeonse/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p8.png",
+  "src": "영상: KBS뉴스 대구경북(12.30) 화면",
+  "sub": "그런데 2025년 6월 이후 처음 계약한 세입자는",
+  "title": "전세사기 '특별법'으로\n보호도 못 받는다",
+  "out": "media/20261231-holmesjeonse/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-holmesjeonse/cand/p9.png",
+  "src": "중앙일보(2023.01.11) 기사 화면",
+  "sub": "'홈즈' 출연자가 전세사기 논란에 휩싸인 건 처음이 아니다",
+  "title": "2019년 같은 해 5월 방송엔\n'413채 빌라왕'이 나왔다",
+  "out": "media/20261231-holmesjeonse/09.jpg"
+ }
+]
