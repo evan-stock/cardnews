@@ -2,7 +2,7 @@
  "id": "20270101-optimus3-reel",
  "format": "reel",
  "slot": "evening",
- "status": "approved",
+ "status": "publishing",
  "created_at": "2027-01-01T03:18:49+09:00",
  "publish_at": "2027-01-01T03:18:49+09:00",
  "decided_at": "2027-01-01T03:18:49+09:00",
@@ -23,5 +23,6 @@
  "credits": [
   "테슬라"
  ],
- "manual": true
+ "manual": true,
+ "claimed_at": "2027-01-01T03:21:06.186521+09:00"
 }
