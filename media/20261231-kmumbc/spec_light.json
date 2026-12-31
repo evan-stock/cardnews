@@ -1,0 +1,110 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p2.png",
+  "src": "화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)",
+  "sub": "12월 29일 계명대, 대법원장 탄핵 규탄 학생총회",
+  "title": "철학과 25학번이 마이크 잡고\n'MBC'를 콕 집어 불렀다",
+  "out": "media/20261231-kmumbc/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p3.png",
+  "src": "자료: 아주경제(2026.12.21) 보도",
+  "sub": "학생이 댄 숫자를 보도로 확인해 보니",
+  "title": "그땐 열흘에 '9번'이던 논평\n이번엔 '단 한 번'도 없음",
+  "out": "media/20261231-kmumbc/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p4.png",
+  "src": "화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)",
+  "sub": "숫자를 댄 그는 곧바로 MBC에 물었다",
+  "title": "“혹시 '외압'이 있었습니까?”\n대놓고 던진 돌직구",
+  "out": "media/20261231-kmumbc/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p5.png",
+  "src": "미디어오늘(2026.12.5) 기사 화면",
+  "sub": "그런데 탄핵안 통과 엿새 전만 해도",
+  "title": "판사들에겐 왜 '침묵'했냐고\n꾸짖던 MBC 앵커",
+  "out": "media/20261231-kmumbc/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p6.png",
+  "src": "헤럴드경제(2026.12.21) 기사 화면",
+  "sub": "그리고 탄핵안 통과 뒤인 12월 19일에는",
+  "title": "'MBC 아나운서'까지\n자기 회사에 한마디 했다",
+  "out": "media/20261231-kmumbc/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-kmumbc/cand/p7.png",
+  "src": "화면: 계명대 교육방송국 KMBS 생중계(2026.12.29)",
+  "sub": "학생은 이 일까지 꺼내며 못을 박았다",
+  "title": "“정권이 바뀌면\n'기준' 바뀝니까?”",
+  "out": "media/20261231-kmumbc/07.jpg"
+ }
+]
