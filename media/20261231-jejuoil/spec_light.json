@@ -39,7 +39,7 @@
   "kind": "single",
   "theme": "light",
   "fit": "contain",
-  "box_w": 1000,
+  "box_w": 780,
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
@@ -47,10 +47,10 @@
    255,
    255
   ],
-  "cap": "media/20261231-jejuoil/cand/c5.png",
-  "src": "스레드 댓글(2026.12.30)",
+  "cap": "media/20261231-jejuoil/cand/block.png",
+  "src": "서귀포항 / 영상: MBC 뉴스투데이(2016.10.4)",
   "sub": "",
-  "title": "잡을 땐 '어촌계 바다'라더니\n치울 땐 왜 '다 같이' 하냐",
+  "title": "사실 10년 전에도 해녀들이\n다이버 '출입구'를 막았음",
   "out": "media/20261231-jejuoil/04.jpg"
  },
  {
@@ -65,10 +65,10 @@
    255,
    255
   ],
-  "cap": "media/20261231-jejuoil/cand/c_2k.png",
-  "src": "스레드 댓글(2026.12.30)",
+  "cap": "media/20261231-jejuoil/cand/haenyeo.png",
+  "src": "제주 해녀 인터뷰 / 영상: MBC 뉴스투데이(2016.10.4)",
   "sub": "",
-  "title": "어촌계 '사유지'라서\n도우러도 못 간다고 함",
+  "title": "“들어가면 돼요?\n'해녀들 바다'인데 그게.”",
   "out": "media/20261231-jejuoil/05.jpg"
  },
  {
@@ -86,8 +86,44 @@
   "cap": "media/20261231-jejuoil/cand/c6.png",
   "src": "해루질: 얕은 바다에서 해산물 잡기 / 사진: 국민일보, 제주도(2021.5)",
   "sub": "",
-  "title": "5년 전 '밤 해루질' 막혔을 때\n이미 '앙금' 제대로 쌓임",
+  "title": "2021년엔 '밤 해루질'도 막혀\n“어촌계만 국민이냐” 폭발",
   "out": "media/20261231-jejuoil/06.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-jejuoil/cand/petition.png",
+  "src": "오이도 해루질 체험 자료사진 / 더팩트(2026.12.9)",
+  "sub": "",
+  "title": "내년엔 '해루질' 더 막는다니\n반대 청원만 '4만 9천 명'",
+  "out": "media/20261231-jejuoil/07.jpg"
+ },
+ {
+  "kind": "single",
+  "theme": "light",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-jejuoil/cand/c5.png",
+  "src": "스레드 댓글(2026.12.30)",
+  "sub": "",
+  "title": "그렇게 못 들어오게 해 놓고\n치울 땐 왜 '다 같이' 하냐",
+  "out": "media/20261231-jejuoil/08.jpg"
  },
  {
   "kind": "single",
@@ -105,6 +141,6 @@
   "src": "사진: 연합뉴스 / 스레드 댓글(2026.12.30)",
   "sub": "",
   "title": "태안 땐 '내 돈' 내고 닦았는데\n지금은 '후회' 중이라고",
-  "out": "media/20261231-jejuoil/07.jpg"
+  "out": "media/20261231-jejuoil/09.jpg"
  }
 ]
