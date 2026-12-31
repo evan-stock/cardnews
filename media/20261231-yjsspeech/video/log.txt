@@ -1,0 +1,7 @@
+total 1364
+drwxr-xr-x 2 runner runner    4096 Dec 31 02:46 .
+drwxr-xr-x 3 runner runner    4096 Dec 31 02:46 ..
+-rw-r--r-- 1 runner runner 1047429 Dec 31 02:46 fm.mp3
+-rw-r--r-- 1 runner runner   60346 Dec 31 02:46 img1.jpg
+-rw-r--r-- 1 runner runner  277569 Dec 31 02:46 img2.jpg
+-rw-r--r-- 1 runner runner       0 Dec 31 02:46 log.txt
