@@ -35,66 +35,6 @@
   ]
  },
  {
-  "id": "20261224-celebspeak",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261224-celebspeak/01.jpg",
-   "media/20261224-celebspeak/02.jpg",
-   "media/20261224-celebspeak/03.jpg",
-   "media/20261224-celebspeak/04.jpg",
-   "media/20261224-celebspeak/05.jpg",
-   "media/20261224-celebspeak/06.jpg",
-   "media/20261224-celebspeak/07.jpg",
-   "media/20261224-celebspeak/08.jpg",
-   "media/20261224-celebspeak/all.jpg"
-  ]
- },
- {
-  "id": "20261224-hostspeech",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261224-hostspeech/01.jpg",
-   "media/20261224-hostspeech/02.mp4",
-   "media/20261224-hostspeech/03.mp4",
-   "media/20261224-hostspeech/04.mp4",
-   "media/20261224-hostspeech/05.mp4",
-   "media/20261224-hostspeech/06.mp4",
-   "media/20261224-hostspeech/07.jpg",
-   "media/20261224-hostspeech/all.jpg"
-  ]
- },
- {
-  "id": "20261224-kimeojun2",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261224-kimeojun2/01.jpg",
-   "media/20261224-kimeojun2/02.jpg",
-   "media/20261224-kimeojun2/03.jpg",
-   "media/20261224-kimeojun2/04.jpg",
-   "media/20261224-kimeojun2/05.jpg",
-   "media/20261224-kimeojun2/06.jpg",
-   "media/20261224-kimeojun2/07.jpg",
-   "media/20261224-kimeojun2/08.jpg",
-   "media/20261224-kimeojun2/all.jpg"
-  ]
- },
- {
-  "id": "20261224-studentbridge",
-  "channel": "오늘의쓸모_인스타",
-  "files": [
-   "media/20261224-studentbridge/01.jpg",
-   "media/20261224-studentbridge/02.jpg",
-   "media/20261224-studentbridge/03.jpg",
-   "media/20261224-studentbridge/04.jpg",
-   "media/20261224-studentbridge/05.jpg",
-   "media/20261224-studentbridge/06.jpg",
-   "media/20261224-studentbridge/07.jpg",
-   "media/20261224-studentbridge/08.jpg",
-   "media/20261224-studentbridge/09.jpg",
-   "media/20261224-studentbridge/10.jpg"
-  ]
- },
- {
   "id": "20261225-bibilike",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -629,6 +569,22 @@
   ]
  },
  {
+  "id": "20261230-moduainamu",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261230-moduainamu/01.jpg",
+   "media/20261230-moduainamu/02.jpg",
+   "media/20261230-moduainamu/03.jpg",
+   "media/20261230-moduainamu/04.jpg",
+   "media/20261230-moduainamu/05.jpg",
+   "media/20261230-moduainamu/06.jpg",
+   "media/20261230-moduainamu/07.jpg",
+   "media/20261230-moduainamu/08.jpg",
+   "media/20261230-moduainamu/09.jpg",
+   "media/20261230-moduainamu/all.jpg"
+  ]
+ },
+ {
   "id": "20261230-nhis",
   "channel": "오늘의쓸모_인스타",
   "files": [
@@ -661,6 +617,87 @@
   "channel": "오늘의쓸모_인스타",
   "files": [
    "media/20261231-blackhole-reel/reel.mp4"
+  ]
+ },
+ {
+  "id": "20261231-jejuoil",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261231-jejuoil/01.jpg",
+   "media/20261231-jejuoil/02.jpg",
+   "media/20261231-jejuoil/03.jpg",
+   "media/20261231-jejuoil/04.jpg",
+   "media/20261231-jejuoil/05.jpg",
+   "media/20261231-jejuoil/06.jpg",
+   "media/20261231-jejuoil/07.jpg",
+   "media/20261231-jejuoil/08.jpg",
+   "media/20261231-jejuoil/09.jpg",
+   "media/20261231-jejuoil/10.jpg"
+  ]
+ },
+ {
+  "id": "20261231-kmuquorum",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261231-kmuquorum/01.jpg",
+   "media/20261231-kmuquorum/02.jpg",
+   "media/20261231-kmuquorum/03.mp4",
+   "media/20261231-kmuquorum/04.jpg",
+   "media/20261231-kmuquorum/05.mp4",
+   "media/20261231-kmuquorum/06.jpg",
+   "media/20261231-kmuquorum/07.mp4",
+   "media/20261231-kmuquorum/08.mp4",
+   "media/20261231-kmuquorum/09.jpg"
+  ]
+ },
+ {
+  "id": "20261231-secondrally",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261231-secondrally/01.jpg",
+   "media/20261231-secondrally/02.jpg",
+   "media/20261231-secondrally/03.jpg",
+   "media/20261231-secondrally/04.jpg",
+   "media/20261231-secondrally/05.jpg",
+   "media/20261231-secondrally/05.mp4",
+   "media/20261231-secondrally/06.jpg",
+   "media/20261231-secondrally/06.mp4",
+   "media/20261231-secondrally/07.jpg",
+   "media/20261231-secondrally/07.mp4",
+   "media/20261231-secondrally/08.jpg"
+  ]
+ },
+ {
+  "id": "20261231-yaksa",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261231-yaksa/01.jpg",
+   "media/20261231-yaksa/02.jpg",
+   "media/20261231-yaksa/03.jpg",
+   "media/20261231-yaksa/04.jpg",
+   "media/20261231-yaksa/05.jpg",
+   "media/20261231-yaksa/06.jpg",
+   "media/20261231-yaksa/07.jpg"
+  ]
+ },
+ {
+  "id": "20261231-yjsspeech",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20261231-yjsspeech/01.jpg",
+   "media/20261231-yjsspeech/02.jpg",
+   "media/20261231-yjsspeech/03.mp4",
+   "media/20261231-yjsspeech/04.mp4",
+   "media/20261231-yjsspeech/05.jpg",
+   "media/20261231-yjsspeech/06.jpg",
+   "media/20261231-yjsspeech/all.jpg"
+  ]
+ },
+ {
+  "id": "20270101-optimus3-reel",
+  "channel": "오늘의쓸모_인스타",
+  "files": [
+   "media/20270101-optimus3-reel/reel.mp4"
   ]
  }
 ]
