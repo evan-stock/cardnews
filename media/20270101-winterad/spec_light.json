@@ -1,0 +1,87 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 680,
+  "cap_max_h": 960,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20270101-winterad/cand/c2.png",
+  "src": "MBC 2026 가요대제전 방송 화면",
+  "title": "가요대제전 '제공' 자막에\n웬 '윈터 팬클럽'이 뜸",
+  "out": "media/20270101-winterad/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20270101-winterad/cand/c3.png",
+  "src": "MBC 2026 가요대제전 방송 화면",
+  "title": "넷플릭스·삼성 갤럭시랑\n'나란히' 광고주 됨ㄷㄷ",
+  "out": "media/20270101-winterad/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20270101-winterad/cand/adf.png",
+  "src": "영상: TEAMWINTER.CN / MBC 방송 화면",
+  "title": "1월 1일 윈터 '생일'이라고\n'MBC'에 축하 광고 틀어 버림",
+  "out": "media/20270101-winterad/cand/04_base.png"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20270101-winterad/cand/ad5.png",
+  "src": "영상: TEAMWINTER.CN / 횟수는 팬클럽이 밝힌 계획(더파노라마)",
+  "title": "중국 팬클럽, 2024년엔 '2번'\n이번엔 '5번' 틀기로 함",
+  "out": "media/20270101-winterad/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 780,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "sub": "",
+  "cap": "media/20270101-winterad/cand/bubble.jpg",
+  "src": "윈터 팬 소통 앱 메시지(2026.12.31)",
+  "title": "정작 '윈터 본인'도 몰랐는지\n뭘 제공했냐고 물어봄ㅋㅋ",
+  "out": "media/20270101-winterad/06.jpg"
+ }
+]
