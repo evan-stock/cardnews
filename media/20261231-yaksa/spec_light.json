@@ -1,0 +1,128 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/indoor.png",
+  "src": "JTBC 뉴스룸(2026.12.28)",
+  "sub": "지난 5월 약사 모임에서 처음 만난 서른 살 동갑",
+  "title": "내년 4월 결혼을 약속한\n'약사 커플'이었다",
+  "out": "media/20261231-yaksa/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/selfie.png",
+  "src": "JTBC 뉴스룸(2026.12.28)",
+  "sub": "11월부터 신혼집에서 함께 산 지 3주쯤",
+  "title": "그런데 같이 살면서\n'갈등'이 불거졌다",
+  "out": "media/20261231-yaksa/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/chat.png",
+  "src": "JTBC 뉴스룸(2026.12.28) 공개 대화",
+  "sub": "사건 사흘 전, 아버지에게 힘들다고 털어놓은 뒤",
+  "title": "남성은 결국 약혼녀에게\n'파혼'을 통보했다",
+  "out": "media/20261231-yaksa/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/door.png",
+  "src": "JTBC 뉴스룸(2026.12.28)",
+  "sub": "그러자 “마지막으로 저녁 먹자”며 부른 약혼녀",
+  "title": "음료에는 몰래 탄\n'수면제'가 들어 있었다",
+  "out": "media/20261231-yaksa/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/family.png",
+  "src": "JTBC 뉴스룸(2026.12.28) 피해자 유가족 인터뷰",
+  "sub": "12월 5일 새벽, 유족이 검찰에서 들었다는 범행",
+  "title": "100차례 넘게 찔렸는데\n'손'에는 막은 흔적이 없었다",
+  "out": "media/20261231-yaksa/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/police.png",
+  "src": "JTBC 뉴스룸(2026.12.28) 자료화면",
+  "sub": "도주하다 음주 사고, 돕던 사람 차 훔쳐 또 사고",
+  "title": "옷에 피가 묻은 채\n'파출소'에서 털어놓은 범행",
+  "out": "media/20261231-yaksa/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20261231-yaksa/cand/id.png",
+  "src": "JTBC 뉴스룸(2026.12.28)",
+  "sub": "살인 혐의로 구속돼 공소청에 넘겨졌지만",
+  "title": "유족이 요구한 '신상공개',\n아직 결정되지 않았다",
+  "out": "media/20261231-yaksa/08.jpg"
+ }
+]
