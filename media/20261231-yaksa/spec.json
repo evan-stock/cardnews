@@ -1,0 +1,80 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai2.png",
+  "src": "AI 재현 이미지",
+  "sub": "유족의 요구 끝에 이름·나이·얼굴 공개가 결정됐지만",
+  "title": "피의자가 '이의'를 제기해\n공개는 최소 5일 미뤄졌다",
+  "out": "media/20261231-yaksa/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai3.png",
+  "src": "AI 재현 이미지",
+  "sub": "지난 5월 약사 모임에서 만나 11월부터 함께 산 두 사람",
+  "title": "결혼을 넉 달 앞둔\n동갑내기 '약사 커플'",
+  "out": "media/20261231-yaksa/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai4.png",
+  "src": "AI 재현 이미지",
+  "sub": "그런데 파혼을 통보받자 “마지막으로 저녁 먹자”며",
+  "title": "'수면제' 탄 음료를 먹이고\n살해한 혐의를 받는다",
+  "out": "media/20261231-yaksa/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai5.png",
+  "src": "AI 재현 이미지",
+  "sub": "유족이 검찰에서 들었다는 그날 새벽",
+  "title": "100번 넘게 찔렸는데\n'손'에는 상처가 없었다",
+  "out": "media/20261231-yaksa/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai6.png",
+  "src": "AI 재현 이미지",
+  "sub": "범행 뒤 술에 취해 서울로 차를 몰다 낸 사고",
+  "title": "도와주러 멈춘 운전자의\n'차까지 훔쳐' 달아난 혐의",
+  "out": "media/20261231-yaksa/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20261231-yaksa/cand/ai7.png",
+  "src": "AI 재현 이미지",
+  "sub": "그러다 피 묻은 옷차림으로 나타난 서울의 한 파출소",
+  "title": "경찰이 묻자 범행을 자백,\n그 자리에서 '긴급체포'",
+  "out": "media/20261231-yaksa/07.jpg"
+ }
+]
