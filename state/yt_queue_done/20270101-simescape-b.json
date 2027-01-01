@@ -1,0 +1,14 @@
+{
+ "id": "20270101-simescape-b",
+ "finished_at": "2027-01-01T21:06:29+0900",
+ "results": [
+  {
+   "n": 1,
+   "url": "https://www.youtube.com/watch?v=bI8dGQDjfLY",
+   "ok": false,
+   "cookies": false,
+   "ffmpeg": true,
+   "error": "파일이 너무 큼 361MB"
+  }
+ ]
+}
