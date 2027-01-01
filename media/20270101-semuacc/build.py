@@ -26,7 +26,7 @@ for i in range(20):
   ct(x+84,y+84,["한도 도달","이어서 사용","대기"][st],F("SemiBold",24*S),[(200,60,60),(24,24,28),(150,152,158)][st])
 g.save(C+"g3.png")
 A=dict(theme="light",kind="single",fit="contain",box_w=1000,cap_max_h=720,sub_pos="below",box_bg=[255,255,255])
-L=[dict(A,cap=C+"c47.png",src="사진: 한겨레(2026.11.17 경찰 출석)",sub="“공범은 없다”던 세무냥이, 경찰이 파악해 보니",title="그런데 AI 계정 주인은\n'여친과 가족'이었다",out=D+"02.jpg"),
+L=[dict(A,cap=C+"c47.png",src="사진: 한겨레(2026.11.17 경찰 출석)",sub="“공범은 없다”던 세무냥이, 경찰이 파악해 보니",title="빌려 쓴 AI 계정 주인은\n'여친과 가족'이었다",out=D+"02.jpg"),
  dict(A,cap=C+"g3.png",src="이해를 돕기 위한 그림 / 중앙일보(2027.01.01) 보도 참고",sub="풀어야 할 객관식만 160문항, AI가 멈추면 끝",title="계정 하나가 막혀도\n다음 계정으로 '이어서'",out=D+"03.jpg"),
  dict(A,cap=C+"c52.png",src="사진: 뉴스1(2026.12.03 법원 출석)",sub="경찰은 이걸 11월 구속영장 신청서에도 적었지만",title="법원은 도주 우려 없다며\n구속영장 '기각'",out=D+"04.jpg"),
  dict(A,cap=C+"c33.png",src="사진: SBS(2026.12.03 법원 출석)",sub="그로부터 26일 뒤 여친 집을 압수수색한 경찰",title="커닝인 걸 '알고도'\n계정을 빌려줬다고 판단",out=D+"05.jpg")]
