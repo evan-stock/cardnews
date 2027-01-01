@@ -1,0 +1,147 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s2.png",
+  "src": "사진: 뉴시스(2026.12.30)",
+  "sub": "12월 말, 배 사고로 샌 기름이 제주 바다를 덮쳤다",
+  "title": "그런데 댓글창에는\n“'어촌계가 닦아라'”부터 달림",
+  "out": "media/20270102-kimjanghoon/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/f2.jpg",
+  "src": "사진: 뉴스1(2027.01.01)",
+  "sub": "새해 첫날은 눈보라에 일반 봉사자도 못 들어갔다",
+  "title": "공무원 등 220명이 엎드려\n'손으로' 기름을 주웠다",
+  "out": "media/20270102-kimjanghoon/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 570,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s4.png",
+  "src": "김장훈 인스타그램(2027.01.01)",
+  "sub": "바로 그날, 공항에서 글이 하나 올라왔다",
+  "title": "“기름 닦으러 오세요”\n'제주행' 비행기 탄 김장훈",
+  "out": "media/20270102-kimjanghoon/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/floor.png",
+  "src": "김장훈 인스타그램(2027.01.01)",
+  "sub": "늘 후원해 주던 업체엔 연락도 안 하고, 자기 돈으로",
+  "title": "공항 바닥에 앉아\n봉사자 밥 '200인분' 고르는 중",
+  "out": "media/20270102-kimjanghoon/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 740,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s6.png",
+  "src": "사진: 연합뉴스(2008.02.22 보령 호도)",
+  "sub": "사실 처음이 아니다. 태안 기름 유출 이듬해인 2008년",
+  "title": "직접 봉사자를 모으자\n사흘 만에 '1,000명' 넘게 왔다",
+  "out": "media/20270102-kimjanghoon/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s7.png",
+  "src": "김장훈 인스타그램",
+  "sub": "버스비에 뱃삯, 방제 장비까지 대 주면서",
+  "title": "두 달 동안 팬들과\n'11번'이나 기름 닦으러 감",
+  "out": "media/20270102-kimjanghoon/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s8.png",
+  "src": "사진: 서울신문NTN(2008.06.28)",
+  "sub": "그해 6월, 손님 끊긴 서해안을 살리자고 연 공연에선",
+  "title": "하루 1시간씩 자며 준비하다\n무대에서 '쓰러졌다'",
+  "out": "media/20270102-kimjanghoon/08.jpg",
+  "body": "(반년 뒤 다시 무대를 열어 못 끝낸 공연을 마쳤다)"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-kimjanghoon/cand/s9.png",
+  "src": "유튜브 ‘성시경의 만날텐데’(2026.12.04)",
+  "sub": "예전 연탄 봉사 때 국회의원들이 사진만 찍고 있자",
+  "title": "“연탄 배달 안 해?”\n'연탄' 집어던졌다는 형",
+  "out": "media/20270102-kimjanghoon/09.jpg"
+ }
+]
