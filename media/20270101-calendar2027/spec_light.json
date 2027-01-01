@@ -5,16 +5,16 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/dog.png",
-  "src": "사진: 아시아경제(2026.12 대구 칠성시장)",
-  "sub": "2월 7일부터, 팔다 걸리면 최대 징역 2년",
-  "title": "가장 먼저 사라질 '보신탕'\n이제 식당에서 못 판다",
+  "cap": "media/20270101-calendar2027/cand/rider.png",
+  "src": "자료사진: 데일리안·뉴시스",
+  "sub": "1월 1일 지급분부터, 최종 세금은 5월에 정산",
+  "title": "새해부터 '프리랜서' 수입에서\n떼는 세금 3.3%→2.2%",
   "out": "media/20270101-calendar2027/02.jpg"
  },
  {
@@ -23,16 +23,16 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/jinair.png",
-  "src": "사진: 진에어",
-  "sub": "3월 17일 출범 예정, 세 회사가 '통합 진에어'로",
-  "title": "봄엔 '에어부산'도 사라진다\n에어서울까지 한 회사로",
+  "cap": "media/20270101-calendar2027/cand/dog.png",
+  "src": "사진: 아시아경제(2026.12 대구 칠성시장)",
+  "sub": "2월 7일부터, 팔다 걸리면 최대 징역 2년",
+  "title": "2월엔 '보신탕'이 사라진다\n이제 식당에서 못 판다",
   "out": "media/20270101-calendar2027/03.jpg"
  },
  {
@@ -41,16 +41,16 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/bruno.png",
-  "src": "사진: 라이브네이션코리아",
-  "sub": "5월 21일부터 고양종합운동장, 4년 만의 내한",
-  "title": "5월엔 '브루노 마스'가 온다\n공연만 무려 6번",
+  "cap": "media/20270101-calendar2027/cand/p_h1.png",
+  "src": "사진: 뉴시스(구글 지도 캡처), 인천투데이(독자 제공)",
+  "sub": "둘 다 상반기 전망, 정확한 날짜는 아직",
+  "title": "'구글맵' 길찾기가 열리고\n인천·수원발 'KTX'도 개통",
   "out": "media/20270101-calendar2027/04.jpg"
  },
  {
@@ -59,16 +59,16 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/court.png",
-  "src": "사진: 뉴스1(2026.12.29 헌법재판소)",
-  "sub": "정년인 6월 5일 전에 결론 날지가 관건",
-  "title": "직무 멈춘 조희대 대법원장\n'탄핵' 여부 올해 갈린다",
+  "cap": "media/20270101-calendar2027/cand/p_spring.png",
+  "src": "사진: 진에어, 라이브네이션코리아",
+  "sub": "3월 17일 통합 진에어 출범 예정, 5월 21일부터 고양 공연",
+  "title": "봄엔 '에어부산'이 사라지고\n'브루노 마스'가 온다",
   "out": "media/20270101-calendar2027/05.jpg"
  },
  {
@@ -77,9 +77,27 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/court.png",
+  "src": "사진: 뉴스1(2026.12.29 헌법재판소)",
+  "sub": "정년인 6월 5일 전에 결론 날지가 관건",
+  "title": "직무 멈춘 조희대 대법원장\n'탄핵' 여부 올해 갈린다",
+  "out": "media/20270101-calendar2027/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
@@ -87,7 +105,7 @@
   "src": "사진: AP 뉴시스(2025.8.3 로마)",
   "sub": "8월 3~8일, 마지막 날 미사엔 최대 100만 명 전망",
   "title": "여름엔 '교황'이 온다\n한국 방문은 13년 만",
-  "out": "media/20270101-calendar2027/06.jpg",
+  "out": "media/20270101-calendar2027/07.jpg",
   "cap_crop": [
    0,
    0,
@@ -101,34 +119,16 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/arena.png",
-  "src": "조감도: 라이엇 게임즈",
-  "sub": "11월 13일, 새로 짓는 창동 서울아레나에서",
-  "title": "가을엔 '롤드컵' 결승\n4년 만에 서울에서 열린다",
-  "out": "media/20270101-calendar2027/07.jpg"
- },
- {
-  "theme": "light",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "kind": "single",
-  "fit": "contain",
-  "cap": "media/20270101-calendar2027/cand/exam.png",
-  "src": "사진: 아주경제(2026.11.19)",
-  "sub": "11월 18일, 국어·수학·탐구를 모두 같은 과목으로",
-  "title": "닷새 뒤엔 수능도 확 바뀐다\n'선택과목' 없는 첫 시험",
+  "cap": "media/20270101-calendar2027/cand/p_nov.png",
+  "src": "조감도: 라이엇 게임즈, 사진: 아주경제(2026.11.19)",
+  "sub": "11월 13일 창동 서울아레나, 닷새 뒤 18일은 수능",
+  "title": "4년 만에 서울 '롤드컵' 결승\n'선택과목' 없는 첫 수능",
   "out": "media/20270101-calendar2027/08.jpg"
  },
  {
@@ -137,9 +137,9 @@
   "cap_max_h": 880,
   "sub_pos": "below",
   "box_bg": [
-   255,
-   255,
-   255
+   247,
+   246,
+   242
   ],
   "kind": "single",
   "fit": "contain",
