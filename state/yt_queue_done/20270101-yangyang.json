@@ -1,17 +1,16 @@
 {
  "id": "20270101-yangyang",
- "finished_at": "2027-01-01T14:12:13+0900",
+ "finished_at": "2027-01-01T14:14:42+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=B-Q5t0z7fwQ",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20270101-yangyang/video/y1.mp4",
-   "mb": 62.2,
-   "error": "재시도 실패",
-   "view_count": 4346,
+   "mb": 22.5,
+   "view_count": 4615,
    "title": "2027년 새해 복 많이 받으세요🙇‍♂️"
   }
  ]
