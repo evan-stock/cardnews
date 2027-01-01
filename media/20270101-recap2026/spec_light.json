@@ -1,0 +1,138 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p2.jpg",
+  "src": "사진: 백악관 X, 헤럴드경제",
+  "sub": "",
+  "title": "'두쫀쿠' 찾아다니던 1월\n미국은 '마두로'를 잡아갔다",
+  "out": "media/20270101-recap2026/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p3.jpg",
+  "src": "사진: 서울북부지검, 세계일보",
+  "sub": "",
+  "title": "2월엔 '모텔 연쇄살인'\n월말엔 '이란 전쟁'까지",
+  "out": "media/20270101-recap2026/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p4.jpg",
+  "src": "사진: 쇼박스, 연합뉴스(목격 영상), 유튜브 ‘안녕하세요원이입니다’",
+  "sub": "",
+  "title": "'왕사남' 보고 '늑구' 찾다가\n다 같이 '거제 야호'",
+  "out": "media/20270101-recap2026/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p5.jpg",
+  "src": "사진: 한국경제, 세계일보, 연합뉴스",
+  "sub": "",
+  "title": "투표용지 모자랐던 '지방선거'\n코스피는 '9000' 찍고 폭락",
+  "out": "media/20270101-recap2026/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p6.jpg",
+  "src": "사진: 헤럴드경제(서울 뚝섬), 연합뉴스",
+  "sub": "",
+  "title": "'42.5도'까지 끓은 여름\n가을엔 '상어'가 나타남",
+  "out": "media/20270101-recap2026/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p7.jpg",
+  "src": "사진: 국민일보, AFP 연합뉴스, 세계일보",
+  "sub": "",
+  "title": "'검찰청' 사라지고 프랑스는 불탐\n'베스티'는 13년 만에 역주행",
+  "out": "media/20270101-recap2026/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p8.jpg",
+  "src": "사진: UPI 연합뉴스, 연합뉴스",
+  "sub": "",
+  "title": "불륜 터진 '젠슨 황' 사임\n세무사 수석은 'AI 커닝'",
+  "out": "media/20270101-recap2026/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 900,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p9.jpg",
+  "src": "사진: 연합뉴스",
+  "sub": "",
+  "title": "12월에 '25도' 찍은 날씨\n대학생들은 '국회'로 걸어갔다",
+  "out": "media/20270101-recap2026/09.jpg"
+ }
+]
