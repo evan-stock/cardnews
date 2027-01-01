@@ -1,17 +1,16 @@
 {
  "id": "20270101-simescape",
- "finished_at": "2027-01-01T21:08:02+0900",
+ "finished_at": "2027-01-01T21:12:25+0900",
  "results": [
   {
    "n": 1,
    "url": "https://www.youtube.com/watch?v=hB6eY73sLV0",
-   "ok": false,
+   "ok": true,
    "cookies": false,
    "ffmpeg": true,
    "file": "media/20270101-simescape/video/y1.mp4",
-   "mb": 75.9,
-   "error": "재시도 실패",
-   "view_count": 2989011,
+   "mb": 6.8,
+   "view_count": 2989013,
    "title": "SNES Code Injection -- Flappy Bird in SMW"
   }
  ]
