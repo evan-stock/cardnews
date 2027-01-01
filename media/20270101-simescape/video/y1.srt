@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,200
+me verify that the bootloader was working correctly.
+
+2
+00:00:03,120 --> 00:00:08,540
+At this point, I iteratively wrote 331 bytes of processor instructions into unused RAM.
+
+3
+00:00:09,320 --> 00:00:13,480
+Move to Location, Spin Jump, Move to Location, Spin Jump 331 times.
+
+4
+00:00:14,340 --> 00:00:19,020
+This payload was written by P4Plus2, and it was the source code for Flappy Bird.
+
+5
+00:00:19,620 --> 00:00:23,700
+Finally, I performed the last Spin Jump, which wrote the last byte, and made the
+
+6
+00:00:23,700 --> 00:00:27,960
+game stop running Super Mario World's code, and start running the injected Flappy Bird
+
+7
+00:00:27,960 --> 00:00:28,260
+code.
+
+8
+00:00:29,580 --> 00:00:33,580
+P4Plus2 went to a lot of trouble to make the Flappy Bird payload as compact as possible.
