@@ -1,0 +1,98 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/02.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s2a.png",
+    "sub": "“근데 요새는\n'교전'이 많이 없어”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s2b.png",
+    "sub": "“내 친구들하고도 많이 소통을 해\n지금 '(전쟁터에) 가 있는' 친구들”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/03.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": false,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s3a.png",
+    "sub": "“'War is Gay'라고 표현했어”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s3b.png",
+    "sub": "“전쟁이 '게이'가 됐다”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/04.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": false,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s4a.png",
+    "sub": "“예전에 '드론'이\n그렇게 많이 없었을 때”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s4b.png",
+    "sub": "“멋있는 작전들,\n'영화'에서 보는 것처럼”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/05.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s5a.png",
+    "sub": "“건물 들어와서\n'근접 교전'도 있고 그렇지만”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s5b.png",
+    "sub": "“'드론 위협'이 너무 크니까\n이제 나오기가 힘든 거야”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/06.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": false,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s6a.png",
+    "sub": "“다 각자 자기 '벙커' 있고\n벙커에서 드론을 컨트롤하는 거지”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s6b.png",
+    "sub": "“그래서 '드론만'\n서로 보내는 거야”"
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270101-warisgay/07.jpg",
+  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270101-warisgay/cand/s7a.png",
+    "sub": "“그래서 'War is Gay'라고\n표현하는 거지”"
+   },
+   {
+    "img": "media/20270101-warisgay/cand/s7b.png",
+    "sub": "“'기계대전'이 됐구나”"
+   }
+  ]
+ }
+]
