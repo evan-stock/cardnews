@@ -3,6 +3,24 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p2.png",
+  "src": "사진: 머니투데이(건보공단 종로지사)",
+  "sub": "감사원이 12월 29일 공개한 건보공단 감사 결과",
+  "title": "정부 한도를 넘겨 쓴 인건비가\n8년간 무려 '5,192억'",
+  "out": "media/20270101-nhis2/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
   "box_w": 920,
   "cap_max_h": 950,
   "sub_pos": "below",
@@ -13,8 +31,116 @@
   ],
   "cap": "media/20270101-nhis2/cand/p3.png",
   "src": "자료: 국민건강보험공단 보도참고자료(12.31)",
-  "sub": "그래서 공단이 내놓은 해명",
-  "title": "지금까지 깎은 돈은 '577억'\n'최선'을 다하는 중이라고 함",
+  "sub": "그러자 이틀 뒤 공단이 낸 해명자료",
+  "title": "1,443억 중 '577억'은 깎았고\n'최선'을 다하는 중이라고 함",
+  "out": "media/20270101-nhis2/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 670,
+  "cap_max_h": 950,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p4.png",
+  "src": "출처: 직장인 커뮤니티 글",
+  "sub": "그런데 직장인 커뮤니티에 이런 글이 올라왔다",
+  "title": "이 와중에 건보공단이\n월급을 '또' 올렸다는 것",
+  "out": "media/20270101-nhis2/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p5.png",
+  "src": "자료: 국민건강보험공단 보수규정",
+  "sub": "공단 규정을 찾아보니 사실, 그것도 1월분부터 소급",
+  "title": "감사 결과 발표 '하루 전'에\n상여금 18%를 '20%'로 올렸다",
   "out": "media/20270101-nhis2/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p6.png",
+  "src": "사진: 매일노동뉴스(2026년 2월)",
+  "sub": "심지어 공단 노조는 감사원을 향해",
+  "title": "감사권은 '무소불위' 아니라며\n소급 제재 '중단'하라고 요구",
+  "out": "media/20270101-nhis2/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p7.png",
+  "src": "사진: 연합뉴스(2026.10.16 국정감사)",
+  "sub": "그럼 책임은 누가 졌을까, 10월 국감에서 나온 답",
+  "title": "징계받은 직원은 '8명'\n임원은 단 한 명도 '없음'",
+  "out": "media/20270101-nhis2/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p8.png",
+  "src": "사진: 의학신문",
+  "sub": "해명 하루 전엔 의료정책 단체가 움직였다",
+  "title": "공단 이사장 포함 '21명'을\n'배임' 등 혐의로 고발",
+  "out": "media/20270101-nhis2/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-nhis2/cand/p9.png",
+  "src": "사진: 의학신문(12.20 의사·치과의사 대회)",
+  "sub": "그런데 이런 공단에 불법 병원 수사권을 주는 법이",
+  "title": "법사위를 '통과'해서\n'본회의'만 남겨 두고 있다",
+  "out": "media/20270101-nhis2/09.jpg"
  }
 ]
