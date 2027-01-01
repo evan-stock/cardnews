@@ -34,7 +34,7 @@
  {
   "kind": "stack",
   "out": "media/20270101-warisgay/04.jpg",
-  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "src": "영상: 유튜브 피지컬갤러리(12.29) / 자료사진: 미 육군",
   "logo_dark": false,
   "frames": [
    {
@@ -42,7 +42,7 @@
     "sub": "“예전에 '드론'이\n그렇게 많이 없었을 때”"
    },
    {
-    "img": "media/20270101-warisgay/cand/s4b.png",
+    "img": "media/20270101-warisgay/cand/cq5_c.png",
     "sub": "“멋있는 작전들,\n'영화'에서 보는 것처럼”"
    }
   ]
@@ -50,15 +50,15 @@
  {
   "kind": "stack",
   "out": "media/20270101-warisgay/05.jpg",
-  "src": "영상: 유튜브 피지컬갤러리(12.29)",
-  "logo_dark": true,
+  "src": "자료사진: 미 육군 / 자료화면: EBS 다큐프라임(2025)",
+  "logo_dark": false,
   "frames": [
    {
-    "img": "media/20270101-warisgay/cand/s5a.png",
+    "img": "media/20270101-warisgay/cand/cq4_c.png",
     "sub": "“건물 들어와서\n'근접 교전'도 있고 그렇지만”"
    },
    {
-    "img": "media/20270101-warisgay/cand/s5b.png",
+    "img": "media/20270101-warisgay/cand/drone_c.png",
     "sub": "“'드론 위협'이 너무 크니까\n이제 나오기가 힘든 거야”"
    }
   ]
@@ -66,15 +66,15 @@
  {
   "kind": "stack",
   "out": "media/20270101-warisgay/06.jpg",
-  "src": "영상: 유튜브 피지컬갤러리(12.29)",
+  "src": "자료화면: BFBS Forces News(2024) / 자료사진: 우크라이나군",
   "logo_dark": false,
   "frames": [
    {
-    "img": "media/20270101-warisgay/cand/s6a.png",
+    "img": "media/20270101-warisgay/cand/bunker_c.png",
     "sub": "“다 각자 자기 '벙커' 있고\n벙커에서 드론을 컨트롤하는 거지”"
    },
    {
-    "img": "media/20270101-warisgay/cand/s6b.png",
+    "img": "media/20270101-warisgay/cand/o6_c.png",
     "sub": "“그래서 '드론만'\n서로 보내는 거야”"
    }
   ]
