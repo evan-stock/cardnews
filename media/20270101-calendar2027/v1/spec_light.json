@@ -1,0 +1,110 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/a1.jpg",
+  "src": "사진: AP 뉴시스(2025.8.3 로마)",
+  "sub": "8월 3~8일, 서울에서 세계청년대회가 열린다",
+  "title": "13년 만에 한국 오는 '교황'\n레오 14세는 이번이 처음",
+  "out": "media/20270101-calendar2027/02.jpg",
+  "cap_crop": [
+   0,
+   0,
+   720,
+   405
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/a5.jpg",
+  "src": "사진: AFP 연합뉴스(2023.8.5 리스본)",
+  "sub": "직전 대회인 2023년 리스본엔 150만 명이 몰렸다",
+  "title": "이번엔 마지막 날 미사에만\n최대 '100만 명' 내다본다",
+  "out": "media/20270101-calendar2027/03.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1024,
+   590
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/u1.jpg",
+  "src": "사진: 충청 유니버시아드 조직위 제공",
+  "sub": "그런데 8월 1~12일, 충청에서도 큰 대회가 겹친다",
+  "title": "150개국 '1만 5천 명' 오는\n대학생 올림픽, 유니버시아드",
+  "out": "media/20270101-calendar2027/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/s9.jpg",
+  "src": "자료사진: 뉴스1",
+  "sub": "8월까지 갈 것도 없이, 당장 1월 10일 저녁 7시 30분",
+  "title": "예멘전으로 시작하는\n축구 대표팀 '아시안컵'",
+  "out": "media/20270101-calendar2027/05.jpg",
+  "cap_crop": [
+   0,
+   0,
+   1400,
+   640
+  ]
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270101-calendar2027/cand/a12.jpg",
+  "src": "사진: 뉴스1",
+  "sub": "설 2월 6~9일 · 제헌절 7월 17~19일 · 추석 9월 14~16일",
+  "title": "그리고 제일 중요한 것\n3일 이상 연휴만 '10번'",
+  "out": "media/20270101-calendar2027/06.jpg"
+ }
+]
