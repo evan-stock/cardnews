@@ -1,6 +1,6 @@
 """2026 리캡 안쪽 장: 사건 사진을 묶어 cand/pN.jpg 로 만들고 spec_light.json(6번 흰 배경) 작성. 저장소 맨 위에서 실행."""
 import json,sys,os
-LABEL=os.environ.get('LABEL')  # 기본은 글자 없이 사진만(2027-01-01 사용자 요청)
+LABEL=os.environ.get('LABEL','1')!='0'  # 기본은 사진 위 날짜·사건 글씨 있음(2027-01-01 사용자 확정), LABEL=0 이면 사진만
 O=os.environ.get('OUT')
 from PIL import Image,ImageDraw,ImageFont
 D='media/20270101-recap2026'; C=D+'/cand/'
