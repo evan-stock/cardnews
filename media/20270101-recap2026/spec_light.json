@@ -1,0 +1,138 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p2.jpg",
+  "src": "사진: 백악관 X, 헤럴드경제",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p3.jpg",
+  "src": "사진: 서울북부지검, 세계일보",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p4.jpg",
+  "src": "사진: 쇼박스, 연합뉴스(목격 영상), 유튜브 ‘안녕하세요원이입니다’",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p5.jpg",
+  "src": "사진: 한국경제, 세계일보, 연합뉴스",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p6.jpg",
+  "src": "사진: 헤럴드경제(서울 뚝섬), 연합뉴스",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/06.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p7.jpg",
+  "src": "사진: 국민일보, AFP 연합뉴스, 세계일보",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p8.jpg",
+  "src": "사진: UPI 연합뉴스, 연합뉴스",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/08.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 1000,
+  "cap_max_h": 1200,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270101-recap2026/cand/p9.jpg",
+  "src": "사진: 연합뉴스",
+  "sub": "",
+  "title": "",
+  "out": "media/20270101-recap2026/09.jpg"
+ }
+]
