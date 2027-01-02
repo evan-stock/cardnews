@@ -1,0 +1,100 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 880,
+  "cap": "media/20270102-pincode/cand/ytn.png",
+  "src": "YTN(2024.05.14)",
+  "sub": "",
+  "title": "음식 받아 놓고 안 왔다며\n환불받는 '배달거지'",
+  "out": "media/20270102-pincode/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-pincode/cand/c2.png",
+  "src": "온라인 커뮤니티",
+  "sub": "",
+  "title": "그래서 이런 손님들은\n'PIN 코드' 대야 음식 줌",
+  "out": "media/20270102-pincode/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-pincode/cand/c3.png",
+  "src": "온라인 커뮤니티",
+  "sub": "",
+  "title": "손님 폰에도 이렇게 떠서\n무조건 '직접' 나와야 함",
+  "out": "media/20270102-pincode/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-pincode/cand/c4.png",
+  "src": "온라인 커뮤니티",
+  "sub": "",
+  "title": "그래도 안 나오고 버티다\n'고객센터' 전화하니 바로 나옴",
+  "out": "media/20270102-pincode/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 900,
+  "cap_max_h": 880,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-pincode/cand/c5.png",
+  "src": "온라인 커뮤니티",
+  "sub": "",
+  "title": "그 김에 배달거지용이냐 묻자\n'아니라곤' 안 함ㅋㅋ",
+  "out": "media/20270102-pincode/06.jpg",
+  "top": 90
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
+  "box_w": 940,
+  "cap_max_h": 880,
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-pincode/cand/c6.png",
+  "src": "온라인 커뮤니티",
+  "sub": "",
+  "title": "결국 공짜 밥 좋아하다\n시킬 때마다 '인증' 당첨",
+  "out": "media/20270102-pincode/07.jpg"
+ }
+]
