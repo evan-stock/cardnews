@@ -1,0 +1,20 @@
+name: carousel-limit-test
+on:
+  push:
+    branches: [claude/project-thread-9dhdzy]
+    paths: ["debug/carousel_limit.py"]
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests PyYAML
+      - env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python debug/carousel_limit.py
