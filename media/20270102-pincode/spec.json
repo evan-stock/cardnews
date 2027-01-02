@@ -3,6 +3,18 @@
   "theme": "light",
   "kind": "single",
   "fit": "contain",
+  "box_w": 960,
+  "cap_max_h": 880,
+  "cap": "media/20270102-pincode/cand/ytn.png",
+  "src": "YTN(2024.05.14)",
+  "sub": "",
+  "title": "음식 받아 놓고 안 왔다며\n환불받는 '배달거지'",
+  "out": "media/20270102-pincode/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "fit": "contain",
   "box_w": 940,
   "cap_max_h": 880,
   "box_bg": [
@@ -14,7 +26,7 @@
   "src": "온라인 커뮤니티",
   "sub": "",
   "title": "문제 있던 손님은 이제\n'PIN 코드' 대야 음식 줌",
-  "out": "media/20270102-pincode/02.jpg"
+  "out": "media/20270102-pincode/03.jpg"
  },
  {
   "theme": "light",
@@ -31,7 +43,7 @@
   "src": "온라인 커뮤니티",
   "sub": "",
   "title": "손님 폰에 뜨는\n'배달거지' 에디션ㅋㅋ",
-  "out": "media/20270102-pincode/03.jpg"
+  "out": "media/20270102-pincode/04.jpg"
  },
  {
   "theme": "light",
@@ -48,7 +60,7 @@
   "src": "온라인 커뮤니티",
   "sub": "",
   "title": "문 앞에 두라고 버티다가\n고객센터 소리에 '문 열림'",
-  "out": "media/20270102-pincode/04.jpg"
+  "out": "media/20270102-pincode/05.jpg"
  },
  {
   "theme": "light",
@@ -65,7 +77,7 @@
   "src": "온라인 커뮤니티",
   "sub": "",
   "title": "배달거지 때문이냐 물으니\n'어.. 아하하; 그.. 음..'",
-  "out": "media/20270102-pincode/05.jpg",
+  "out": "media/20270102-pincode/06.jpg",
   "top": 90
  },
  {
@@ -83,6 +95,6 @@
   "src": "온라인 커뮤니티",
   "sub": "",
   "title": "배달 시킬 때마다\n'강제 인증'하는 중",
-  "out": "media/20270102-pincode/06.jpg"
+  "out": "media/20270102-pincode/07.jpg"
  }
 ]
