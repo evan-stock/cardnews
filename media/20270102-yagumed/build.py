@@ -39,8 +39,8 @@ put(L[4], 40, y); d.rectangle((40 + round(162 * K), y + 64, 40 + round(708 * K),
 w = put(L[5], 40, y); d.rectangle((48, y + 64, 40 + round((880 - 716) * K), y + 68), fill=RED); y += LH
 w = put(L[6], 40, y); put(L[7], 40 + w + 12, y); y += LH
 im = im.crop((0, 0, 1000, y + 20)); im.save(C + "s5.png")
-card(C + "s5.png", "JTBC 기사 화면(2027.01.01)", "초4한테 감독이 한 제안\n'명문대' 가려고 야구하자", "05.jpg")
+card(C + "s5.png", "JTBC 기사 화면(2027.01.01)", "알고 보니 초4 때부터\n'명문대' 목표로 야구한 거", "05.jpg")
 # 6 1960년 이래 처음: 수비 사진 + 기사 제목
 h = Image.open(C + "head.png").convert("RGB"); h = h.resize((940, round(h.height * 940 / h.width)), Image.LANCZOS)
 s = Image.new("RGB", (1000, 583 + h.height + 60), (255, 255, 255)); s.paste(crop("run_b.png", (60, 110, 1000, 658), 1000, 583), (0, 0)); s.paste(h, (30, 583 + 30)); s.save(C + "s6.png")
-card(C + "s6.png", "사진: 본인 제공(한스경제) / JTBC 기사 제목(2027.01.01)", "등록된 고교야구 선수 중엔\n'1960년' 이래 처음이라 함", "06.jpg")
+card(C + "s6.png", "사진: 본인 제공(한스경제) / JTBC 기사 제목(2027.01.01)", "그렇게 9년, 등록 선수 중엔\n'1960년' 이래 첫 의대행", "06.jpg")
