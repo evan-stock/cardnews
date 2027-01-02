@@ -16,34 +16,6 @@
     ]
    },
    {
-    "img": "media/20270102-leejiyoung2/cand/a051.png",
-    "sub": "“'월 17,000원'으로 이지영 강의를\n모두 들을 수 있는” 상품이었다",
-    "crop": [
-     444,
-     0,
-     2172,
-     1080
-    ]
-   }
-  ]
- },
- {
-  "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/03.jpg",
-  "src": "영상: 유튜브 '대한아재협회'",
-  "logo_dark": true,
-  "frames": [
-   {
-    "img": "media/20270102-leejiyoung2/cand/a062.png",
-    "sub": "“48만 원짜리 이투스 패스 상품을\n사야 한다는 걸 빌미로 '반발'했습니다”",
-    "crop": [
-     160,
-     0,
-     1888,
-     1080
-    ]
-   },
-   {
     "img": "media/20270102-leejiyoung2/cand/a067.png",
     "sub": "“개인 패스를 복구하지 않으면\n'강의 공급을 중단'하겠다고 선언”",
     "crop": [
@@ -57,7 +29,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/04.jpg",
+  "out": "media/20270102-leejiyoung2/A/03.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -85,7 +57,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/05.jpg",
+  "out": "media/20270102-leejiyoung2/A/04.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -113,7 +85,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/06.jpg",
+  "out": "media/20270102-leejiyoung2/A/05.jpg",
   "src": "영상: 유튜브 '대한아재협회'·'이지영'",
   "logo_dark": true,
   "frames": [
@@ -141,7 +113,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/07.jpg",
+  "out": "media/20270102-leejiyoung2/A/06.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -169,7 +141,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/08.jpg",
+  "out": "media/20270102-leejiyoung2/A/07.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -197,7 +169,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/09.jpg",
+  "out": "media/20270102-leejiyoung2/A/08.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -225,7 +197,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/10.jpg",
+  "out": "media/20270102-leejiyoung2/A/09.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -253,7 +225,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/11.jpg",
+  "out": "media/20270102-leejiyoung2/A/10.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -281,7 +253,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/12.jpg",
+  "out": "media/20270102-leejiyoung2/A/11.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -309,7 +281,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/13.jpg",
+  "out": "media/20270102-leejiyoung2/A/12.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -337,7 +309,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/14.jpg",
+  "out": "media/20270102-leejiyoung2/A/13.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -365,7 +337,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/15.jpg",
+  "out": "media/20270102-leejiyoung2/A/14.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -393,7 +365,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/16.jpg",
+  "out": "media/20270102-leejiyoung2/A/15.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -421,7 +393,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/17.jpg",
+  "out": "media/20270102-leejiyoung2/A/16.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -449,7 +421,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/18.jpg",
+  "out": "media/20270102-leejiyoung2/A/17.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
