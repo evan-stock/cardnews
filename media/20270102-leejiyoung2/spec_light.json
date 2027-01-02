@@ -11,27 +11,10 @@
    255
   ],
   "cap": "media/20270102-leejiyoung2/cand/class.png",
-  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27)",
-  "sub": "인강 중단 선언 나흘 만에 월 1만7천 원 수강권이 부활하자",
-  "title": "이지영에게 쏟아진 찬사\n“학생만 생각하는 '참스승'”",
+  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27 / 댓글(12.25)",
+  "sub": "이투스가 개인 수강권을 끊자 인강 중단을 선언한 이지영",
+  "title": "“진짜 학생들을 위해서\n'헌신하는 선생님' 아님?”",
   "out": "media/20270102-leejiyoung2/02.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "box_w": 1000,
-  "cap_max_h": 820,
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20270102-leejiyoung2/cand/c3.png",
-  "src": "온라인 커뮤니티 글 내용을 요약해 재구성",
-  "sub": "그런데 현직 강사라고 밝힌 누리꾼이 찬물을 끼얹었다",
-  "title": "“'희생'으로 포장하는 건\n좀 아니지 않냐?”",
-  "out": "media/20270102-leejiyoung2/03.jpg"
  },
  {
   "theme": "light",
@@ -46,9 +29,9 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/c4.png",
   "src": "사진: 이투스 홈페이지(2026.12.25 / 2027.1.2)",
-  "sub": "첫째, 글쓴이는 수강권 값부터 따졌다",
-  "title": "한 명만 들으면 '21만 원'\n전 과목 다 들으면 '48만 원'",
-  "out": "media/20270102-leejiyoung2/04.jpg"
+  "sub": "그런데 되찾은 월 1만7천 원 수강권을 1년 치로 보면",
+  "title": "이지영 한 명에 '21만 원'\n전 과목은 '48만 원'",
+  "out": "media/20270102-leejiyoung2/03.jpg"
  },
  {
   "theme": "light",
@@ -64,26 +47,9 @@
   "cap": "media/20270102-leejiyoung2/cand/c5.png",
   "src": "사진: 이투스 홈페이지(2027.1.2)",
   "sub": "여기에 이지영 교재까지 패스로 사면 21만 원이 더 든다",
-  "title": "강의에 교재까지 더하면\n이지영 한 명에 '42만 원'",
-  "out": "media/20270102-leejiyoung2/05.jpg",
+  "title": "강의에 교재까지 더하면\n한 명에 '42만 원'인 셈",
+  "out": "media/20270102-leejiyoung2/04.jpg",
   "body": "(전 과목 수강권도 교재는 따로 삽니다)"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "box_w": 1000,
-  "cap_max_h": 820,
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20270102-leejiyoung2/cand/class_wide.png",
-  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27)",
-  "sub": "둘째, 힘은 누가 더 센가. 이투스는 하루 만에 사과했다",
-  "title": "'나흘 만에' 물러선 회사\n“누가 '갑'이냐?”",
-  "out": "media/20270102-leejiyoung2/06.jpg"
  },
  {
   "theme": "light",
@@ -98,10 +64,26 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/book.png",
   "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27)",
-  "sub": "셋째, 학생 부담이 진짜 걱정됐다면",
-  "title": "“'무료 강의'를 풀든, EBS를 가든,\n교재비부터 원가로 낮췄겠지”",
-  "out": "media/20270102-leejiyoung2/07.jpg",
-  "title_size": 58
+  "sub": "학생 부담을 덜어 주는 게 목적이었다면",
+  "title": "왜 '교재비'부터\n낮추지는 않았을까?",
+  "out": "media/20270102-leejiyoung2/05.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-leejiyoung2/cand/class_wide.png",
+  "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27)",
+  "sub": "게다가 이투스는 하루 만에 사과하고 나흘 만에 판매를 재개했다",
+  "title": "회사를 '나흘 만에' 움직인 1타\n정말 '약자'였을까?",
+  "out": "media/20270102-leejiyoung2/06.jpg"
  },
  {
   "theme": "light",
@@ -116,8 +98,25 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/s187.png",
   "src": "영상: 유튜브 '이지영 [Leejiyoung Official]'(2026.12.27)",
-  "sub": "반면 이지영이 밝힌 이유는 이랬다",
+  "sub": "물론 이지영이 밝힌 이유는 이랬다",
   "title": "“이투스에 온 학생들의 부담을\n'줄여주고 싶었던' 마음”",
+  "out": "media/20270102-leejiyoung2/07.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "box_w": 1000,
+  "cap_max_h": 820,
+  "fit": "contain",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "cap": "media/20270102-leejiyoung2/cand/pass.png",
+  "src": "사진: 이투스 홈페이지(2026.12.25)",
+  "sub": "1타가 돈을 많이 버는 건 잘못이 아니다. 다만",
+  "title": "'사업'은 사업이라고\n말하면 된다",
   "out": "media/20270102-leejiyoung2/08.jpg"
  }
 ]
