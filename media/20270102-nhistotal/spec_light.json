@@ -124,23 +124,5 @@
   "sub": "퇴직을 앞둔 직원들은 2020년 한 해에만",
   "title": "'838명'이 출근 안 하고\n월급 '492억'을 받아 감",
   "out": "media/20270102-nhistotal/08.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "fit": "contain",
-  "box_w": 1000,
-  "cap_max_h": 880,
-  "sub_pos": "below",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20270102-nhistotal/cand/p9.jpg",
-  "src": "영상: JTBC 사건반장(2025.11.25)",
-  "sub": "심지어 배달기사한테 가정교육까지 들먹이며",
-  "title": "'막말' 퍼부은 사람도\n알고 보니 '건보공단 인턴'",
-  "out": "media/20270102-nhistotal/09.jpg"
  }
 ]
