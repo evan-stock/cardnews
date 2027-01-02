@@ -50,7 +50,7 @@
   "sub": "그런데 1월 1일",
   "title": "'44만 회' 저격 영상이 떴다\n학생 위한 척은 '위선'이라는 것",
   "out": "media/20270102-leejiyoung2/B/04.jpg",
-  "body": "(사람들이 공감한 이유는 다섯 가지)"
+  "body": "(사람들이 공감한 이유는 네 가지)"
  },
  {
   "theme": "light",
@@ -65,7 +65,7 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/b4.png",
   "src": "영상: 유튜브 '이지영'",
-  "sub": "이유 1. 가격 비교",
+  "sub": "이유 1. 불공평한 가격 비교",
   "title": "자기 건 '월 가격'으로\n회사 건 '연 가격'으로 말했다",
   "out": "media/20270102-leejiyoung2/B/05.jpg"
  },
@@ -100,26 +100,9 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/c4.png",
   "src": "사진: 이투스 홈페이지",
-  "sub": "이유 2. 1년 치로 맞추면",
+  "sub": "둘 다 1년 치로 맞추면",
   "title": "이지영 한 명에 '21만 원'\n전 과목은 '48만 원'",
   "out": "media/20270102-leejiyoung2/B/07.jpg"
- },
- {
-  "theme": "light",
-  "kind": "single",
-  "box_w": 1000,
-  "cap_max_h": 740,
-  "fit": "contain",
-  "box_bg": [
-   255,
-   255,
-   255
-  ],
-  "cap": "media/20270102-leejiyoung2/cand/a166.png",
-  "src": "영상: 유튜브 '대한아재협회'",
-  "sub": "한 달로 나눠 봐도",
-  "title": "이지영 한 명 '1만7천 원'\n전 과목은 '4만 원'",
-  "out": "media/20270102-leejiyoung2/B/08.jpg"
  },
  {
   "theme": "light",
@@ -136,7 +119,7 @@
   "src": "영상: 유튜브 '대한아재협회'",
   "sub": "영상에 나온 비유",
   "title": "'5만 원'짜리 모둠회에서\n광어만 '2만 원'에 파는 셈",
-  "out": "media/20270102-leejiyoung2/B/09.jpg"
+  "out": "media/20270102-leejiyoung2/B/08.jpg"
  },
  {
   "theme": "light",
@@ -151,9 +134,9 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/bpass.png",
   "src": "사진: 이투스 홈페이지",
-  "sub": "이유 3. 교재값은 따로",
+  "sub": "이유 2. 교재값은 따로",
   "title": "이지영 교재까지 사면\n한 명에 '42만 원'",
-  "out": "media/20270102-leejiyoung2/B/10.jpg",
+  "out": "media/20270102-leejiyoung2/B/09.jpg",
   "body": "(전 과목 수강권도 교재는 따로)"
  },
  {
@@ -171,7 +154,7 @@
   "src": "영상: 유튜브 '대한아재협회'",
   "sub": "학생 부담이 걱정이라면",
   "title": "'교재값부터' 낮춰야\n하는 것 아니냐는 말도 나왔다",
-  "out": "media/20270102-leejiyoung2/B/11.jpg"
+  "out": "media/20270102-leejiyoung2/B/10.jpg"
  },
  {
   "theme": "light",
@@ -186,9 +169,9 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/b7.png",
   "src": "영상: 유튜브 '이지영'·'대한아재협회'",
-  "sub": "이유 4. 회사를 옮길 수 있는 1타",
+  "sub": "이유 3. 회사를 옮길 수 있는 1타",
   "title": "약자처럼 말했지만\n실제론 '갑'이라는 지적",
-  "out": "media/20270102-leejiyoung2/B/12.jpg"
+  "out": "media/20270102-leejiyoung2/B/11.jpg"
  },
  {
   "theme": "light",
@@ -205,7 +188,7 @@
   "src": "영상: 유튜브 '이지영'",
   "sub": "실제로 조건을 건 쪽은 이지영",
   "title": "'강의를 안 올리겠다'고 하자\n회사가 물러섰다",
-  "out": "media/20270102-leejiyoung2/B/13.jpg",
+  "out": "media/20270102-leejiyoung2/B/12.jpg",
   "body": "“유일한 조건은 … 제 개인 패스 판매를\n원상 복구하는 것”"
  },
  {
@@ -221,9 +204,9 @@
   ],
   "cap": "media/20270102-leejiyoung2/cand/l184.png",
   "src": "영상: 유튜브 '이지영'",
-  "sub": "이유 5. 학생을 위한 희생",
+  "sub": "이유 4. 학생을 위한 희생",
   "title": "이지영은 학생들의 '부담을\n줄여주고 싶었다'고 말했다",
-  "out": "media/20270102-leejiyoung2/B/14.jpg"
+  "out": "media/20270102-leejiyoung2/B/13.jpg"
  },
  {
   "theme": "light",
@@ -240,7 +223,7 @@
   "src": "영상: 유튜브 '이지영'",
   "sub": "그런데 마음고생까지 꺼내자",
   "title": "'밥도 못 먹었다'는 호소에\n'위선'이라는 말까지 나왔다",
-  "out": "media/20270102-leejiyoung2/B/15.jpg"
+  "out": "media/20270102-leejiyoung2/B/14.jpg"
  },
  {
   "theme": "light",
@@ -257,7 +240,7 @@
   "src": "영상: 유튜브 '대한아재협회'",
   "sub": "결국 비판이 향한 곳은",
   "title": "돈을 더 버는 게 아니라\n'학생을 위해서'라는 포장이었다",
-  "out": "media/20270102-leejiyoung2/B/16.jpg"
+  "out": "media/20270102-leejiyoung2/B/15.jpg"
  },
  {
   "theme": "light",
@@ -274,7 +257,7 @@
   "src": "영상: 유튜브 '이지영'",
   "sub": "그 뒤 이지영 채널에서는",
   "title": "응원이 이어지던 영상에\n'비판 댓글'이 몰렸다",
-  "out": "media/20270102-leejiyoung2/B/17.jpg",
+  "out": "media/20270102-leejiyoung2/B/16.jpg",
   "body": "“헐.. 여론 완전 뒤집혔네...\n실망이에요 이지영쌤...”"
  }
 ]
