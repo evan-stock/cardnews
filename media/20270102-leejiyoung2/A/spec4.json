@@ -1,0 +1,226 @@
+[
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/02.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a043.png",
+    "sub": "“발단은 이투스가 이지영 개인 패스\n'판매를 중단'한 것으로부터 시작”",
+    "crop": [
+     512,
+     0,
+     2166,
+     1034
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a067.png",
+    "sub": "“개인 패스를 복구하지 않으면\n'강의 공급을 중단'하겠다고 선언”",
+    "crop": [
+     200,
+     0,
+     1854,
+     1034
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/03.jpg",
+  "src": "영상: 유튜브 '대한아재협회'·'이지영'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a083.png",
+    "sub": "“문제는 '그 다음부터'입니다”",
+    "crop": [
+     470,
+     0,
+     2198,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/l_meal.png",
+    "sub": "“제가 거의 24일부터 3, 4일을\n'밥을 못 먹었습니다'”",
+    "crop": [
+     260,
+     0,
+     1876,
+     1010
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/04.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a127.png",
+    "sub": "“이투스 프리패스는\n'연 48만 원'입니다”",
+    "crop": [
+     380,
+     0,
+     2108,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a154.png",
+    "sub": "“근데 여기서 이지영은\n'월 17,000원'을 강조합니다”",
+    "crop": [
+     470,
+     0,
+     2198,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/05.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a161.png",
+    "sub": "“이거 연으로 환산하면\n'204,000원'이에요”",
+    "crop": [
+     400,
+     0,
+     2128,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/y_board.png",
+    "sub": "“열 과목을 들을 수 있는 게 48만 원이고\n'사탐 한 가지'만 … 204,000원”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/06.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a191.png",
+    "sub": "수강권을 모둠회에 빗대면\n“나는 저 중에서 '광어 하나만' 먹겠다”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a219.png",
+    "sub": "“손님의 선택권을 위해서\n광어 제가 '2만 원'에 드릴게요”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/07.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a276.png",
+    "sub": "“대한민국의 미래를 생각하면\n'무료로 풀어'”",
+    "crop": [
+     380,
+     0,
+     1926,
+     966
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/y_book.png",
+    "sub": "교재를 두고도 “학생들을 그렇게\n생각하면 '왜 비싸게' 받냐고”",
+    "crop": [
+     360,
+     0,
+     2088,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/08.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/y_gap.png",
+    "sub": "“당연히 그 시장에서는\n'스타 강사가 갑'이야”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a343.png",
+    "sub": "“이거 안 맞춰 주면 … 다른 데로\n'이적' 해버리면 나가리 되거든”",
+    "crop": [
+     280,
+     0,
+     1934,
+     1034
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/09.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a313.png",
+    "sub": "“돈을 더 받는 것뿐인데 이 부분에\n대해선 저 '비판하지 않아요'”",
+    "crop": [
+     300,
+     0,
+     1954,
+     1034
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a321.png",
+    "sub": "“그걸 왜 마치 자신이 '학생들을 위해서'\n… 이미지 메이킹을 하느냐”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   }
+  ]
+ }
+]
