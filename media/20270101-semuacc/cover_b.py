@@ -30,4 +30,4 @@ p=p.resize(sz,Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,60,2));m=m.resiz
 X,Y=-120,150
 sh=Image.new("L",(W,H),0);sh.paste(m.point(lambda v:int(v*.85)),(X+18,Y+14));sh=sh.filter(ImageFilter.GaussianBlur(24))
 bg=Image.composite(Image.new("RGB",(W,H)),bg,sh);bg.paste(p,(X,Y),m);bg.save(C+"cover_b_bg.png")
-subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"cover_b_bg.png",D+"01.jpg","세무사 '수석'의 비결","AI 계정 '20여개' 돌려막기","\"이 짓 할바에 그 시간에|공부를 했으면..\"","800"],check=True,env=dict(os.environ,KX="575"))
+subprocess.run([sys.executable,"scripts/cover_lay_one.py",C+"cover_b_bg.png",D+"01.jpg","세무냥이 '커닝' 비결","AI 계정 '20여개' 돌려막기","\"이 짓 할바에 그 시간에|공부를 했으면..\"","800"],check=True,env=dict(os.environ,KX="575"))
