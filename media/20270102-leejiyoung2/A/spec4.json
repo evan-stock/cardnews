@@ -16,6 +16,34 @@
     ]
    },
    {
+    "img": "media/20270102-leejiyoung2/cand/a051.png",
+    "sub": "“'월 17,000원'으로 이지영 강의를\n모두 들을 수 있는” 상품이었다",
+    "crop": [
+     444,
+     0,
+     2172,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/03.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a062.png",
+    "sub": "“48만 원짜리 이투스 패스 상품을\n사야 한다는 걸 빌미로 '반발'했습니다”",
+    "crop": [
+     160,
+     0,
+     1888,
+     1080
+    ]
+   },
+   {
     "img": "media/20270102-leejiyoung2/cand/a067.png",
     "sub": "“개인 패스를 복구하지 않으면\n'강의 공급을 중단'하겠다고 선언”",
     "crop": [
@@ -29,13 +57,13 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/03.jpg",
-  "src": "영상: 유튜브 '대한아재협회'·'이지영'",
+  "out": "media/20270102-leejiyoung2/A/04.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
    {
-    "img": "media/20270102-leejiyoung2/cand/a083.png",
-    "sub": "“문제는 '그 다음부터'입니다”",
+    "img": "media/20270102-leejiyoung2/cand/a077.png",
+    "sub": "“이투스와 이지영 양쪽이 '합의'하면서\n이 사건은 일단락이 됐는데요”",
     "crop": [
      470,
      0,
@@ -44,8 +72,64 @@
     ]
    },
    {
+    "img": "media/20270102-leejiyoung2/cand/a083.png",
+    "sub": "“문제는 '그 다음부터'입니다”",
+    "crop": [
+     200,
+     0,
+     1854,
+     1034
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/05.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a088.png",
+    "sub": "“자기 강의 팔아서 돈 벌겠다는 건데\n… 그건 너무 '자연스러운 거죠'”",
+    "crop": [
+     220,
+     0,
+     1852,
+     1020
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a101.png",
+    "sub": "“진짜 역겨운 부분은 자신이\n'무조건적으로 학생들만' 생각하여”",
+    "crop": [
+     120,
+     0,
+     1752,
+     1020
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/06.jpg",
+  "src": "영상: 유튜브 '대한아재협회'·'이지영'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a067.png",
+    "sub": "“돈 때문이 아니라는 식으로\n'이미지 메이킹'을 한다는 점인데요”",
+    "crop": [
+     340,
+     0,
+     1748,
+     880
+    ]
+   },
+   {
     "img": "media/20270102-leejiyoung2/cand/l_meal.png",
-    "sub": "“제가 거의 24일부터 3, 4일을\n'밥을 못 먹었습니다'”",
+    "sub": "이지영 “제가 거의 24일부터\n3, 4일을 '밥을 못 먹었습니다'”",
     "crop": [
      260,
      0,
@@ -57,7 +141,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/04.jpg",
+  "out": "media/20270102-leejiyoung2/A/07.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -72,6 +156,24 @@
     ]
    },
    {
+    "img": "media/20270102-leejiyoung2/cand/a133.png",
+    "sub": "“국어, 수학, 영어, 사회\n사회도 '두 가지'를 들을 수 있습니다”",
+    "crop": [
+     570,
+     0,
+     1626,
+     660
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/08.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
     "img": "media/20270102-leejiyoung2/cand/a154.png",
     "sub": "“근데 여기서 이지영은\n'월 17,000원'을 강조합니다”",
     "crop": [
@@ -80,12 +182,22 @@
      2198,
      1080
     ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a158.png",
+    "sub": "“이지영 씨\n'왜 단위가 다릅니까?'”",
+    "crop": [
+     260,
+     0,
+     1604,
+     840
+    ]
    }
   ]
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/05.jpg",
+  "out": "media/20270102-leejiyoung2/A/09.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -100,8 +212,8 @@
     ]
    },
    {
-    "img": "media/20270102-leejiyoung2/cand/y_board.png",
-    "sub": "“열 과목을 들을 수 있는 게 48만 원이고\n'사탐 한 가지'만 … 204,000원”",
+    "img": "media/20270102-leejiyoung2/cand/a166.png",
+    "sub": "“총 10과목을 들을 수 있는 게\n'48만 원'이고”",
     "crop": [
      300,
      0,
@@ -113,13 +225,69 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/06.jpg",
+  "out": "media/20270102-leejiyoung2/A/10.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/y_board.png",
+    "sub": "“'사탐 한 가지'만 들을 수 있는 게\n204,000원이에요”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a174.png",
+    "sub": "“학생들을 위해서 이 강좌를\n'부활한 게 맞습니까?'”",
+    "crop": [
+     240,
+     0,
+     1968,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/11.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
    {
     "img": "media/20270102-leejiyoung2/cand/a191.png",
-    "sub": "수강권을 모둠회에 빗대면\n“나는 저 중에서 '광어 하나만' 먹겠다”",
+    "sub": "예를 들어 “6개 정도의 생선이\n나오는 '모둠회'가 있어요”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a186.png",
+    "sub": "5만 원짜리 모둠회인데\n“나는 저 중에서 '광어 하나만' 먹겠다”",
+    "crop": [
+     10,
+     0,
+     1066,
+     660
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/12.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a212.png",
+    "sub": "“공임비까지 하면\n'1만 원' 정도 내면 되겠지?”",
     "crop": [
      300,
      0,
@@ -141,7 +309,35 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/07.jpg",
+  "out": "media/20270102-leejiyoung2/A/13.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a225.png",
+    "sub": "“왜 그러면서 손님의\n뭐 '선택권'이야!”",
+    "crop": [
+     840,
+     0,
+     2168,
+     830
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a238.png",
+    "sub": "“최소한 '10만 원' 정도면\n어느 정도 이해를 하지”",
+    "crop": [
+     300,
+     0,
+     1932,
+     1020
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/14.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -156,6 +352,24 @@
     ]
    },
    {
+    "img": "media/20270102-leejiyoung2/cand/a281.png",
+    "sub": "“무료로 무료로\n'EBS 가서' 강의를 해”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/15.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
     "img": "media/20270102-leejiyoung2/cand/y_book.png",
     "sub": "교재를 두고도 “학생들을 그렇게\n생각하면 '이걸 왜 비싸게' 받냐고”",
     "crop": [
@@ -164,12 +378,22 @@
      2088,
      1080
     ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a394.png",
+    "sub": "“이거를 '싸게 받아야지!'\n무료로 풀어야지!”",
+    "crop": [
+     0,
+     0,
+     1232,
+     770
+    ]
    }
   ]
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/08.jpg",
+  "out": "media/20270102-leejiyoung2/A/16.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -185,7 +409,7 @@
    },
    {
     "img": "media/20270102-leejiyoung2/cand/a343.png",
-    "sub": "“이거 안 맞춰 주면 … 다른 데로\n'이적' 해버리면 나가리 되거든”",
+    "sub": "“이거 안 맞춰주면 메가스터디나 다른\n데로 '이적' 해버리면 나가리 되거든”",
     "crop": [
      280,
      0,
@@ -197,7 +421,7 @@
  },
  {
   "kind": "stack",
-  "out": "media/20270102-leejiyoung2/A/09.jpg",
+  "out": "media/20270102-leejiyoung2/A/17.jpg",
   "src": "영상: 유튜브 '대한아재협회'",
   "logo_dark": true,
   "frames": [
@@ -214,6 +438,34 @@
    {
     "img": "media/20270102-leejiyoung2/cand/a321.png",
     "sub": "“그걸 왜 마치 자신이 '학생들을 위해서'\n… 이미지 메이킹을 하느냐”",
+    "crop": [
+     300,
+     0,
+     2028,
+     1080
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "stack",
+  "out": "media/20270102-leejiyoung2/A/18.jpg",
+  "src": "영상: 유튜브 '대한아재협회'",
+  "logo_dark": true,
+  "frames": [
+   {
+    "img": "media/20270102-leejiyoung2/cand/a333.png",
+    "sub": "“왜 '을 코스프레'를\n하느냐 그거예요”",
+    "crop": [
+     360,
+     0,
+     2088,
+     1080
+    ]
+   },
+   {
+    "img": "media/20270102-leejiyoung2/cand/a504.png",
+    "sub": "“근데 이렇게 '약자 코스프레'\n하지 말란 말이야”",
     "crop": [
      300,
      0,
