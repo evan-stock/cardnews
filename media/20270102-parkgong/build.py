@@ -39,3 +39,7 @@ card(c.crop((160, 0, 1366, 748)).resize((1000, 620), L), ["디스패치가 본 �
 n = cv2.imread(C + "ping.png"); k = np.zeros(n.shape[:2], "uint8"); k[20:128, 0:262] = 255; k[30:104, 1316:1430] = 255
 n = Image.fromarray(cv2.cvtColor(cv2.inpaint(n, k, 5, cv2.INPAINT_TELEA), cv2.COLOR_BGR2RGB))
 card(n.crop((100, 66, 1446, 733)).resize((1000, 496), L), ["같이 찍은 작품은 없지만 공명이 지난해", "10월 박보영이 있는 BH엔터로 옮겼다.", "BH는 열애설에 “확인 중”이라고 답했다."], "영상: 유튜브 '뜬뜬' 핑계고 시상식(2026.12.20) / 표시: 디스패치", "알고 보니 '같은 소속사'\n'핑계고'에도 같이 나옴", "03.jpg")
+# 4 누리꾼 반응
+import json
+json.dump([{"sub": "누리꾼 반응", "items": ["이미지 진짜 잘어울리네 ㅋㅋㅋ", "와 근데 뭔가 둘이 이미지가 비슷해보임\n선하게 생긴 선남선녀 느낌 ㅋㅋㅋㅋㅋ", "너무 닮아서 남매같네 ㄷㄷ", "뽀블리..드디어 가는구나", "그럼 핑계고 시상식때\n이미 사귀고 있었겠구나 ㅋㅋㅋㅋ"], "title": "", "note": "온라인 커뮤니티 반응(2027.01.02)", "out": D + "04.jpg"}], open(D + "react.json", "w"), ensure_ascii=False)
+subprocess.run([sys.executable, "scripts/react_light.py", D + "react.json"], check=True)
