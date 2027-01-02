@@ -1,0 +1,110 @@
+[
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/c_notice.png",
+  "src": "출처: 동덕여자대학교 공지(2026.11.30)",
+  "sub": "학교 홈페이지 공지에 적힌 한 줄",
+  "title": "2029학년도부터\n'남녀공학 전환 확정'",
+  "out": "media/20270102-dongduk/02.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/g_pharm.png",
+  "src": "온라인 커뮤니티 반응(2027.1) 재구성",
+  "sub": "이 소식에 좋아요 150개가 몰린 댓글",
+  "title": "학교보다 궁금한 건\n인서울 '약대 TO'",
+  "out": "media/20270102-dongduk/03.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/c_press.png",
+  "src": "사진: 머니투데이(2026.11.27)",
+  "sub": "그런데 학교가 이름에서 ‘여자’도 빼려 하자 학생들은",
+  "title": "“학생 의견 배제하는\n교명 변경 '규탄한다'”",
+  "out": "media/20270102-dongduk/04.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/g_survey.png",
+  "src": "자료: 동덕여대 의견수렴 결과(2026.11.30)",
+  "sub": "사흘 뒤 학교가 공개한 설문 결과 보고서엔",
+  "title": "264명 빼고 계산하니\n'찬반이 뒤집힌' 표가 있었다",
+  "out": "media/20270102-dongduk/05.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/c_quote.png",
+  "src": "출처: 동덕여대 의견수렴 결과(2026.11.30)",
+  "sub": "같은 보고서에는 이런 재학생 의견도 실렸다",
+  "title": "‘여자’의 ‘자’는 남자니\n'이름 그대로' 쓰자는 것",
+  "out": "media/20270102-dongduk/06.jpg"
+ },
+ {
+  "theme": "light",
+  "box_w": 1000,
+  "cap_max_h": 880,
+  "sub_pos": "below",
+  "box_bg": [
+   255,
+   255,
+   255
+  ],
+  "kind": "single",
+  "fit": "contain",
+  "cap": "media/20270102-dongduk/cand/c_table.png",
+  "src": "출처: 동덕여대 의견수렴 결과(2026.11.30)",
+  "sub": "아예 새 이름을 써낸 사람도 61명",
+  "title": "서울동덕대, 한국대에\n'솜솜대'까지 나왔다",
+  "out": "media/20270102-dongduk/07.jpg"
+ }
+]
