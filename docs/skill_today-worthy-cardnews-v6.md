@@ -52,6 +52,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 - 사용자가 링크를 주며 "이걸로" 하면 그 게시물의 순서·내용에 충실하게. 내가 찾은 곁가지(다른 사건 연결, 옛 게시물 엮기, 추가 댓글 장)는 사용자가 원할 때만.
 
 ## 속보 빠른 경로
+- **사건 속보는 사용자가 형식을 따로 말하지 않으면 현장 영상이 있어도 릴스가 아니라 처음부터 게시물(캐러셀)로 만든다.** 영상은 본문 영상 장으로 넣는다(2027-01-02 사용자 카드 승인, "게시물로해야지", `20270102-goghpaint`, https://www.instagram.com/p/Dhr6xO7DQlu/).
 - "속보", "바로 올려"면 승인 대기·텔레그램 승인·게시 감시를 거치지 않는다. 원고에 `"mode":"send","publish_now":true`를 넣고 한 번 push하면 manual-draft 하나가 렌더 → 바로 게시(텔레그램 미리보기 실패해도 진행). 카드 캐러셀만(릴스는 기존대로).
 - 순서: ① 기사 1~2개로 사실 확인(WebSearch, 막히면 `read_pages` collect 한 번) ② 바로 전 같은 소재 게시물의 build_cards.py 복사(예: `media/20261118-sidae`): 표지 lay one 사진 꽉 + 본문 정리 상자(panel) 틀 + CTA, 새 틀·옛 틀 금지 ③ `state/posts`에서 같은 소재가 이미 올라갔는지 확인(겹치면 빼기) ④ publish_now로 push. 미리보기·되묻기 없이 올리고 링크를 알린다.
 - 게시 후 사용자가 텔레그램에서 승인/기각을 눌러도 상태를 내 맘대로 되돌리지 않는다. 기각 처리 전 state/posts의 status·decided_at 확인.
@@ -285,7 +286,7 @@ description: "@today.worthy(오늘의쓸모) 카드뉴스를 채팅에서 조사
 - 영상 여러 개면 가장 '와' 하는 장면 위주로 15~20초. 라벨('다른 각도에서')·느린 반복 안 넣는다.
 - **TTS 내레이션은 넣지 않는다.** 원본 소리 그대로, 설명은 자막. 원본 소리가 앵커 등 남의 목소리뿐이면 원출처 영상(유튜버·공식)을 받아 그 소리를 쓴다.
 - 같은 소재 캐러셀과 릴스는 id를 따로(`<id>-reel`). 캐러셀 폴더의 옛 `reel.mp4`는 `reel_old.mp4`로.
-- 릴스는 팔로워 유입용, 캐러셀은 보너스 조회 적립용. 실제 영상이 강하면 릴스도 제안한다. 릴스 본문·고정 댓글에서 캐러셀로 안내.
+- 릴스는 팔로워 유입용, 캐러셀은 보너스 조회 적립용. 실제 영상이 강하면 릴스도 제안한다. 단, 사건 속보는 '속보 빠른 경로' 절에 따라 게시물부터 만든다. 릴스 본문·고정 댓글에서 캐러셀로 안내.
 - 격자는 캐러셀만, 릴스는 릴스 탭에만(`config.yaml` reels.share_to_feed: false). 게시물별로 격자에도 넣으려면 state에 `share_to_feed: true`.
 - 업로드: 기본은 사용자가 앱에서(API 릴스는 나중에 음악을 못 넣음). 바로·예약 게시를 맡기면 `state/posts/<id>-reel.json`(또는 `<id>.json`)에 `"format":"reel","status":"approved","publish_at"`(바로면 지금), `"files":["media/<id>/reel.mp4"]`, `"cover":"media/<id>/reel_cover.jpg"`, `"caption_full"`(build_caption 결과)을 쓰고 커밋한 뒤 반드시 watch를 같이 켠다(위 gh api 명령). 커버를 바꾸면 `media/<id>/reel_cover.jpg`를 덮어쓴다.
 - 릴스 커버만 필요하면 `drafts/thumb.json` → thumb 워크플로. 커버 제목 한 줄 10자(띄어쓰기 포함) 이내.
