@@ -4,7 +4,7 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 B='media/20270102-nhiseasy/'; W,H=1080,1350
 F=lambda w,s: ImageFont.truetype(f'assets/fonts/Pretendard-{w}.otf',s)
-INK=(20,20,22); RED=(214,40,40); BGC=(255,255,255)
+INK=(20,20,22); RED=(214,40,40); BGC=(10,10,12); WH=(255,255,255); YE=(255,216,77)
 N='건보공단'
 # 이름표 다시 그리기: (x,y,각도,글자)
 PL={0:[(597,607,-10,N),(1025,542,0,'정부'),(1381,626,-3,N),(420,1391,0,N),(1253,1446,0,N)],
@@ -71,15 +71,20 @@ for k,(t1,t2,cells) in enumerate(S):
     g=Image.open(f'{B}cand/g{k}.png').convert('RGB')
     g=unstar(g)
     for p in PL[k]: plate(g,*p)
-    im=Image.new('RGB',(W,H),BGC); im.paste(g.resize((G,G),Image.LANCZOS),(GX,GY)); d=ImageDraw.Draw(im)
+    im=Image.new('RGB',(W,H),BGC); g=g.resize((G,G),Image.LANCZOS)
+    for i in range(4):
+        x0=round((28 if i%2==0 else 796)*sc); y0=round((28 if i<2 else 797)*sc); w=round(744*sc); h=round(742*sc)
+        m=Image.new('L',(w*3,h*3),0); ImageDraw.Draw(m).rounded_rectangle((9,9,w*3-9,h*3-9),42,fill=255); m=m.resize((w,h),Image.LANCZOS)
+        im.paste(g.crop((x0,y0,x0+w,y0+h)),(GX+x0,GY+y0),m)
+    d=ImageDraw.Draw(im)
     s=76
     while max(tl(d,t1,F('Black',s)),tl(d,t2,F('Black',s)))>W-90: s-=1
-    put(d,W/2,104,t1,F('Black',s),INK,RED); put(d,W/2,196,t2,F('Black',s),INK,RED)
+    put(d,W/2,104,t1,F('Black',s),WH,YE); put(d,W/2,196,t2,F('Black',s),WH,YE)
     for i,(t,kd,tx) in enumerate(cells):
         x0=30 if i%2==0 else 798; y0=30 if i<2 else 799
         bubble(im,(round(GX+x0*sc)+3,round(GY+y0*sc)+3,round(GX+(x0+740)*sc)-2,round(GY+(y0+738)*sc)-2),t,kd,tx)
     d=ImageDraw.Draw(im)
     d.text((W-50,1276),'감사원 감사 결과를 만화로 재구성',font=F('SemiBold',24),fill=(130,130,130),anchor='rs')
     lh=34; lg=logo.resize((round(logo.width*lh/logo.height),lh),Image.LANCZOS)
-    dark=Image.new('RGBA',lg.size,(20,20,22,255)); im.paste(dark,((W-lg.width)//2,1296),lg.getchannel('A'))
+    im.paste(lg,((W-lg.width)//2,1296),lg)
     im.save(f'{B}{k+2:02d}.jpg',quality=94)
