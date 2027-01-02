@@ -1,0 +1,50 @@
+[
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "/tmp/gogh/w/ph.png",
+  "src": "영상: Just Stop Killing Kids(2027.01.01)",
+  "sub": "새해 첫날, 뉴욕 현대미술관",
+  "title": "한 남자가 '고흐' 명화에\n'빨간 페인트'를 뿌렸다",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "top": 50,
+  "out": "media/20270102-goghpaint/02.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "/tmp/gogh/w/ph.png",
+  "src": "영상: Just Stop Killing Kids(2027.01.01)",
+  "sub": "그러고는 그림 앞에 버티고 서서",
+  "title": "관람객들을 향해\n'이 말'을 외쳤다",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "top": 50,
+  "out": "media/20270102-goghpaint/03.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "/tmp/gogh/w/crowd.png",
+  "src": "영상: 현장 관람객(2027.01.01)",
+  "sub": "놀란 관람객들이 지켜보는 가운데",
+  "title": "보안요원은 전시실을 비우고\n남자는 경찰에 '체포'",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "top": 50,
+  "out": "media/20270102-goghpaint/04.jpg"
+ },
+ {
+  "theme": "light",
+  "kind": "single",
+  "cap": "/tmp/gogh/w/glass.png",
+  "src": "영상: Carlos Alonso / 뉴욕 현대미술관 발표",
+  "sub": "그런데 미술관이 점검해 보니",
+  "title": "페인트가 묻은 건 '보호유리'\n그림은 '그대로'였다",
+  "box_w": 1000,
+  "cap_max_h": 840,
+  "top": 50,
+  "out": "media/20270102-goghpaint/05.jpg"
+ }
+]
