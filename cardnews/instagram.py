@@ -94,7 +94,12 @@ def _publish(cid, tries=6, caption=None):
             time.sleep(5)
 
 
+MAX_CAROUSEL = 20  # 2027-01-02 시험: 20장 컨테이너는 받아지고 21장은 거부(낱장 컨테이너를 다른 캐러셀에 다시 쓰면 ERROR라 매번 새로 만든다). 전에는 [:10]이라 11장째부터 말없이 잘렸다
+
+
 def publish_carousel(image_urls, caption):
+    if len(image_urls) > MAX_CAROUSEL:  # 말없이 자르지 않고 게시 전에 멈춘다
+        raise RuntimeError(f"캐러셀은 {MAX_CAROUSEL}장까지인데 {len(image_urls)}장이라 게시하지 않음")
     ig = env("IG_USER_ID" + _sfx())
     if len(image_urls) == 1 and not image_urls[0].lower().endswith(".mp4"):  # 사진 한 장 게시물(캐러셀은 2장 이상만 가능)
         one = _req("POST", f"{ig}/media", image_url=image_urls[0], caption=caption[:2200])["id"]
@@ -108,7 +113,7 @@ def publish_carousel(image_urls, caption):
             pass
         return mid, link
     children = []
-    for u in image_urls[:10]:
+    for u in image_urls:
         if u.lower().endswith(".mp4"):
             children.append(_req("POST", f"{ig}/media", media_type="VIDEO", video_url=u, is_carousel_item=True)["id"])
         else:
