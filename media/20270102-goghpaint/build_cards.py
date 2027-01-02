@@ -8,7 +8,7 @@ def spec(n,cap,src,sub,title,**k): return dict(theme='light',kind='single',cap=c
 JS='영상: Just Stop Killing Kids(2027.01.01)'
 S=[spec('02',R+'ph.png',JS,'새해 첫날, 뉴욕 현대미술관',"한 남자가 '고흐' 명화에\n'빨간 페인트'를 뿌렸다"),
 spec('03',R+'ph.png',JS,'그러고는 그림 앞에 버티고 서서',"관람객들을 향해\n'이 말'을 외쳤다"),
-spec('04','/tmp/gogh/w/crowd.png','영상: 현장 관람객(2027.01.01)','놀란 관람객들이 지켜보는 가운데',"보안요원은 전시실을 비우고\n남자는 경찰에 '체포'"),
+spec('04','/tmp/gogh/w/crowd.png','영상: 현장 관람객(2027.01.01)','알고 보니 27세 소프트웨어 엔지니어',"보안요원은 전시실을 비우고\n남자는 경찰에 '체포'"),
 spec('05','/tmp/gogh/w/glass.png','영상: Carlos Alonso / 뉴욕 현대미술관 발표','그런데 미술관이 점검해 보니',"페인트가 묻은 건 '보호유리'\n그림은 '그대로'였다")]
 subprocess.run(['ffmpeg','-v','error','-y','-ss','7','-i','/tmp/gogh/v/pp.mp4','-frames:v','1','-vf','crop=1080:907:0:640',R+'crowd.png'],check=True)
 subprocess.run(['ffmpeg','-v','error','-y','-i',D+'cand/glass.png','-vf','crop=720:605:0:310',R+'glass.png'],check=True)
