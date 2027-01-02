@@ -31,5 +31,17 @@ def pic(f, box):
 # 뉴시스 워터마크가 있는 아랫부분은 잘라낸다
 card(pic("vote.jpg", (0, 0, 690, 324)), ["2025년 12월 3일, 공학 전환을 묻는", "학생 총투표가 시작된 첫날이었다.", "총장은 2029년 전환 계획을 발표했다."], "사진: 뉴시스(2025.12.03)", "학생들 투표 시작한 날\n총장은 '공학 전환' 발표", "02.jpg")
 card(pic("placard.jpg", (0, 0, 720, 428)), ["학생 투표 3470표 중 2975표가 반대.", "하지만 2026년 11월 학교 공지엔 ‘확정’,", "새 이름으로 ‘동덕대학교’도 추진 중이다."], "사진: 뉴시스(2025.12.09) / 동덕여대 공지(2026.11.30)", "'85.7%'가 반대했지만\n결국 '남녀공학' 확정", "03.jpg")
-json.dump([{"sub": "누리꾼 반응", "items": ["와 근데 동덕여대 그 학생들이랑 같이 학교 다니고 싶은 남자가 있나? 이제 와서 굳이...전환을?", "동덕여대 그래도 약대 있지않나? 그걸로 논술/편입 장사하면 금방 다시 일어설듯", "걍 아무도 지원 안하다가 2029학년도 남자만 지원해서 동덕남대되시길", "서울여대는 공학 추진 안하나", "드디어 정상화~"], "title": "", "note": "인스타그램 댓글(2027.01.02)", "out": D + "04.jpg"}], open(D + "react.json", "w"), ensure_ascii=False)
-subprocess.run([sys.executable, "scripts/react_light.py", D + "react.json"], check=True)
+# 4 반응 비교: 반응 장(react_light) 상자 모양 그대로 두 줄로. 학생은 기사 인터뷰 원문, 누리꾼은 인스타그램 댓글 원문(일부 발췌)
+im = Image.new("RGB", (1080, 1350), (247, 246, 242)); d = ImageDraw.Draw(im); f = F("Black", 36); CW = 462
+cols = [(60, "동덕여대 학생", (143, 38, 66), ["“들러리 세운 거라고 볼 수밖에 없죠”", "“이제는 실망을 넘어 무기력해지는 수준이예요”", "“이미 답이 정해진 수순이었던 것”", "“졸업한다고 학교에 대한 소속감과 연대감이 사라지는 것은 아니다”"], "오마이뉴스 재학생 인터뷰(2025.12.04)"),
+        (558, "누리꾼", v.YE, ["드디어 정상화~", "걍 아무도 지원 안하다가 2029학년도 남자만 지원해서 동덕남대되시길", "그 학생들이랑 같이 학교 다니고 싶은 남자가 있나?", "서울여대는 공학 추진 안하나", "결국 개방했죠? ㅋㅋㅋㅋㅋ"], "인스타그램 댓글(2027.01.02)")]
+for i, ln in enumerate(["같은 공학 전환 소식에", "반응은 '정반대'"]): v.draw_rich_center(d, 540, 130 + 88 * i, ln, v.F("Black", 64), base=(24, 24, 28), marker=True)
+for x, name, c, items, src in cols:
+    d.rectangle((x, 352, x + CW, 426), fill=c); hf = F("Black", 38); d.text((x + CW / 2, 389), name, font=hf, fill=(255, 255, 255) if x < 500 else (24, 24, 28), anchor="mm")
+    bl = [v.wrap(d, t, f, CW - 56) for t in items]; gap = (1130 - 450 - sum(50 * len(b) + 48 for b in bl)) / (len(bl) - 1); y = 450
+    for b in bl:
+        bh = 50 * len(b) + 48; d.rectangle((x, y, x + CW, y + bh), fill=(255, 255, 255), outline=c, width=5)
+        for i, ln in enumerate(b): d.text((x + 28, y + 27 + 50 * i), ln, font=f, fill=(12, 12, 14))
+        y += bh + gap
+    d.text((x + CW / 2, 1150), src, font=F("Medium", 24), fill=(140, 142, 148), anchor="ma")
+v.logo(im, 0, 1350 - 78, 40, center=True, dark=True); im.save(D + "04.jpg", quality=93)
